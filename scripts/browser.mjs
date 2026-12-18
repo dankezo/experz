@@ -10,6 +10,7 @@ const types = {
   ".html": "text/html",
   ".svg": "image/svg+xml",
   ".png": "image/png",
+  ".webp": "image/webp",
   ".woff2": "font/woff2",
   ".json": "application/json",
 };
@@ -52,6 +53,20 @@ try {
         () => document.documentElement.scrollWidth > innerWidth,
       );
       assert.equal(overflow, false, locale + " width " + width);
+      const overlapping = await page
+        .locator(".persona")
+        .evaluateAll((cards) =>
+          cards
+            .filter(
+              (card) =>
+                card.querySelector(".companion").getBoundingClientRect().left <
+                card
+                  .querySelector(".stat span:last-child")
+                  .getBoundingClientRect().right,
+            )
+            .map((card) => card.querySelector("h2").innerText),
+        );
+      assert.deepEqual(overlapping, [], locale + " companion width " + width);
     }
     assert.ok((await page.locator(".persona").count()) >= 5);
   }

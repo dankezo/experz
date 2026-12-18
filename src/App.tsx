@@ -76,11 +76,37 @@ function remember<T>(key: string, initial: T) {
 }
 const clean = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
-const match = (q: string, items: string[]) =>
-  clean(q)
-    .trim()
-    .split(/\s+/)
-    .every((w) => clean(items.join(" ")).includes(w));
+const match = (q: string, items: string[]) => {
+  if (!q.trim()) return true;
+  const content = clean(items.join(" "));
+  const terms = clean(q).match(/[\p{L}\p{N}]+/gu) || [];
+  if (terms.length <= 3) return terms.every((term) => content.includes(term));
+  const core = terms.filter(
+    (term) =>
+      ![
+        "lam",
+        "the",
+        "nao",
+        "de",
+        "cach",
+        "toi",
+        "muon",
+        "how",
+        "can",
+        "the",
+        "do",
+        "i",
+        "to",
+        "a",
+        "an",
+      ].includes(term),
+  );
+  return (
+    core.length > 0 &&
+    core.filter((term) => content.includes(term)).length >=
+      Math.ceil(core.length * 0.7)
+  );
+};
 const styleFor = (id: string) =>
   ({ "--accent": accent[id] || "#c1ff71" }) as CSSProperties;
 const uniq = <T,>(items: T[]) => [...new Set(items)];

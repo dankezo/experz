@@ -1448,9 +1448,19 @@ form p {
     text-overflow: ellipsis;
   }
 }
-@media (min-width: 991px) and (max-width: 1160px) {
+@media (min-width: 991px) and (max-width: 1280px) {
   .people:not(.compact) .stat {
-    gap: 8px;
+    gap: 6px;
+  }
+  .people:not(.compact) .identity {
+    padding-inline: 11px;
+  }
+  .people:not(.compact) .stat .tag {
+    padding-inline: 6px;
+    font-size: 10px;
+  }
+  .people:not(.compact) .stat span {
+    gap: 4px;
   }
   .companion {
     width: 30px;
