@@ -107,7 +107,7 @@
   {
     "id": "ryan-lopopolo",
     "name": "Ryan Lopopolo",
-    "role": "OpenAI · Codex",
+    "role": "Google Cloud · AI Agents",
     "links": [
       {
         "label": "GitHub",
@@ -120,6 +120,10 @@
       {
         "label": "X",
         "url": "https://x.com/_lopopolo"
+      },
+      {
+        "label": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding"
       }
     ],
     "topics": [
@@ -127,12 +131,12 @@
       "Architecture"
     ],
     "bio": {
-      "vi": "Kỹ sư OpenAI. Lopopolo kể cách đội của anh tổ chức tài liệu, mã và môi trường kiểm thử để Codex tự kiểm tra thay đổi.",
-      "en": "An OpenAI engineer, Lopopolo documents how his team set up code, documentation and test environments so Codex could check its work.",
-      "zh": "OpenAI 工程师。他记录了团队如何组织代码、文档和测试环境，让 Codex 自行验证改动。",
-      "ru": "Инженер OpenAI. Лопополо описывает, как команда организовала код, документацию и тестовую среду, чтобы Codex мог проверять свои изменения.",
-      "fr": "Ingénieur chez OpenAI, Lopopolo décrit comment son équipe organise le code, la documentation et les tests pour que Codex vérifie ses modifications.",
-      "es": "Ingeniero de OpenAI. Lopopolo explica cómo su equipo organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
+      "vi": "Kỹ sư tại Google Cloud. Trước đó ở OpenAI, Ryan tổ chức mã nguồn, tài liệu và kiểm thử để Codex tự kiểm tra thay đổi.",
+      "en": "An engineer at Google Cloud. At OpenAI he organized code, docs and tests so Codex could check its own changes.",
+      "zh": "Google Cloud 工程师。他曾在 OpenAI 整理代码、文档与测试，让 Codex 能自行检查改动。",
+      "ru": "Инженер Google Cloud. В OpenAI он организовал код, документацию и тесты так, чтобы Codex сам проверял изменения.",
+      "fr": "Ingénieur chez Google Cloud. Chez OpenAI, il a organisé le code, la documentation et les tests pour que Codex vérifie ses modifications.",
+      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
     }
   },
   {

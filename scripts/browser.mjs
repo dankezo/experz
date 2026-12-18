@@ -71,6 +71,36 @@ try {
     assert.ok((await page.locator(".persona").count()) >= 5);
   }
   const el = (s) => page.locator(s).first();
+  assert.match(
+    await el(".hero").evaluate(
+      (e) => getComputedStyle(e, "::before").backgroundImage,
+    ),
+    /still\/sky\.svg/,
+  );
+  await page.waitForFunction(() =>
+    document
+      .querySelector(".story img")
+      ?.currentSrc.includes("/still/stories/"),
+  );
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.waitForFunction(() => {
+    const hero = getComputedStyle(
+      document.querySelector(".hero"),
+      "::before",
+    ).backgroundImage;
+    return !hero.includes("/still/") && hero.includes("/sky.svg");
+  });
+  await el(".persona .portrait").hover();
+  assert.ok(
+    await el(".persona .scan").evaluate((e) => e.getAnimations().length > 0),
+  );
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  assert.equal(await page.locator('nav a[href="#paths"]').count(), 0);
+  await el(".persona .agentCopy").click();
+  await el(".persona .agentCopy.success").waitFor();
+  const clipboard = () => page.evaluate(() => navigator.clipboard.readText());
+  assert.match(await clipboard(), /people\/elon-musk\/context.vi.md/);
   await el(".search input").fill("grok");
   assert.match(await el(".identity").innerText(), /Lauren Tan/);
   await el(".persona .bookmark").click();
@@ -86,8 +116,44 @@ try {
       200,
     );
   }
-  await el('a[href="#paths"]').click();
-  await el(".path .row a").click();
+  for (const tab of [2, 3, 4]) {
+    await el('.tabs a[href$="/' + tab + '"]').click();
+    await el(".stream .story").waitFor();
+    assert.ok((await page.locator(".stream .story").count()) >= 3);
+  }
+  await el('a[href="#news"]').click();
+  await el(".news .story .agentCopy").click();
+  await el(".news .story .agentCopy.success").waitFor();
+  assert.ok(
+    (await clipboard()).includes(
+      await el(".news .story .cover").getAttribute("href"),
+    ),
+  );
+  for (const [index, key] of [
+    [0, "points"],
+    [1, "views"],
+    [2, "date"],
+  ]) {
+    await page.locator(".rankFilters .pills button").nth(index).click();
+    await page.locator(".scope select").nth(1).selectOption("0");
+    const meta = await (await page.request.get(base + "activity.json")).json();
+    const value = (entry) =>
+      key === "date" ? entry.date || "" : entry.metrics?.[key] || 0;
+    const expected = meta.items
+      .filter((a) => key === "date" || value(a) > 0)
+      .sort((a, b) => (value(a) < value(b) ? 1 : value(a) > value(b) ? -1 : 0));
+    assert.deepEqual(
+      await page
+        .locator(".news .cover")
+        .evaluateAll((nodes) => nodes.map((n) => n.getAttribute("href"))),
+      expected.map((a) => a.url),
+    );
+  }
+  await el('a[href="#techniques"]').click();
+  await el(".row .agentCopy").click();
+  await el(".row .agentCopy.success").waitFor();
+  assert.match(await clipboard(), /techniques\/question-requirements.vi.md/);
+  await el(".row a").click();
   await el(".readerBottom button").click();
   await page.reload();
   await el(".readerBottom").waitFor();

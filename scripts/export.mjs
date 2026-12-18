@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { hash, revision } from "./version.mjs";
+import { loadActivity } from "./activity.mjs";
+const activity = loadActivity();
 
 const output = process.env.DIST || "dist";
 const root = new URL(
@@ -135,10 +137,16 @@ const entries = cards.map((card) => {
     updated: card.updated,
   };
 });
-const version = hash(JSON.stringify([people, entries])).slice(0, 12);
+const version = hash(JSON.stringify([people, entries, activity])).slice(0, 12);
+emit("activity.json", { version, items: activity });
 const profiles = people.map((person) => {
   const cardsForPerson = cards.filter((t) => t.person === person.id);
   const path = `people/${person.id}/`;
+  emit(path + "activity.json", {
+    person: person.id,
+    version,
+    items: activity.filter((a) => a.person === person.id),
+  });
   emit(path + "profile.json", {
     ...person,
     techniques: cardsForPerson.map((t) => t.id),
@@ -236,6 +244,7 @@ emit(
 
 - [Versioned manifest](${root}manifest.json)
 - [Changes](${root}changes.json)
+- [Selected articles, statements and videos](${root}activity.json) — or people/{id}/activity.json per expert. Notes are editorial paraphrases. Metrics are snapshots, never evidence of accuracy.
 - [Manifest schema](${root}schemas/manifest.schema.json)
 - [Technique schema](${root}schemas/technique.schema.json)
 - [Profile schema](${root}schemas/person.schema.json)
@@ -251,6 +260,20 @@ ${profiles.map((p) => `- [${p.name}](${root}${p.context})`).join("\n")}
 );
 const xml = (str) =>
   str.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+emit(
+  "activity.xml",
+  `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Experz · Tin mới</title><link>${xml(root)}#news</link><description>Nguồn công khai do Experz chọn lọc</description><language>vi</language>
+${activity
+  .filter((item) => item.date)
+  .slice(0, 60)
+  .map(
+    (item) =>
+      `<item><title>${xml(names[item.person] + " · " + item.headline)}</title><link>${xml(item.url)}</link><guid isPermaLink="false">${item.id}</guid><pubDate>${new Date(item.date).toUTCString()}</pubDate><description>${xml(item.notes.vi)}</description></item>`,
+  )
+  .join("\n")}
+</channel></rss>`,
+);
 const lookup = new Map(cards.map((t) => [t.id, t]));
 const items = latest.slice(0, 50).map((entry) => {
   const card = lookup.get(entry.id),

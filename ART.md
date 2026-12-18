@@ -9,3 +9,7 @@ Năm chân dung pixel là minh họa tĩnh được tạo riêng với ImageGen 
 - [Boris Cherny · GitHub](https://github.com/bcherny)
 
 Các sprite động là linh vật hư cấu vẽ bằng mã. Mỗi sprite có khung cảnh và chuyển động riêng. Tái tạo bằng `node scripts/art/render.mjs`. Vẽ lại thành phố bằng `node scripts/sky.mjs`. Website tôn trọng prefers-reduced-motion và chỉ gắn sprite khi nằm trong viewport.
+
+Bìa dùng hai lớp `city.png` và `sky.svg`. Chuyển động nằm trên bầu trời, robot, mèo và khung thẻ. Chân dung giữ tĩnh khi rê chuột.
+
+Mỗi bài và kỹ thuật có cảnh pixel riêng. Sửa cảnh theo ID trong `scripts/art/stories.mjs` hoặc `scripts/art/lessons.mjs`, rồi chạy `node scripts/art/stories.mjs` để xuất cả hai bộ SVG. Kiểm thử phát hiện tệp bị thiếu, trùng hình và thiếu điều kiện giảm chuyển động.

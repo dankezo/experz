@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from discovery import discover, draft, feed_entries, fingerprint, save
+from discovery import channel_entries, discover, draft, feed_entries, fingerprint, save, select_entries
 from experz import parser, run
 from public_web import check_url, fetch, resolve
 from registry import by_id, validate_locator, validate
@@ -23,6 +23,33 @@ class Scratch(unittest.TestCase):
 
 
 class Intake(Scratch):
+    def test_public_video_titles_and_pinned_channel(self):
+        url = "https://www.youtube.com/@example/videos"
+        page = {"metadata":{"channelMetadataRenderer":{"externalId":"UC1","title":"Studio"}},
+                "contents":[{"lockupViewModel":{"contentId":"abcdefghijk","metadata":{
+                    "lockupMetadataViewModel":{"title":{"content":"New demo"}}}}},
+                            {"videoRenderer":{"videoId":"01234567890","title":{"runs":[{"text":"Clip"}]}}}]}
+        body = ("<script>var ytInitialData = "+json.dumps(page)+";</script>").encode()
+        with self.assertRaisesRegex(ValueError,"Channel ID"):
+            list(channel_entries(body,url,"UC2"))
+        entries = list(channel_entries(body,url,"UC1"))
+        self.assertEqual(entries[0]["url"],"https://www.youtube.com/watch?v=abcdefghijk")
+        self.assertEqual(entries[1]["title"],"Clip")
+        filtered = list(select_entries(entries+entries, {"include":["DEMO","clip"],"exclude":["Clip"]}))
+        self.assertEqual(filtered,[entries[0]])
+
+    def test_secondary_sources_fail_independently(self):
+        url = "https://example.org/feed"
+        watch, state = self.path / "watch.json", self.path / "state.json"
+        save(watch,[{"person":"a","type":"feed","url":url,"optional":True},
+                    {"person":"b","type":"feed","url":url+"/2","include":["Ada"]}])
+        data = b"<rss><channel><item><link>/post</link><title>Other</title></item></channel></rss>"
+        with patch("discovery.fetch",side_effect=[OSError("unavailable"),(data,{},url+"/2")]):
+            result = discover(watch,state)
+            self.assertEqual(len(result["warnings"]),1)
+            self.assertFalse(result["errors"])
+            self.assertFalse(result["candidates"])
+
     def test_private_networks_and_credentials(self):
         for url in ["http://example.org", "https://localhost", "https://127.1/",
                     "https://169.254.169.254/", "https://[::1]/", "https://local.internal",

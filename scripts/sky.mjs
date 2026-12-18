@@ -1,5 +1,6 @@
 // The city is drawn on a discrete grid and rasterized once for cheap scrolling.
 import sharp from "sharp";
+import { writeFileSync } from "node:fs";
 const width = 800,
   height = 140;
 let seed = 304,
@@ -116,7 +117,8 @@ function sprite(x, y, rows, p, s = 2) {
     }),
   );
 }
-// A tiny explorer on the rooftop, with a headset, scarf and field pack.
+const city = svg;
+svg = '<g class="bot">';
 sprite(
   598,
   55,
@@ -167,6 +169,8 @@ sprite(
     y: "#f4ffad",
   },
 );
+svg +=
+  '<g class="blink"><path fill="#20223f" d="M610 78h16v8h-16z"/><path fill="#baf76a" d="M612 82h4v2h-4zm8 0h4v2h-4z"/></g><rect x="619" y="56" width="8" height="6" fill="#eaff8b" class="signal"/></g><g class="cat">';
 sprite(
   653,
   91,
@@ -187,6 +191,9 @@ sprite(
   ],
   { k: "#17182f", o: "#faad6c", y: "#151727", b: "#a95764" },
 );
+svg += "</g>";
+const actors = svg;
+svg = city;
 for (let x of [399, 790]) {
   box(x, 24, 4, 130, "#191830");
   box(x - 7, 35, 19, 3, "#1c1b33");
@@ -208,3 +215,63 @@ await sharp(
 )
   .png()
   .toFile("public/city.png");
+svg = '<g class="ship">';
+sprite(
+  0,
+  0,
+  [
+    "        pwwwwp",
+    "      ppwcccccp",
+    " p  ppbbccdddddpp",
+    " ppppwwwwwwwwwwwppp",
+    "pbbbnnnnnnnnnnnnbbbp",
+    " p ggggpbbppppbbbpp",
+    "       pddp    pp",
+  ],
+  {
+    p: "#1c1a39",
+    w: "#ffeece",
+    c: "#9be4fd",
+    d: "#47578b",
+    b: "#444472",
+    n: "#e791a2",
+    g: "#a7ff95",
+  },
+  1,
+);
+svg += '<path class="signal" stroke="#ffcd94" d="M0 4h-12"/></g>';
+for (let i = 0; i < 28; i++) {
+  const x = 350 + rand(440),
+    y = rand(54);
+  svg +=
+    '<path class="twinkle" style="animation-delay:-' +
+    rand(50) / 10 +
+    's" fill="#fff6d6" d="M' +
+    x +
+    " " +
+    y +
+    'h1v2h2v1h-2v2h-1v-2h-2v-1h2Z"/>';
+}
+for (let i = 0; i < 3; i++)
+  svg +=
+    '<path class="comet" style="animation-delay:-' +
+    i * 2.6 +
+    's" d="M' +
+    (500 + i * 119) +
+    ' 1l-32 12" stroke="#fdf3cd" stroke-width=".9"/>';
+writeFileSync(
+  "public/sky.svg",
+  `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" shape-rendering="crispEdges">
+<style>
+.blink,.comet{opacity:0}.ship{transform:translate(475px,48px)}
+@media(prefers-reduced-motion:no-preference){
+.bot{animation:bob 1.7s steps(3) alternate infinite}.cat{animation:bob 2.6s steps(2) -1s alternate infinite}
+.blink{animation:blink 4s steps(1) infinite}.signal{animation:shine .65s steps(3) infinite alternate}
+.twinkle{animation:shine 1.2s steps(3) infinite alternate}
+.comet{animation:comet 7.8s linear infinite}.ship{animation:flight 15s linear infinite}
+@keyframes shine{to{opacity:.05}}@keyframes bob{to{transform:translateY(-3px)}}
+@keyframes blink{0%,90%,94%{opacity:0}91%{opacity:1}}
+@keyframes comet{0%{transform:translate(24px,-8px);opacity:0}3%{opacity:1}12%,100%{transform:translate(-130px,48px);opacity:0}}
+@keyframes flight{0%{transform:translate(250px,49px)}40%{transform:translate(478px,36px)}62%{transform:translate(600px,24px)}100%{transform:translate(825px,5px)}}
+}</style>${svg}${actors}</svg>`,
+);

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "musk-two-catches",
+    "person": "elon-musk",
+    "kind": "post",
+    "url": "https://x.com/elonmusk/status/2132602904376680898",
+    "title": "Next flight will aim to catch both booster & ship",
+    "date": "2026-12-14",
+    "locator": "@elonmusk · Flight 16",
+    "lesson": "shorten-cycle-time",
+    "notes": {
+      "vi": "Tách mục tiêu thu hồi thành hai kết quả cần kiểm tra riêng. Musk mới nêu kế hoạch cho cả hai tầng.",
+      "en": "Track booster and ship recovery separately. Musk stated a goal for the next flight.",
+      "zh": "分别记录助推器和飞船的回收结果。马斯克说的是下次飞行的目标。",
+      "ru": "Проверяйте возврат ускорителя и корабля отдельно. Маск обозначил цель следующего полёта.",
+      "fr": "Suivez séparément la récupération du propulseur et du vaisseau. Musk a annoncé un objectif.",
+      "es": "Mide por separado la recuperación del propulsor y de la nave. Musk anunció un objetivo."
+    }
+  },
+  {
+    "id": "musk-tomorrowx-training",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=982s",
+    "title": "Elon Musk on Why the Future Should Make You Glad to Be Alive | TomorrowX Summit",
+    "date": "2026-11-18",
+    "locator": "16:22 · iConnections · AI training networks",
+    "lesson": "shorten-cycle-time",
+    "notes": {
+      "vi": "Khi thêm GPU mà huấn luyện vẫn chậm, đo thời gian các máy chờ trao đổi dữ liệu.",
+      "en": "If more GPUs fail to speed up training, measure time spent waiting for data transfers.",
+      "zh": "增加 GPU 后训练仍然很慢，就测量等待数据传输的时间。",
+      "ru": "Если дополнительные GPU не ускоряют обучение, измерьте время ожидания передачи данных.",
+      "fr": "Si ajouter des GPU n’accélère pas l’entraînement, mesurez le temps d’attente des transferts.",
+      "es": "Si añadir GPU no acelera el entrenamiento, mide la espera por transferencias de datos."
+    }
+  },
+  {
+    "id": "musk-economist-forecast",
+    "person": "elon-musk",
+    "kind": "talk",
+    "url": "https://www.youtube.com/watch?v=XuoqKYxDHVc&t=0s",
+    "title": "The full-length interview with Elon Musk | The Economist",
+    "date": "2026-07-29",
+    "locator": "00:00 · Zanny Minton Beddoes · AI forecasts",
+    "lesson": "question-requirements",
+    "notes": {
+      "vi": "Với dự báo AI vượt con người, ghi rõ bài đo, nhóm đối chiếu và hạn kiểm chứng.",
+      "en": "For an AI forecast, specify the task, human comparison group and date for checking it.",
+      "zh": "评估 AI 预测时，写明测试任务、人类对照组和验证日期。",
+      "ru": "Укажите задачу, группу людей для сравнения и дату проверки прогноза об ИИ.",
+      "fr": "Pour évaluer une prévision sur l’IA, précisez la tâche, le groupe témoin humain et la date du test.",
+      "es": "Para evaluar una predicción sobre IA, define la tarea, el grupo humano de referencia y la fecha."
+    }
+  },
+  {
+    "id": "musk-dwarkesh-shared-components",
+    "person": "elon-musk",
+    "kind": "talk",
+    "url": "https://www.dwarkesh.com/p/elon-musk",
+    "title": "Elon Musk — \"In 36 months, the cheapest place to put AI will be space”",
+    "date": "2026-02-05",
+    "locator": "01:17:21 · Dwarkesh Patel & John Collison · Optimus",
+    "lesson": "factory-as-product",
+    "notes": {
+      "vi": "Liệt kê phần có thể dùng chung giữa hai sản phẩm. Musk lấy ví dụ chip AI của ô tô và robot.",
+      "en": "List components two products could share. Musk gives the example of AI chips in cars and robots.",
+      "zh": "列出两款产品可共用的部件。马斯克以汽车和机器人的 AI 芯片为例。",
+      "ru": "Составьте список общих компонентов двух продуктов. Пример Маска — чипы ИИ для машин и роботов.",
+      "fr": "Listez les composants mutualisables. Musk cite les puces d’IA des voitures et des robots.",
+      "es": "Enumera los componentes compartibles. Musk cita los chips de IA para coches y robots."
+    }
+  },
+  {
+    "id": "musk-orbital-data-centers",
+    "person": "elon-musk",
+    "kind": "post",
+    "url": "https://www.spacex.com/updates#xai-joins-spacex",
+    "title": "xAI joins SpaceX to Accelerate Humanity’s Future",
+    "date": "2026-02-02",
+    "locator": "Orbital Data Centers · Falcon",
+    "lesson": "factory-as-product",
+    "notes": {
+      "vi": "Đổi nhu cầu của khách thành số lượt giao mỗi năm. Dùng con số đó để tìm giới hạn công suất.",
+      "en": "Translate demand into deliveries per year. Use that target to spot capacity limits.",
+      "zh": "将需求换算为每年交付次数，再用这个目标查找产能瓶颈。",
+      "ru": "Переведите спрос в число поставок за год и найдите ограничения мощности.",
+      "fr": "Convertissez la demande en livraisons annuelles pour identifier les limites de capacité.",
+      "es": "Convierte la demanda en entregas anuales para detectar límites de capacidad."
+    }
+  },
+  {
+    "id": "musk-moonshots-chips",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=RSNuB9pj9P8&t=5701s",
+    "title": "Elon Musk on AGI Timeline, US vs China, Job Markets, Clean Energy & Humanoid Robots | 220",
+    "date": "2026-01-06",
+    "locator": "01:35:01 · Peter H. Diamandis · Chip shortage",
+    "lesson": "factory-as-product",
+    "notes": {
+      "vi": "Trước khi chốt ngày mở rộng, kiểm tra nhà cung cấp có giao đủ chip đúng hạn hay không.",
+      "en": "Before committing to an expansion date, check how many chips suppliers can deliver on time.",
+      "zh": "承诺扩产日期前，先核实供应商能按时交付多少芯片。",
+      "ru": "До утверждения даты расширения уточните объём своевременных поставок чипов.",
+      "fr": "Vérifiez combien de puces pourront être livrées à temps avant de fixer la date d’expansion.",
+      "es": "Antes de fijar la fecha de ampliación, confirma cuántos chips pueden llegar a tiempo."
+    }
+  },
+  {
+    "id": "musk-lex-conflicting-goals",
+    "person": "elon-musk",
+    "kind": "talk",
+    "url": "https://lexfridman.com/elon-musk-and-neuralink-team/",
+    "title": "#438 – Elon Musk: Neuralink and the Future of Humanity",
+    "date": "2024-08-02",
+    "locator": "56:17 · Lex Fridman · HAL 9000",
+    "lesson": "question-requirements",
+    "notes": {
+      "vi": "Đọc hai yêu cầu cùng lúc và tìm cách hệ thống có thể thỏa cả hai mà vẫn gây hại.",
+      "en": "Read two requirements together and look for a harmful outcome that still meets both.",
+      "zh": "把两条要求放在一起，找出同时满足两条却会造成伤害的结果。",
+      "ru": "Найдите вредный исход, при котором система формально выполняет оба требования.",
+      "fr": "Cherchez une issue néfaste qui respecte pourtant les deux consignes.",
+      "es": "Busca un resultado perjudicial que aun así cumpla ambos requisitos."
+    }
+  },
+  {
+    "id": "musk-starfactory-tour",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=aFqjoCbZ4ik&t=2947s",
+    "title": "First Look Inside SpaceX's Starfactory w/ Elon Musk",
+    "date": "2024-06-22",
+    "locator": "49:07 · Everyday Astronaut · Inside Starfactory",
+    "lesson": "factory-as-product",
+    "notes": {
+      "vi": "Khi đi xưởng, theo đường đi của một chi tiết và đếm số lần chuyển trạm.",
+      "en": "On a factory walk, follow one part and count its handoffs between stations.",
+      "zh": "参观工厂时跟踪一个零件，数一数它在工位间交接了几次。",
+      "ru": "Проследите путь одной детали и посчитайте передачи между участками.",
+      "fr": "Suivez une pièce dans l’usine et comptez ses passages entre les postes.",
+      "es": "Sigue una pieza en la fábrica y cuenta los traspasos entre estaciones."
+    }
+  },
+  {
+    "id": "musk-tesla-factory",
+    "person": "elon-musk",
+    "kind": "post",
+    "url": "https://www.tesla.com/master-plan-part-deux",
+    "title": "Master Plan, Part Deux",
+    "date": "2016-07-20",
+    "locator": "Expand to Cover the Major Forms of Terrestrial Transport",
+    "lesson": "factory-as-product",
+    "notes": {
+      "vi": "Đặt số phiên bản cho dây chuyền và đo sản lượng sau mỗi lần thay đổi.",
+      "en": "Version the production line and measure output after each change.",
+      "zh": "给生产线设置版本号，每次改动后测量产量。",
+      "ru": "Нумеруйте версии производственной линии и измеряйте выпуск после каждого изменения.",
+      "fr": "Versionnez la chaîne de production et mesurez le débit après chaque modification.",
+      "es": "Asigna versiones a la línea de producción y mide el rendimiento tras cada cambio."
+    }
+  },
+  {
+    "id": "musk-tesla-first-market",
+    "person": "elon-musk",
+    "kind": "post",
+    "url": "https://www.tesla.com/secret-master-plan",
+    "title": "The Secret Tesla Motors Master Plan (just between you and me)",
+    "date": "2006-08-02",
+    "locator": "Tesla · The strategy of Tesla",
+    "lesson": "premium-first",
+    "notes": {
+      "vi": "Nếu mẫu đầu còn đắt, chỉ rõ khoản thu nào sẽ giúp hạ giá mẫu tiếp theo.",
+      "en": "If the first model is expensive, specify which proceeds will help lower the cost of the next one.",
+      "zh": "如果首款产品价格高，明确哪些收入将用于降低下一款产品的成本。",
+      "ru": "Если первая модель дорога, уточните, какую часть выручки направите на удешевление следующей.",
+      "fr": "Si le premier modèle est cher, précisez quelles recettes réduiront le coût du suivant.",
+      "es": "Si el primer modelo es caro, indica qué ingresos ayudarán a abaratar el siguiente."
+    }
+  }
+]

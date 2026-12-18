@@ -11,7 +11,7 @@ const rows = {
   vi: {
     discover: "Khám phá",
     techniques: "Kỹ thuật",
-    paths: "Lộ trình",
+    news: "Tin nóng",
     saved: "Đã lưu",
     suggest: "Đề xuất",
     verb: "Khám phá",
@@ -79,7 +79,7 @@ const rows = {
   en: {
     discover: "Explore",
     techniques: "Techniques",
-    paths: "Paths",
+    news: "Trending",
     saved: "Saved",
     suggest: "Request a person",
     verb: "Explore",
@@ -147,7 +147,7 @@ const rows = {
   zh: {
     discover: "探索",
     techniques: "技巧",
-    paths: "学习路径",
+    news: "热门",
     saved: "已收藏",
     suggest: "推荐专家",
     verb: "探索",
@@ -215,7 +215,7 @@ const rows = {
   ru: {
     discover: "Обзор",
     techniques: "Методы",
-    paths: "Курсы",
+    news: "В тренде",
     saved: "Избранное",
     suggest: "Предложить",
     verb: "Изучайте",
@@ -283,7 +283,7 @@ const rows = {
   fr: {
     discover: "Explorer",
     techniques: "Méthodes",
-    paths: "Parcours",
+    news: "À la une",
     saved: "Favoris",
     suggest: "Suggérer",
     verb: "Explorer les",
@@ -351,7 +351,7 @@ const rows = {
   es: {
     discover: "Explorar",
     techniques: "Técnicas",
-    paths: "Rutas",
+    news: "Tendencias",
     saved: "Guardados",
     suggest: "Proponer",
     verb: "Explora",
@@ -418,55 +418,6 @@ const rows = {
   },
 };
 export const strings = (lang: Lang) => rows[lang];
-export const routes = [
-  [
-    "plan-first",
-    "decompose-and-track",
-    "parallel-worktrees",
-    "verify-code",
-    "browser-feedback",
-  ],
-  [
-    "inspect-training-data",
-    "check-initial-loss",
-    "overfit-one-batch",
-    "visualize-predictions",
-  ],
-  [
-    "question-requirements",
-    "delete-before-optimizing",
-    "shorten-cycle-time",
-    "automate-last",
-  ],
-];
-export const routeTitles = {
-  vi: [
-    "Từ kế hoạch đến PR với agent",
-    "Gỡ lỗi mạng neuron",
-    "Tối giản trước khi tự động hóa",
-  ],
-  en: [
-    "From plan to PR with agents",
-    "Debug a neural network",
-    "Simplify before automating",
-  ],
-  zh: ["用智能体从规划到 PR", "调试神经网络", "自动化前先精简"],
-  ru: [
-    "От плана до PR с агентами",
-    "Отладка нейросети",
-    "Сначала упрощение, потом автоматизация",
-  ],
-  fr: [
-    "Du plan à la PR avec les agents",
-    "Déboguer un réseau de neurones",
-    "Simplifier avant d’automatiser",
-  ],
-  es: [
-    "Del plan al PR con agentes",
-    "Depura una red neuronal",
-    "Simplifica antes de automatizar",
-  ],
-};
 export type Person = {
   id: string;
   name: string;

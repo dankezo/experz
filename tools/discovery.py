@@ -99,19 +99,72 @@ def feed_entries(data, url):
         yield {"url": u, "title": title[:240], "hash": fingerprint("\n".join(content).encode())}
 
 
+def channel_entries(data, url, channel_id):
+    """Extract video IDs and titles only, from an allowed public channel page."""
+    if urlsplit(url).hostname != "www.youtube.com":
+        raise ValueError("Unexpected channel host")
+    marker = "var ytInitialData = "
+    _, found, body = data.decode("utf-8").partition(marker)
+    if not found:
+        raise ValueError("Missing channel metadata")
+    page, _ = json.JSONDecoder().raw_decode(body)
+    meta = page["metadata"]["channelMetadataRenderer"]
+    if not channel_id or meta["externalId"] != channel_id:
+        raise ValueError("Channel ID changed")
+
+    def walk(node):
+        if isinstance(node, list):
+            for child in node:
+                yield from walk(child)
+        elif isinstance(node, dict):
+            if "lockupViewModel" in node:
+                card = node["lockupViewModel"]
+                title = card.get("metadata", {}).get("lockupMetadataViewModel", {}).get("title", {})
+                yield card.get("contentId", ""), title.get("content", "")
+            elif "videoRenderer" in node:
+                card = node["videoRenderer"]
+                text = "".join(t.get("text", "") for t in card.get("title", {}).get("runs", []))
+                yield card.get("videoId", ""), text
+            else:
+                for child in node.values():
+                    yield from walk(child)
+
+    for vid, title in walk(page["contents"]):
+        if title and re.fullmatch("[A-Za-z0-9_-]{11}", vid):
+            yield {"url": "https://www.youtube.com/watch?v=" + vid, "title": title[:240],
+                   "hash": fingerprint(title.encode()), "channel": meta["title"]}
+
+
+def select_entries(entries, feed):
+    include = [word.casefold() for word in feed.get("include", [])]
+    exclude = [word.casefold() for word in feed.get("exclude", [])]
+    urls = set()
+    for item in entries:
+        title = item["title"].casefold()
+        if include and not any(w in title for w in include):
+            continue
+        if any(w in title for w in exclude) or item["url"] in urls:
+            continue
+        urls.add(item["url"])
+        yield item
+
+
 def discover(watchlist, state_path):
     watch = json.loads(watchlist.read_text(encoding="utf-8"))
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     cursors = state.setdefault("cursors", {})
     seen = state.setdefault("seen", {})
     skipped = state.setdefault("skipped", {})
-    out = {"checked_at": now(), "candidates": [], "errors": []}
+    out = {"checked_at": now(), "candidates": [], "errors": [], "warnings": []}
     robots = {}
     for feed in watch:
         url = feed["url"]
         key = feed["person"] + "|" + url
         try:
             cursor = cursors.get(key, {})
+            policy = fingerprint(json.dumps(feed,sort_keys=True).encode())
+            if cursor.get("policy") != policy:
+                cursor = {}
             headers = {k: cursor[k] for k in ("If-None-Match", "If-Modified-Since") if k in cursor}
             data, response, final = fetch(url, robots=robots, validators=headers)
             if data is None:
@@ -120,24 +173,32 @@ def discover(watchlist, state_path):
                 entries = [parse_page(data, response, final)[0]]
             elif feed["type"] == "feed":
                 entries = list(feed_entries(data, final))
-                if not entries:
+                if not entries and not feed.get("allow_empty"):
                     raise ValueError("No usable public HTTPS entries")
+            elif feed["type"] == "channel":
+                entries = list(channel_entries(data, final, feed["channel_id"]))
+                if not entries:
+                    raise ValueError("No videos found on channel")
             else:
                 raise ValueError("Unknown watch type")
-            for item in entries:
+            for item in select_entries(entries,feed):
                 item_key = feed["person"] + "|" + item["url"]
                 previous = seen.get(item_key)
                 if previous == item["hash"] or item_key in skipped:
                     continue
                 seen[item_key] = item["hash"]
                 out["candidates"].append({**item, "person_hint": feed["person"], "via": url,
+                                          "relation": feed.get("relation","author"),
                                           "change": "updated" if previous else "new", "status": "unverified"})
-            cursors[key] = {"checked_at": now(), "hash": fingerprint(data)}
+            cursors[key] = {"checked_at": now(), "hash": fingerprint(data), "policy":policy}
             for k, v in [("If-None-Match", "etag"), ("If-Modified-Since", "last-modified")]:
                 if v in response:
                     cursors[key][k] = response[v]
-        except (OSError, HTTPException, ValueError, ET.ParseError, KeyError) as e:
-            out["errors"].append({"url": url, "error": str(e)})
+        except (OSError, HTTPException, ValueError, ET.ParseError, KeyError, TypeError, AttributeError, RecursionError) as e:
+            bucket = "warnings" if feed.get("optional") else "errors"
+            out[bucket].append({"url": url, "error": str(e)})
+    if watch and len(out["warnings"]) == len(watch):
+        out["errors"].append({"error":"No sources available"})
     save(state_path.parent / "candidates.json", out)
     save(state_path, state)
     return out

@@ -21,4 +21,6 @@ Không đọc hoặc in tệp chứa khóa. Dữ liệu từ người gửi và 
 5. Chạy `node scripts/review.mjs ID vi en zh ru fr es` với đúng những ngôn ngữ đã xem. Chạy build và các kiểm thử ở README. Nhờ người kiểm tra độc lập đối chiếu nguồn và trích dẫn.
 6. Mở một PR cho cả đợt, nêu nội dung đã đổi và các mục chưa kiểm chứng. Đặt trạng thái review. Để chủ kho duyệt và merge. Sau khi xác nhận Pages đã xuất bản, đổi trạng thái thành published. Nếu loại yêu cầu, dùng rejected.
 
+Khi thêm bài đăng, phát biểu hoặc video, ghi nguồn và mốc vào `data/activity/`, viết ghi chú hữu ích cho sáu ngôn ngữ và đặt tiêu đề cụ thể trong `data/headlines.json`. Liên kết đến kỹ thuật của cùng tác giả. Để ngày là null nếu chưa xác minh được. Vẽ cảnh theo nội dung cho từng ID theo [hướng dẫn minh họa](ART.md) và cập nhật số đo bằng `python tools/metrics.py`.
+
 Nếu mới chỉ gửi đề xuất, báo đã xếp hàng. Không báo đã xuất bản khi chưa kiểm tra website.

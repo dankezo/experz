@@ -1,0 +1,200 @@
+[
+  {
+    "id": "ryan-agent-factory",
+    "person": "ryan-lopopolo",
+    "kind": "talk",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding",
+    "title": "Agent Factory recap: Agent harnesses, shifting left, and autonomous coding",
+    "date": "2026-09-25",
+    "locator": "06:50 · Leveraging established tools and determinism",
+    "lesson": "repo-map",
+    "notes": {
+      "vi": "Đặt các link tham khảo ngay dưới đoạn giải thích để agent dễ đọc mà vẫn tìm được nguồn.",
+      "en": "Group reference links just below the paragraph they support to keep context readable.",
+      "zh": "把参考链接集中放在对应段落下方，方便阅读和核查。",
+      "ru": "Разместите ссылки под нужным абзацем, чтобы они не мешали чтению.",
+      "fr": "Regroupez les liens sous le paragraphe concerné pour en faciliter la lecture.",
+      "es": "Agrupa los enlaces bajo el párrafo correspondiente para facilitar la lectura."
+    }
+  },
+  {
+    "id": "ryan-aligned",
+    "person": "ryan-lopopolo",
+    "kind": "post",
+    "url": "https://hyperbo.la/w/aligned-to-whom/",
+    "title": "Aligned to whom?",
+    "date": "2026-09-12",
+    "locator": "Opening · model priors and domain expertise",
+    "lesson": "architecture-lints",
+    "notes": {
+      "vi": "Đánh dấu những quyết định bạn chưa đủ chuyên môn để kiểm tra rồi nhờ người trong ngành xem lại.",
+      "en": "Flag decisions outside your expertise and ask a domain expert to review them.",
+      "zh": "标记超出自己专长的决策，请领域专家复核。",
+      "ru": "Выделите решения вне своей компетенции и попросите специалиста их проверить.",
+      "fr": "Signalez les décisions hors de votre domaine et faites-les vérifier par un spécialiste.",
+      "es": "Marca las decisiones que exceden tu experiencia y pide revisión especializada."
+    }
+  },
+  {
+    "id": "ryan-platform",
+    "person": "ryan-lopopolo",
+    "kind": "post",
+    "url": "https://hyperbo.la/w/agent-platform/",
+    "title": "Agent Platforms for Inventing Agents",
+    "date": "2026-09-05",
+    "locator": "Customers control the conditions of autonomy",
+    "lesson": "architecture-lints",
+    "notes": {
+      "vi": "Sau khi nâng cấp mô hình, kiểm tra lại các giới hạn hành động đã được người dùng duyệt.",
+      "en": "After a model upgrade, retest the action limits users approved.",
+      "zh": "升级模型后，复测用户批准的操作边界。",
+      "ru": "После смены модели проверьте согласованные с пользователями ограничения.",
+      "fr": "Après une mise à jour du modèle, retestez les limites approuvées par les utilisateurs.",
+      "es": "Tras actualizar el modelo, comprueba los límites de acción aprobados por los usuarios."
+    }
+  },
+  {
+    "id": "ryan-just-in-time",
+    "person": "ryan-lopopolo",
+    "kind": "post",
+    "url": "https://hyperbo.la/w/harness-engineering-is-just-in-time-icl/",
+    "title": "Harness Engineering Is Just-in-Time In-Context Learning",
+    "date": "2026-08-31",
+    "locator": "Closing paragraph · JIT opportunities",
+    "lesson": "repo-map",
+    "notes": {
+      "vi": "Đưa ví dụ về chuẩn chất lượng vào đúng bước agent phải chọn cách làm.",
+      "en": "Show a quality example at the step where the agent has to make a choice.",
+      "zh": "在智能体需要选择做法时展示质量示例。",
+      "ru": "Покажите образец качества в момент, когда агент выбирает решение.",
+      "fr": "Présentez un exemple de qualité au moment où l’agent doit choisir.",
+      "es": "Muestra un ejemplo de calidad cuando el agente tenga que decidir."
+    }
+  },
+  {
+    "id": "ryan-berkeley-panel",
+    "person": "ryan-lopopolo",
+    "kind": "talk",
+    "url": "https://www.youtube.com/watch?v=gKdeLQd_LIQ&t=11940s",
+    "title": "Agentic AI Summit 2026, Plenary Stage - August 1st - Morning Session",
+    "date": "2026-08-01",
+    "locator": "03:19:00–03:21:00 · Future of Software Engineering · Ryan Lopopolo",
+    "lesson": "repo-map",
+    "notes": {
+      "vi": "Đọc PR cuối để tìm dữ kiện agent đã bỏ sót. Bổ sung dữ kiện đó vào tài liệu hoặc bài test.",
+      "en": "Inspect the final PR for missing context, then add that context to a guide or test.",
+      "zh": "从最终 PR 找出缺失的背景信息，再补入指南或测试。",
+      "ru": "Найдите в итоговом PR недостающий контекст и добавьте его в инструкцию или тест.",
+      "fr": "Repérez dans la PR finale le contexte manquant et ajoutez-le au guide ou au test.",
+      "es": "Busca el contexto que faltaba en la PR final y añádelo a una guía o prueba."
+    }
+  },
+  {
+    "id": "ryan-devcon",
+    "person": "ryan-lopopolo",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=c8bE0cj7vHY",
+    "title": "Ryan Lopopolo - Harness Engineering: How to Build Software When Humans Steer and Agents Execute",
+    "date": "2026-06-19",
+    "locator": "Description · What we cover · human oversight",
+    "lesson": "repo-map",
+    "notes": {
+      "vi": "Với từng việc trong repo, ghi rõ phần agent có thể tự xử lý và điểm cần người duyệt.",
+      "en": "For each repo task, identify what the agent can handle and where a person must review.",
+      "zh": "为每项仓库任务标明智能体能自主处理的部分和需要人工审核的节点。",
+      "ru": "Для каждой задачи укажите, что агент делает сам и где нужна проверка человека.",
+      "fr": "Pour chaque tâche du dépôt, indiquez les actions autonomes et les étapes à faire valider.",
+      "es": "Para cada tarea del repositorio, indica qué puede hacer el agente y dónde hace falta revisión humana."
+    }
+  },
+  {
+    "id": "ryan-quality-loops",
+    "person": "ryan-lopopolo",
+    "kind": "talk",
+    "url": "https://tessl.io/podcast/109",
+    "title": "OpenAI's Framework for Shipping Code at 70 PRs/Week",
+    "date": "2026-06-09",
+    "locator": "Building Trust Through Quality Loops",
+    "lesson": "architecture-lints",
+    "notes": {
+      "vi": "Mỗi tuần chọn một lỗi chất lượng hay lặp và biến nó thành phép kiểm trong CI.",
+      "en": "Choose one recurring quality issue each week and turn it into a CI check.",
+      "zh": "每周挑一个反复出现的质量问题，写成 CI 检查。",
+      "ru": "Каждую неделю превращайте одну повторяющуюся проблему в проверку CI.",
+      "fr": "Chaque semaine, transformez un défaut récurrent en contrôle de CI.",
+      "es": "Convierte cada semana un problema recurrente en una comprobación de CI."
+    }
+  },
+  {
+    "id": "ryan-product-growth",
+    "person": "ryan-lopopolo",
+    "kind": "talk",
+    "url": "https://www.news.aakashg.com/p/ryan-lapopolo-podcast",
+    "title": "How PMs Ship 100K Lines of Code at OpenAI with Ryan Lopopolo, Member of Technical Staff",
+    "date": "2026-05-25",
+    "locator": "§1 · Observability and UI control",
+    "lesson": "browser-feedback",
+    "notes": {
+      "vi": "Viết tiêu chí nghiệm thu theo đúng đường đi của người dùng rồi để agent thử lại trên giao diện.",
+      "en": "Write acceptance criteria around the user journey and have the agent replay it in the UI.",
+      "zh": "按用户路径写验收条件，再让智能体在界面上复现。",
+      "ru": "Запишите критерии приёмки по пути пользователя и поручите агенту пройти его в интерфейсе.",
+      "fr": "Définissez les critères selon le parcours utilisateur et faites-le rejouer dans l’interface.",
+      "es": "Define criterios según el recorrido del usuario y pide al agente que lo reproduzca en la interfaz."
+    }
+  },
+  {
+    "id": "ryan-aie-quality",
+    "person": "ryan-lopopolo",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=am_oeAoUhew&t=637s",
+    "title": "Harness Engineering: How to Build Software When Humans Steer, Agents Execute — Ryan Lopopolo, OpenAI",
+    "date": "2026-04-16",
+    "locator": "10:37 · What does it mean to do a good job?",
+    "lesson": "doc-gardening",
+    "notes": {
+      "vi": "Lưu một kế hoạch kiểm thử tốt trong repo để các phiên sau có mẫu đối chiếu.",
+      "en": "Keep a good test plan in the repo as an example for future sessions.",
+      "zh": "在仓库中保存优秀测试计划，供后续会话参考。",
+      "ru": "Сохраните образцовый план тестирования в репозитории для следующих сеансов.",
+      "fr": "Gardez un bon plan de test dans le dépôt comme modèle pour les prochaines sessions.",
+      "es": "Guarda un buen plan de pruebas en el repositorio como ejemplo para sesiones futuras."
+    }
+  },
+  {
+    "id": "ryan-latent-space",
+    "person": "ryan-lopopolo",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=CeOXx-XTYek&t=1467s",
+    "title": "Extreme Harness Engineering: 1M LOC, 1B toks/day, 0% human code or review - Ryan Lopopolo, OpenAI",
+    "date": "2026-04-07",
+    "locator": "24:27 · Delegating the PR lifecycle",
+    "lesson": "architecture-lints",
+    "notes": {
+      "vi": "Khi giao PR cho agent, nêu cách xử lý xung đột và các tiêu chí hiệu năng cần giữ.",
+      "en": "When delegating a PR, specify how to handle conflicts and which performance targets must hold.",
+      "zh": "委派 PR 时写清冲突处理方式和必须达成的性能指标。",
+      "ru": "Передавая PR агенту, укажите порядок разрешения конфликтов и требования к производительности.",
+      "fr": "Pour déléguer une PR, précisez le traitement des conflits et les objectifs de performance.",
+      "es": "Al delegar una PR, indica cómo resolver conflictos y qué objetivos de rendimiento mantener."
+    }
+  },
+  {
+    "id": "ryan-harness",
+    "person": "ryan-lopopolo",
+    "kind": "post",
+    "url": "https://openai.com/index/harness-engineering/",
+    "title": "Harness engineering: leveraging Codex in an agent-first world",
+    "date": "2026-02-11",
+    "locator": "Increasing application legibility",
+    "lesson": "browser-feedback",
+    "notes": {
+      "vi": "Mỗi worktree chạy một bản ứng dụng riêng để agent tái hiện lỗi mà không ảnh hưởng phiên khác.",
+      "en": "Run one app instance per worktree so agents can reproduce bugs independently.",
+      "zh": "每个工作树运行单独的应用实例，让智能体独立复现缺陷。",
+      "ru": "Запускайте отдельный экземпляр приложения на рабочее дерево для независимой проверки ошибок.",
+      "fr": "Lancez une instance par worktree pour que les agents reproduisent les bugs séparément.",
+      "es": "Ejecuta una instancia por worktree para que los agentes reproduzcan fallos de forma independiente."
+    }
+  }
+]

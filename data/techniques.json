@@ -19,7 +19,7 @@
     },
     "text": {
       "vi": {
-        "title": "Ai cần bước này?",
+        "title": "Ai chịu trách nhiệm nếu bỏ yêu cầu này?",
         "summary": "Khi ai đó bảo “quy định của phòng mình”, hãy tìm người giải thích được rủi ro cụ thể.",
         "steps": [
           "Chọn một yêu cầu có chữ “phải”.",
@@ -106,7 +106,7 @@
     },
     "text": {
       "vi": {
-        "title": "Thử bỏ trước khi tối ưu",
+        "title": "Hai báo cáo trùng nhau, nên bỏ bản nào?",
         "summary": "Có khi cách xử lý báo cáo trùng nhanh nhất là ngừng tạo bản thứ hai.",
         "steps": [
           "Tìm hai bước cho cùng đầu ra.",
@@ -193,7 +193,7 @@
     },
     "text": {
       "vi": {
-        "title": "Rút ngắn một vòng làm việc",
+        "title": "Đo thời gian chờ để tìm chỗ làm chậm cả đội",
         "summary": "Sau khi tinh gọn, đo từ lúc nhận việc đến lúc có kết quả. Thời gian chờ cũng tính.",
         "steps": [
           "Ghi giờ bắt đầu và kết thúc.",
@@ -280,7 +280,7 @@
     },
     "text": {
       "vi": {
-        "title": "Tự động hóa sau cùng",
+        "title": "Khi nào nên viết script tự động hóa?",
         "summary": "Viết script cho một bước thừa còn khiến bạn phải bảo trì nó về sau.",
         "steps": [
           "Rà lại yêu cầu và bỏ phần thừa.",
@@ -367,7 +367,7 @@
     },
     "text": {
       "vi": {
-        "title": "Theo sát từng PR đến khi gộp",
+        "title": "Chia việc cho bot và theo dõi từng PR đến lúc gộp",
         "summary": "Bot Engineering Lead của Tan theo từng phần việc đến khi có kết quả, kể cả lúc CI lỗi.",
         "steps": [
           "Tách yêu cầu thành các thay đổi có thể phát hành riêng.",
@@ -458,7 +458,7 @@
     },
     "text": {
       "vi": {
-        "title": "Đỡ phải dán lại ngữ cảnh",
+        "title": "Cho bot đọc bảng dữ liệu thay vì dán lại mỗi lần",
         "summary": "Nếu ngày nào cũng dán cùng một bảng, cho bot đọc thẳng phần dữ liệu cần dùng.",
         "steps": [
           "Chọn một câu hỏi lặp lại.",
@@ -549,7 +549,7 @@
     },
     "text": {
       "vi": {
-        "title": "Thử mù để đánh giá một skill",
+        "title": "Skill mới có giúp agent làm tốt hơn? Thử chấm ẩn tên",
         "summary": "Tan gợi ý so kết quả khi bật và tắt skill. Lúc chấm, bạn có thể giấu tên hai phiên bản để giảm thiên kiến.",
         "steps": [
           "Chốt một bộ đề và tiêu chí đạt.",
@@ -640,7 +640,7 @@
     },
     "text": {
       "vi": {
-        "title": "Chấm chéo giữa hai họ mô hình",
+        "title": "Dùng mô hình khác để phát hiện thiên vị khi chấm AI",
         "summary": "Tan nhận thấy mô hình có thể thiên vị câu trả lời cùng họ. Dùng thêm giám khảo khác họ để tìm điểm bất đồng.",
         "steps": [
           "Viết tiêu chí kèm ví dụ đạt và trượt.",
@@ -731,7 +731,7 @@
     },
     "text": {
       "vi": {
-        "title": "Soi dữ liệu trước khi huấn luyện",
+        "title": "Mô hình hay đoán sai? Kiểm tra nhãn dữ liệu trước",
         "summary": "Một loạt ảnh gắn nhãn sai có thể giải thích vì sao mô hình cứ nhầm hai lớp.",
         "steps": [
           "Đếm số ảnh mỗi lớp trên toàn tập rồi lấy mẫu ngẫu nhiên.",
@@ -818,7 +818,7 @@
     },
     "text": {
       "vi": {
-        "title": "Tính loss trước bước học đầu",
+        "title": "Kiểm tra loss ban đầu để phát hiện lỗi huấn luyện",
         "summary": "Với K lớp đồng xác suất, cross-entropy trung bình bằng ln(K). Mười lớp cho khoảng 2,303.",
         "steps": [
           "Tạo K logit bằng nhau cho mỗi mẫu.",
@@ -905,7 +905,7 @@
     },
     "text": {
       "vi": {
-        "title": "Cho mạng học thuộc một batch",
+        "title": "Thử cho mạng học thuộc vài mẫu trước khi chạy cả tập",
         "summary": "Nếu mạng đủ lớn còn không nhớ nổi vài mẫu, hãy kiểm tra luồng huấn luyện trước khi chạy cả tập.",
         "steps": [
           "Cố định vài mẫu có nhãn nhất quán, tắt bước biến đổi dữ liệu ngẫu nhiên.",
@@ -996,7 +996,7 @@
     },
     "text": {
       "vi": {
-        "title": "Theo dõi cùng một nhóm mẫu",
+        "title": "Loss giảm nhưng mô hình vẫn đoán sai ở đâu?",
         "summary": "Ngay cả khi loss trung bình giảm, mô hình vẫn có thể liên tục đổi ý giữa hai lớp trên cùng một ảnh.",
         "steps": [
           "Chọn một batch kiểm định cố định.",
@@ -1087,7 +1087,7 @@
     },
     "text": {
       "vi": {
-        "title": "Biến AGENTS.md thành mục lục",
+        "title": "Dẫn agent đến đúng tài liệu bằng AGENTS.md",
         "summary": "Agent mới vào repo cần biết đọc gì trước. Giữ quy tắc chung trong AGENTS.md và dẫn đến tài liệu chuyên sâu.",
         "steps": [
           "Ghi lệnh chạy và kiểm thử ở đầu AGENTS.md.",
@@ -1182,7 +1182,7 @@
     },
     "text": {
       "vi": {
-        "title": "Cho agent tự tái hiện lỗi giao diện",
+        "title": "Cho Codex mở trình duyệt và tái hiện lỗi giao diện",
         "summary": "Để Codex tự tái hiện lỗi, cho nó mở bản chạy riêng và đọc cả ảnh màn hình lẫn cấu trúc DOM.",
         "steps": [
           "Khởi chạy ứng dụng riêng cho từng worktree.",
@@ -1273,7 +1273,7 @@
     },
     "text": {
       "vi": {
-        "title": "Dùng lint chặn import sai tầng",
+        "title": "Chặn UI gọi thẳng vào cơ sở dữ liệu bằng lint",
         "summary": "Nếu UI thường xuyên gọi thẳng cơ sở dữ liệu, hãy biến quy tắc phụ thuộc thành một phép kiểm tự động.",
         "steps": [
           "Vẽ hướng phụ thuộc được phép giữa các tầng.",
@@ -1364,7 +1364,7 @@
     },
     "text": {
       "vi": {
-        "title": "Tìm hướng dẫn lỗi thời",
+        "title": "Phát hiện hướng dẫn đã lỗi thời dù link vẫn mở được",
         "summary": "Một link vẫn mở được dù lệnh bên trong đã đổi tên. Định kỳ so hướng dẫn với mã hiện tại.",
         "steps": [
           "Kiểm tra link tự động trong CI.",
@@ -1455,7 +1455,7 @@
     },
     "text": {
       "vi": {
-        "title": "Chốt kế hoạch trước khi sửa mã",
+        "title": "Chốt cách kiểm tra với Claude trước khi sửa mã",
         "summary": "Cherny thường trao đổi trong Plan mode cho đến khi cách làm đủ rõ để bắt đầu một PR.",
         "steps": [
           "Mô tả kết quả mong đợi và phần cần giữ nguyên.",
@@ -1550,7 +1550,7 @@
     },
     "text": {
       "vi": {
-        "title": "Tách thư mục cho từng phiên Claude",
+        "title": "Chạy nhiều phiên Claude mà không ghi đè mã của nhau",
         "summary": "Đội Claude Code dùng Git worktree để các phiên không ghi đè lên nhau. Cherny cho biết anh dùng nhiều bản checkout riêng.",
         "steps": [
           "Chọn hai việc độc lập.",
@@ -1641,7 +1641,7 @@
     },
     "text": {
       "vi": {
-        "title": "Ghi lỗi hay lặp vào CLAUDE.md",
+        "title": "Ghi lỗi vào CLAUDE.md để phiên sau tránh lặp lại",
         "summary": "Đội của Cherny cập nhật một tệp chung trong Git để phiên sau biết cách tránh lỗi đã gặp.",
         "steps": [
           "Chọn một lỗi thường gặp khi duyệt mã.",
@@ -1732,7 +1732,7 @@
     },
     "text": {
       "vi": {
-        "title": "Để Claude tự kiểm tra bản sửa",
+        "title": "Cho Claude tự mở trình duyệt để kiểm tra bản sửa",
         "summary": "Giao cho agent một cách kiểm tra cụ thể. Cherny dùng trình duyệt để kiểm tra thay đổi giao diện.",
         "steps": [
           "Mô tả đầu vào và kết quả phải thấy.",
@@ -1819,7 +1819,7 @@
     },
     "text": {
       "vi": {
-        "title": "Bắt đầu từ phân khúc cao cấp",
+        "title": "Vì sao Tesla làm xe thể thao trước xe phổ thông?",
         "summary": "Khi chi phí sản xuất ban đầu còn cao, Tesla chọn xe thể thao cho nhóm khách sẵn sàng trả thêm rồi mới hướng tới xe phổ thông.",
         "steps": [
           "Ước tính giá thành khi chỉ sản xuất một lô nhỏ.",
@@ -1906,7 +1906,7 @@
     },
     "text": {
       "vi": {
-        "title": "Thiết kế nhà máy như một sản phẩm",
+        "title": "Cải tiến dây chuyền như phát hành phiên bản phần mềm",
         "summary": "Trong kế hoạch năm 2016, Musk xem mỗi lần cải tiến dây chuyền là một phiên bản mới của chính nhà máy.",
         "steps": [
           "Ghi số sản phẩm đạt chuẩn mỗi giờ của phiên bản hiện tại.",
@@ -1997,7 +1997,7 @@
     },
     "text": {
       "vi": {
-        "title": "Biến lỗi lặp lại thành luật lint",
+        "title": "Agent lặp lại cùng một lỗi? Biến lời nhắc thành luật lint",
         "summary": "Nếu agent liên tục viết lại một mẫu mã sai, Tan khuyên chặn các trường hợp mới trước rồi dọn dần ví dụ cũ.",
         "steps": [
           "Lấy một đoạn sai và một đoạn hợp lệ từ các PR đã duyệt.",
@@ -2088,7 +2088,7 @@
     },
     "text": {
       "vi": {
-        "title": "Thêm một dấu cách, xem token đổi ra sao",
+        "title": "Vì sao thêm một dấu cách có thể đổi token?",
         "summary": "Mô hình đọc một dãy mã số. Một dấu cách có thể khiến cùng hai từ được chia thành các token khác nhau.",
         "steps": [
           "Mở Tiktokenizer và chọn cl100k_base như trong bài giảng.",
@@ -2179,7 +2179,7 @@
     },
     "text": {
       "vi": {
-        "title": "Đo token và giờ cho mỗi kết quả",
+        "title": "Một PR được duyệt tốn bao nhiêu giờ và token?",
         "summary": "Cherny đặt ba câu hỏi khi đo năng suất với AI. Đã làm xong gì, tốn bao nhiêu token và bao nhiêu giờ?",
         "steps": [
           "Chốt một đầu ra có tiêu chí đạt rõ ràng.",
@@ -2270,7 +2270,7 @@
     },
     "text": {
       "vi": {
-        "title": "Thử ý tưởng khi agent đang chạy",
+        "title": "Dựng bản mẫu mới trong lúc Claude chạy nền",
         "summary": "Khi Claude Code chạy nền, Cherny dành thời gian trao đổi với khách hàng và dựng bản mẫu cho ý tưởng tiếp theo.",
         "steps": [
           "Giao cho agent một việc độc lập kèm điều kiện dừng.",

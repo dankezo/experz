@@ -34,7 +34,15 @@ python tools/experz.py discover
 python tools/experz.py draft https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/ --name "Elon Musk"
 ```
 
-Thêm RSS/Atom (`feed`) hoặc trang HTML tĩnh (`page`) vào `tools/watchlist.json`. Chỉ thu thập HTTPS công khai khi robots.txt cho phép. Không dùng cookie, đăng nhập, trình duyệt tự động hay chuyển tiếp thông tin xác thực. Mỗi lần chuyển hướng đều kiểm tra lại địa chỉ. Nguồn chặn truy cập, video, PDF và trang cần JavaScript phải được biên tập viên kiểm tra trực tiếp. Không vượt hạn chế truy cập.
+Danh sách `tools/watchlist.json` theo dõi 24 nguồn cho 5 người, gồm blog, hoạt động GitHub, bản phát hành, podcast và các trang video. Chỉ thu thập HTTPS công khai khi robots.txt cho phép. Không dùng cookie, đăng nhập hay chuyển tiếp thông tin xác thực. Mỗi lần chuyển hướng đều kiểm tra lại địa chỉ.
+
+- `feed` đọc RSS/Atom. Đặt `allow_empty` cho luồng GitHub có thể chưa phát sinh hoạt động.
+- `page` theo dõi thay đổi nội dung tĩnh. Thay đổi giao diện có thể tạo báo động giả.
+- `channel` đọc tiêu đề và ID video hiển thị trên trang công khai của kênh YouTube. Đối chiếu `channel_id` trước khi thêm ứng viên. Không tải video, chạy JavaScript hay thu thập phụ đề. Trang có thể chỉ hiển thị một phần lịch sử.
+- `include` giữ tiêu đề chứa ít nhất một cụm từ. `exclude` loại tiêu đề chứa bất kỳ cụm từ nào trong danh sách này. Thay đổi bộ lọc sẽ buộc quét lại nguồn.
+- Nguồn bổ sung có `optional` gặp lỗi sẽ hiện trong `warnings` để kiểm tra sau. Nguồn chính gặp lỗi làm lần quét báo lỗi.
+
+Mỗi kết quả chỉ gợi ý người liên quan. `relation` mô tả kênh theo dõi. Bản phát hành chung (`team`), thay đổi dự án (`project`), sự kiện GitHub và video có tên chuyên gia hoặc sản phẩm (`mention`) không đủ chứng minh ai là tác giả. Phải kiểm tra chữ ký, vai trò, người phát biểu và mốc gốc trước khi đăng. Kiểm tra video, PDF hoặc trang động trực tiếp, không vượt hạn chế truy cập.
 
 `discover` ghi kết quả lần quét gần nhất vào `.experz/candidates.json`, lưu ETag, thời điểm sửa và dấu vân tay ở `.experz/state.json`. Mục `skipped` ánh xạ `person-id|URL` đến lý do bỏ qua. Quét lỗi từng nguồn vẫn giữ kết quả còn lại và trả mã 1. Workflow hằng ngày lúc 06:17 giờ Bangkok lưu ứng viên thành artifact 30 ngày và dùng cache cho trạng thái. Cache bị xóa sẽ quét lại từ đầu. Thay đổi trang có thể do giao diện. Tên người chỉ là gợi ý.
 
@@ -49,6 +57,12 @@ python tools/experz.py queue --id REQUEST_ID --status researching
 ```
 
 Quy trình duyệt dùng các trạng thái `pending → researching → review → published` hoặc `rejected`. Nút gửi trên site và CLI cùng vào một hàng chờ. Đọc yêu cầu không kích hoạt crawl. Sau khi kiểm tra URL, dùng `draft` để tạo bản xem trước nội bộ trong `.experz/drafts`. Mốc block tạm thời chỉ dùng khi đọc. Kiểm chứng tác giả, quyền sử dụng, đoạn chính xác và giới hạn kỹ thuật trước khi thêm bản tóm tắt vào kho. Không đưa bản thu thập thô vào Git.
+
+## Số đo công khai
+
+`python tools/metrics.py` tra các URL đã duyệt trong `data/activity/*.json`. Với video, chỉ lấy lượt xem nếu ID khớp với video đang đọc. Với liên kết khác, tra bài chia sẻ URL tương ứng trên Hacker News qua Algolia, lấy điểm cao nhất trong các kết quả khớp có hơn một điểm. Không cộng dồn bài đăng lại. Hai bảng độc lập. Số đo thể hiện mức quan tâm trên từng nền tảng, không đánh giá độ chính xác.
+
+`data/metrics.json` ghi ngày đo UTC và liên kết kiểm chứng. Khi nguồn lỗi, chỉ dùng lại số đã lưu nếu vẫn khớp URL. Workflow định kỳ cập nhật bản build, không ghi thay đổi ngược vào Git. Một lần build mới có thể dùng lại mốc trong Git. Để cập nhật mốc dự phòng hãy chạy lệnh trên và đưa tệp vào PR.
 
 ## Duyệt bản dịch
 

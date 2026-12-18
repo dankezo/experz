@@ -1,3 +1,4 @@
+import { Sprite } from "./Sprite";
 import {
   useEffect,
   useRef,
@@ -21,14 +22,13 @@ import {
   LayoutGrid,
   List,
   Plus,
-  Route,
+  Flame,
   Search,
   SlidersHorizontal,
   X,
   GitCompareArrows,
   FileJson2,
   CheckCircle2,
-  Radio,
   Terminal,
   ExternalLink,
   SquareDashedMousePointer,
@@ -36,7 +36,6 @@ import {
   Wrench,
   Bot,
   Cpu,
-  Clock,
   Share2,
   Rss,
   BookMarked,
@@ -46,8 +45,6 @@ import {
   locales,
   strings,
   accent,
-  routes,
-  routeTitles,
   type Person,
   type Lesson,
   type Lang,
@@ -55,7 +52,14 @@ import {
 } from "./ui";
 import { submit } from "./send";
 
-type Props = { experts: Person[]; cards: Lesson[]; lang: Lang; base: string };
+import { Ticker, CopyAgent, News, Story, words, type Activity } from "./News";
+type Props = {
+  items: Activity[];
+  experts: Person[];
+  cards: Lesson[];
+  lang: Lang;
+  base: string;
+};
 function remember<T>(key: string, initial: T) {
   const [v, set] = useState(initial);
   useEffect(() => {
@@ -110,14 +114,15 @@ const match = (q: string, items: string[]) => {
 const styleFor = (id: string) =>
   ({ "--accent": accent[id] || "#c1ff71" }) as CSSProperties;
 const uniq = <T,>(items: T[]) => [...new Set(items)];
-const nav = ["discover", "techniques", "paths", "saved"];
-const icons = [Compass, Layers3, Route, Bookmark];
+const nav = ["discover", "techniques", "news", "saved"];
+const icons = [Compass, Layers3, Flame, Bookmark];
 const topics = ["AI Agents", "Deep Learning", "Engineering"];
 const topicIcons = [LayoutGrid, Bot, BrainCircuit, Wrench];
 const external = { target: "_blank", rel: "noreferrer noopener" };
-export default function App({ experts, cards, lang, base }: Props) {
-  const t = strings(lang);
-  const navNames = [t.discover, t.techniques, t.paths, t.saved],
+export default function App({ experts, cards, lang, base, items }: Props) {
+  const t = strings(lang),
+    w = words(lang);
+  const navNames = [t.discover, t.techniques, t.news, t.saved],
     sortNames = [t.featured, t.byName, t.newest],
     levels = [t.easy, t.medium, t.advanced];
   const [route, setRoute] = useState("discover");
@@ -152,10 +157,14 @@ export default function App({ experts, cards, lang, base }: Props) {
   useEffect(() => {
     const go = () => {
       const next = location.hash.slice(1) || "discover";
-      setRoute(next);
+      setRoute(next === "paths" ? "news" : next);
       reset();
       copy(false);
-      window.scrollTo(0, 0);
+      if (next.startsWith("person/") && next.split("/").length > 2) {
+        requestAnimationFrame(() =>
+          document.querySelector(".tabs")?.scrollIntoView({ block: "start" }),
+        );
+      } else window.scrollTo(0, 0);
     };
     const key = (e: KeyboardEvent) => {
       if (
@@ -224,7 +233,10 @@ export default function App({ experts, cards, lang, base }: Props) {
         {list.map((p) => (
           <article key={p.id} className="persona" style={styleFor(p.id)}>
             <a href={"#person/" + p.id}>
-              {art(p)}
+              <div className="portrait">
+                {art(p)}
+                <span className="scan" aria-hidden="true" />
+              </div>
               <div className="identity">
                 {companion(p)}
                 <h2>{p.name}</h2>
@@ -239,6 +251,13 @@ export default function App({ experts, cards, lang, base }: Props) {
               </div>
             </a>
             {bookmark(p.id)}
+            <CopyAgent
+              lang={lang}
+              base={base}
+              person={p}
+              lessons={cards.filter((c) => c.person === p.id)}
+              compact
+            />
           </article>
         ))}
         {!query && !topic && page === "discover" && list.length % 2 === 1 && (
@@ -334,11 +353,20 @@ export default function App({ experts, cards, lang, base }: Props) {
       ]),
   );
   if (sort === 1) filtered.sort((a, b) => byName(a.title, b.title));
+  const results = query.trim()
+    ? items.filter(
+        (a) =>
+          match(query, [a.title, a.headline, a.note, a.locator]) &&
+          (!topic ||
+            experts.find((p) => p.id === a.person)?.topics.includes(topic)),
+      )
+    : [];
   const plist = experts.filter(
     (p) =>
       (!topic || p.topics.includes(topic)) &&
       (match(query, [p.name, p.role, ...p.topics]) ||
-        filtered.some((c) => c.person === p.id)),
+        filtered.some((c) => c.person === p.id) ||
+        results.some((a) => a.person === p.id)),
   );
   if (sort === 1) plist.sort((a, b) => byName(a.name, b.name));
   if (sort === 2)
@@ -347,28 +375,28 @@ export default function App({ experts, cards, lang, base }: Props) {
         latest.findIndex((c) => c.person === a.id) -
         latest.findIndex((c) => c.person === b.id),
     );
-  function lessonRows(list: Lesson[], numbered = false) {
+  function lessonRows(list: Lesson[]) {
     return (
       <div className="rows">
-        {list.map((c, i) => (
+        {list.map((c) => (
           <article key={c.id} className="row" style={styleFor(c.person)}>
             <a href={"#lesson/" + c.id}>
-              {numbered ? (
-                <b className={"num " + (done.includes(c.id) ? "checked" : "")}>
-                  {done.includes(c.id) ? (
-                    <Check />
-                  ) : (
-                    String(i + 1).padStart(2, "0")
-                  )}
-                </b>
-              ) : (
-                art(author(c))
-              )}
+              <Sprite
+                base={base}
+                className="art lessonArt"
+                width={144}
+                height={96}
+                loading="lazy"
+                alt=""
+                path={"lessons/" + c.id + ".svg"}
+              />
               <div>
                 <small>
                   {author(c).name} <i /> {c.topic}
                 </small>
-                <h3>{c.title}</h3>
+                <h3>
+                  {done.includes(c.id) && <CheckCircle2 size={15} />} {c.title}
+                </h3>
                 <p>{c.summary}</p>
               </div>
               <span className="level">
@@ -376,7 +404,16 @@ export default function App({ experts, cards, lang, base }: Props) {
                 {levels[c.level - 1]}
               </span>
             </a>
-            {bookmark(c.id)}
+            <div className="rowActions">
+              <CopyAgent
+                lang={lang}
+                base={base}
+                person={author(c)}
+                card={c}
+                compact
+              />
+              {bookmark(c.id)}
+            </div>
           </article>
         ))}
       </div>
@@ -460,6 +497,15 @@ export default function App({ experts, cards, lang, base }: Props) {
         </small>
         <h1>{c.title}</h1>
         <p>{c.summary}</p>
+        <Sprite
+          base={base}
+          className="lessonHero"
+          width={432}
+          height={288}
+          path={"lessons/" + c.id + ".svg"}
+          alt=""
+        />
+        <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
         <h3>{t.steps}</h3>
         <ol>
           {c.steps.map((s, i) => (
@@ -489,11 +535,19 @@ export default function App({ experts, cards, lang, base }: Props) {
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
       tree = [...all].sort((a, b) => a.level - b.level);
+    const feed = items.filter((a) => a.person === p.id);
+    const groups = ["post", "talk", "video"] as const;
+    const show = (a: Activity) => (
+      <Story key={a.id} item={a} base={base} expert={p} lang={lang} />
+    );
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
         <div className="profile">
-          {art(p)}
+          <div className="portrait">
+            {art(p)}
+            <span className="scan" aria-hidden="true" />
+          </div>
           <div>
             <small>{p.topics.join(" / ")}</small>
             <h1>
@@ -501,47 +555,81 @@ export default function App({ experts, cards, lang, base }: Props) {
             </h1>
             <b>{p.role}</b>
             <p>{p.bio}</p>
-            {links(p.links)}
+            <div className="bioLinks">
+              <CopyAgent lang={lang} base={base} person={p} lessons={all} />
+              {links(p.links)}
+            </div>
           </div>
         </div>
         <div className="tabs">
-          {[...[t.overview, t.tree, t.feed, t.links, t.sources], "Agent"].map(
-            (x, i) => (
-              <a
-                key={x}
-                href={"#person/" + p.id + "/" + i}
-                className={Number(tab) === i ? "active" : ""}
-              >
-                {x}
-              </a>
-            ),
-          )}
+          {[
+            t.overview,
+            t.techniques,
+            w.post,
+            w.talk,
+            w.video,
+            "Agent",
+            t.links,
+            t.sources,
+          ].map((x, i) => (
+            <a
+              key={x}
+              href={"#person/" + p.id + "/" + i}
+              className={Number(tab) === i ? "active" : ""}
+            >
+              {x}
+            </a>
+          ))}
         </div>
+
         {tab === "0" && (
           <>
-            {heading(
-              t.techniques,
-              <a href={"#person/" + p.id + "/1"}>
-                {t.tree} <ArrowRight size={16} />
-              </a>,
-            )}
-            {lessonRows(all)}
+            <div className="starter">
+              {heading(
+                w.start,
+                <a href={"#person/" + p.id + "/1"}>
+                  {t.techniques} ({all.length}) <ArrowRight size={16} />
+                </a>,
+              )}
+              {lessonRows(tree.slice(0, 1))}
+            </div>
+            {groups.map((kind, i) => {
+              const group = feed.filter((a) => a.kind === kind);
+              return (
+                <div key={kind} className="group">
+                  {heading(
+                    w[kind] + " · " + group.length,
+                    <a href={"#person/" + p.id + "/" + (i + 2)}>
+                      {t.seeAll} <ArrowRight size={16} />
+                    </a>,
+                  )}
+                  <div className="stream">{group.slice(0, 2).map(show)}</div>
+                </div>
+              );
+            })}
           </>
         )}
         {tab === "1" && (
           <>
             {heading(
-              t.tree,
+              t.techniques,
               <small>
                 {all.filter((c) => done.includes(c.id)).length} / {all.length}
               </small>,
             )}
-            {lessonRows(tree, true)}
+            {lessonRows(tree)}
           </>
         )}
-        {tab === "2" && lessonRows(latest.filter((c) => c.person === p.id))}
-        {tab === "3" && links(all.flatMap((c) => c.tools))}
-        {tab === "4" &&
+        {groups.map(
+          (kind, i) =>
+            String(i + 2) === tab && (
+              <div key={kind} className="stream">
+                {feed.filter((a) => a.kind === kind).map(show)}
+              </div>
+            ),
+        )}
+        {tab === "6" && links([...p.links, ...all.flatMap((c) => c.tools)])}
+        {tab === "7" &&
           all.map((c) => (
             <div key={c.id}>
               <h3>{c.title}</h3>
@@ -558,6 +646,10 @@ export default function App({ experts, cards, lang, base }: Props) {
                 url: base + "people/" + p.id + "/context." + lang + ".md",
               },
               { label: "Manifest", url: base + "manifest.json" },
+              {
+                label: t.feed + " · JSON",
+                url: base + "people/" + p.id + "/activity.json",
+              },
               ...all.map((c) => ({
                 label: c.title + " · JSON",
                 url: base + "techniques/" + c.id + ".json",
@@ -652,38 +744,26 @@ export default function App({ experts, cards, lang, base }: Props) {
   );
   const next =
     lesson &&
-    routes
-      .find((path) => path.includes(lesson.id))
-      ?.find((x, i, path) => i === path.indexOf(lesson.id) + 1);
-  const tile = (c: Lesson) => (
-    <article key={c.id} className="tile" style={styleFor(c.person)}>
-      <a href={"#lesson/" + c.id}>
-        <small>
-          <span className="light" />
-          {author(c).name}
-        </small>
-        <h3>{c.title}</h3>
-        <p>{c.summary}</p>
-        <div className="stamp">
-          <span>
-            <Clock size={13} />
-            {c.updated.split("-").reverse().join("/")}
-          </span>
-          <ArrowUpRight size={17} />
-        </div>
-      </a>
-    </article>
-  );
-  const featured = latest
-    .filter((c, i) => latest.findIndex((x) => x.person === c.person) === i)
-    .slice(0, 3);
+    cards.find(
+      (c) =>
+        c.person === lesson.person &&
+        c.id !== lesson.id &&
+        !done.includes(c.id),
+    )?.id;
+  const newsProps = { items, lang, base, experts };
   return (
     <>
       {header}
       {page === "discover" && (
         <section
           className="hero"
-          style={{ "--city": "url(" + base + "city.png)" } as CSSProperties}
+          style={
+            {
+              "--city": "url(" + base + "city.png)",
+              "--sky": "url(" + base + "sky.svg)",
+              "--still-sky": "url(" + base + "still/sky.svg)",
+            } as CSSProperties
+          }
         >
           <div className="wrap">
             <h1>
@@ -696,9 +776,10 @@ export default function App({ experts, cards, lang, base }: Props) {
           </div>
         </section>
       )}
-      <main className={"wrap " + page}>
+      <main key={route} className={"wrap " + page}>
         {page === "discover" && (
           <>
+            {!query && !topic && <Ticker {...newsProps} />}
             <div className="filters">
               <div className="pills">
                 {[
@@ -727,6 +808,22 @@ export default function App({ experts, cards, lang, base }: Props) {
             {plist.length ? peopleGrid(plist) : nothing}
             {query || topic ? (
               <>
+                {results.length > 0 && (
+                  <>
+                    {heading(t.feed)}
+                    <div className="stream">
+                      {results.map((item) => (
+                        <Story
+                          key={item.id}
+                          item={item}
+                          lang={lang}
+                          base={base}
+                          expert={experts.find((p) => p.id === item.person)!}
+                        />
+                      ))}
+                    </div>
+                  </>
+                )}
                 {filtered.length > 0 && (
                   <>
                     {heading(t.techniques)}
@@ -736,17 +833,15 @@ export default function App({ experts, cards, lang, base }: Props) {
               </>
             ) : (
               <>
-                <div className="sectionTitle">
-                  <h2>
-                    <Radio size={22} />
-                    {t.latest}
-                  </h2>
+                <News {...newsProps} preview />
+                {heading(
+                  t.latest,
                   <a href="#latest">
                     {t.seeAll}
                     <ArrowRight size={16} />
-                  </a>
-                </div>
-                <div className="tiles">{featured.map(tile)}</div>
+                  </a>,
+                )}
+                {lessonRows(latest.slice(0, 4))}
               </>
             )}
           </>
@@ -815,29 +910,8 @@ export default function App({ experts, cards, lang, base }: Props) {
             )}
           </>
         )}
-        {page === "paths" && (
-          <>
-            {heading(t.paths)}
-            {routes.map((path, i) => {
-              const list = path
-                .map((key) => cards.find((c) => c.id === key))
-                .filter(Boolean) as Lesson[];
-              return (
-                <details className="path" key={i} open={i === 0}>
-                  <summary>
-                    <b>0{i + 1}</b>
-                    {routeTitles[lang][i]}
-                    <small>
-                      {list.filter((c) => done.includes(c.id)).length} /{" "}
-                      {list.length}
-                    </small>
-                    <ChevronDown size={17} />
-                  </summary>
-                  {lessonRows(list, true)}
-                </details>
-              );
-            })}
-          </>
+        {page === "news" && (
+          <News key={id} {...newsProps} fresh={id === "new"} />
         )}
         {page === "compare" && (
           <>
@@ -876,6 +950,13 @@ export default function App({ experts, cards, lang, base }: Props) {
               >
                 {copied ? <Check size={18} /> : <Share2 size={18} />}
               </button>
+              <CopyAgent
+                lang={lang}
+                base={base}
+                person={author(lesson)}
+                card={lesson}
+                compact
+              />
               {bookmark(lesson.id)}
             </div>
             {content(lesson)}
@@ -898,8 +979,8 @@ export default function App({ experts, cards, lang, base }: Props) {
                   {t.next} <ChevronRight size={16} />
                 </a>
               ) : (
-                <a href="#paths">
-                  {t.paths} <ChevronRight size={16} />
+                <a href="#techniques">
+                  {t.techniques} <ChevronRight size={16} />
                 </a>
               )}
             </div>
@@ -950,7 +1031,13 @@ function Companion({ base, id }: { base: string; id: string }) {
   return (
     <span ref={ref} className="companion" aria-hidden="true">
       {visible && (
-        <img src={base + "art/" + id + ".svg"} width={72} height={48} alt="" />
+        <Sprite
+          base={base}
+          path={"art/" + id + ".svg"}
+          width={72}
+          height={48}
+          alt=""
+        />
       )}
     </span>
   );

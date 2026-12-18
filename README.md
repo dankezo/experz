@@ -4,6 +4,12 @@ Kho kỹ thuật có thể đọc trên điện thoại hoặc tra cứu từ m�
 
 [Đọc trên GitHub Pages](https://dankezo.github.io/experz/) · [Sổ kiểm nguồn](data/sources.md) · [CLI và pipeline](tools/README.md) · [Hướng dẫn Dot](DOT.md) · [Khảo sát repo gốc](RESEARCH.md)
 
+## Khám phá
+
+- [Tin nóng](https://dankezo.github.io/experz/#news) xếp riêng điểm Hacker News và lượt xem YouTube. Chọn 90 ngày, một năm hoặc toàn bộ theo ngày đăng. Điểm và lượt xem là số tích lũy tại ngày đo. Mở **Mới đăng** để xem cả các mục chưa có số liệu.
+- Trong hồ sơ, chọn **Bài đăng**, **Phát biểu** hoặc **Video** để đọc ghi chú, mở nguồn gốc và tìm kỹ thuật của cùng tác giả. [Sổ kiểm hoạt động](data/activity/NOTES.md) ghi phạm vi và những mốc còn thiếu.
+- Nút **Agent** chép hướng dẫn, ngữ cảnh và liên kết nguồn của thẻ đang đọc. Lấy dữ liệu trực tiếp qua `activity.json`, `people/{id}/activity.json` hoặc theo dõi `activity.xml`.
+
 ## Chạy trên máy
 
 Dùng Node 24 và Python 3.12.
@@ -43,6 +49,8 @@ node scripts/browser.mjs
 Đặt cùng `BASE_PATH=/experz/` khi build và kiểm tra trình duyệt để mô phỏng Pages. Mỗi PR chạy lại kiểm định. Merge vào main kích hoạt xuất bản. Dùng revert PR để khôi phục phiên bản trước.
 
 GitHub Actions quét watchlist lúc 06:17 giờ Bangkok hằng ngày. Tải artifact discovery-review để kiểm tra ứng viên mới và health.json. Cache chứa dấu vân tay công khai và có thể hết hạn. Thay đổi hash chỉ là tín hiệu cần đọc lại. Trang chặn bot được ghi là chưa kiểm chứng. Quét không sử dụng API mô hình. Agent hiện có thực hiện nghiên cứu, dịch và mở PR khi được giao việc.
+
+Sau khi merge, workflow Pages chạy thêm lúc 06:35 giờ Bangkok để cập nhật số đo của những liên kết đã duyệt. Nội dung mới vẫn qua PR. Xem [cách đo](tools/README.md#số-đo-công-khai).
 
 ## Hạ tầng
 

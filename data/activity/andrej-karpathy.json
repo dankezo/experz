@@ -1,0 +1,200 @@
+[
+  {
+    "id": "karpathy-hackertube",
+    "person": "andrej-karpathy",
+    "kind": "post",
+    "url": "https://karpathy.bearblog.dev/hacker-tube/",
+    "title": "HackerTube",
+    "date": "2026-10-31",
+    "locator": "HackerTube · comment filtering",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "Khi lọc video từ bình luận, loại spam rồi ưu tiên video được nhiều người đề cử.",
+      "en": "Filter spam from comments, then favor videos recommended by several people.",
+      "zh": "从评论中筛选视频，先去掉垃圾信息，再优先考虑多人推荐的视频。",
+      "ru": "Отсейте спам и отдайте приоритет роликам, которые советуют несколько человек.",
+      "fr": "Écartez le spam, puis privilégiez les vidéos recommandées par plusieurs personnes.",
+      "es": "Filtra el spam y prioriza los vídeos recomendados por varias personas."
+    }
+  },
+  {
+    "id": "karpathy-sequoia-ascent",
+    "person": "andrej-karpathy",
+    "kind": "talk",
+    "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+    "title": "Sequoia Ascent 2026 summary",
+    "date": "2026-04-30",
+    "locator": "§5 · Verifiability",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Trước khi giao việc cho AI, viết cách kiểm tra đầu ra đúng hay sai.",
+      "en": "Before delegating to AI, specify how to check the result.",
+      "zh": "先写清如何验证结果，再把任务交给 AI。",
+      "ru": "До передачи задачи ИИ опишите проверку результата.",
+      "fr": "Avant de déléguer à une IA, précisez comment vérifier le résultat.",
+      "es": "Antes de delegar en una IA, define cómo verificar el resultado."
+    }
+  },
+  {
+    "id": "karpathy-llm-wiki",
+    "person": "andrej-karpathy",
+    "kind": "post",
+    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "title": "llm-wiki",
+    "date": "2026-04-04",
+    "locator": "Operations → Lint",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "Định kỳ tìm các trang wiki mâu thuẫn, lỗi thời hoặc không có liên kết trỏ đến.",
+      "en": "Audit the wiki for contradictions, stale claims and pages with no incoming links.",
+      "zh": "定期查找相互矛盾、过时或没有入链的页面。",
+      "ru": "Проверяйте вики на противоречия, устаревшие сведения и страницы без входящих ссылок.",
+      "fr": "Repérez les contradictions, les contenus périmés et les pages sans lien entrant.",
+      "es": "Busca contradicciones, datos obsoletos y páginas sin enlaces entrantes."
+    }
+  },
+  {
+    "id": "karpathy-autoresearch",
+    "person": "andrej-karpathy",
+    "kind": "post",
+    "url": "https://github.com/karpathy/autoresearch",
+    "title": "autoresearch",
+    "date": "2026-03-06",
+    "locator": "README · val_bpb",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Cho mỗi lần huấn luyện đúng 5 phút trên cùng máy rồi so số bit trên mỗi byte của tập kiểm định.",
+      "en": "Train each variant for five minutes on the same machine. Compare validation bits per byte.",
+      "zh": "在同一台机器上各训练五分钟，比较验证集上每字节所需的比特数。",
+      "ru": "Обучайте варианты по пять минут на одной машине. Сравните число бит на байт на проверочных данных.",
+      "fr": "Entraînez chaque variante cinq minutes sur la même machine, puis comparez les bits par octet en validation.",
+      "es": "Entrena cada variante cinco minutos en el mismo equipo y compara los bits por byte en validación."
+    }
+  },
+  {
+    "id": "karpathy-microgpt",
+    "person": "andrej-karpathy",
+    "kind": "post",
+    "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
+    "title": "microgpt",
+    "date": "2026-02-11",
+    "locator": "microgpt.py · uchars, BOS, vocab_size",
+    "lesson": "inspect-tokenization",
+    "notes": {
+      "vi": "Gán ID cho từng ký tự khác nhau và dành riêng một ID báo đầu chuỗi.",
+      "en": "Give each distinct character an ID and reserve one more for the start of a sequence.",
+      "zh": "为每个不同字符分配编号，再留一个编号表示序列开始。",
+      "ru": "Присвойте каждому символу номер и выделите отдельный номер для начала последовательности.",
+      "fr": "Attribuez un identifiant à chaque caractère et réservez-en un pour le début de séquence.",
+      "es": "Asigna un ID a cada carácter distinto y reserva otro para el inicio de secuencia."
+    }
+  },
+  {
+    "id": "karpathy-dwarkesh-reliability",
+    "person": "andrej-karpathy",
+    "kind": "talk",
+    "url": "https://www.dwarkesh.com/p/andrej-karpathy",
+    "title": "Andrej Karpathy — AGI is still a decade away",
+    "date": "2025-10-17",
+    "locator": "01:43:11 · Dwarkesh Patel",
+    "lesson": "visualize-predictions",
+    "notes": {
+      "vi": "Sau bản demo, gom các ca vẫn thất bại để xem lỗi nào còn lặp lại ngoài thực tế.",
+      "en": "After the demo, collect real failures and check which ones recur.",
+      "zh": "演示后收集实际失败案例，检查哪些问题反复出现。",
+      "ru": "После демонстрации соберите реальные сбои и выясните, какие повторяются.",
+      "fr": "Après la démo, collectez les échecs réels et repérez ceux qui se répètent.",
+      "es": "Tras la demo, recopila fallos reales e identifica cuáles se repiten."
+    }
+  },
+  {
+    "id": "karpathy-nanochat",
+    "person": "andrej-karpathy",
+    "kind": "post",
+    "url": "https://github.com/karpathy/nanochat",
+    "title": "nanochat",
+    "date": "2025-10-13",
+    "locator": "README · Time-to-GPT-2 Leaderboard",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Chọn trước điểm CORE cần đạt rồi đo thời gian từng mô hình cần để chạm mốc đó.",
+      "en": "Set a target CORE score and time how long each model takes to reach it.",
+      "zh": "先设定 CORE 目标分数，再比较各模型达到目标所需的时间。",
+      "ru": "Задайте целевой балл CORE и замерьте время достижения цели для каждой модели.",
+      "fr": "Fixez un score CORE et chronométrez le temps nécessaire à chaque modèle pour l’atteindre.",
+      "es": "Fija una puntuación CORE y mide cuánto tarda cada modelo en alcanzarla."
+    }
+  },
+  {
+    "id": "karpathy-pretraining-corpus",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI&t=60s",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "date": "2025-02-05",
+    "locator": "01:00 · Pretraining data",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "Đọc thử vài trang web sau bước lọc để biết mô hình thực sự sẽ học gì.",
+      "en": "Read a sample of filtered web pages to see what the model will actually learn from.",
+      "zh": "抽查过滤后的网页，确认模型实际读到什么。",
+      "ru": "Просмотрите примеры отфильтрованных страниц, чтобы понять, на чём будет учиться модель.",
+      "fr": "Lisez quelques pages filtrées pour comprendre ce que verra le modèle.",
+      "es": "Revisa una muestra de páginas filtradas para entender qué verá el modelo."
+    }
+  },
+  {
+    "id": "karpathy-tokenizer-view",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zduSFxRajkE&t=350s",
+    "title": "Let's build the GPT Tokenizer",
+    "date": "2024-02-20",
+    "locator": "05:50 · Tiktokenizer",
+    "lesson": "inspect-tokenization",
+    "notes": {
+      "vi": "Thêm một khoảng trắng trước từ rồi xem ranh giới token thay đổi ra sao.",
+      "en": "Add a space before a word and inspect how the token boundaries change.",
+      "zh": "在单词前加一个空格，观察分词边界的变化。",
+      "ru": "Добавьте пробел перед словом и проверьте границы токенов.",
+      "fr": "Ajoutez une espace avant un mot et observez les limites des tokens.",
+      "es": "Añade un espacio antes de una palabra y observa los límites de los tokens."
+    }
+  },
+  {
+    "id": "karpathy-gpt-bigram",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY&t=1331s",
+    "title": "Let's build GPT: from scratch, in code, spelled out.",
+    "date": "2023-01-17",
+    "locator": "22:11 · Bigram language model",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Đo loss và đọc văn bản sinh từ mô hình bigram trước khi thử Transformer.",
+      "en": "Record bigram loss and sample text before switching to a Transformer.",
+      "zh": "先记录二元模型的损失并查看生成文本，再试 Transformer。",
+      "ru": "Сохраните значение потерь и образец текста биграммной модели до перехода к Transformer.",
+      "fr": "Notez la perte et un exemple de texte du modèle bigramme avant le Transformer.",
+      "es": "Registra la pérdida y una muestra de texto del modelo de bigramas antes de probar un Transformer."
+    }
+  },
+  {
+    "id": "karpathy-lex-data",
+    "person": "andrej-karpathy",
+    "kind": "talk",
+    "url": "https://lexfridman.com/andrej-karpathy/",
+    "title": "#333 – Andrej Karpathy: Tesla AI, Self-Driving, Optimus, Aliens, and AGI",
+    "date": "2022-10-29",
+    "locator": "01:28:30 · Tesla’s Data Engine",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "Dùng lỗi vừa thấy để tìm thêm tình huống tương tự cần gắn nhãn.",
+      "en": "Use a recent failure to find similar examples worth labeling.",
+      "zh": "从一次失败出发，找出值得标注的相似案例。",
+      "ru": "Используйте найденную ошибку для поиска похожих примеров для разметки.",
+      "fr": "Partez d’une erreur pour trouver des exemples similaires à annoter.",
+      "es": "Usa un fallo reciente para localizar ejemplos similares que merezcan etiquetarse."
+    }
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "boris-lenny": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=We7BZVKbCVw",
+    "site": "YouTube",
+    "views": 586219
+  },
+  "boris-lightcone": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=PQU9o_5rHC4",
+    "site": "YouTube",
+    "views": 262753
+  },
+  "boris-prompt-rebuild": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=qyPCVqFUyDo",
+    "site": "YouTube",
+    "views": 414741
+  },
+  "boris-reconsider": {
+    "measured": "2026-12-18",
+    "points": 345,
+    "reference": "https://news.ycombinator.com/item?id=49777467",
+    "site": "HN",
+    "source": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html"
+  },
+  "boris-setup": {
+    "measured": "2026-12-18",
+    "points": 568,
+    "reference": "https://news.ycombinator.com/item?id=46470017",
+    "site": "HN",
+    "source": "https://x.com/bcherny/status/2007179832300581177"
+  },
+  "boris-team-worktrees": {
+    "measured": "2026-12-18",
+    "points": 4,
+    "reference": "https://news.ycombinator.com/item?id=46842148",
+    "site": "HN",
+    "source": "https://x.com/bcherny/status/2017742741636321619"
+  },
+  "karpathy-autoresearch": {
+    "measured": "2026-12-18",
+    "points": 208,
+    "reference": "https://news.ycombinator.com/item?id=47291123",
+    "site": "HN",
+    "source": "https://github.com/karpathy/autoresearch"
+  },
+  "karpathy-dwarkesh-reliability": {
+    "measured": "2026-12-18",
+    "points": 1212,
+    "reference": "https://news.ycombinator.com/item?id=45619329",
+    "site": "HN",
+    "source": "https://www.dwarkesh.com/p/andrej-karpathy"
+  },
+  "karpathy-gpt-bigram": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+    "site": "YouTube",
+    "views": 8643554
+  },
+  "karpathy-hackertube": {
+    "measured": "2026-12-18",
+    "points": 2895,
+    "reference": "https://news.ycombinator.com/item?id=50319510",
+    "site": "HN",
+    "source": "https://karpathy.bearblog.dev/hacker-tube/"
+  },
+  "karpathy-llm-wiki": {
+    "measured": "2026-12-18",
+    "points": 296,
+    "reference": "https://news.ycombinator.com/item?id=47640875",
+    "site": "HN",
+    "source": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+  },
+  "karpathy-microgpt": {
+    "measured": "2026-12-18",
+    "points": 8,
+    "reference": "https://news.ycombinator.com/item?id=46981306",
+    "site": "HN",
+    "source": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95"
+  },
+  "karpathy-nanochat": {
+    "measured": "2026-12-18",
+    "points": 1523,
+    "reference": "https://news.ycombinator.com/item?id=45569350",
+    "site": "HN",
+    "source": "https://github.com/karpathy/nanochat"
+  },
+  "karpathy-pretraining-corpus": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "site": "YouTube",
+    "views": 11810099
+  },
+  "karpathy-sequoia-ascent": {
+    "measured": "2026-12-18",
+    "points": 3,
+    "reference": "https://news.ycombinator.com/item?id=47973119",
+    "site": "HN",
+    "source": "https://karpathy.bearblog.dev/sequoia-ascent-2026/"
+  },
+  "karpathy-tokenizer-view": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=zduSFxRajkE",
+    "site": "YouTube",
+    "views": 1306715
+  },
+  "musk-economist-forecast": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=XuoqKYxDHVc",
+    "site": "YouTube",
+    "views": 8668051
+  },
+  "musk-moonshots-chips": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=RSNuB9pj9P8",
+    "site": "YouTube",
+    "views": 2047140
+  },
+  "musk-starfactory-tour": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=aFqjoCbZ4ik",
+    "site": "YouTube",
+    "views": 10300337
+  },
+  "musk-tomorrowx-training": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=DY8clym2-jQ",
+    "site": "YouTube",
+    "views": 639310
+  },
+  "ryan-aie-quality": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=am_oeAoUhew",
+    "site": "YouTube",
+    "views": 274847
+  },
+  "ryan-aligned": {
+    "measured": "2026-12-18",
+    "points": 181,
+    "reference": "https://news.ycombinator.com/item?id=49679643",
+    "site": "HN",
+    "source": "https://hyperbo.la/w/aligned-to-whom/"
+  },
+  "ryan-berkeley-panel": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=gKdeLQd_LIQ",
+    "site": "YouTube",
+    "views": 29083
+  },
+  "ryan-devcon": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=c8bE0cj7vHY",
+    "site": "YouTube",
+    "views": 23406
+  },
+  "ryan-harness": {
+    "measured": "2026-12-18",
+    "points": 297,
+    "reference": "https://news.ycombinator.com/item?id=48416264",
+    "site": "HN",
+    "source": "https://openai.com/index/harness-engineering/"
+  },
+  "ryan-latent-space": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=CeOXx-XTYek",
+    "site": "YouTube",
+    "views": 72048
+  },
+  "tan-bot-audit": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
+    "site": "YouTube",
+    "views": 211342
+  },
+  "tan-compiler": {
+    "measured": "2026-12-18",
+    "points": 4,
+    "reference": "https://news.ycombinator.com/item?id=45578264",
+    "site": "HN",
+    "source": "https://react.dev/blog/2025/10/07/react-compiler-1"
+  },
+  "tan-judges": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+    "site": "YouTube",
+    "views": 136571
+  },
+  "tan-slack-thread": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+    "site": "YouTube",
+    "views": 308536
+  },
+  "tan-webhooks": {
+    "measured": "2026-12-18",
+    "reference": "https://www.youtube.com/watch?v=doLKqG8TefU",
+    "site": "YouTube",
+    "views": 187321
+  }
+}
