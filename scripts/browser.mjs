@@ -69,7 +69,30 @@ try {
       assert.deepEqual(overlapping, [], locale + " companion width " + width);
     }
     assert.ok((await page.locator(".persona").count()) >= 5);
+    await page.setViewportSize({ width: 320, height: 780 });
+    for (const [hash, selector] of [
+      ["news", ".news .story"],
+      ["person/lauren-tan", ".profile"],
+      ["person/lauren-tan/4", ".profile + .tabs ~ .stream"],
+      ["techniques", ".row"],
+      ["lesson/question-requirements", ".readerBottom"],
+      ["discover", ".persona"],
+    ]) {
+      await page.evaluate((hash) => {
+        location.hash = hash;
+      }, hash);
+      await page.locator(selector).first().waitFor();
+      await page.evaluate(() => document.fonts.ready);
+      assert.equal(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth > innerWidth,
+        ),
+        false,
+        locale + hash,
+      );
+    }
   }
+  await page.setViewportSize({ width: 1440, height: 860 });
   const el = (s) => page.locator(s).first();
   assert.match(
     await el(".hero").evaluate(

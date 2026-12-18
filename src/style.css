@@ -826,6 +826,11 @@ li::marker {
 }
 .readerBottom {
   margin: 30px 0;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.readerBottom a {
+  margin-left: auto;
 }
 .compare {
   display: grid;
