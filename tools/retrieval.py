@@ -18,9 +18,13 @@ como que para el los las al por un una con sin mi se del una puedo es donde cuan
 """.split())
 
 
-def tokens(s, prefixes=False):
+def normalize(s):
     clean = unicodedata.normalize("NFKD", s.casefold().replace("đ", "d"))
-    clean = "".join(c for c in clean if not unicodedata.combining(c))
+    return "".join(c for c in clean if not unicodedata.combining(c))
+
+
+def tokens(s, prefixes=False):
+    clean = normalize(s)
     han = re.findall(r"[\u3400-\u9fff]+", clean)
     parts = re.findall(r"[^\W_]+", re.sub(r"[\u3400-\u9fff]", " ", clean))
     words = {x for x in parts if len(x) > 1 and x not in STOP}
@@ -36,18 +40,26 @@ def rank(rows, query, top=5):
     # A single accidental match cannot support an extended question.
     # Adjacent Han bigrams overlap, so count each at half weight.
     terms = tokens(query)
+    ordered = re.findall(r"[^\W_]+", normalize(query))
+    phrases = {a + " " + b for a, b in zip(ordered, ordered[1:]) if a in terms and b in terms}
     units = sum(.5 if re.fullmatch(r"[\u3400-\u9fff]{2}", t) else 1 for t in terms)
     min_hits = max(1, math.ceil(units / 6))
     docs, freq = [], Counter()
     for row in rows:
         weighted = {}
-        for field, boost in (("title", 3.0), ("summary", 2.0), ("keywords", 1.8),
+        for field, boost in (("title", 3.0), ("summary", 2.0), ("keywords", 1.1),
                              ("tools", 1.5), ("name", 1.5), ("topic", 1.0), ("id", 1.0)):
             value = row.get(field, "")
-            hits = tokens(" ".join(value) if isinstance(value, list) else value, prefixes=True) & q
+            raw = " ".join(value) if isinstance(value, list) else value
+            hits = tokens(raw, prefixes=True) & q
             for term in hits:
                 weight = boost * (0.8 if term.endswith("*") else 1)
                 weighted[term] = max(weighted.get(term, 0), weight)
+            if len(hits) >= 2 and phrases:
+                # Preserve adjacent words such as Vietnamese compound nouns.
+                words = re.findall(r"[^\W_]+", normalize(raw))
+                for phrase in phrases.intersection(a+" "+b for a,b in zip(words,words[1:])):
+                    weighted[phrase] = max(weighted.get(phrase, 0), boost * 1.5)
         # Count each term once. An exact long word already covers its own prefix.
         for term in list(weighted):
             if len(term) >= 6 and not term.endswith("*"):
@@ -57,7 +69,7 @@ def rank(rows, query, top=5):
     scored = []
     for row, weighted in docs:
         score = sum(w * math.log(1 + len(rows)/freq[t]) for t, w in sorted(weighted.items()))
-        if len(weighted) >= min_hits and not (len(q) >= 4 and all(w.isascii() and len(w) < 3 for w in weighted)):
+        if sum(" " not in t for t in weighted) >= min_hits and not (len(q) >= 4 and all(w.isascii() and len(w) < 3 for w in weighted)):
             scored.append((score, row))
     return [r for _, r in sorted(scored, key=lambda pair: (-pair[0], pair[1]["id"]))[:top]]
 

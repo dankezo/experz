@@ -112,6 +112,9 @@ class Corpus(Scratch):
         self.assertEqual(rank(rows, "tu dong hoa")[0]["id"],"a")
         self.assertEqual(rank(rows, "如何训练")[0]["id"],"b")
         self.assertEqual(rank(rows,"orchids"),[])
+        docs = [{"id":"a","keywords":["phát hiện điều sai"]},
+                {"id":"b","summary":"Ảnh gắn nhãn sai."}]
+        self.assertEqual(rank(docs,"Làm thế nào để phát hiện nhãn sai?")[0]["id"],"b")
 
     def test_hash_version_sync_and_stale_translation(self):
         base = str(self.path)
