@@ -25,10 +25,13 @@ def normalize(s):
 
 
 def tokens(s, prefixes=False):
-    clean = normalize(s)
+    # Drop the question phrase as a unit. "bao" alone also occurs in content words.
+    clean = re.sub(r"\bbao nhieu\b", " ", normalize(s))
     han = re.findall(r"[\u3400-\u9fff]+", clean)
     parts = re.findall(r"[^\W_]+", re.sub(r"[\u3400-\u9fff]", " ", clean))
     words = {x for x in parts if len(x) > 1 and x not in STOP}
+    # Preserve filenames as well as their parts, so AGENTS.md is a precise match.
+    words.update(re.findall(r"\b\w+\.\w+\b", clean))
     words.update(seq[i:i+2] for seq in han for i in range(len(seq)-1) if seq[i:i+2] not in STOP)
     # Prefixes provide lower-weight evidence across inflections, e.g. inspect/inspection.
     if prefixes:
@@ -70,7 +73,12 @@ def rank(rows, query, top=5):
     scored = []
     for row, weighted in docs:
         score = sum(w * math.log(1 + len(rows)/freq[t]) for t, w in sorted(weighted.items()))
-        if sum(" " not in t for t in weighted) >= min_hits and not (len(q) >= 4 and all(w.isascii() and len(w) < 3 for w in weighted)):
+        # Short folded syllables often overlap between unrelated questions.
+        hits = sum(1 / 3 if len(t) < 3 and t.isascii() else 1
+                   for t in weighted if " " not in t)
+        if (hits >= min_hits or (units == 1 and hits)) and not (
+            len(q) >= 4 and all(w.isascii() and len(w) < 3 for w in weighted)
+        ):
             scored.append((score, row))
     return [r for _, r in sorted(scored, key=lambda pair: (-pair[0], pair[1]["id"]))[:top]]
 

@@ -24,5 +24,16 @@
   {"person":"elon-musk","type":"channel","url":"https://www.youtube.com/@EverydayAstronaut/videos","channel_id":"UC6uKrU_WqJ1R2HMTY3LIx5Q","include":["Elon Musk"],"relation":"mention","optional":true},
   {"person":"elon-musk","type":"channel","url":"https://www.youtube.com/@iConnections/videos","channel_id":"UCY6TEokyfC4sw--JMLoojDg","include":["Elon Musk"],"relation":"mention","optional":true},
   {"person":"elon-musk","type":"feed","url":"https://www.dwarkesh.com/feed","include":["Elon Musk"],"relation":"mention","optional":true},
-  {"person":"elon-musk","type":"feed","url":"https://lexfridman.com/feed/podcast/","include":["Elon Musk"],"relation":"mention","optional":true}
+  {"person":"elon-musk","type":"feed","url":"https://lexfridman.com/feed/podcast/","include":["Elon Musk"],"relation":"mention","optional":true},
+  {"person":"tibo-louis-lucas","url":"https://www.tmaker.io/blog/tibo-s-blog","type":"page","relation":"directory","optional":true},
+  {"person":"alexandr-wang","url":"https://scale.com/blog/author/alexandr-wang","type":"page","relation":"directory","optional":true},
+  {"person":"matt-deitke","url":"https://mattdeitke.com/","type":"page","relation":"directory","optional":true},
+  {"person":"bill-gates","url":"https://www.ted.com/speakers/bill_gates","type":"page","relation":"directory","optional":true},
+  {"person":"tim-berners-lee","url":"https://www.ted.com/speakers/tim_berners_lee","type":"page","relation":"directory","optional":true},
+  {"person":"linus-torvalds","url":"https://www.ted.com/speakers/linus_torvalds","type":"page","relation":"directory","optional":true},
+  {"person":"elon-musk","url":"https://www.ted.com/speakers/elon_musk","type":"page","relation":"directory","optional":true},
+  {"person":"mark-zuckerberg","url":"https://about.meta.com/media-gallery/executives/mark-zuckerberg/","type":"page","relation":"directory","optional":true},
+  {"person":"mark-zuckerberg","type":"feed","url":"https://lexfridman.com/feed/podcast/","include":["Mark Zuckerberg"],"relation":"mention","optional":true},
+  {"person":"tim-berners-lee","type":"page","url":"https://imaginationinaction.co/2701davos/speakers/sir-tim-berners-lee","relation":"event","optional":true},
+  {"person":"elon-musk","type":"page","url":"https://ir.spacex.com/events/","relation":"event","optional":true}
 ]

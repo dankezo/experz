@@ -1238,3 +1238,251 @@ story("tan-narrowing", "Only one path fits", 4, "woods", () => {
   glow(() => box(66, 53, 11, 10, cyan));
   flash(22, 44, 123, 57);
 });
+
+// New contributors. Draw the idea, a practice exercise and a tiny companion separately.
+function extra(folder, id, title, theme, place, draw) {
+  render(
+    id,
+    title,
+    () => {
+      bg(theme, place);
+      draw();
+    },
+    new URL("../../public/" + folder + "/", import.meta.url),
+  );
+}
+const buddy = (...args) => extra("art", ...args),
+  exercise = (...args) => extra("lessons", ...args);
+story("gates-impact", "Two shores", 1, "sea", () => {
+  for (let x of [12, 108]) panel(x, 50, 25, 32, jade, brown);
+  for (let x = 28; x < 120; x += 13) panel(x, 45, 13, 8, gold, orange);
+  float(() => {
+    star(117, 27, lemon);
+    pages(18, 21, 25, 24);
+  });
+  flash(76, 37, 117, 59);
+});
+exercise("bridge-the-gap", "First crossing", 0, "ridge", () => {
+  for (let i = 0; i < 4; i++)
+    panel(15 + 29 * i, 67 - 13 * i, 27, 30, gold, brown);
+  float(() => check(114, 16, mint));
+  flash(22, 57, 70, 39);
+});
+buddy("bill-gates", "Atlas", 1, "woods", () => {
+  float(() => book(72, 49, peach, brown));
+  flash(44, 18, 72, 28, 104, 16);
+});
+story("zuck-portability", "Model migration", 2, "town", () => {
+  face(13, 28, 47, 49, cyan, blue);
+  face(86, 28, 46, 49, violet, plum);
+  float(() => cube(73, 28, mint, jade, ice));
+  glow(() => {
+    check(34, 48, mint);
+    check(108, 48, peach);
+  });
+});
+exercise("model-switch-drill", "Transfer", 3, "arcade", () => {
+  arrowLoop(71, 46, cyan, blue);
+  float(() => cube(71, 42, lilac, plum, white));
+  flash(20, 46, 122, 51);
+});
+buddy("mark-zuckerberg", "Lens", 2, "arcade", () => {
+  float(() => {
+    face(35, 24, 73, 51, blue, plum);
+    for (let x of [55, 87]) orb(x, 47, 11, cyan);
+  });
+  flash(46, 39, 86, 40);
+});
+story("wang-snow", "Winter drive", 2, "ridge", () => {
+  poly(steel, 54, 44, 87, 44, 136, 95, 7, 95);
+  panel(44, 47, 55, 24, red, ruby);
+  panel(54, 34, 36, 17, ice, blue);
+  for (let x of [48, 85]) {
+    box(x, 69, 11, 8, ink);
+    box(x, 55, 10, 6, lemon);
+  }
+  float(() => flecks(5, 10, 132, 64, 105, [white, ice]));
+  flash(51, 53, 97, 53);
+});
+exercise("test-by-condition", "Day and snow", 5, "town", () => {
+  photo(12, 18, 58, 55, mint, jade, gold);
+  photo(75, 18, 57, 55, ice, blue, cream);
+  float(() => flecks(79, 19, 50, 50, 75, [white, cream]));
+  flash(18, 16, 118, 67);
+});
+buddy("alexandr-wang", "Surveyor", 4, "ridge", () => {
+  panel(48, 59, 45, 13, plum, violet);
+  float(() => {
+    panel(43, 29, 56, 32, lilac, plum);
+    orb(72, 44, 13, ink);
+    orb(72, 44, 8, mint);
+  });
+  flash(66, 40, 113, 26);
+});
+story("matt-points", "Count once", 6, "arcade", () => {
+  for (let x of [18, 47, 76, 105]) {
+    panel(x, 42, 21, 30, ice, blue);
+    box(x + 4, 45, 12, 5, brown);
+  }
+  float(() => {
+    for (let x of [22, 32, 57, 115]) {
+      orb(x, 32, 5, lemon);
+      line(x, 36, x, 48, lemon, 2);
+    }
+  });
+  flash(92, 21);
+});
+exercise("point-before-count", "Locate the object", 1, "woods", () => {
+  for (let x of [36, 72, 108]) orb(x, 56, 15, peach);
+  float(() => {
+    for (let x of [36, 72, 108]) check(x, 26, mint);
+  });
+  flash(32, 51, 68, 51, 104, 51);
+});
+buddy("matt-deitke", "Voxel", 1, "arcade", () => {
+  float(() => {
+    cube(55, 49, mint, jade, ice);
+    cube(88, 49, orange, ruby, peach);
+    cube(71, 27, cyan, blue, white);
+  });
+  flash(54, 19, 101, 60);
+});
+story("tibo-distribution", "Second order", 4, "town", () => {
+  for (let x of [16, 80]) {
+    panel(x, 22, 49, 55, peach, ruby);
+    box(x + 6, 35, 37, 26, night);
+  }
+  float(() => {
+    for (let x of [25, 89]) {
+      box(x, 15, 30, 10, white);
+      box(x + 4, 18, 22, 2, red);
+    }
+    coin(40, 49);
+    coin(104, 49);
+  });
+  flash(50, 40, 113, 60);
+});
+exercise("validate-paying-interest", "Repeat sales", 3, "sea", () => {
+  panel(29, 30, 86, 48, orange, brown);
+  float(() => {
+    for (let x of [45, 72, 99]) coin(x, 39);
+  });
+  check(68, 61, mint);
+  flash(52, 26, 106, 35);
+});
+buddy("tibo-louis-lucas", "Paper plane", 4, "sea", () => {
+  float(() => {
+    poly(cream, 31, 40, 106, 18, 75, 75, 63, 53);
+    poly(steel, 63, 53, 106, 18, 59, 66);
+  });
+  flash(49, 59, 101, 14);
+});
+story("linus-list", "Rewire one link", 1, "arcade", () => {
+  stroke(24, 55, 119, 55, 4, steel);
+  for (let x of [24, 119]) panel(x - 13, 42, 26, 26, mint, jade);
+  float(() => {
+    panel(58, 15, 29, 24, peach, ruby);
+    xmark(72, 27);
+  });
+  flash(52, 52, 93, 53);
+});
+exercise("remove-special-case", "Change the head link", 5, "woods", () => {
+  for (let i = 0; i < 3; i++) cube(35 + 38 * i, 51, cyan, blue, ice);
+  float(() => check(32, 16, mint));
+  flash(60, 28, 109, 24);
+});
+buddy("linus-torvalds", "Polar penguin", 2, "ridge", () => {
+  float(() => {
+    oval(45, 15, 54, 70, ink);
+    oval(52, 38, 39, 39, cream);
+    for (let x of [59, 79]) box(x, 30, 6, 6, white);
+    poly(gold, 62, 40, 82, 40, 72, 51);
+  });
+  flash(48, 21, 101, 35);
+});
+story("tim-cool-uris", "A durable address", 2, "sea", () => {
+  panel(65, 18, 12, 64, brown, ink);
+  panel(25, 27, 94, 30, ice, steel);
+  for (let x of [39, 51, 63]) box(x, 40, 7, 4, blue);
+  float(() => check(96, 40, jade));
+  flash(26, 21, 106, 66);
+});
+exercise("stable-resource-ids", "Unbroken links", 6, "town", () => {
+  for (let x of [31, 81]) pages(x, 25, 33, 45);
+  stroke(56, 46, 92, 46, 4, lemon);
+  float(() => check(74, 24, mint));
+  flash(25, 33, 121, 58);
+});
+buddy("tim-berners-lee", "Web", 3, "arcade", () => {
+  orb(72, 49, 31, blue);
+  for (let x of [48, 72, 96]) stroke(72, 25, x, 59, 3, cyan);
+  float(() => {
+    for (let x of [48, 72, 96]) orb(x, 58, 7, ice);
+    orb(72, 25, 8, mint);
+  });
+  flash(41, 36, 102, 28);
+});
+
+story("gates-lakeside", "Paper tape", 5, "town", () => {
+  panel(36, 16, 73, 49, ice, blue);
+  face(46, 22, 55, 38, mint, steel);
+  float(() => {
+    box(18, 52, 110, 18, cream);
+    for (let i = 0; i < 24; i++) box(19 + 4 * i, 54 + random(11), 3, 3, brown);
+  });
+  flash(28, 38, 108, 19);
+});
+story("zuck-letter", "Shared desk", 2, "arcade", () => {
+  panel(32, 21, 82, 55, blue, plum);
+  for (let y = 34; y < 66; y += 12) box(42, y, 53, 3, ice);
+  float(() => {
+    poly(mint, 56, 39, 75, 49, 57, 58);
+    poly(peach, 89, 39, 78, 63, 99, 48);
+  });
+  flash(38, 19, 89, 74);
+});
+story("wang-a7ce0d36f537", "Point cloud", 1, "woods", () => {
+  panel(28, 14, 89, 62, ink, jade);
+  for (let i = 0; i < 130; i++) dot(35 + random(75), 25 + random(45), mint);
+  float(() => {
+    for (let i = 0; i < 120; i++)
+      box(44 + random(45), 33 + random(24), 2, 2, cyan);
+  });
+  flash(47, 35, 84, 51);
+});
+story("matt-procthor", "Rooms", 4, "town", () => {
+  panel(23, 13, 98, 68, cream, brown);
+  box(71, 13, 4, 55, ink);
+  box(24, 40, 33, 4, ink);
+  box(85, 47, 36, 4, ink);
+  float(() => {
+    orb(43, 63, 7, peach);
+    star(96, 29, gold);
+  });
+  flash(34, 21, 110, 58);
+});
+story("tibo-a3306c2d4be7", "Video editor", 0, "arcade", () => {
+  face(26, 15, 92, 65, peach, ruby);
+  float(() => poly(cream, 59, 25, 59, 56, 89, 41));
+  box(40, 59, 58, 3, steel);
+  box(40, 59, 29, 3, mint);
+  flash(51, 22, 99, 51);
+});
+story("linus-objects", "One blob, two paths", 1, "ridge", () => {
+  stroke(46, 60, 71, 32, 3, lemon);
+  stroke(97, 60, 71, 32, 3, lemon);
+  pages(28, 50, 38, 28);
+  pages(84, 50, 38, 28);
+  float(() => orb(71, 32, 15, mint));
+  flash(71, 24, 40, 57);
+});
+story("tim-linked", "Follow the address", 2, "sea", () => {
+  stroke(33, 32, 69, 60, 3, cyan);
+  stroke(69, 60, 113, 21, 3, cyan);
+  float(() => {
+    orb(33, 32, 13, mint);
+    orb(69, 60, 16, lilac);
+    orb(113, 21, 10, peach);
+  });
+  flash(27, 28, 68, 55, 115, 26);
+});

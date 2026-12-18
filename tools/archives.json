@@ -76,5 +76,53 @@
     "url": "https://www.elonmuskarchive.org/sitemap.xml",
     "kind": "interview",
     "pattern": "^/video/"
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "url": "https://www.tmaker.io/blog/tibo-s-blog",
+    "kind": "writing",
+    "pattern": "^/blog/(?!tibo-s-blog)[^/]+$"
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://scale.com/blog/author/alexandr-wang",
+    "kind": "writing",
+    "pattern": "^/blog/[^/]+$"
+  },
+  {
+    "person": "matt-deitke",
+    "url": "https://mattdeitke.com/",
+    "kind": "research",
+    "pattern": "^/projects/"
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://www.ted.com/speakers/bill_gates",
+    "kind": "talk",
+    "pattern": "^/talks/"
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://www.ted.com/speakers/tim_berners_lee",
+    "kind": "talk",
+    "pattern": "^/talks/"
+  },
+  {
+    "person": "linus-torvalds",
+    "url": "https://www.ted.com/speakers/linus_torvalds",
+    "kind": "talk",
+    "pattern": "^/talks/"
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://www.ted.com/speakers/elon_musk",
+    "kind": "talk",
+    "pattern": "^/talks/"
+  },
+  {
+    "person": "mark-zuckerberg",
+    "url": "https://lexfridman.com/podcast/",
+    "kind": "guest",
+    "pattern": "^/mark-zuckerberg(-[0-9]+)?/?$"
   }
 ]

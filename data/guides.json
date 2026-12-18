@@ -990,5 +990,201 @@
       "?Chuỗi rỗng có vượt qua phép kiểm kiểu không?",
       "@l"
     ]
+  ],
+  "gates-impact": [
+    [
+      "Bốn câu hỏi trong bài phát biểu",
+      "@a"
+    ],
+    [
+      "Một quý chờ đợi, một tuần để thử",
+      "@e"
+    ],
+    [
+      "?Vì sao số người tham dự chưa đủ?",
+      "@l"
+    ]
+  ],
+  "zuck-portability": [
+    [
+      "Có thể chuyển đi dễ đến đâu?",
+      "@a"
+    ],
+    [
+      "Giữ nguyên 50 đơn hàng giả lập",
+      "@e"
+    ],
+    [
+      "?Vì sao chỉ nhìn độ chính xác là thiếu?",
+      "@l"
+    ]
+  ],
+  "wang-snow": [
+    [
+      "Khi dữ liệu đầu vào thay đổi",
+      "@a"
+    ],
+    [
+      "Một bộ kiểm tra nhận diện biển báo",
+      "@e"
+    ],
+    [
+      "?Điểm 96,1% giấu chi tiết nào?",
+      "@l"
+    ]
+  ],
+  "matt-points": [
+    [
+      "Vì sao nhóm nghiên cứu giữ tọa độ?",
+      "@a"
+    ],
+    [
+      "Bốn chiếc cốc, bốn dấu chấm",
+      "@e"
+    ],
+    [
+      "?Có bao nhiêu cặp đúng?",
+      "@l"
+    ]
+  ],
+  "tibo-distribution": [
+    [
+      "Điểm dừng của một thử nghiệm",
+      "@a"
+    ],
+    [
+      "Đọc ngược từ lần gia hạn đầu tiên",
+      "@e"
+    ],
+    [
+      "?Kênh ít người thử có đáng giữ?",
+      "@l"
+    ]
+  ],
+  "linus-list": [
+    [
+      "Nhánh if cuối cùng đến từ đâu?",
+      "@a"
+    ],
+    [
+      "Thử xóa B, rồi làm lại từ đầu để xóa A",
+      "@e"
+    ],
+    [
+      "?Nếu danh sách rỗng thì sao?",
+      "@l"
+    ]
+  ],
+  "tim-cool-uris": [
+    [
+      "Ai phải trả giá cho lần đổi tên?",
+      "@a"
+    ],
+    [
+      "Ba cách đặt tên cho cùng một hướng dẫn",
+      "@e"
+    ],
+    [
+      "?Nếu đường dẫn xấu đã được chia sẻ?",
+      "@l"
+    ]
+  ],
+  "gates-lakeside": [
+    [
+      "Một phút trên máy có giá bao nhiêu?",
+      "@a"
+    ],
+    [
+      "Đổi băng giấy thành một lượt thuê GPU",
+      "@e"
+    ],
+    [
+      "?Chạy được trên máy cá nhân là đủ chưa?",
+      "@l"
+    ]
+  ],
+  "zuck-letter": [
+    [
+      "Cùng ở trong phòng nghĩa là gì?",
+      "@a"
+    ],
+    [
+      "Một bài thử với hai người",
+      "@e"
+    ],
+    [
+      "Ghi điều gì?",
+      "@l"
+    ]
+  ],
+  "wang-a7ce0d36f537": [
+    [
+      "Cái hộp kể thiếu chuyện gì?",
+      "@a"
+    ],
+    [
+      "Hai câu hỏi cho cùng một tán cây",
+      "@e"
+    ],
+    [
+      "Đo chi phí trước khi mở rộng",
+      "@l"
+    ]
+  ],
+  "matt-procthor": [
+    [
+      "Đâu là đơn vị độc lập?",
+      "@a"
+    ],
+    [
+      "Thử tìm cốc trong hai nhóm nhà",
+      "@e"
+    ],
+    [
+      "?Nhóm B khó hơn có chứng minh học thuộc không?",
+      "@l"
+    ]
+  ],
+  "tibo-a3306c2d4be7": [
+    [
+      "Tín hiệu ban đầu",
+      "@a"
+    ],
+    [
+      "Ba điều cần phân biệt",
+      "@e"
+    ],
+    [
+      "Đọc lời kể trong bối cảnh",
+      "@l"
+    ]
+  ],
+  "linus-objects": [
+    [
+      "Mở README của commit đầu tiên",
+      "@a"
+    ],
+    [
+      "Thử trên một repo nháp",
+      "@e"
+    ],
+    [
+      "?Nếu mã blob cũng đổi thì sao?",
+      "@l"
+    ]
+  ],
+  "tim-linked": [
+    [
+      "Từ nhãn tới địa chỉ",
+      "@a"
+    ],
+    [
+      "Đi thử hai bước trong Experz",
+      "@e"
+    ],
+    [
+      "Điểm dễ nhầm",
+      "@l"
+    ]
   ]
 }

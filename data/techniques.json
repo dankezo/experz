@@ -2336,5 +2336,614 @@
         "exercise": "Mientras corren las pruebas, dibuja dos diseños para los resultados de búsqueda."
       }
     }
+  },
+  {
+    "id": "bridge-the-gap",
+    "person": "bill-gates",
+    "topic": "Software",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Gates Foundation",
+        "url": "https://www.gatesfoundation.org/"
+      }
+    ],
+    "source": {
+      "title": "Remarks of Bill Gates, Harvard Commencement 2007",
+      "url": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+      "date": "2007-06-07",
+      "locator": "Cutting through complexity · four stages",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Làm gì trong lúc chờ công nghệ lý tưởng?",
+        "summary": "Tách đích dài hạn khỏi việc có thể làm ngay bằng công cụ đang có.",
+        "steps": [
+          "Chọn một kết quả đo được.",
+          "Tìm nút thắt và mô tả giải pháp lý tưởng.",
+          "Thử một thay đổi nhỏ với công cụ hiện có."
+        ],
+        "limit": "Việc tạm thời cần có hạn đánh giá lại.",
+        "exercise": "Thiết kế thử nghiệm giúp người mới hoàn thành bài đầu."
+      },
+      "en": {
+        "title": "What can you do before the ideal tool exists?",
+        "summary": "Separate a long-term goal from what current tools can do today.",
+        "steps": [
+          "Choose a measurable outcome.",
+          "Identify a bottleneck and an ideal fix.",
+          "Test an interim change with existing tools."
+        ],
+        "limit": "Set a review date for workarounds.",
+        "exercise": "Test a way to help learners finish lesson one."
+      },
+      "zh": {
+        "title": "等工具成熟前能做什么？",
+        "summary": "区分长期目标和现有工具能做的事。",
+        "steps": [
+          "选一个可衡量的目标。",
+          "找出瓶颈和理想方案。",
+          "用现有工具测试小改动。"
+        ],
+        "limit": "给临时方案设复查日期。",
+        "exercise": "帮新学员完成第一课。"
+      },
+      "ru": {
+        "title": "Что можно сделать до появления нужного инструмента?",
+        "summary": "Отделите долгосрочную цель от того, что доступно уже сейчас.",
+        "steps": [
+          "Выберите измеримый результат.",
+          "Определите препятствие и идеальное решение.",
+          "Испытайте небольшое изменение с тем, что есть."
+        ],
+        "limit": "Назначьте дату пересмотра временного решения.",
+        "exercise": "Помогите новичку завершить первый урок."
+      },
+      "fr": {
+        "title": "Que faire en attendant le bon outil ?",
+        "summary": "Distinguez le but à long terme des actions possibles dès maintenant.",
+        "steps": [
+          "Choisissez un résultat mesurable.",
+          "Identifiez le blocage et la solution idéale.",
+          "Essayez une petite modification avec les outils disponibles."
+        ],
+        "limit": "Prévoyez une date de révision.",
+        "exercise": "Aidez un débutant à finir la première leçon."
+      },
+      "es": {
+        "title": "¿Qué hacer mientras llega la herramienta ideal?",
+        "summary": "Distingue la meta a largo plazo de lo que puedes hacer hoy.",
+        "steps": [
+          "Elige un resultado medible.",
+          "Identifica el obstáculo y la solución ideal.",
+          "Prueba un cambio pequeño con lo que ya tienes."
+        ],
+        "limit": "Fija una fecha para revisar la solución temporal.",
+        "exercise": "Ayuda a un alumno a terminar la primera lección."
+      }
+    }
+  },
+  {
+    "id": "model-switch-drill",
+    "person": "mark-zuckerberg",
+    "topic": "AI Systems",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Meta",
+        "url": "https://about.meta.com/"
+      }
+    ],
+    "source": {
+      "title": "Open Source AI Is the Path Forward",
+      "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+      "date": "2024-07-23",
+      "locator": "Why Open Source AI Is Good for Developers",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Nếu ngày mai nhà cung cấp đổi mô hình thì sao?",
+        "summary": "Chạy cùng một tác vụ trên hai hệ thống để đo chi phí chuyển đổi thực tế.",
+        "steps": [
+          "Đóng băng một bộ đầu vào.",
+          "Gọi hai hệ thống qua cùng giao diện.",
+          "Ghi lỗi định dạng và giờ sửa."
+        ],
+        "limit": "Kiểm tra lại quyền sử dụng từng mô hình.",
+        "exercise": "Thử chuyển tác vụ trích mã đơn."
+      },
+      "en": {
+        "title": "Can your application switch models?",
+        "summary": "Run one task on two systems to measure the cost of switching.",
+        "steps": [
+          "Freeze a set of inputs.",
+          "Call both systems through one interface.",
+          "Log format errors and hours spent adapting."
+        ],
+        "limit": "Check each model’s terms.",
+        "exercise": "Migrate an order ID extractor."
+      },
+      "zh": {
+        "title": "应用能切换模型吗？",
+        "summary": "在两个系统上运行同一任务，衡量切换成本。",
+        "steps": [
+          "固定一组输入。",
+          "用同一接口调用两个系统。",
+          "记录格式错误和适配工时。"
+        ],
+        "limit": "核对各模型的使用条款。",
+        "exercise": "迁移订单号提取任务。"
+      },
+      "ru": {
+        "title": "Сможет ли приложение сменить модель?",
+        "summary": "Выполните одну задачу в двух системах и оцените затраты перехода.",
+        "steps": [
+          "Зафиксируйте набор входных данных.",
+          "Вызовите обе системы через один интерфейс.",
+          "Запишите ошибки формата и затраты времени."
+        ],
+        "limit": "Проверьте условия использования моделей.",
+        "exercise": "Перенесите задачу извлечения номера заказа."
+      },
+      "fr": {
+        "title": "Peut-on changer de modèle ?",
+        "summary": "Testez une même tâche sur deux systèmes pour mesurer le coût de migration.",
+        "steps": [
+          "Figez un jeu de données.",
+          "Appelez les deux systèmes via la même interface.",
+          "Notez les erreurs de format et le temps passé."
+        ],
+        "limit": "Vérifiez les conditions de chaque modèle.",
+        "exercise": "Migrez un extracteur de numéros de commande."
+      },
+      "es": {
+        "title": "¿Puedes cambiar el modelo de tu aplicación?",
+        "summary": "Prueba la misma tarea en dos sistemas para medir el coste del cambio.",
+        "steps": [
+          "Fija un conjunto de entradas.",
+          "Usa la misma interfaz con ambos sistemas.",
+          "Anota los errores de formato y las horas de adaptación."
+        ],
+        "limit": "Revisa las condiciones de cada modelo.",
+        "exercise": "Migra un extractor de números de pedido."
+      }
+    }
+  },
+  {
+    "id": "test-by-condition",
+    "person": "alexandr-wang",
+    "topic": "AI Data",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Scale AI",
+        "url": "https://scale.com/blog/author/alexandr-wang"
+      }
+    ],
+    "source": {
+      "title": "Open Sourcing the World’s First AV Dataset for Wintry Environments",
+      "url": "https://scale.com/blog/open-source-dataset-for-wintry-conditions",
+      "date": "2020-02-03",
+      "locator": "CADC · A new dataset for wintry conditions",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Bộ kiểm thử có bỏ quên ngày tuyết rơi?",
+        "summary": "Tách kết quả theo điều kiện quan sát để thấy lỗi bị điểm trung bình che mất.",
+        "steps": [
+          "Liệt kê các điều kiện quan sát.",
+          "Đếm mẫu và lỗi của từng nhóm.",
+          "Đọc lại ảnh lỗi trước khi bổ sung dữ liệu."
+        ],
+        "limit": "Nhóm ít mẫu có tỷ lệ dễ dao động.",
+        "exercise": "Tách ảnh đủ sáng và ngược sáng."
+      },
+      "en": {
+        "title": "Which conditions are missing from your benchmark?",
+        "summary": "Split results by observation conditions to reveal errors hidden in averages.",
+        "steps": [
+          "List observation conditions.",
+          "Count examples and errors per group.",
+          "Inspect failures before collecting more data."
+        ],
+        "limit": "Small groups give unstable estimates.",
+        "exercise": "Compare front-lit and backlit photos."
+      },
+      "zh": {
+        "title": "测试集漏了哪些条件？",
+        "summary": "按观察条件拆分结果，发现平均值掩盖的错误。",
+        "steps": [
+          "列出观察条件。",
+          "按组统计样本和错误。",
+          "收集新数据前检查失败案例。"
+        ],
+        "limit": "小组的比例波动较大。",
+        "exercise": "比较顺光与逆光照片。"
+      },
+      "ru": {
+        "title": "Каких условий не хватает в тесте?",
+        "summary": "Разбейте результаты по условиям наблюдения и найдите скрытые ошибки.",
+        "steps": [
+          "Перечислите условия наблюдения.",
+          "Подсчитайте примеры и ошибки в каждой группе.",
+          "Изучите ошибки до сбора новых данных."
+        ],
+        "limit": "Оценки на малых группах нестабильны.",
+        "exercise": "Сравните кадры с прямым и встречным светом."
+      },
+      "fr": {
+        "title": "Quelles conditions manque-t-il au test ?",
+        "summary": "Segmentez les résultats par condition pour voir les erreurs cachées.",
+        "steps": [
+          "Listez les conditions d’observation.",
+          "Comptez les exemples et erreurs par groupe.",
+          "Examinez les échecs avant toute nouvelle collecte."
+        ],
+        "limit": "Les petits groupes donnent des estimations instables.",
+        "exercise": "Comparez les photos éclairées de face et à contre-jour."
+      },
+      "es": {
+        "title": "¿Qué condiciones faltan en la prueba?",
+        "summary": "Separa los resultados por condición y encuentra errores ocultos.",
+        "steps": [
+          "Enumera las condiciones de observación.",
+          "Cuenta los ejemplos y errores por grupo.",
+          "Revisa los fallos antes de recoger más datos."
+        ],
+        "limit": "Las muestras pequeñas dan estimaciones inestables.",
+        "exercise": "Compara fotos con iluminación frontal y a contraluz."
+      }
+    }
+  },
+  {
+    "id": "point-before-count",
+    "person": "matt-deitke",
+    "topic": "Computer Vision",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Research",
+        "url": "https://mattdeitke.com/"
+      }
+    ],
+    "source": {
+      "title": "Molmo and PixMo · Open Weights and Open Data for State-of-the-Art Multimodal Models",
+      "url": "https://arxiv.org/html/2409.17146v1",
+      "date": "2024-09-25",
+      "locator": "PixMo-Points · counting by pointing",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Kiểm tra AI đếm vật thể bằng cách yêu cầu chỉ từng vật",
+        "summary": "Đòi một điểm cho mỗi vật được đếm để thấy cả lỗi đếm trùng lẫn bỏ sót.",
+        "steps": [
+          "Chốt đối tượng cần đếm.",
+          "Vẽ các điểm dự đoán lên ảnh.",
+          "Ghép một đối một rồi đếm phần dư."
+        ],
+        "limit": "Đặt quy tắc cho vật bị che khuất.",
+        "exercise": "Tạo một ví dụ đếm đúng nhưng chỉ sai."
+      },
+      "en": {
+        "title": "Audit a count with point annotations",
+        "summary": "Ask for one point per object to reveal duplicates and omissions.",
+        "steps": [
+          "Define the objects to count.",
+          "Overlay predicted points on the image.",
+          "Match one to one and count leftovers."
+        ],
+        "limit": "Specify how to treat occlusion.",
+        "exercise": "Construct a correct count with incorrect points."
+      },
+      "zh": {
+        "title": "用标点核对计数",
+        "summary": "每个物体标一个点，检查重复和遗漏。",
+        "steps": [
+          "确定要数的物体。",
+          "把预测点叠在图上。",
+          "一一匹配并数出多余项。"
+        ],
+        "limit": "规定如何处理遮挡。",
+        "exercise": "设计一个数量正确但点错的例子。"
+      },
+      "ru": {
+        "title": "Как проверить подсчёт по точкам?",
+        "summary": "Запросите точку для каждого объекта, чтобы выявить повторы и пропуски.",
+        "steps": [
+          "Уточните, что считать.",
+          "Нанесите предсказанные точки на снимок.",
+          "Сопоставьте по одной точке на объект и подсчитайте остаток."
+        ],
+        "limit": "Уточните правила для перекрытий.",
+        "exercise": "Придумайте верный итог с неверными точками."
+      },
+      "fr": {
+        "title": "Vérifier un comptage par pointage",
+        "summary": "Demandez un point par objet pour repérer doublons et oublis.",
+        "steps": [
+          "Définissez les objets à compter.",
+          "Superposez les points prédits à l’image.",
+          "Associez un point par objet et comptez les restes."
+        ],
+        "limit": "Définissez le traitement des objets masqués.",
+        "exercise": "Créez un décompte juste avec des points mal placés."
+      },
+      "es": {
+        "title": "Verifica el recuento con puntos",
+        "summary": "Pide un punto por objeto para detectar duplicados y omisiones.",
+        "steps": [
+          "Define qué objetos contar.",
+          "Superpón los puntos a la imagen.",
+          "Empareja un punto por objeto y cuenta lo que sobra."
+        ],
+        "limit": "Define cómo tratar objetos ocultos.",
+        "exercise": "Crea un total correcto con puntos equivocados."
+      }
+    }
+  },
+  {
+    "id": "validate-paying-interest",
+    "person": "tibo-louis-lucas",
+    "topic": "SaaS",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Tibo’s blog",
+        "url": "https://www.tmaker.io/blog/tibo-s-blog"
+      }
+    ],
+    "source": {
+      "title": "The SaaS Distribution Channel Bet Behind a $12M Portfolio",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/",
+      "date": null,
+      "locator": "SaaS Club · Episode summary, validation & co-makers",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Bao nhiêu người khen sản phẩm sẽ thực sự mua?",
+        "summary": "Tách lời khen khỏi giao dịch và kiểm tra kênh nào đưa khách quay lại.",
+        "steps": [
+          "Đề nghị một gói có giá cụ thể.",
+          "Ghi nguồn của người trả tiền.",
+          "So số người gia hạn theo từng kênh."
+        ],
+        "limit": "So các nhóm có cùng thời gian theo dõi.",
+        "exercise": "Chọn giữa hai kênh có lượng dùng thử khác nhau."
+      },
+      "en": {
+        "title": "Test willingness to pay before expanding",
+        "summary": "Separate praise from payments and check which channel brings people back.",
+        "steps": [
+          "Offer a specific price.",
+          "Record the channel behind each payment.",
+          "Compare renewals by channel."
+        ],
+        "limit": "Use equal follow-up windows.",
+        "exercise": "Compare two channels with different trial volumes."
+      },
+      "zh": {
+        "title": "先验证付费意愿",
+        "summary": "区分好评与付费，检查哪个渠道带来回头客。",
+        "steps": [
+          "给出明确价格。",
+          "记录每笔交易的来源。",
+          "按渠道比较续费情况。"
+        ],
+        "limit": "使用等长的观察期。",
+        "exercise": "比较试用量不同的两个渠道。"
+      },
+      "ru": {
+        "title": "Как проверить готовность платить?",
+        "summary": "Отделите похвалу от оплаты и выясните, какой канал возвращает клиентов.",
+        "steps": [
+          "Назовите конкретную цену.",
+          "Запишите источник каждого платежа.",
+          "Сравните продления по каналам."
+        ],
+        "limit": "Используйте одинаковые сроки наблюдения.",
+        "exercise": "Сравните два канала с разным числом пробных подписок."
+      },
+      "fr": {
+        "title": "Tester la volonté de payer",
+        "summary": "Distinguez les compliments des paiements et mesurez les retours par canal.",
+        "steps": [
+          "Proposez un prix précis.",
+          "Notez le canal de chaque paiement.",
+          "Comparez les renouvellements par canal."
+        ],
+        "limit": "Gardez des durées de suivi identiques.",
+        "exercise": "Comparez deux canaux avec des volumes d’essais différents."
+      },
+      "es": {
+        "title": "Comprueba la intención de pago",
+        "summary": "Distingue elogios de pagos y mide el retorno por canal.",
+        "steps": [
+          "Ofrece un precio concreto.",
+          "Registra el canal de cada pago.",
+          "Compara renovaciones por canal."
+        ],
+        "limit": "Usa periodos de seguimiento iguales.",
+        "exercise": "Compara dos canales con distinto número de pruebas."
+      }
+    }
+  },
+  {
+    "id": "remove-special-case",
+    "person": "linus-torvalds",
+    "topic": "Systems",
+    "level": 3,
+    "tools": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/torvalds"
+      }
+    ],
+    "source": {
+      "title": "The Mind Behind Linux · Linus Torvalds at TED",
+      "url": "https://www.youtube.com/watch?v=o8NPllzkFhE&t=902s",
+      "date": "2016-05-03",
+      "locator": "15:02–15:55 · Deleting an entry",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Xóa phần tử đầu danh sách mà không viết nhánh riêng",
+        "summary": "Theo dõi chỗ đang giữ liên kết tới nút cần xóa, kể cả khi đó là đầu danh sách.",
+        "steps": [
+          "Bắt đầu từ ô head.",
+          "Đi tới ô next đến khi gặp đích hoặc rỗng.",
+          "Nếu tìm thấy, thay liên kết bằng nút kế tiếp."
+        ],
+        "limit": "Xử lý riêng quyền sở hữu bộ nhớ.",
+        "exercise": "Thử xóa nút duy nhất trong danh sách."
+      },
+      "en": {
+        "title": "Delete the first node without a special branch",
+        "summary": "Track the link that points to the node, including the head link.",
+        "steps": [
+          "Start at the head link.",
+          "Follow next links until a match or null.",
+          "On a match, replace the link with its successor."
+        ],
+        "limit": "Handle memory ownership separately.",
+        "exercise": "Delete the only node in a list."
+      },
+      "zh": {
+        "title": "删除首节点不必另设分支",
+        "summary": "跟踪指向目标节点的链接，包括头指针。",
+        "steps": [
+          "从头指针开始。",
+          "沿 next 查找到目标或空值。",
+          "找到时改指向后继。"
+        ],
+        "limit": "单独处理内存所有权。",
+        "exercise": "尝试删除唯一节点。"
+      },
+      "ru": {
+        "title": "Удалите первый узел без особой ветки",
+        "summary": "Отслеживайте ссылку на удаляемый узел, включая указатель головы.",
+        "steps": [
+          "Начните со ссылки на голову.",
+          "Следуйте по next до совпадения или null.",
+          "При совпадении перенаправьте ссылку на следующий узел."
+        ],
+        "limit": "Отдельно решите вопрос владения памятью.",
+        "exercise": "Удалите единственный узел списка."
+      },
+      "fr": {
+        "title": "Supprimer la tête sans cas particulier",
+        "summary": "Suivez le lien vers le nœud à retirer, y compris en tête.",
+        "steps": [
+          "Partez du lien de tête.",
+          "Suivez les liens next jusqu’à la cible ou null.",
+          "Si la cible existe, pointez vers le suivant."
+        ],
+        "limit": "Traitez séparément la propriété de la mémoire.",
+        "exercise": "Supprimez le seul nœud de la liste."
+      },
+      "es": {
+        "title": "Elimina el primer nodo sin una rama especial",
+        "summary": "Sigue el enlace al nodo que se eliminará, incluida la cabecera.",
+        "steps": [
+          "Empieza por el enlace de cabecera.",
+          "Sigue los enlaces next hasta el objetivo o null.",
+          "Si lo encuentras, enlaza al sucesor."
+        ],
+        "limit": "Trata la propiedad de la memoria por separado.",
+        "exercise": "Elimina el único nodo de la lista."
+      }
+    }
+  },
+  {
+    "id": "stable-resource-ids",
+    "person": "tim-berners-lee",
+    "topic": "Web",
+    "level": 1,
+    "tools": [
+      {
+        "label": "W3C",
+        "url": "https://www.w3.org/People/Berners-Lee/"
+      }
+    ],
+    "source": {
+      "title": "Cool URIs don’t change",
+      "url": "https://www.w3.org/Provider/Style/URI",
+      "date": null,
+      "locator": "W3C · What to leave out",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Đổi công nghệ mà không làm gãy đường dẫn cũ",
+        "summary": "Chọn địa chỉ dựa vào tài liệu, tránh gắn tên nhóm hay công nghệ đang phục vụ nó.",
+        "steps": [
+          "Xác định tài liệu cần trỏ đến.",
+          "Loại tên đội, công nghệ và trạng thái tạm thời.",
+          "Thử liên kết cũ sau lần triển khai."
+        ],
+        "limit": "Tách liên kết phiên bản cố định khỏi bản mới nhất.",
+        "exercise": "Đổi máy chủ mà vẫn mở được bài cũ."
+      },
+      "en": {
+        "title": "Keep links working through a platform change",
+        "summary": "Identify the document independently of its current team or software.",
+        "steps": [
+          "Identify the resource.",
+          "Remove team names, implementation and temporary status.",
+          "Test old bookmarks after deployment."
+        ],
+        "limit": "Distinguish editions from the latest version.",
+        "exercise": "Move a guide without breaking bookmarks."
+      },
+      "zh": {
+        "title": "换平台后保留原有链接",
+        "summary": "用稳定的文档标识，避免绑定团队或技术。",
+        "steps": [
+          "确定要标识的资源。",
+          "移除团队、技术和临时状态。",
+          "部署后测试旧书签。"
+        ],
+        "limit": "区分固定版本和最新版。",
+        "exercise": "迁移指南而不破坏书签。"
+      },
+      "ru": {
+        "title": "Как сохранить ссылки при смене платформы?",
+        "summary": "Идентифицируйте документ независимо от команды и технологии.",
+        "steps": [
+          "Определите ресурс.",
+          "Уберите имена команд, технологии и временные статусы.",
+          "Проверьте старые закладки после запуска."
+        ],
+        "limit": "Различайте фиксированную и последнюю версии.",
+        "exercise": "Перенесите руководство, сохранив закладки."
+      },
+      "fr": {
+        "title": "Préserver les liens en changeant de plateforme",
+        "summary": "Identifiez le document sans dépendre de l’équipe ni du logiciel.",
+        "steps": [
+          "Identifiez la ressource.",
+          "Retirez équipes, technologies et états temporaires.",
+          "Testez les anciens favoris après déploiement."
+        ],
+        "limit": "Distinguez une édition précise de la version courante.",
+        "exercise": "Déplacez un guide sans casser les favoris."
+      },
+      "es": {
+        "title": "Conserva los enlaces al cambiar de plataforma",
+        "summary": "Identifica el documento sin depender del equipo ni del software.",
+        "steps": [
+          "Identifica el recurso.",
+          "Quita nombres de equipos, tecnologías y estados temporales.",
+          "Prueba los marcadores antiguos tras el despliegue."
+        ],
+        "limit": "Distingue las ediciones fijas de la última versión.",
+        "exercise": "Traslada una guía conservando sus marcadores."
+      }
+    }
   }
 ]

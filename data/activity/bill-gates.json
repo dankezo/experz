@@ -1,0 +1,38 @@
+[
+  {
+    "person": "bill-gates",
+    "id": "gates-impact",
+    "lesson": "bridge-the-gap",
+    "title": "Remarks of Bill Gates, Harvard Commencement 2007",
+    "url": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+    "date": "2007-06-07",
+    "locator": "Cutting through complexity · four stages",
+    "kind": "talk",
+    "notes": {
+      "vi": "Tách đích dài hạn khỏi việc có thể làm ngay bằng công cụ đang có.",
+      "en": "Separate a long-term goal from what current tools can do today.",
+      "zh": "区分长期目标和现有工具能做的事。",
+      "ru": "Отделите долгосрочную цель от того, что доступно уже сейчас.",
+      "fr": "Distinguez le but à long terme des actions possibles dès maintenant.",
+      "es": "Distingue la meta a largo plazo de lo que puedes hacer hoy."
+    }
+  },
+  {
+    "person": "bill-gates",
+    "id": "gates-lakeside",
+    "title": "Remarks at Lakeside School",
+    "kind": "talk",
+    "url": "https://www.gatesfoundation.org/stories/bill-gates-lakeside-school",
+    "date": "2005-09-23",
+    "locator": "McAlister Hall · paper tape",
+    "lesson": null,
+    "notes": {
+      "vi": "Gates kể cách ông chuẩn bị chương trình trên băng giấy trước khi kết nối máy tính dùng chung.",
+      "en": "Gates prepared code on paper tape before connecting to a shared computer.",
+      "zh": "盖茨先在纸带上准备程序，再连接共享计算机。",
+      "ru": "Гейтс готовил программу на перфоленте до подключения к общей ЭВМ.",
+      "fr": "Gates préparait ses programmes sur bande perforée avant la connexion.",
+      "es": "Gates preparaba el código en cinta perforada antes de conectarse."
+    }
+  }
+]

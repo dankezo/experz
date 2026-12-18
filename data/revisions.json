@@ -258,5 +258,75 @@
       "fr": "7f6c4d5b8857",
       "es": "7f6c4d5b8857"
     }
+  },
+  "bridge-the-gap": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "fff6810c4c74",
+      "zh": "fff6810c4c74",
+      "ru": "fff6810c4c74",
+      "fr": "fff6810c4c74",
+      "es": "fff6810c4c74"
+    }
+  },
+  "model-switch-drill": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "1b299d66e4e2",
+      "zh": "1b299d66e4e2",
+      "ru": "1b299d66e4e2",
+      "fr": "1b299d66e4e2",
+      "es": "1b299d66e4e2"
+    }
+  },
+  "test-by-condition": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "e15383388b66",
+      "zh": "e15383388b66",
+      "ru": "e15383388b66",
+      "fr": "e15383388b66",
+      "es": "e15383388b66"
+    }
+  },
+  "point-before-count": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "af0276d8d154",
+      "zh": "af0276d8d154",
+      "ru": "af0276d8d154",
+      "fr": "af0276d8d154",
+      "es": "af0276d8d154"
+    }
+  },
+  "validate-paying-interest": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "123a7c9f3c3b",
+      "zh": "123a7c9f3c3b",
+      "ru": "123a7c9f3c3b",
+      "fr": "123a7c9f3c3b",
+      "es": "123a7c9f3c3b"
+    }
+  },
+  "remove-special-case": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "5bc8b857cdcf",
+      "zh": "5bc8b857cdcf",
+      "ru": "5bc8b857cdcf",
+      "fr": "5bc8b857cdcf",
+      "es": "5bc8b857cdcf"
+    }
+  },
+  "stable-resource-ids": {
+    "updated": "2026-12-18",
+    "from": {
+      "vi": "774665ee5fb3",
+      "zh": "774665ee5fb3",
+      "ru": "774665ee5fb3",
+      "fr": "774665ee5fb3",
+      "es": "774665ee5fb3"
+    }
   }
 }

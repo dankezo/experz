@@ -10,6 +10,19 @@ from video_queue import reconcile
 
 
 class Archives(unittest.TestCase):
+    def test_podcast_directory_only_matches_guest(self):
+        raw = b'<a href="/guest-3/">Episode</a><a href="/unrelated/">Wrong</a><a href="https://youtu.be/wyM8cSv85hk">Other video</a>'
+        rows = list(
+            links(
+                raw,
+                "https://example.org/podcast/",
+                {"kind": "guest", "pattern": r"^/guest(-[0-9]+)?/$"},
+            )
+        )
+        self.assertEqual(
+            rows, [("https://example.org/guest-3/", "Episode", "interview")]
+        )
+
     def test_links(self):
         html = b"""<h2>One <b>talk</b></h2>
         <iframe src="https://www.youtube-nocookie.com/embed/wyM8cSv85hk"></iframe>

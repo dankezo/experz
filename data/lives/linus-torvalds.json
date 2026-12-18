@@ -1,0 +1,98 @@
+{
+  "person": "linus-torvalds",
+  "intro": [
+    "Tác giả ban đầu của nhân Linux và Git. Các buổi trò chuyện của ông đi từ một con trỏ trong C đến cách phối hợp hàng nghìn thay đổi mà vẫn truy được lịch sử."
+  ],
+  "early": {
+    "born": "1969-12-28",
+    "place": "Helsinki, Phần Lan",
+    "text": "Ở tuổi 11, Torvalds tiếp xúc với chiếc Commodore VIC-20 của ông ngoại. Ông bắt đầu với BASIC rồi thử viết mã trực tiếp cho bộ xử lý 6502. Trên chiếc Sinclair QL sau đó, ông chỉnh sửa cả hệ thống thay vì chỉ chạy chương trình có sẵn.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linus_Torvalds"
+      },
+      {
+        "label": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Từ máy cá nhân đến nhân hệ điều hành",
+      "period": "1988–1991",
+      "story": "Học khoa học máy tính tại Đại học Helsinki giúp Torvalds tiếp cận Unix. Khi có máy tính dùng bộ xử lý 386, ông thử xây môi trường riêng để điều khiển phần cứng và kết nối với máy của trường.",
+      "from": 0
+    },
+    {
+      "title": "Quản lý đóng góp từ nhiều nơi",
+      "period": "1992–2005",
+      "story": "Khi số người sử dụng Linux tăng, việc quyết định thay đổi nào được nhận và ai kiểm tra chúng trở thành một phần lớn của công việc. Năm 2005, cộng đồng phát triển nhân mất điều kiện dùng miễn phí BitKeeper.",
+      "from": 2
+    },
+    {
+      "title": "Giải thích quyết định thiết kế",
+      "period": "2016–nay",
+      "story": "Khi nói về gu lập trình, Torvalds không bắt đầu từ một hệ thống hàng triệu dòng. Ông chọn một ví dụ nhỏ tới mức người nghe có thể lần theo từng thao tác bằng giấy bút.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "1988",
+      "track": "study",
+      "title": "Bắt đầu học tại Đại học Helsinki",
+      "detail": "Ông theo ngành khoa học máy tính và tiếp cận các nguyên lý hệ điều hành.",
+      "impact": "Unix trở thành một điểm tham chiếu cho dự án trên máy cá nhân.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linus_Torvalds"
+    },
+    {
+      "date": "1991",
+      "track": "tech",
+      "title": "Chia sẻ nhân Linux đầu tiên",
+      "detail": "Ông thông báo dự án trong nhóm thảo luận comp.os.minix rồi công bố mã nguồn.",
+      "impact": "Những người dùng máy khác có thể thử và phản hồi lỗi phần cứng.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linus_Torvalds"
+    },
+    {
+      "date": "1992",
+      "track": "tech",
+      "title": "Linux chuyển sang giấy phép GPL",
+      "detail": "Các phiên bản đầu chuyển sang giấy phép GNU GPL.",
+      "impact": "Các nhà phát triển có thể chia sẻ và sửa đổi theo các điều kiện chung.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linus_Torvalds"
+    },
+    {
+      "date": "2005",
+      "track": "tech",
+      "title": "Bắt đầu viết Git",
+      "detail": "Torvalds và cộng đồng cần công cụ đủ nhanh để xử lý lịch sử lớn và nhiều nhánh độc lập.",
+      "impact": "Mỗi người có thể làm việc với một bản sao lịch sử của mình.",
+      "label": "Pro Git",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+    },
+    {
+      "date": "2016",
+      "track": "study",
+      "title": "Đưa ví dụ danh sách liên kết lên sân khấu TED",
+      "detail": "Ông so sánh hai cách xóa phần tử và chỉ ra một nhánh điều kiện có thể biến mất.",
+      "impact": "Ví dụ cho thấy việc chọn đúng dữ liệu để theo dõi có thể đơn giản hóa mã.",
+      "label": "TED",
+      "url": "https://www.youtube.com/watch?v=o8NPllzkFhE&t=902s",
+      "related": "linus-list"
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "title": "Nhìn lại hai thập kỷ Git",
+      "detail": "Trong cuộc trò chuyện với GitHub, ông trở lại bối cảnh công cụ được tạo ra cho Linux.",
+      "impact": "Có thể đối chiếu các yêu cầu ban đầu với cách Git được dùng ngoài cộng đồng nhân.",
+      "label": "GitHub",
+      "url": "https://www.youtube.com/watch?v=sCr_gb8rdEI"
+    }
+  ]
+}

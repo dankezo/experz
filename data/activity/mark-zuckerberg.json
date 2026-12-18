@@ -1,0 +1,38 @@
+[
+  {
+    "person": "mark-zuckerberg",
+    "id": "zuck-portability",
+    "lesson": "model-switch-drill",
+    "title": "Open Source AI Is the Path Forward",
+    "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+    "date": "2024-07-23",
+    "locator": "Why Open Source AI Is Good for Developers",
+    "kind": "post",
+    "notes": {
+      "vi": "Chạy cùng một tác vụ trên hai hệ thống để đo chi phí chuyển đổi thực tế.",
+      "en": "Run one task on two systems to measure the cost of switching.",
+      "zh": "在两个系统上运行同一任务，衡量切换成本。",
+      "ru": "Выполните одну задачу в двух системах и оцените затраты перехода.",
+      "fr": "Testez une même tâche sur deux systèmes pour mesurer le coût de migration.",
+      "es": "Prueba la misma tarea en dos sistemas para medir el coste del cambio."
+    }
+  },
+  {
+    "person": "mark-zuckerberg",
+    "id": "zuck-letter",
+    "title": "Founder’s Letter, 2021",
+    "kind": "post",
+    "url": "https://about.fb.com/news/2021/10/founders-letter/",
+    "date": "2021-10-28",
+    "locator": "Feeling of presence",
+    "lesson": null,
+    "notes": {
+      "vi": "Thư của Zuckerberg đặt cảm giác cùng hiện diện vào trung tâm của trải nghiệm thực tế ảo.",
+      "en": "Zuckerberg’s letter puts a sense of shared presence at the center of virtual experiences.",
+      "zh": "扎克伯格强调虚拟体验中的共同在场感。",
+      "ru": "В письме Цукерберг выделяет ощущение присутствия рядом с другими.",
+      "fr": "Zuckerberg insiste sur la sensation de présence partagée.",
+      "es": "Zuckerberg destaca la sensación de presencia compartida."
+    }
+  }
+]

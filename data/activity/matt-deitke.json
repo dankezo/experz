@@ -1,0 +1,38 @@
+[
+  {
+    "person": "matt-deitke",
+    "id": "matt-points",
+    "lesson": "point-before-count",
+    "title": "Molmo and PixMo · Open Weights and Open Data for State-of-the-Art Multimodal Models",
+    "url": "https://arxiv.org/html/2409.17146v1",
+    "date": "2024-09-25",
+    "locator": "PixMo-Points · counting by pointing",
+    "kind": "post",
+    "notes": {
+      "vi": "Đòi một điểm cho mỗi vật được đếm để thấy cả lỗi đếm trùng lẫn bỏ sót.",
+      "en": "Ask for one point per object to reveal duplicates and omissions.",
+      "zh": "每个物体标一个点，检查重复和遗漏。",
+      "ru": "Запросите точку для каждого объекта, чтобы выявить повторы и пропуски.",
+      "fr": "Demandez un point par objet pour repérer doublons et oublis.",
+      "es": "Pide un punto por objeto para detectar duplicados y omisiones."
+    }
+  },
+  {
+    "person": "matt-deitke",
+    "id": "matt-procthor",
+    "title": "ProcTHOR · Large-Scale Embodied AI Using Procedural Generation",
+    "kind": "post",
+    "url": "https://arxiv.org/abs/2206.06994",
+    "date": "2022-06-14",
+    "locator": "Abstract · generalization to unseen environments",
+    "lesson": null,
+    "notes": {
+      "vi": "Tách dữ liệu theo căn nhà để kiểm tra khả năng tìm đường ở nơi chưa từng thấy.",
+      "en": "Split by house to test navigation in unseen layouts.",
+      "zh": "按房屋划分数据，测试陌生环境中的导航。",
+      "ru": "Разделите данные по домам для проверки навигации в новых местах.",
+      "fr": "Séparez les maisons pour tester la navigation en terrain inconnu.",
+      "es": "Separa las casas para evaluar la navegación en entornos nuevos."
+    }
+  }
+]

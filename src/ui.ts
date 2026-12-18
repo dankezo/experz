@@ -467,6 +467,13 @@ export type Lesson = {
 };
 export const accent: Record<string, string> = {
   "elon-musk": "#ff9975",
+  "bill-gates": "#ffbd68",
+  "mark-zuckerberg": "#7fbaff",
+  "alexandr-wang": "#e9a0ff",
+  "matt-deitke": "#89ec93",
+  "tibo-louis-lucas": "#ff9aaf",
+  "linus-torvalds": "#f5d95f",
+  "tim-berners-lee": "#6be4ff",
   "lauren-tan": "#6ae6c4",
   "andrej-karpathy": "#c5a3ff",
   "ryan-lopopolo": "#ffd074",

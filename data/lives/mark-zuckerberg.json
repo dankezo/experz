@@ -1,0 +1,98 @@
+{
+  "person": "mark-zuckerberg",
+  "intro": [
+    "Đồng sáng lập Facebook. Từ mạng xã hội trong trường, ông chuyển sang xây hạ tầng cho hàng tỷ người dùng, thiết bị thực tế hỗn hợp và họ mô hình Llama."
+  ],
+  "early": {
+    "born": "1984-05-14",
+    "place": "White Plains, New York, Hoa Kỳ",
+    "text": "Lớn lên ở Dobbs Ferry, Zuckerberg viết ZuckNet để gia đình và phòng khám nha khoa của cha có thể nhắn tin giữa các máy tính. Ở tuổi thiếu niên, ông cùng bạn phát triển Synapse, một chương trình thử dự đoán gu nhạc của người nghe.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+      },
+      {
+        "label": "Harvard Gazette",
+        "url": "https://news.harvard.edu/gazette/story/2017/05/mark-zuckerbergs-speech-as-written-for-harvards-class-of-2017/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Dùng phần mềm để kết nối người quen",
+      "period": "2002–2004",
+      "story": "Tại Harvard, Zuckerberg thử nhiều cách đưa thông tin trong trường lên mạng. CourseMatch cho sinh viên xem bạn bè chọn lớp nào. TheFacebook mở rộng câu hỏi ấy từ lịch học sang danh tính và mạng lưới quan hệ.",
+      "from": 0
+    },
+    {
+      "title": "Từ danh bạ tới nền tảng",
+      "period": "2006–2017",
+      "story": "News Feed thay đổi cách đọc Facebook. Thay vì ghé từng hồ sơ, người dùng được xem cập nhật ngay khi mở trang. Việc sắp xếp thông tin và quyền kiểm soát ai được xem trở thành hai câu hỏi khó tách rời.",
+      "from": 2
+    },
+    {
+      "title": "Đặt cược vào hạ tầng mới",
+      "period": "2021–nay",
+      "story": "Khi giới thiệu Meta, Zuckerberg mô tả viễn cảnh có thể cùng hiện diện trong không gian số. Thư về Llama ba năm sau đưa ra một lựa chọn khác ở tầng hạ tầng, cho phép nhà phát triển tải và điều chỉnh mô hình theo giấy phép cụ thể.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "track": "study",
+      "title": "Vào Harvard",
+      "detail": "Ông học tâm lý học và khoa học máy tính, đồng thời viết các công cụ cho sinh viên.",
+      "impact": "Các bạn cùng trường trở thành nhóm người dùng thử đầu tiên.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+      "date": "2004",
+      "track": "tech",
+      "title": "Mở TheFacebook",
+      "detail": "Trang ra mắt ngày 4/2, ban đầu giới hạn trong Harvard trước khi mở sang những trường khác.",
+      "impact": "Danh tính gắn với trường học định hình cách mạng xã hội mở rộng.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+      "date": "2006",
+      "track": "tech",
+      "title": "Ra mắt News Feed",
+      "detail": "Việc tập hợp hàng loạt cập nhật gây phản ứng về quyền riêng tư dù nhiều thông tin vốn đã hiển thị trên hồ sơ.",
+      "impact": "Facebook phải bổ sung cách kiểm soát các hoạt động được chia sẻ.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+      "date": "2017",
+      "track": "career",
+      "title": "Phát biểu tại lễ tốt nghiệp Harvard",
+      "detail": "Ông kể lại quá trình rời trường để xây dựng Facebook và nói về mục đích chung của một cộng đồng.",
+      "impact": "Bài nói giúp đối chiếu cách ông lý giải quá trình khởi nghiệp sau hơn một thập kỷ.",
+      "label": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2017/05/mark-zuckerbergs-speech-as-written-for-harvards-class-of-2017/"
+    },
+    {
+      "date": "2021",
+      "track": "career",
+      "title": "Facebook đổi tên công ty thành Meta",
+      "detail": "Tên ứng dụng Facebook được giữ lại. Công ty mẹ đặt ưu tiên cao hơn cho thực tế ảo và thực tế tăng cường.",
+      "impact": "Tách thương hiệu công ty khỏi ứng dụng đầu tiên.",
+      "label": "Founder’s Letter",
+      "url": "https://about.fb.com/news/2021/10/founders-letter/"
+    },
+    {
+      "date": "2024",
+      "track": "tech",
+      "title": "Công bố quan điểm về Llama 3.1",
+      "detail": "Zuckerberg viết về khả năng tùy chỉnh và di chuyển mô hình giữa các môi trường.",
+      "impact": "Nhà phát triển có thể đối chiếu lập luận ấy với chi phí triển khai thực tế.",
+      "label": "Meta",
+      "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+      "related": "zuck-portability"
+    }
+  ]
+}

@@ -2,9 +2,12 @@ import {
   archive,
   ArchiveReader,
   Library,
-  Calendar,
+  libraryCount,
+  Events,
+  eventLabels,
   ProfileLinks,
 } from "./Library";
+import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
 import { depth, Study, Journey, LessonVideo, videoFrom, clock } from "./Depth";
@@ -261,8 +264,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                   <span className="tag">{p.topics[0]}</span>
                   <span>
                     <BookOpen size={14} />
-                    {cards.filter((c) => c.person === p.id).length +
-                      items.filter((a) => a.person === p.id).length}
+                    {libraryCount(p.id, items, cards)}
                   </span>
                 </div>
               </div>
@@ -401,7 +403,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         ...(p.life?.events.map((e) => e.title) ?? []),
       ]) ||
         filtered.some((c) => c.person === p.id) ||
-        results.some((a) => a.person === p.id)),
+        results.some((a) => a.person === p.id) ||
+        (query.trim() &&
+          archive.some((a) => a.person === p.id && match(query, [a.title])))),
   );
   if (sort === 0 && query.trim()) {
     const direct = (p: Person) =>
@@ -615,7 +619,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
       feed = items.filter((a) => a.person === p.id);
-    const names = [t.lessons, depth(lang)[0]];
+    const names = ["Learn", depth(lang)[0], eventLabels[lang][0]];
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
@@ -645,10 +649,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             </div>
           </div>
         </div>
-        <Calendar p={p} lang={lang} />
+
         <div className="tabs">
-          {[1, 8].map((n, i) => {
-            const current = n === 8 ? tab === "8" : tab !== "8";
+          {[1, 8, 9].map((n, i) => {
+            const current =
+              n === 1 ? !["8", "9"].includes(tab) : tab === String(n);
             return (
               <a
                 key={n}
@@ -661,7 +666,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             );
           })}
         </div>
-        {tab === "8" ? (
+        {tab === "9" ? (
+          <Events p={p} feed={feed} base={base} lang={lang} />
+        ) : tab === "8" ? (
           <Journey full expert={p} items={items} lang={lang} />
         ) : (
           <Library
@@ -796,6 +803,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             </h1>
             {searchBox}
           </div>
+          <SkyBot base={base} lang={lang} />
         </section>
       )}
       <main key={page === "read" ? id : route} className={"wrap " + page}>
@@ -969,7 +977,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             lang={lang}
           />
         )}
-        {page === "read" && article && (
+        {(page === "read" || page === "original") && article && (
           <div style={styleFor(article.person)}>
             <Study
               item={article}
@@ -1055,7 +1063,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         )}
         {((page === "person" && !person) ||
           (page === "read" && !article) ||
-          (page === "original" && !original) ||
+          (page === "original" && !original && !article) ||
           (page === "lesson" && !lesson) ||
           !nav
             .concat([

@@ -1,0 +1,98 @@
+{
+  "person": "bill-gates",
+  "intro": [
+    "Cùng Paul Allen viết BASIC cho Altair, sau đó đưa phần mềm vào máy tính cá nhân. Tại Gates Foundation, ông tìm cách đo tác động của từng khoản đầu tư."
+  ],
+  "early": {
+    "born": "1955-10-28",
+    "place": "Seattle, Hoa Kỳ",
+    "text": "Ở trường Lakeside, hội phụ huynh mua một thiết bị đầu cuối nối qua đường điện thoại tới máy tính dùng chung của General Electric. Mỗi lần chạy chương trình đều tiêu tốn thời gian máy. Gates kể rằng một trong những bài toán nhà trường giao cho ông là xếp thời khóa biểu cho học sinh.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+      },
+      {
+        "label": "Lakeside · Gates Foundation",
+        "url": "https://www.gatesfoundation.org/stories/bill-gates-lakeside-school"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Từ thời khóa biểu tới phần mềm phổ thông",
+      "period": "1968–1975",
+      "story": "Gates gặp Paul Allen khi còn học ở Seattle. Hai người từng xử lý dữ liệu đếm xe cho dự án Traf-O-Data. Khi máy Altair 8800 xuất hiện trên bìa tạp chí, họ đặt cược rằng người mua máy cũng cần một cách viết chương trình cho nó.",
+      "from": 0
+    },
+    {
+      "title": "Máy tính cá nhân trở thành thị trường",
+      "period": "1980–2000",
+      "story": "Microsoft cung cấp hệ điều hành cho máy tính cá nhân IBM và tiếp tục cấp phép phần mềm cho những nhà sản xuất khác. Số lượng máy tương thích tăng lên cũng làm thay đổi bài toán của nhà phát triển. Họ có thể bán cùng một chương trình cho nhiều khách hàng.",
+      "from": 2
+    },
+    {
+      "title": "Đo tác động của một giải pháp",
+      "period": "2007–nay",
+      "story": "Trở lại Harvard, Gates nói về khoảng cách giữa việc biết một vấn đề và thực sự giải quyết được nó. Vài năm sau, trong lĩnh vực giáo dục, ông đặt câu hỏi liệu một nhận xét cuối năm có giúp giáo viên thay đổi cách dạy ở tiết học tiếp theo hay không.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "Đầu thập niên 1970",
+      "track": "study",
+      "title": "Viết phần mềm xếp lớp",
+      "detail": "Ràng buộc đến từ lựa chọn môn học của từng học sinh và lịch của giáo viên.",
+      "impact": "Một chương trình có thể chạy đúng cú pháp nhưng vẫn tạo ra lịch không dùng được.",
+      "label": "Lakeside · Gates Foundation",
+      "url": "https://www.gatesfoundation.org/stories/bill-gates-lakeside-school"
+    },
+    {
+      "date": "1975",
+      "track": "tech",
+      "title": "BASIC cho Altair 8800",
+      "detail": "Allen và Gates phát triển trình thông dịch để người sở hữu máy có thể viết lệnh BASIC.",
+      "impact": "Sản phẩm đưa họ đến hợp đồng với MITS và sự ra đời của Microsoft.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+    },
+    {
+      "date": "1981",
+      "track": "career",
+      "title": "PC DOS đi cùng IBM PC",
+      "detail": "Máy cá nhân của IBM được bán với lựa chọn hệ điều hành do Microsoft cung cấp.",
+      "impact": "Mô hình cấp phép mở rộng ra ngoài một hãng phần cứng.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+    },
+    {
+      "date": "2000",
+      "track": "career",
+      "title": "Trao vai trò CEO cho Steve Ballmer",
+      "detail": "Gates chuyển sang phụ trách kiến trúc phần mềm trong lúc mở rộng hoạt động của quỹ từ thiện.",
+      "impact": "Ông dành thêm thời gian cho các vấn đề bên ngoài thị trường máy tính.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+    },
+    {
+      "date": "2007",
+      "track": "study",
+      "title": "Trở lại Harvard sau hơn 30 năm",
+      "detail": "Trong bài phát biểu tốt nghiệp, ông tách mục tiêu, đòn bẩy, công nghệ lý tưởng và giải pháp tạm thời.",
+      "impact": "Người nghe có một cách chọn việc để làm ngay khi phương án lý tưởng còn xa.",
+      "label": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+      "related": "gates-impact"
+    },
+    {
+      "date": "2013",
+      "track": "study",
+      "title": "Quan sát lớp học để góp ý",
+      "detail": "Tại TED Talks Education, Gates trình bày việc dùng video bài giảng để giáo viên xem lại và trao đổi với đồng nghiệp.",
+      "impact": "Phản hồi gắn với một tình huống cụ thể trong lớp.",
+      "label": "TED Talks Education",
+      "url": "https://www.ted.com/talks/bill_gates_teachers_need_real_feedback"
+    }
+  ]
+}

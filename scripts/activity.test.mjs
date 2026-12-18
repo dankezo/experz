@@ -115,3 +115,29 @@ test("reading guides, source-only material and appearances have distinct, tracea
       );
   }
 });
+
+test("each profile has localized facts and all appearances link to the same source IDs as Learn", () => {
+  const read = (k) => JSON.parse(readFileSync("data/" + k + ".json", "utf8"));
+  const registry = new Map(
+    [...items, ...read("library")].map((x) => [x.id, x]),
+  );
+  const appearances = read("appearances"),
+    facts = read("facts"),
+    people = read("people");
+  assert.equal(new Set(facts.map((f) => f.person)).size, people.length);
+  for (const person of people) {
+    const f = facts.find((x) => x.person === person.id);
+    for (const lang of ["vi", "en", "fr", "ru", "es", "zh"])
+      assert.ok(f?.[lang]?.trim(), person.id + " " + lang);
+    assert.ok(
+      Object.keys(appearances).some(
+        (k) => registry.get(k)?.person === person.id,
+      ),
+    );
+  }
+  for (const [id, e] of Object.entries(appearances)) {
+    assert.ok(registry.has(id) && e.title.trim(), id);
+    if (e.date) assert.match(e.date, /^\d{4}(-\d\d(-\d\d)?)?$/);
+    if (e.evidence) assert.equal(new URL(e.evidence).protocol, "https:");
+  }
+});

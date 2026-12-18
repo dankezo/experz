@@ -24,7 +24,7 @@ def segments(text, size=2400):
         }
 
 
-def process(batch):
+def process(batch, reuse=False):
     from trafilatura import extract
 
     robots = {}
@@ -37,6 +37,14 @@ def process(batch):
         if cached.get("url") != row["url"]:
             cached = {}
         record = {"id": row["id"], "url": row["url"], "person": row["person"]}
+        if reuse and cached.get("chunks") and cached.get("sha256"):
+            record.update(
+                sha256=cached["sha256"],
+                chunks=len(cached["chunks"]),
+                status="needs_review",
+            )
+            output.append(record)
+            continue
         try:
             data, headers, final = fetch(
                 row["url"], robots=robots, validators=cached.get("validators", {})
@@ -86,16 +94,31 @@ def process(batch):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--person")
+    parser.add_argument(
+        "--reuse",
+        action="store_true",
+        help="Use existing snapshots and fetch only missing ones",
+    )
     args = parser.parse_args()
     sources = {}
     queue = read_json(ROOT / "data/library.json")
     for path in (ROOT / "data/activity").glob("*.json"):
         for entry in read_json(path):
-            if entry["kind"] == "post" and urlsplit(entry["url"]).hostname in {
+            if entry["kind"] in ("post", "talk") and urlsplit(
+                entry["url"]
+            ).hostname in {
                 "www.no.lol",
+                "www.tmaker.io",
+                "scale.com",
                 "borischerny.com",
                 "hyperbo.la",
                 "karpathy.github.io",
+                "www.gatesfoundation.org",
+                "news.harvard.edu",
+                "about.fb.com",
+                "arxiv.org",
+                "www.w3.org",
+                "saasclub.io",
             }:
                 queue.append({**entry, "kind": "writing"})
     for row in queue:
@@ -106,7 +129,13 @@ if __name__ == "__main__":
     if not sources:
         parser.error("No articles configured")
     with ThreadPoolExecutor(max_workers=4) as pool:
-        queue = [r for batch in pool.map(process, sources.values()) for r in batch]
+        queue = [
+            r
+            for batch in pool.map(
+                lambda group: process(group, args.reuse), sources.values()
+            )
+            for r in batch
+        ]
     target = (
         ROOT
         / ".experz"

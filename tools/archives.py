@@ -76,7 +76,14 @@ def links(data, source, cfg):
         except ValueError:
             continue
         host = urlsplit(url).hostname
-        if video_id(url) or (host == "vimeo.com" and embed):
+        if cfg["kind"] == "guest":
+            # A multi-guest podcast index also links to unrelated recordings.
+            if host != urlsplit(source).hostname or not re.fullmatch(
+                cfg["pattern"], urlsplit(url).path
+            ):
+                continue
+            kind = "interview"
+        elif video_id(url) or (host == "vimeo.com" and embed):
             kind = "video"
         elif embed:
             continue

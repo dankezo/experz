@@ -169,5 +169,246 @@
       "fr": "Créateur de Claude Code, Cherny présente les méthodes de son équipe pour planifier les modifications, mener plusieurs sessions et vérifier les résultats.",
       "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados."
     }
+  },
+  {
+    "id": "bill-gates",
+    "name": "Bill Gates",
+    "role": "Microsoft · Gates Foundation",
+    "topics": [
+      "Software",
+      "Philanthropy"
+    ],
+    "links": [
+      {
+        "label": "Gates Notes",
+        "url": "https://www.gatesnotes.com/"
+      },
+      {
+        "label": "Gates Foundation",
+        "url": "https://www.gatesfoundation.org/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/bill_gates"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/BillGates"
+      }
+    ],
+    "bio": {
+      "vi": "Cùng Paul Allen viết BASIC cho Altair, sau đó đưa phần mềm vào máy tính cá nhân. Tại Gates Foundation, ông tìm cách đo tác động của từng khoản đầu tư.",
+      "en": "Co-founder of Microsoft. His work spans personal computing and measuring the impact of philanthropy.",
+      "zh": "Microsoft 联合创始人，关注个人计算与公益成效。",
+      "ru": "Сооснователь Microsoft. Работает над оценкой результатов благотворительных программ.",
+      "fr": "Cofondateur de Microsoft, il étudie aussi les effets des programmes philanthropiques.",
+      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos."
+    }
+  },
+  {
+    "id": "mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "role": "Meta",
+    "topics": [
+      "AI Systems",
+      "Social Networks"
+    ],
+    "links": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/zuck/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/zuck/"
+      },
+      {
+        "label": "Threads",
+        "url": "https://www.threads.com/@zuck"
+      },
+      {
+        "label": "Meta",
+        "url": "https://about.meta.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Facebook. Từ mạng xã hội trong trường, ông chuyển sang xây hạ tầng cho hàng tỷ người dùng, thiết bị thực tế hỗn hợp và họ mô hình Llama.",
+      "en": "Facebook co-founder working on social platforms, mixed reality and the Llama ecosystem at Meta.",
+      "zh": "Facebook 联合创始人，在 Meta 推进社交平台、混合现实和 Llama。",
+      "ru": "Сооснователь Facebook. В Meta развивает соцсети, смешанную реальность и Llama.",
+      "fr": "Cofondateur de Facebook, il développe les réseaux sociaux, la réalité mixte et Llama chez Meta.",
+      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta."
+    }
+  },
+  {
+    "id": "alexandr-wang",
+    "name": "Alexandr Wang",
+    "role": "Scale AI · Meta",
+    "topics": [
+      "AI Data",
+      "Evaluation"
+    ],
+    "links": [
+      {
+        "label": "Scale AI",
+        "url": "https://scale.com/blog/author/alexandr-wang"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/alexandr_wang"
+      },
+      {
+        "label": "Meta AI",
+        "url": "https://ai.meta.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Scale AI. Từ ảnh đường phố và đám mây điểm LiDAR đến đánh giá mô hình, Wang theo đuổi cách đưa những tình huống khó vào dữ liệu học.",
+      "en": "Scale AI co-founder working on training data, evaluation and AI systems at Meta.",
+      "zh": "Scale AI 联合创始人，关注训练数据、评估和 Meta 的 AI 系统。",
+      "ru": "Сооснователь Scale AI, занимается обучающими данными, оценкой и системами ИИ в Meta.",
+      "fr": "Cofondateur de Scale AI, il travaille sur les données, les évaluations et les systèmes IA chez Meta.",
+      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta."
+    }
+  },
+  {
+    "id": "matt-deitke",
+    "name": "Matt Deitke",
+    "role": "Meta · Ai2 · Vercept",
+    "topics": [
+      "Computer Vision",
+      "Embodied AI"
+    ],
+    "links": [
+      {
+        "label": "Research",
+        "url": "https://mattdeitke.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mattdeitke"
+      },
+      {
+        "label": "Objaverse",
+        "url": "https://objaverse.allenai.org/"
+      },
+      {
+        "label": "ProcTHOR",
+        "url": "https://procthor.allenai.org/"
+      }
+    ],
+    "bio": {
+      "vi": "Nhà nghiên cứu đứng sau các công trình ProcTHOR, Objaverse và Molmo cùng các cộng sự. Anh nghiên cứu cách máy học từ nhà mô phỏng, vật thể 3D và những điểm người thật chỉ trên ảnh.",
+      "en": "Co-author of ProcTHOR, Objaverse and Molmo. He studies vision, simulated environments and multimodal training data.",
+      "zh": "ProcTHOR、Objaverse 和 Molmo 的共同作者，研究视觉、模拟环境和多模态数据。",
+      "ru": "Соавтор ProcTHOR, Objaverse и Molmo. Изучает зрение и мультимодальные данные.",
+      "fr": "Coauteur de ProcTHOR, Objaverse et Molmo, il étudie la vision et les données multimodales.",
+      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales."
+    }
+  },
+  {
+    "id": "tibo-louis-lucas",
+    "name": "Tibo Louis-Lucas",
+    "role": "TMAKER · Tweet Hunter",
+    "topics": [
+      "SaaS",
+      "Distribution"
+    ],
+    "links": [
+      {
+        "label": "Tibo’s blog",
+        "url": "https://www.tmaker.io/blog/tibo-s-blog"
+      },
+      {
+        "label": "TMAKER",
+        "url": "https://www.tmaker.io/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/tibo_maker"
+      },
+      {
+        "label": "Taplio",
+        "url": "https://taplio.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Tweet Hunter và Taplio. Tibo viết về cách tìm khách hàng trả tiền, hợp tác với người đã có độc giả và thử nhiều sản phẩm với một nhóm nhỏ.",
+      "en": "Tweet Hunter and Taplio co-founder writing about distribution, paying customers and small software teams.",
+      "zh": "Tweet Hunter 和 Taplio 联合创始人，分享小团队获客经验。",
+      "ru": "Сооснователь Tweet Hunter и Taplio. Пишет о привлечении клиентов в небольших командах.",
+      "fr": "Cofondateur de Tweet Hunter et Taplio, il partage ses expériences de distribution en petite équipe.",
+      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños."
+    }
+  },
+  {
+    "id": "linus-torvalds",
+    "name": "Linus Torvalds",
+    "role": "Linux · Git",
+    "topics": [
+      "Systems",
+      "Open Source"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/torvalds"
+      },
+      {
+        "label": "Linux",
+        "url": "https://github.com/torvalds/linux"
+      },
+      {
+        "label": "Git",
+        "url": "https://git-scm.com/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/linus_torvalds"
+      }
+    ],
+    "bio": {
+      "vi": "Tác giả ban đầu của nhân Linux và Git. Các buổi trò chuyện của ông đi từ một con trỏ trong C đến cách phối hợp hàng nghìn thay đổi mà vẫn truy được lịch sử.",
+      "en": "Creator of Linux and Git. His talks cover code design, distributed development and maintaining a kernel.",
+      "zh": "Linux 和 Git 创始人，分享代码设计和内核维护经验。",
+      "ru": "Создатель Linux и Git. Говорит о проектировании кода и сопровождении ядра.",
+      "fr": "Créateur de Linux et de Git, il parle de conception du code et de maintenance du noyau.",
+      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo."
+    }
+  },
+  {
+    "id": "tim-berners-lee",
+    "name": "Tim Berners-Lee",
+    "role": "CERN · W3C",
+    "topics": [
+      "Web",
+      "Open Data"
+    ],
+    "links": [
+      {
+        "label": "W3C",
+        "url": "https://www.w3.org/People/Berners-Lee/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/timbl"
+      },
+      {
+        "label": "Solid",
+        "url": "https://solidproject.org/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/tim_berners_lee"
+      }
+    ],
+    "bio": {
+      "vi": "Phát minh World Wide Web tại CERN. Ông viết về cách đặt địa chỉ lâu bền, nối dữ liệu giữa các website và trao quyền kiểm soát dữ liệu cho người dùng.",
+      "en": "Inventor of the World Wide Web. His writing covers persistent identifiers, linked data and control of personal data.",
+      "zh": "万维网发明者，关注持久标识符、关联数据与数据控制权。",
+      "ru": "Изобретатель Всемирной паутины. Пишет о постоянных адресах и связанных данных.",
+      "fr": "Inventeur du Web, il étudie les adresses durables et les données liées.",
+      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados."
+    }
   }
 ]

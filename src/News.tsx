@@ -339,6 +339,7 @@ export function CopyAgent({
     else if (!activity)
       lines.push(
         person.bio,
+        link("people/" + person.id + "/profile.json"),
         ...lessons.map(
           (c) =>
             "- " +

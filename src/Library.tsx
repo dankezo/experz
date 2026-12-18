@@ -15,6 +15,7 @@ import { strings } from "./ui";
 import { words, Story, type Activity } from "./News";
 import { clock, videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
+import appearances from "../data/appearances.json";
 import upcoming from "../data/upcoming.json";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
@@ -127,7 +128,7 @@ export function ProfileLinks({ list, lang }: { list: Link[]; lang: Lang }) {
     </details>
   );
 }
-export function Calendar({ p, lang }: { p: Person; lang: Lang }) {
+function Calendar({ p, lang }: { p: Person; lang: Lang }) {
   const [at, now] = useState(() => new Date());
   useEffect(() => {
     const timer = setInterval(() => now(new Date()), 60000);
@@ -248,6 +249,20 @@ export function ArchiveReader({
 }
 const key = (url: string) =>
   videoFrom(url)?.id || url.split("#")[0].replace(/\/$/, "");
+export function libraryCount(
+  person: string,
+  items: Activity[],
+  cards: Lesson[],
+) {
+  const feed = items.filter((a) => a.person === person);
+  const grouped = new Set(feed.map((a) => a.study.video || key(a.url)));
+  return (
+    feed.length +
+    library.filter((a) => a.person === person).length +
+    cards.filter((c) => c.person === person && !grouped.has(key(c.source.url)))
+      .length
+  );
+}
 export function Library({
   p,
   lang,
@@ -388,11 +403,17 @@ export function Library({
   for (const a of collection) {
     if (!match(query, [a.title, a.url])) continue;
     const vid = videoFrom(a.url),
-      kind = a.kind === "writing" ? "post" : a.kind,
+      kind =
+        a.kind === "writing"
+          ? Object.hasOwn(appearances, a.id)
+            ? "talk"
+            : "post"
+          : a.kind,
       Icon =
         kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
     const inline =
       vid ||
+      kind === "talk" ||
       a.kind === "video" ||
       ["karpathy.github.io", "hyperbo.la", "borischerny.com"].includes(
         new URL(a.url).hostname,
@@ -486,5 +507,200 @@ export function Library({
         </button>
       )}
     </div>
+  );
+}
+
+export const eventLabels = {
+  vi: ["Sự kiện", "Đã diễn ra", "Đăng", "Chưa rõ ngày", "Có video", "Tất cả"],
+  en: [
+    "Events",
+    "Past appearances",
+    "Published",
+    "Date unknown",
+    "With video",
+    "All",
+  ],
+  zh: ["活动", "往期活动", "发布", "日期未知", "有视频", "全部"],
+  fr: [
+    "Événements",
+    "Interventions passées",
+    "Publié",
+    "Date inconnue",
+    "Avec vidéo",
+    "Tout",
+  ],
+  ru: [
+    "События",
+    "Прошедшие события",
+    "Опубликовано",
+    "Дата неизвестна",
+    "С видео",
+    "Все",
+  ],
+  es: [
+    "Eventos",
+    "Eventos anteriores",
+    "Publicado",
+    "Sin fecha",
+    "Con vídeo",
+    "Todos",
+  ],
+};
+type Appearance = {
+  title: string;
+  date?: string | null;
+  place?: string | null;
+  evidence?: string;
+};
+export function Events({
+  p,
+  feed,
+  lang,
+  base,
+}: {
+  p: Person;
+  feed: Activity[];
+  lang: Lang;
+  base: string;
+}) {
+  const [videoOnly, filter] = useState(false),
+    [year, setYear] = useState("");
+  const l = eventLabels[lang];
+  const events = [...feed, ...library.filter((a) => a.person === p.id)]
+    .flatMap((item) => {
+      const event = (appearances as Record<string, Appearance>)[item.id];
+      if (!event) return [];
+      const curated = "study" in item;
+      const video = curated ? item.study.video : videoFrom(item.url)?.id;
+      const playable = !!video || item.kind === "video";
+      const when = event.date || item.date || "";
+      return [
+        {
+          id: item.id,
+          href: (curated ? "#read/" : "#original/") + item.id,
+          detail: curated ? item.headline : item.title.replace(/^.+? — /, ""),
+          title: event.title,
+          when,
+          year: when.slice(0, 4),
+          posted: !event.date,
+          place: event.place,
+          video,
+          playable,
+          curated,
+          url: event.evidence || item.url,
+        },
+      ];
+    })
+    .sort((a, b) => b.when.localeCompare(a.when));
+  const years = [...new Set(events.map((e) => e.year).filter(Boolean))];
+  const shown = events.filter(
+    (e) => (!videoOnly || e.playable) && (!year || year === e.year),
+  );
+  const format = (date: string) =>
+    date.length === 10
+      ? new Date(date + "T12:00Z").toLocaleDateString(lang, {
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+          timeZone: "UTC",
+        })
+      : date.length === 7
+        ? new Date(date + "-01T12:00Z").toLocaleDateString(lang, {
+            month: "short",
+            year: "numeric",
+            timeZone: "UTC",
+          })
+        : date || l[3];
+  return (
+    <section className="events">
+      <Calendar p={p} lang={lang} />
+      <div className="eventTools">
+        <h2>
+          {l[1]} <small>{shown.length}</small>
+        </h2>
+        <div>
+          {years.length > 1 && (
+            <select
+              aria-label={l[1]}
+              value={year}
+              onChange={(e) => setYear(e.target.value)}
+            >
+              <option value="">{l[5]}</option>
+              {years.map((y) => (
+                <option key={y}>{y}</option>
+              ))}
+            </select>
+          )}
+          {events.some((e) => e.playable) && (
+            <button aria-pressed={videoOnly} onClick={() => filter(!videoOnly)}>
+              <Play size={13} />
+              {l[4]}
+            </button>
+          )}
+        </div>
+      </div>
+      {!shown.length && (
+        <button
+          className="loadMore"
+          onClick={() => {
+            setYear("");
+            filter(false);
+          }}
+        >
+          {l[5]}
+        </button>
+      )}
+      {shown.map((e) => (
+        <article key={e.id}>
+          <a className="eventRow" href={e.href}>
+            <div className="eventCover">
+              {e.video ? (
+                <Thumbnail
+                  video={e.video}
+                  base={base}
+                  path={e.curated ? "stories/" + e.id + ".svg" : undefined}
+                  width={160}
+                  height={90}
+                  loading="lazy"
+                  alt=""
+                />
+              ) : e.curated ? (
+                <Thumbnail
+                  base={base}
+                  path={"stories/" + e.id + ".svg"}
+                  alt=""
+                />
+              ) : (
+                <CalendarDays size={28} />
+              )}
+              {e.playable && (
+                <i>
+                  <Play size={12} fill="currentColor" />
+                </i>
+              )}
+            </div>
+            <div>
+              <small>
+                {e.posted && e.when ? l[2] + " · " : ""}
+                {format(e.when)}
+                {e.place && " · " + e.place}
+              </small>
+              <strong>{e.title}</strong>
+              <span>{e.detail}</span>
+            </div>
+            <ChevronRight size={18} />
+          </a>
+          <a
+            className="eventCredit"
+            href={e.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {new URL(e.url).hostname.replace(/^www\./, "")}{" "}
+            <ArrowUpRight size={12} />
+          </a>
+        </article>
+      ))}
+    </section>
   );
 }

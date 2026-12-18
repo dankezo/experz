@@ -1,0 +1,38 @@
+[
+  {
+    "person": "linus-torvalds",
+    "id": "linus-list",
+    "lesson": "remove-special-case",
+    "title": "The Mind Behind Linux · Linus Torvalds at TED",
+    "url": "https://www.youtube.com/watch?v=o8NPllzkFhE&t=902s",
+    "date": "2016-05-03",
+    "locator": "15:02–15:55 · Deleting an entry",
+    "kind": "talk",
+    "notes": {
+      "vi": "Theo dõi chỗ đang giữ liên kết tới nút cần xóa, kể cả khi đó là đầu danh sách.",
+      "en": "Track the link that points to the node, including the head link.",
+      "zh": "跟踪指向目标节点的链接，包括头指针。",
+      "ru": "Отслеживайте ссылку на удаляемый узел, включая указатель головы.",
+      "fr": "Suivez le lien vers le nœud à retirer, y compris en tête.",
+      "es": "Sigue el enlace al nodo que se eliminará, incluida la cabecera."
+    }
+  },
+  {
+    "person": "linus-torvalds",
+    "id": "linus-objects",
+    "title": "Initial revision of Git · README",
+    "kind": "post",
+    "url": "https://github.com/git/git/commit/e83c5163316f89bfbde7d9ab23ca2e25604af290",
+    "date": "2005-04-07",
+    "locator": "README · BLOB, TREE",
+    "lesson": null,
+    "notes": {
+      "vi": "Phân biệt nội dung của tệp với tên và vị trí của nó trong cây thư mục.",
+      "en": "Distinguish file contents from their name and location in a tree.",
+      "zh": "区分文件内容与目录树中的路径。",
+      "ru": "Различайте содержимое файла и его путь в дереве.",
+      "fr": "Distinguez le contenu du fichier de son chemin dans l’arbre.",
+      "es": "Distingue el contenido del archivo de su ruta en el árbol."
+    }
+  }
+]

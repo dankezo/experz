@@ -1,12 +1,32 @@
 {
   "musk-starbase-process": {
-    "transcript":"https://elonsfaq.org/i/t705r8ICkRw",
-    "chapters":[
-      ["13:24","Tìm lý do của một ràng buộc","Lần ngược về người đưa ra yêu cầu ban đầu. Ghi lại rủi ro mà yêu cầu từng giải quyết và kiểm tra rủi ro đó còn tồn tại hay không."],
-      ["15:56","Xác định người có thể thay đổi yêu cầu","Tên phòng ban không cho biết ai có đủ ngữ cảnh để quyết định. Tìm người có trách nhiệm và ghi lại giả định của họ trước khi sửa quy trình."],
-      ["16:56","Thử loại bỏ trước khi tối ưu","Với một bước tùy chọn, thử bỏ trong phạm vi nhỏ có thể khôi phục. Quan sát tác dụng phụ trước khi dành thời gian cải tiến những bước còn lại."],
-      ["21:22","Rút ngắn chu kỳ","Khi biết công đoạn nào phải giữ, tính cả thời gian chờ và thời gian xử lý. Giảm điểm nghẽn rồi đo lại toàn chu kỳ."],
-      ["21:54","Tự động hóa sau cùng","Musk liên hệ quá trình làm Model 3. Trước khi viết công cụ tự động, xác nhận quy trình còn lại ổn định và có cách phát hiện sai sót."]
+    "transcript": "https://elonsfaq.org/i/t705r8ICkRw",
+    "chapters": [
+      [
+        "13:24",
+        "Tìm lý do của một ràng buộc",
+        "Lần ngược về người đưa ra yêu cầu ban đầu. Ghi lại rủi ro mà yêu cầu từng giải quyết và kiểm tra rủi ro đó còn tồn tại hay không."
+      ],
+      [
+        "15:56",
+        "Xác định người có thể thay đổi yêu cầu",
+        "Tên phòng ban không cho biết ai có đủ ngữ cảnh để quyết định. Tìm người có trách nhiệm và ghi lại giả định của họ trước khi sửa quy trình."
+      ],
+      [
+        "16:56",
+        "Thử loại bỏ trước khi tối ưu",
+        "Với một bước tùy chọn, thử bỏ trong phạm vi nhỏ có thể khôi phục. Quan sát tác dụng phụ trước khi dành thời gian cải tiến những bước còn lại."
+      ],
+      [
+        "21:22",
+        "Rút ngắn chu kỳ",
+        "Khi biết công đoạn nào phải giữ, tính cả thời gian chờ và thời gian xử lý. Giảm điểm nghẽn rồi đo lại toàn chu kỳ."
+      ],
+      [
+        "21:54",
+        "Tự động hóa sau cùng",
+        "Musk liên hệ quá trình làm Model 3. Trước khi viết công cụ tự động, xác nhận quy trình còn lại ổn định và có cách phát hiện sai sót."
+      ]
     ]
   },
   "ryan-agent-factory": {
@@ -196,6 +216,35 @@
         "02:38:28",
         "Đọc chuỗi cung ứng theo từng thiết bị",
         "Mở thêm nhà máy còn phụ thuộc những nhà sản xuất thiết bị chuyên dụng. Liệt kê các khâu chỉ có một nguồn cung và thêm thời hạn giao thực tế vào lịch triển khai."
+      ]
+    ]
+  },
+  "gates-impact": {
+    "transcript": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+    "chapters": []
+  },
+  "linus-list": {
+    "transcript": "https://getyoutubetext.com/famous-transcripts/linus-torvalds-ted-talk-transcript",
+    "chapters": [
+      [
+        "1:56",
+        "Bàn làm việc yên tĩnh",
+        "Torvalds kể về điều kiện làm việc giúp ông tập trung. Thử ghi lại tác nhân gây gián đoạn của chính mình."
+      ],
+      [
+        "14:24",
+        "Đem hai cách viết ra so",
+        "Cùng một bài toán xóa nút, ông dùng hai đoạn mã để thảo luận về chất lượng thiết kế."
+      ],
+      [
+        "15:02",
+        "Tìm trường hợp đặc biệt",
+        "Khi chỉ giữ nút trước, việc xóa nút đầu cần một nhánh riêng."
+      ],
+      [
+        "15:31",
+        "Đổi cách nhìn",
+        "So sánh số trường hợp mà người đọc phải giữ trong đầu sau khi đổi cách duyệt danh sách."
       ]
     ]
   }

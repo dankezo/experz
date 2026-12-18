@@ -193,6 +193,80 @@ sprite(
 );
 svg += "</g>";
 const actors = svg;
+for (const wow of [false, true]) {
+  svg = actors;
+  svg += '<g class="phone">';
+  // Raised forearm and a lit handset facing the reader
+  sprite(
+    584,
+    83,
+    [
+      " kkkkkkkkk ",
+      "kmmmmmnnnnk",
+      "kmpkkkkkkbk",
+      "knkccccccbk",
+      "knkccwwccbk",
+      "knkccccccbk",
+      "knkccccccbk",
+      "knkccccccbk",
+      "knkccccccbk",
+      "knkccccccbk",
+      "knkccccccbk",
+      "kbkkkkkkkbk",
+      "kmmmbybbbdk",
+      " kkkkkkkkk ",
+    ],
+    {
+      k: "#141533",
+      m: "#9087c8",
+      n: "#ece4fd",
+      b: "#514573",
+      d: "#373365",
+      p: "#47496d",
+      y: "#c9f36a",
+      c: "#36e0d4",
+      w: "#fff",
+    },
+  );
+  svg +=
+    '<path class="scroll" stroke="#196081" stroke-width="2" d="M592 96h7m-7 3h5m-5 3h9"/>';
+  sprite(
+    598,
+    97,
+    [
+      "  kkkkk ",
+      " kwwnnmk",
+      " kmmnbbk",
+      "  kmmmbk",
+      " kwwwmmk",
+      " kmmmbbk",
+      "  kkkkk ",
+    ],
+    { k: "#17182e", w: "#fff3d8", n: "#b5b5df", m: "#8880b0", b: "#4a4b72" },
+  );
+  svg += "</g>";
+  if (wow)
+    svg +=
+      '<path fill="#20223f" d="M610 77h17v10h-17z"/><path fill="#eeffa7" d="M610 77h5v6h-5zm10 0h5v6h-5zm-4 7h3v3h-3z"/><path fill="#ffec78" stroke="#251845" d="M590 62h5l-1 11h-3zm1 13h3v3h-3zM644 60l3-6 2 6 5 2-5 2-2 6-3-6-5-2z"/>';
+  writeFileSync(
+    "public/" + (wow ? "surprise" : "phone") + ".svg",
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="580 45 108 76" width="216" height="152" shape-rendering="crispEdges"><style>
+ .blink{opacity:0}
+ @media(prefers-reduced-motion:no-preference){
+ .bot{animation:bob 1.5s steps(3) alternate infinite}
+ .phone{animation:read 2.4s steps(2) infinite alternate}
+ .cat{animation:bob 2.8s steps(3) alternate infinite}
+ .scroll{animation:swipe 1.7s steps(4) infinite}
+ .signal{animation:flash .65s steps(3) infinite alternate}
+ .blink{animation:blink 4s steps(1) infinite}
+ @keyframes read{to{transform:translateY(-2px)}}
+ @keyframes bob{to{transform:translateY(-3px)}}
+ @keyframes blink{0%,90%,94%{opacity:0}91%{opacity:1}}
+ @keyframes flash{to{opacity:.1}}
+ @keyframes swipe{0%,40%{transform:translateY(0)}75%,100%{transform:translateY(-4px)}}
+ }</style>${svg}</svg>`,
+  );
+}
 svg = city;
 for (let x of [399, 790]) {
   box(x, 24, 4, 130, "#191830");
@@ -273,5 +347,5 @@ writeFileSync(
 @keyframes blink{0%,90%,94%{opacity:0}91%{opacity:1}}
 @keyframes comet{0%{transform:translate(24px,-8px);opacity:0}3%{opacity:1}12%,100%{transform:translate(-130px,48px);opacity:0}}
 @keyframes flight{0%{transform:translate(250px,49px)}40%{transform:translate(478px,36px)}62%{transform:translate(600px,24px)}100%{transform:translate(825px,5px)}}
-}</style>${svg}${actors}</svg>`,
+}</style>${svg}</svg>`,
 );

@@ -68,5 +68,19 @@
   "tan-communication": "Phản hồi một bản sửa mà không phán xét đồng nghiệp",
   "tan-lead": "Thử làm trưởng nhóm trước khi quyết định đổi vai trò",
   "tan-interviews": "Cho người phỏng vấn thấy cách mình giải bài toán",
-  "tan-narrowing": "Khi nào TypeScript biết một giá trị chắc chắn là chuỗi?"
+  "tan-narrowing": "Khi nào TypeScript biết một giá trị chắc chắn là chuỗi?",
+  "gates-impact": "Làm gì trong lúc chờ công nghệ lý tưởng?",
+  "zuck-portability": "Nếu ngày mai nhà cung cấp đổi mô hình thì sao?",
+  "wang-snow": "Bộ kiểm thử có bỏ quên ngày tuyết rơi?",
+  "matt-points": "Kiểm tra AI đếm vật thể bằng cách yêu cầu chỉ từng vật",
+  "tibo-distribution": "Bao nhiêu người khen sản phẩm sẽ thực sự mua?",
+  "linus-list": "Xóa phần tử đầu danh sách mà không viết nhánh riêng",
+  "tim-cool-uris": "Đổi công nghệ mà không làm gãy đường dẫn cũ",
+  "gates-lakeside": "Chuẩn bị phép thử trước khi bật máy tính giờ",
+  "zuck-letter": "Thử một phòng họp ảo bằng việc cùng sửa một bản vẽ",
+  "wang-a7ce0d36f537": "Khi nào một chiếc hộp bao quanh vật thể là quá thô?",
+  "matt-procthor": "Robot học tìm đồ hay thuộc đường trong một căn nhà?",
+  "tibo-a3306c2d4be7": "Đọc lại một thương vụ từ phía người đã dùng sản phẩm",
+  "linus-objects": "Đổi tên tệp thì Git có lưu lại nguyên nội dung?",
+  "tim-linked": "Một mã tác giả nên dẫn người đọc tới đâu?"
 }

@@ -1,0 +1,96 @@
+{
+  "person": "matt-deitke",
+  "intro": [
+    "Nhà nghiên cứu đứng sau các công trình ProcTHOR, Objaverse và Molmo cùng các cộng sự. Anh nghiên cứu cách máy học từ nhà mô phỏng, vật thể 3D và những điểm người thật chỉ trên ảnh."
+  ],
+  "early": {
+    "text": "Deitke học khoa học máy tính tại Đại học Washington ở Seattle. Anh nghiên cứu tại Allen Institute for AI trong thời gian học và tiếp tục làm việc với Ali Farhadi khi vào chương trình tiến sĩ. Hướng đi đầu tiên của anh là xây môi trường cho tác nhân tự quan sát và hành động.",
+    "sources": [
+      {
+        "label": "Matt Deitke",
+        "url": "https://mattdeitke.com/"
+      },
+      {
+        "label": "ProcTHOR",
+        "url": "https://procthor.allenai.org/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Nhà ảo cho tác nhân học cách hành động",
+      "period": "2022",
+      "story": "Một tác nhân tìm cốc trong bếp có thể ghi nhớ một căn nhà thay vì học cách tìm cốc. Với ProcTHOR, nhóm có thể sinh nhiều mặt bằng, bố trí nội thất và đồ vật để kiểm tra khả năng thích nghi khi đổi nhà.",
+      "from": 0
+    },
+    {
+      "title": "Từ môi trường tới từng vật thể",
+      "period": "2022–2024",
+      "story": "Objaverse tập hợp các mô hình ba chiều sẵn có để nhóm nghiên cứu không phải tự dựng từng vật. Đến Molmo, một câu hỏi khác xuất hiện. Làm thế nào để người đọc biết mô hình đang nói về đúng vật nào trong ảnh?",
+      "from": 2
+    },
+    {
+      "title": "Đưa thị giác vào tác vụ máy tính",
+      "period": "2024–nay",
+      "story": "Thay vì chỉ nhận biết một biểu tượng, tác nhân dùng máy tính phải chọn đúng vị trí và quan sát điều gì xảy ra sau cú bấm. Đó là hướng Deitke theo đuổi khi cùng thành lập Vercept, trước khi sang Meta.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "06/2022",
+      "track": "tech",
+      "title": "Giới thiệu ProcTHOR",
+      "detail": "Nhóm tạo hàng nghìn môi trường trong nhà từ các quy tắc bố trí.",
+      "impact": "Có thể dành riêng những căn nhà chưa thấy cho đánh giá.",
+      "label": "ProcTHOR",
+      "url": "https://procthor.allenai.org/"
+    },
+    {
+      "date": "11/2022",
+      "track": "study",
+      "title": "ProcTHOR nhận giải tại NeurIPS",
+      "detail": "Bài báo được trao Outstanding Paper Award.",
+      "impact": "Đặt phương pháp sinh môi trường vào cuộc thảo luận về khả năng khái quát của tác nhân.",
+      "label": "Matt Deitke",
+      "url": "https://mattdeitke.com/"
+    },
+    {
+      "date": "12/2022",
+      "track": "tech",
+      "title": "Công bố Objaverse",
+      "detail": "Nhóm mở một bộ sưu tập lớn các vật thể 3D có thông tin mô tả.",
+      "impact": "Các vật trong môi trường mô phỏng có thể đa dạng hơn.",
+      "label": "Objaverse",
+      "url": "https://objaverse.allenai.org/"
+    },
+    {
+      "date": "09/2024",
+      "track": "tech",
+      "title": "Molmo và PixMo",
+      "detail": "Deitke cùng các đồng tác giả mô tả cách thu lời mô tả ảnh và tọa độ do con người chỉ.",
+      "impact": "Câu trả lời về số lượng có thể được kiểm tra trực tiếp trên ảnh.",
+      "label": "Molmo · arXiv",
+      "url": "https://arxiv.org/html/2409.17146v1",
+      "related": "matt-points"
+    },
+    {
+      "date": "11/2024",
+      "track": "career",
+      "title": "Đồng sáng lập Vercept",
+      "detail": "Deitke chuyển sang xây tác nhân dùng giao diện máy tính.",
+      "impact": "Khả năng định vị trực quan được đặt trong chuỗi thao tác nhiều bước.",
+      "label": "Matt Deitke",
+      "url": "https://mattdeitke.com/"
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "title": "Gia nhập Meta Superintelligence Labs",
+      "detail": "Trang cá nhân ghi nhận anh phụ trách nhóm dữ liệu trong TBD Labs.",
+      "impact": "Dữ liệu huấn luyện trở thành trọng tâm công việc của anh ở Meta.",
+      "label": "Matt Deitke",
+      "url": "https://mattdeitke.com/"
+    }
+  ]
+}

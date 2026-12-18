@@ -57,6 +57,7 @@ try {
     if (r.status() >= 400) errors.push(r.url());
   });
   page.setDefaultTimeout(6000);
+  const facts = JSON.parse(await readFile("data/facts.json", "utf8"));
   for (const locale of ["en/", "ru/", "zh/", "fr/", "es/", ""]) {
     await page.goto(base + locale);
     await page.locator(".persona").first().waitFor();
@@ -83,10 +84,30 @@ try {
     }
     assert.ok((await page.locator(".persona").count()) >= 5);
     await page.setViewportSize({ width: 320, height: 780 });
+    await page.locator(".skyActor").click();
+    const tip = page.locator(".skyFact a");
+    await tip.waitFor();
+    const who = (await tip.getAttribute("href")).split("/")[1];
+    assert.ok(
+      (await tip.innerText()).includes(
+        facts.find((f) => f.person === who)[locale.slice(0, 2) || "vi"],
+      ),
+    );
+    assert.ok(
+      await tip.evaluate(
+        (e) =>
+          e.getBoundingClientRect().top >=
+          e.closest(".hero").getBoundingClientRect().top,
+      ),
+    );
+    await page.keyboard.press("Escape");
+    await tip.waitFor({ state: "hidden" });
     for (const [hash, selector] of [
       ["news", ".news .story"],
       ["person/lauren-tan", ".profile"],
       ["person/lauren-tan/8", ".history article"],
+      ["person/lauren-tan/9", ".eventRow"],
+      ["person/matt-deitke/9", ".eventRow"],
       ["person/lauren-tan/1", ".libraryEntry"],
       ["person/lauren-tan/4", ".library .youtubeThumb"],
       ["read/tan-judges", ".chapterPanel"],
@@ -148,7 +169,11 @@ try {
   await el(".saved .persona a").click();
   await el(".profile").waitFor();
 
-  assert.equal(await page.locator(".tabs a").count(), 2);
+  assert.equal(await page.locator(".tabs a").count(), 3);
+  await el('.tabs a[href$="/9"]').click();
+  await el('.eventRow[href="#read/tan-judges"] .youtubeThumb').waitFor();
+  assert.ok((await page.locator(".eventRow").count()) >= 16);
+  await el('.tabs a[href$="/1"]').click();
   await el(".profileLinks summary").click();
   assert.ok((await page.locator(".profileLinks a").count()) >= 3);
   await page.keyboard.press("Escape");
@@ -177,6 +202,13 @@ try {
   await el('.tabs a[href$="/8"]').click();
 
   for (const id of [
+    "bill-gates",
+    "alexandr-wang",
+    "matt-deitke",
+    "mark-zuckerberg",
+    "tibo-louis-lucas",
+    "linus-torvalds",
+    "tim-berners-lee",
     "andrej-karpathy",
     "elon-musk",
     "boris-cherny",

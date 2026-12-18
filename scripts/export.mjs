@@ -140,6 +140,34 @@ const entries = cards.map((card) => {
 const lives = loadLives(activity);
 const library = read("data/library.json");
 const upcoming = read("data/upcoming.json");
+const bySource = new Map(
+  [...activity, ...library].map((entry) => [entry.id, entry]),
+);
+const appearances = Object.entries(read("data/appearances.json")).map(
+  ([id, event]) => {
+    const item = bySource.get(id);
+    if (!item) throw Error("Event without a source: " + id);
+    const video = item.study?.video;
+    return {
+      id,
+      person: item.person,
+      title: event.title,
+      topic: item.title,
+      date: event.date || null,
+      place: event.place || null,
+      source_date: item.date,
+      source: item.url,
+      evidence: event.evidence || item.url,
+      recording: video
+        ? "https://www.youtube.com/watch?v=" + video
+        : item.kind === "video"
+          ? item.url
+          : null,
+      reader: root + (item.study ? "#read/" : "#original/") + id,
+      study: item.study ? "studies/" + id + ".md" : null,
+    };
+  },
+);
 const editions = read("data/editions.json");
 const version = hash(
   JSON.stringify([
@@ -150,10 +178,12 @@ const version = hash(
     editions,
     library,
     upcoming,
+    read("data/appearances.json"),
   ]),
 ).slice(0, 12);
 emit("library.json", { version, items: library, status: "source_only" });
 emit("upcoming.json", { version, items: upcoming });
+emit("appearances.json", { version, items: appearances });
 emit("activity.json", { version, items: activity });
 const studyIndex = activity.map((a) => {
   const s = a.study;
@@ -266,6 +296,7 @@ emit("coverage.json", {
       events: lives[p.id]?.events.length || 0,
       phases: lives[p.id]?.phases.length || 0,
       source_only: library.filter((entry) => entry.person === p.id).length,
+      appearances: appearances.filter((entry) => entry.person === p.id).length,
       studies: feed.length,
       recordings_in_studies: sources.length,
       chapter_notes: sources.reduce((n, a) => n + a.study.chapters.length, 0),
@@ -288,6 +319,7 @@ const profiles = people.map((person) => {
     ...person,
     life: lives[person.id],
     events: upcoming.filter((e) => e.people.includes(person.id)),
+    appearances: appearances.filter((e) => e.person === person.id),
     library: library.filter((e) => e.person === person.id),
     techniques: cardsForPerson.map((t) => t.id),
   });
@@ -412,6 +444,32 @@ for (const [name, additions] of [
     "person",
     {
       life: biography,
+      appearances: {
+        type: "array",
+        items: {
+          type: "object",
+          required: [
+            "id",
+            "person",
+            "title",
+            "source",
+            "evidence",
+            "reader",
+            "date",
+            "source_date",
+          ],
+          properties: {
+            id: label,
+            person: label,
+            title: label,
+            source: sourceLink.properties.url,
+            evidence: sourceLink.properties.url,
+            reader: { type: "string", format: "uri" },
+            date: { type: ["string", "null"] },
+            source_date: { type: ["string", "null"] },
+          },
+        },
+      },
       techniques: { type: "array", items: { type: "string" } },
     },
   ],
@@ -447,6 +505,7 @@ emit(
 - [Coverage per person](${root}coverage.json) — selected public sources only. Partial review never implies a complete transcription.
 - [Changes](${root}changes.json)
 - [Selected articles, statements and videos](${root}activity.json) — or people/{id}/activity.json per expert. Notes are editorial paraphrases. Metrics are snapshots, never evidence of accuracy.
+- [Past appearances](${root}appearances.json) share IDs with studies or source-only material. A missing event date must not be inferred from the source date. Check [scheduled events](${root}upcoming.json) against the venue time zone and organizer.
 - [Manifest schema](${root}schemas/manifest.schema.json)
 - [Technique schema](${root}schemas/technique.schema.json)
 - [Profile schema](${root}schemas/person.schema.json)

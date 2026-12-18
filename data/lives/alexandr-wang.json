@@ -1,0 +1,96 @@
+{
+  "person": "alexandr-wang",
+  "intro": [
+    "Đồng sáng lập Scale AI. Từ ảnh đường phố và đám mây điểm LiDAR đến đánh giá mô hình, Wang theo đuổi cách đưa những tình huống khó vào dữ liệu học."
+  ],
+  "early": {
+    "text": "Wang sinh tháng 1/1997 tại Los Alamos, New Mexico. Cha mẹ ông là các nhà vật lý tại phòng thí nghiệm quốc gia ở đây. Thời trung học, ông tham gia các kỳ thi toán và vật lý. Những năm sau, công việc tại Quora đưa ông đến câu hỏi khác, làm sao tạo đủ dữ liệu tốt cho một mô hình học máy.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+      },
+      {
+        "label": "Scale · Alexandr Wang",
+        "url": "https://scale.com/blog/author/alexandr-wang"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Học toán và gặp bài toán dữ liệu",
+      "period": "2014–2016",
+      "story": "Trước khi xây dựng Scale, Wang từng làm công việc kỹ thuật ở các công ty phần mềm. Ông theo học trí tuệ nhân tạo tại MIT, sau đó tạm rời trường để cùng Lucy Guo tham gia Y Combinator.",
+      "from": 0
+    },
+    {
+      "title": "Đưa dữ liệu đường phố vào mô hình",
+      "period": "2017–2020",
+      "story": "Ảnh camera cho biết bề ngoài của xe, còn LiDAR mô tả hình học không gian bằng các điểm. Nhóm Scale làm việc trên cả hai loại dữ liệu. Tuyết là một thử thách vì nó vừa che vạch kẻ vừa làm các vật thể mất tương phản.",
+      "from": 2
+    },
+    {
+      "title": "Từ nhà cung cấp dữ liệu tới nhóm xây mô hình",
+      "period": "2024–nay",
+      "story": "Khi các mô hình sinh nội dung trở nên phổ biến, Scale mở rộng sang đóng góp của chuyên gia và đánh giá đầu ra. Wang sau đó chuyển sang Meta, nơi ông trực tiếp tham gia chiến lược phát triển AI.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "2014",
+      "track": "study",
+      "title": "Từ Los Alamos đến các kỳ thi vật lý",
+      "detail": "Ở bậc phổ thông, Wang được chọn vào đội vật lý Hoa Kỳ.",
+      "impact": "Các kỳ thi là một dấu mốc trước khi ông chuyển sang công việc lập trình.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+    },
+    {
+      "date": "2016",
+      "track": "career",
+      "title": "Cùng Lucy Guo lập Scale",
+      "detail": "Hai người xây một dịch vụ giao việc cần phán đoán của con người qua giao diện lập trình.",
+      "impact": "Gán nhãn dữ liệu cho học máy trở thành một ứng dụng lớn của dịch vụ.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+    },
+    {
+      "date": "2019",
+      "track": "tech",
+      "title": "Phân đoạn đám mây điểm",
+      "detail": "Wang giới thiệu công cụ gán lớp cho các điểm trong dữ liệu LiDAR.",
+      "impact": "Có thể đánh dấu hình dáng phức tạp thay vì chỉ vẽ hộp bao.",
+      "label": "Scale · Alexandr Wang",
+      "url": "https://scale.com/blog/author/alexandr-wang"
+    },
+    {
+      "date": "2020",
+      "track": "tech",
+      "title": "Giới thiệu bộ dữ liệu CADC",
+      "detail": "Bài viết của Wang giải thích các cảnh mùa đông trong dự án của Đại học Waterloo và công việc gán nhãn.",
+      "impact": "Một tập kiểm thử có tuyết giúp làm rõ điểm yếu bị che bởi kết quả trung bình.",
+      "label": "Scale · CADC",
+      "url": "https://scale.com/blog/open-source-dataset-for-wintry-conditions",
+      "related": "wang-snow"
+    },
+    {
+      "date": "2024",
+      "track": "career",
+      "title": "Scale công bố vòng Series F",
+      "detail": "Wang mô tả vai trò của dữ liệu chuyên biệt trong huấn luyện và đánh giá mô hình.",
+      "impact": "Phạm vi công việc mở rộng ra ngoài gán nhãn ảnh đường phố.",
+      "label": "Scale · Alexandr Wang",
+      "url": "https://scale.com/blog/author/alexandr-wang"
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "title": "Gia nhập Meta",
+      "detail": "Scale công bố Wang rời vai trò điều hành để làm việc về AI tại Meta vào tháng 6.",
+      "impact": "Trách nhiệm vận hành Scale được giao lại cho đội ngũ kế nhiệm.",
+      "label": "Scale · Leadership",
+      "url": "https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution"
+    }
+  ]
+}

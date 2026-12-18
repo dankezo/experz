@@ -348,5 +348,75 @@
     "analysis": "Giả sử tên người dùng có kiểu string hoặc undefined. Khi giao diện vẫn hoạt động nếu thiếu tên, kiểm tra kiểu rồi chọn nhánh hiển thị phù hợp. Khi tác vụ bắt buộc có tên, hàm xác nhận có thể ném lỗi để sau đó TypeScript biết tên đã là chuỗi.",
     "example": "Thẻ xem trước có thể ghi “Chưa đặt tên”. Khi tạo đường dẫn công khai, hãy dừng và báo thiếu trường. Với hàm xác nhận có chữ ký asserts name is string, kiểm tra ở thời điểm chạy phải thực sự loại được giá trị sai.",
     "limit": "Có. Kiểu string vẫn cho phép chuỗi rỗng. Nếu cần một tên có nội dung, hãy thêm phép kiểm sau khi bỏ khoảng trắng và một ca thử chỉ gồm dấu cách."
+  },
+  "gates-impact": {
+    "analysis": "Tại Harvard, Gates chia một vấn đề lớn thành bốn câu hỏi. Muốn thay đổi kết quả nào? Tác động vào khâu nào hiệu quả nhất? Công nghệ lý tưởng sẽ làm gì? Trong lúc đợi, có thể dùng thứ gì sẵn có? Câu cuối buộc người lập kế hoạch đưa ra một việc có thể thử ngay.",
+    "example": "Giả sử thư viện muốn giảm số người bỏ dở một khóa học. Nhìn vào nhật ký, nhóm thấy nhiều người dừng ngay khi cài môi trường. Có thể phải mất một quý mới làm xong phòng thực hành trực tuyến. Tuần này, nhóm có thể mở một buổi cài đặt chung và đo số người qua được bài đầu.",
+    "limit": "Đếm người đến buổi hướng dẫn mới chỉ đo hoạt động. Hãy so tỷ lệ hoàn thành bài đầu với nhóm có điều kiện tương đương. Nếu hai nhóm tự chọn tham dự khác nhau, chưa thể kết luận buổi hướng dẫn gây ra chênh lệch."
+  },
+  "zuck-portability": {
+    "analysis": "Trong thư giới thiệu Llama 3.1, Zuckerberg nêu ba nhu cầu của nhà phát triển. Họ muốn tùy chỉnh mô hình, có thể chuyển hạ tầng và kiểm soát dữ liệu. Đây là lập luận của nhà cung cấp. Có thể thử riêng luận điểm thứ hai bằng một lần diễn tập chuyển hệ thống.",
+    "example": "Bài thử của Experz / Hệ A / Hệ B\nTrích đúng mã đơn / 49 trên 50 / 48 trên 50\nTrả đúng cấu trúc / 50 trên 50 / 40 trên 50\nThời gian chuyển đổi / Mốc gốc / 2 ngày",
+    "limit": "Các số trên là giả định. Với hệ B, mười kết quả sai cấu trúc có thể làm phần mềm phía sau dừng dù mã đơn đúng. Chạy lại cả quy trình sau khi sửa bộ đọc và cộng thời gian đó vào chi phí. Có trọng số tải về cũng chưa bảo đảm mọi cách sử dụng đều phù hợp với giấy phép."
+  },
+  "wang-snow": {
+    "analysis": "Wang mô tả hai cách tuyết làm thay đổi dữ liệu đường phố. Nó có thể che dấu phân làn và làm vật thể mất tương phản với nền. Trong bài giới thiệu CADC, dữ liệu ảnh và LiDAR ở điều kiện mùa đông giúp người nghiên cứu kiểm tra những tình huống hiếm gặp trong bộ ảnh trời nắng.",
+    "example": "Ví dụ giả định / Số ảnh / Đúng\nTrời quang / 950 / 931\nCó tuyết / 50 / 30\nGộp lại / 1.000 / 961",
+    "limit": "Điểm chung 96,1% che mất chênh lệch giữa 98% và 60%. Trước khi kết luận do thời tiết, cần xem hai nhóm có khác về đường, camera hoặc quy tắc gán nhãn hay không. Với 50 ảnh, mỗi lỗi làm tỷ lệ thay đổi hai điểm phần trăm."
+  },
+  "matt-points": {
+    "analysis": "Trong công trình Molmo, Deitke và các đồng tác giả dùng tập PixMo-Points để huấn luyện mô hình chỉ vào vật thể theo mô tả. Một câu trả lời dạng tọa độ giữ lại thông tin mà một con số duy nhất đã bỏ đi.",
+    "example": "Ảnh có bốn chiếc cốc A, B, C và D. Mô hình đưa ra bốn điểm, hai điểm trên A, một trên B và một trên D. Nếu chỉ kiểm tra câu “có bốn chiếc”, hệ thống được chấm đúng. Vẽ các điểm lên ảnh sẽ thấy C bị bỏ quên.",
+    "limit": "Cần ghép từng điểm với tối đa một vật và mỗi vật với tối đa một điểm. Trong ví dụ chỉ ghép được ba cặp. Với vật chồng lên nhau, quy định trước vật lộ bao nhiêu thì tính và cách xử lý điểm trên biên. Đây là bài tập của Experz, không phải kết quả thí nghiệm trong bài báo."
+  },
+  "tibo-distribution": {
+    "analysis": "Trong cuộc trò chuyện với SaaS Club, Louis-Lucas kể nhóm đã thử 11 sản phẩm trong bốn tháng. Họ dùng doanh thu để quyết định tiếp tục. Khi Tweet Hunter bắt đầu bán được, một người đã có sẵn độc giả giúp sản phẩm tiếp cận đúng người hơn. Số liệu doanh nghiệp ở đây do người tham gia chia sẻ.",
+    "example": "Ví dụ giả định / Nhóm cộng đồng / Bản tin\nDùng thử / 200 / 40\nTrả tiền / 10 / 8\nGia hạn / 2 / 6",
+    "limit": "Bản tin chỉ mang về một phần năm số lượt thử nhưng có nhiều người gia hạn hơn. Trước khi tăng ngân sách, so chi phí và thời gian theo dõi cùng độ dài. Mẫu nhỏ và khách do người nổi tiếng giới thiệu có thể hành xử khác khách tự tìm đến."
+  },
+  "linus-list": {
+    "analysis": "Torvalds cho Chris Anderson xem hai cách xóa một nút trong danh sách liên kết đơn. Nếu chỉ giữ nút trước, việc xóa nút đầu sẽ khác mọi trường hợp khác vì nó không có nút đứng trước. Hãy đổi thứ mình theo dõi thành ô chứa địa chỉ của nút hiện tại.",
+    "example": "Với head → A → B → C, ô trỏ tới B là A.next. Muốn bỏ B, thay nội dung ô đó bằng C. Nếu muốn bỏ A, ô trỏ tới A chính là head. Ghi B vào head. Hai thao tác có cùng dạng, thay liên kết đang giữ nút bằng liên kết đi tiếp của nó.",
+    "limit": "Nếu không tìm thấy nút thì dừng trước khi đọc liên kết kế tiếp. Việc tách nút khỏi danh sách và giải phóng bộ nhớ là hai trách nhiệm khác nhau. Chỉ giải phóng khi biết ai sở hữu nút."
+  },
+  "tim-cool-uris": {
+    "analysis": "Trong bài viết năm 1998, Berners-Lee đặt vấn đề từ phía người lưu liên kết. Họ chỉ cần địa chỉ vẫn dẫn tới đúng tài liệu sau nhiều năm. Người vận hành lại dễ đưa vào địa chỉ những thứ mình sắp đổi như phần mở rộng tệp, trạng thái bản thảo hay phòng ban phụ trách.",
+    "example": "Địa chỉ minh họa / Điều dễ thay đổi\n/team-a/draft/git.html / Nhóm, trạng thái và kiểu tệp\n/guides/git / Ít phụ thuộc vào cách triển khai\n/guides/git/2026 / Hợp lý nếu chỉ một ấn bản cố định",
+    "limit": "Chuyển địa chỉ cũ đến đúng bản tương ứng và thử mở từ một thư đánh dấu đã lưu. Nếu một bản cũ được dùng làm chứng cứ, cần bảo tồn nội dung của chính phiên bản đó. Chuyển tất cả về trang chủ làm mất ngữ cảnh."
+  },
+  "gates-lakeside": {
+    "analysis": "Ở Lakeside, học sinh phải gõ chương trình ngoại tuyến rồi đưa băng giấy vào máy khi đã kết nối. Gates kể chi phí thời gian máy khiến căn phòng trở nên căng thẳng. Một lỗi gõ nhỏ cũng có thể làm cả lượt chạy trở nên vô ích.",
+    "example": "Trước khi thuê máy, thử đọc mười mẫu trên máy cá nhân. Kiểm tra nhãn, kích thước dữ liệu và nơi ghi kết quả. Khi vào máy thuê, chạy thử một bước, lưu trạng thái rồi nạp lại trước khi bắt đầu lượt dài.",
+    "limit": "Chưa. Lỗi bộ nhớ hay giao tiếp giữa nhiều GPU chỉ xuất hiện trên hạ tầng đích. Bài tập của Experz chỉ chuyển những lỗi rẻ và dễ phát hiện về trước thời điểm tính phí."
+  },
+  "zuck-letter": {
+    "analysis": "Trong thư năm 2021, Zuckerberg hình dung một người có thể cảm thấy mình ở cùng nơi với người khác từ xa. Để đánh giá ý tưởng sản phẩm này, ta cần chọn một hành động trong đó vị trí và sự chú ý của hai người đều quan trọng.",
+    "example": "A nhìn một bản vẽ và chỉ vào một chi tiết cần dời. B phải xác định đúng chi tiết rồi di chuyển nó. Làm thử với cuộc gọi chia sẻ màn hình và với căn phòng ảo. Đổi vai, dùng hai bản vẽ có độ khó ngang nhau.",
+    "limit": "Đếm số lần phải hỏi lại “cái nào?”, số lần chọn nhầm và thời gian chuẩn bị. Nếu người dùng chưa quen thiết bị, tách lượt tập ra. Đây là đề xuất kiểm thử của Experz, chưa có số liệu kết luận cách nào tốt hơn."
+  },
+  "wang-a7ce0d36f537": {
+    "analysis": "Trong bài giới thiệu công cụ gán nhãn LiDAR, Wang đưa ra các ví dụ như cây cối, khói và nước bắn. Hộp bao có thể chứa rất nhiều khoảng trống. Nếu cần biết từng điểm thuộc về vật gì, chỉ biết kích thước ngoài của vật là chưa đủ.",
+    "example": "Câu hỏi / Dữ liệu nên thử trước\nCó cây trong vùng này không? / Hộp bao vùng quan tâm\nĐiểm nào thuộc về cành? / Nhãn từng điểm",
+    "limit": "Lấy cùng một cảnh cho hai người gán nhãn độc lập. Đếm thời gian và số điểm bất đồng ở mép tán cây. Nếu tiêu chí ở mép chưa rõ, sửa hướng dẫn trước khi thuê thêm người."
+  },
+  "matt-procthor": {
+    "analysis": "Trong ProcTHOR, Deitke và các đồng tác giả sinh nhiều căn nhà tương tác được. Một căn nhà cho ra hàng nghìn khung hình. Nếu chia ngẫu nhiên theo ảnh, phòng khách của cùng một nhà có thể xuất hiện ở cả phần học lẫn phần thi.",
+    "example": "Nhóm A giữ nguyên mặt bằng và thay vị trí cốc. Nhóm B dùng mặt bằng chưa xuất hiện khi học. Giữ ngân sách bước đi như nhau. Ghi tỷ lệ tìm thấy và số bước của các lượt thành công cho từng nhóm.",
+    "limit": "Chưa. Nhà ở nhóm B có thể rộng hơn hoặc có nhiều phòng hơn. Đối chiếu quãng đường ngắn nhất từ điểm xuất phát và độ khó nhìn thấy vật. Đây là thiết kế bài tập, không phải kết quả công bố của ProcTHOR."
+  },
+  "tibo-a3306c2d4be7": {
+    "analysis": "Tibo thấy Lilian giới thiệu Typeframes rồi tự dùng nó để tạo video dù không chuyên dựng phim. Khi thấy các cập nhật im dần, anh chủ động liên hệ. Việc ngừng đăng bài chỉ là lý do để hỏi, chưa cho biết tình trạng thật của sản phẩm.",
+    "example": "Điều quan sát / Điều vẫn cần hỏi\nLàm được video đầu tiên / Người khác có hoàn thành được không?\nÍt cập nhật / Tác giả còn hỗ trợ khách không?\nNgười bán nhận một phần doanh thu / Ai chịu trách nhiệm bảo trì?",
+    "limit": "Đây là góc nhìn của bên mua. Tibo kể thỏa thuận có phần chia doanh thu tương lai, nhưng bài viết không cho đủ dữ liệu để suy ra điều khoản tối ưu hay kết quả của bên bán."
+  },
+  "linus-objects": {
+    "analysis": "Torvalds mô tả blob là nội dung nhị phân, còn tên và quyền truy cập nằm trong cấu trúc cây. Tách hai khái niệm này giúp cùng một nội dung có thể xuất hiện dưới nhiều tên.",
+    "example": "Tạo a.txt và commit. Chạy git ls-tree HEAD rồi lưu mã blob. Đổi tên tệp thành b.txt bằng git mv, commit và chạy lại lệnh cũ. So mã blob và tên. Dùng git rev-parse HEAD^{tree} ở mỗi phiên bản để so cả cây.",
+    "limit": "Kiểm tra trình soạn thảo có đổi ký tự xuống dòng hay không. Khi byte được lưu khác đi, đó đã là thay đổi nội dung. Thí nghiệm dùng Git hiện nay, README năm 2005 chỉ là nguồn cho ý tưởng phân tách."
+  },
+  "tim-linked": {
+    "analysis": "Berners-Lee đề xuất đặt tên cho sự vật bằng URI có thể tra qua HTTP. Khi ai đó mở địa chỉ, họ cần nhận được thông tin hữu ích và đường dẫn sang những thực thể liên quan.",
+    "example": "Từ manifest.json, tìm người theo ID. Mở đường dẫn profile của người đó. Chọn một mục trong appearances, so trường source với evidence rồi mở reader. Nếu có study, đọc phần diễn giải bên cạnh nguồn gốc.",
+    "limit": "Một trang nói về tác giả khác với chính tác giả. Hai URL khác nhau cũng có thể mô tả cùng một buổi nói chuyện. Ví dụ JSON này minh họa khả năng đi theo liên kết, chưa phải triển khai đầy đủ Linked Data theo chuẩn RDF."
   }
 }
