@@ -63,5 +63,10 @@
   "karpathy-wavenet": "Ghép ngữ cảnh theo cặp thay vì dồn vào một lớp",
   "karpathy-reproduce": "Kiểm mô hình GPT-2 tự viết bằng trọng số có sẵn",
   "karpathy-intro": "Một mô hình dự đoán văn bản học cách trả lời ra sao?",
-  "musk-starbase-process": "Năm bước trước khi tự động hóa dây chuyền"
+  "musk-starbase-process": "Năm bước trước khi tự động hóa dây chuyền",
+  "tan-skeleton": "Trang đã mở, vì sao cả màn hình vẫn phải đợi?",
+  "tan-communication": "Phản hồi một bản sửa mà không phán xét đồng nghiệp",
+  "tan-lead": "Thử làm trưởng nhóm trước khi quyết định đổi vai trò",
+  "tan-interviews": "Cho người phỏng vấn thấy cách mình giải bài toán",
+  "tan-narrowing": "Khi nào TypeScript biết một giá trị chắc chắn là chuỗi?"
 }

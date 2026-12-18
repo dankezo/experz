@@ -1196,3 +1196,371 @@ button,
 .sourceReader .loading {
   min-height: 55vh;
 }
+
+.person .tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 460px;
+  margin: 26px 0 18px;
+}
+.person .tabs a {
+  font-size: 14px;
+  min-height: 43px;
+}
+.profileLinks {
+  position: relative;
+  min-width: 0;
+}
+.profileLinks summary,
+.upcoming,
+.upcoming b,
+.archiveRow,
+.profileLinks > div a,
+.libraryTools,
+.loadMore,
+.bound a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.profileLinks summary,
+.profile .bioLinks .agentCopy {
+  cursor: pointer;
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 650;
+  font-size: 14px;
+  justify-content: center;
+  list-style: none;
+}
+.profileLinks summary {
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.profileLinks[open] summary,
+.profileLinks summary:hover {
+  color: var(--accent);
+}
+.profileLinks summary::-webkit-details-marker {
+  display: none;
+}
+.profileLinks > div {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 7px);
+  z-index: 12;
+  min-width: min(290px, 85vw);
+  background: #212128;
+  border: 1px solid #3a3a48;
+  border-radius: 13px;
+  max-height: 42vh;
+  overflow: auto;
+  box-shadow: 0 15px 38px #0008;
+  padding: 7px;
+}
+.profile .profileLinks > div a {
+  justify-content: space-between;
+  text-align: left;
+  min-height: 42px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.profileLinks a:hover,
+.bound a:hover,
+.archiveRow:hover {
+  color: var(--accent);
+  background: #23232b;
+}
+.profileLinks svg,
+.upcoming svg,
+.archiveRow > svg,
+.bound svg {
+  flex: none;
+}
+.upcoming {
+  margin-top: 22px;
+  padding: 14px 18px;
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, #222);
+  border-radius: 16px;
+  gap: 16px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 5%, #121216);
+}
+.upcoming div {
+  display: grid;
+  gap: 4px;
+}
+.upcoming strong {
+  color: #fff;
+  font-size: 17px;
+}
+.upcoming small,
+.upcoming b,
+.upcoming span {
+  font-size: 13px;
+}
+.upcoming span {
+  color: var(--soft);
+}
+.upcoming b {
+  margin-left: auto;
+}
+.libraryTools {
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.libraryTools .search {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  max-width: none;
+}
+.libraryTools select,
+.loadMore {
+  font: inherit;
+  font-size: 14px;
+  min-height: 48px;
+  background: var(--panel);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  color: #eee;
+  cursor: pointer;
+}
+.libraryTools select {
+  width: 200px;
+}
+.library .story {
+  border: none;
+}
+.libraryEntry {
+  border-bottom: 1px solid var(--line);
+}
+.library .row {
+  border: 0;
+}
+.bound {
+  margin: 0 0 18px;
+  display: grid;
+  gap: 5px;
+}
+.bound a {
+  color: #d9d9e4;
+  padding: 9px 12px;
+  background: var(--panel);
+  border-radius: 9px;
+  font-size: 14px;
+  min-height: 42px;
+}
+.bound b,
+.bound svg {
+  color: var(--accent);
+}
+.bound svg:last-child {
+  margin-left: auto;
+}
+.story .cover:has(.youtubeThumb),
+.row .lessonArt.youtubeThumb {
+  aspect-ratio: 16/9;
+}
+.story .cover img.youtubeThumb,
+.row .art.youtubeThumb,
+.readNext .youtubeThumb {
+  image-rendering: auto;
+  object-fit: cover;
+}
+.story .cover:has(.youtubeThumb) span {
+  bottom: 5px;
+  left: 6px;
+}
+.sourceDivider {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin: 32px 0 14px;
+  font-size: 20px;
+}
+.sourceDivider small {
+  font-size: 13px;
+  color: var(--soft);
+  font-weight: 450;
+}
+.archiveRow {
+  gap: 16px;
+  padding: 14px 5px;
+  overflow-wrap: anywhere;
+  line-height: 1.42;
+}
+.archiveRow > div,
+.thumbFallback {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 48px;
+  background: var(--panel);
+  color: var(--accent);
+  border-radius: 9px;
+}
+.archiveRow small {
+  display: block;
+  font-size: 12px;
+  color: var(--soft);
+  margin-bottom: 5px;
+}
+.archiveRow > svg {
+  margin-left: auto;
+}
+.archiveRow img {
+  width: clamp(86px, 18%, 144px);
+  height: auto;
+  border-radius: 10px;
+}
+.loadMore {
+  margin: 24px auto;
+}
+.early {
+  background: var(--panel);
+  border-radius: 15px;
+  padding: 19px 24px;
+  margin-top: 20px;
+  max-width: 86ch;
+  line-height: 1.65;
+}
+.early strong {
+  color: var(--accent);
+}
+.early p {
+  font-size: 15px;
+  margin-top: 8px;
+  color: #dddde6;
+}
+.early .citeRow a {
+  min-height: 34px;
+}
+@media (max-width: 760px) {
+  .profile .bioLinks {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  }
+  .profile .bioLinks .agentCopy,
+  .profileLinks summary {
+    font-size: 13px;
+    width: 100%;
+    padding: 8px 4px;
+    min-height: 46px;
+  }
+  .libraryTools {
+    gap: 8px;
+  }
+  .libraryTools select {
+    font-size: 12px;
+    width: 36%;
+    padding: 6px;
+  }
+  .libraryTools .search {
+    font-size: 13px;
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .libraryTools input {
+    font-size: 14px;
+  }
+  .libraryTools kbd {
+    display: none;
+  }
+  .archiveRow {
+    gap: 10px;
+    padding: 14px 0;
+    font-size: 14px;
+  }
+  .upcoming {
+    padding: 12px;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .upcoming b {
+    font-size: 0;
+    gap: 0;
+  }
+  .upcoming strong {
+    font-size: 15px;
+  }
+  .upcoming small,
+  .upcoming span {
+    font-size: 12px;
+  }
+  .early {
+    padding: 14px;
+  }
+  .story .cover:has(.youtubeThumb) span {
+    font-size: 0;
+    padding: 4px;
+    gap: 0;
+  }
+}
+
+.studyText section {
+  margin: 30px 0;
+}
+.studyText ul {
+  line-height: 1.65;
+  padding-left: 22px;
+  color: #d8d8e2;
+}
+.tableWrap {
+  overflow: auto;
+  margin-top: 16px;
+  border-radius: 13px;
+  border: 1px solid #31313a;
+}
+.tableWrap table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.tableWrap th,
+.tableWrap td {
+  padding: 12px 16px;
+}
+.tableWrap th {
+  background: var(--panel);
+  font-size: 13px;
+  color: var(--accent);
+}
+.tableWrap td {
+  border-top: 1px solid var(--line);
+}
+.quiz {
+  background: var(--panel);
+  border-radius: 13px;
+  margin: 24px 0;
+}
+.quiz summary {
+  color: var(--accent);
+  cursor: pointer;
+  padding: 18px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.quiz p {
+  padding: 0 18px 18px;
+}
+@media (max-width: 600px) {
+  .tableWrap table {
+    font-size: 13px;
+  }
+  .tableWrap th,
+  .tableWrap td {
+    padding: 9px 7px;
+  }
+  .libraryTools .search {
+    height: 48px;
+  }
+}

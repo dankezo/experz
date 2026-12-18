@@ -1,4 +1,6 @@
 [
+  {"person":"lauren-tan","type":"page","url":"https://www.pragmaticsummit.com/","relation":"event","optional":true},
+  {"person":"boris-cherny","type":"page","url":"https://www.pragmaticsummit.com/","relation":"event","optional":true},
   {"person":"andrej-karpathy","type":"feed","url":"https://karpathy.github.io/feed.xml"},
   {"person":"andrej-karpathy","type":"feed","url":"https://karpathy.bearblog.dev/feed/"},
   {"person":"andrej-karpathy","type":"channel","url":"https://www.youtube.com/@AndrejKarpathy/videos","channel_id":"UCXUPKJO5MZQN11PqgIvyuvQ","optional":true},

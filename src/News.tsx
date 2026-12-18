@@ -1,5 +1,5 @@
 import { useState, useEffect, type CSSProperties } from "react";
-import { Sprite } from "./Sprite";
+import { Thumbnail } from "./Sprite";
 import {
   ArrowUpRight,
   Check,
@@ -20,6 +20,7 @@ import { strings, accent, type Person, type Lesson, type Lang } from "./ui";
 export type Activity = {
   resources?: { url: string; label: string }[];
   study: {
+    guide?: string[][];
     analysis: string;
     example: string;
     limit: string;
@@ -38,7 +39,7 @@ export type Activity = {
   url: string;
   locator: string;
   date: string | null;
-  lesson: string;
+  lesson: string | null;
   note: string;
   version: string;
   metrics: {
@@ -308,9 +309,10 @@ export function CopyAgent({
           " · v" +
           activity.version,
         activity.note,
-        "[Experz · VI] " + activity.study.analysis,
-        activity.study.example,
-        t.limits + " · " + activity.study.limit,
+        "[Experz · VI] " +
+          activity.study.guide
+            ?.map(([title, body]) => title.replace(/^\?/, "") + "\n" + body)
+            .join("\n\n"),
         activity.url + " · " + activity.locator,
         link("studies/" + activity.id + ".md"),
         ...(activity.resources || []).map((r) => r.url),
@@ -357,7 +359,9 @@ export function CopyAgent({
       );
     lines.push(
       link(
-        activity ? "techniques/" + activity.lesson + "." + lang + ".md" : pack,
+        activity?.lesson
+          ? "techniques/" + activity.lesson + "." + lang + ".md"
+          : pack,
       ),
     );
     lines.push(
@@ -461,7 +465,8 @@ export function Story({
       style={{ "--accent": accent[item.person] } as CSSProperties}
     >
       <a className="cover" href={"#read/" + item.id} aria-label={item.title}>
-        <Sprite
+        <Thumbnail
+          video={item.study.video}
           base={base}
           path={"stories/" + item.id + ".svg"}
           loading="lazy"

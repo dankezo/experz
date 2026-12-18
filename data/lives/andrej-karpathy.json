@@ -183,5 +183,24 @@
       "from": 8,
       "story": "Năm 2026, Karpathy thử giao cho AI một phần việc của chính người nghiên cứu. Trong dự án autoresearch, con người đặt mục tiêu và giới hạn thời gian, còn phần mềm tự sửa mã, chạy thử rồi so kết quả. Tháng 5, ông gia nhập Anthropic để nghiên cứu giai đoạn Claude tiếp thu kiến thức nền từ dữ liệu huấn luyện."
     }
-  ]
+  ],
+  "early": {
+    "born": "1986-10-23",
+    "place": "Bratislava, Tiệp Khắc (nay thuộc Slovakia)",
+    "text": "Năm 15 tuổi, Karpathy cùng gia đình chuyển từ Bratislava đến Toronto, Canada. Ông kể trên trang học thuật ở Stanford rằng mình thích viết chương trình chơi game hơn tự chơi. Những trò ông từng thử có cờ vua, Tetris và World of Warcraft. Tại Đại học Toronto, ngoài hai chuyên ngành chính, ông còn học toán như một ngành phụ.",
+    "sources": [
+      {
+        "label": "Wikipedia · Andrej Karpathy",
+        "url": "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+      },
+      {
+        "label": "Hồ sơ cá nhân tại Stanford",
+        "url": "https://cs.stanford.edu/people/karpathy/index.html"
+      },
+      {
+        "label": "Karpathy · Quá trình học tập",
+        "url": "https://karpathy.ai/"
+      }
+    ]
+  }
 }

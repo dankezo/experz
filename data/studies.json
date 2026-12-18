@@ -323,5 +323,30 @@
     "analysis": "Mỗi giai đoạn có thể làm thay đổi lý do tồn tại của giai đoạn sau. Đầu tư vào việc tăng tốc một bước trước khi xác nhận nó còn cần thiết dễ làm cả nhóm giữ lại công việc thừa.",
     "example": "Lấy quy trình báo cáo tuần. Tìm người thực sự đọc từng cột, thử ngưng một cột tùy chọn qua hai kỳ, đo thời gian tiết kiệm và xin phản hồi trước khi tự động điền phần còn lại.",
     "limit": "Không tự ý bỏ yêu cầu pháp lý hay kiểm tra an toàn. Xác nhận phạm vi thay đổi và phương án khôi phục với người phụ trách."
+  },
+  "tan-skeleton": {
+    "analysis": "Trong ví dụ Ember của Tan, chờ một truy vấn ở bước chuyển trang có thể khiến người dùng chỉ thấy màn hình chờ. Tách việc tải từng phần ra giúp họ thấy ngay phần nào đã sẵn sàng, phần nào đang đợi.",
+    "example": "Cho yêu cầu lấy danh sách video chậm thêm ba giây. Trong lúc đó, người đọc vẫn mở được tiểu sử. Chừa chỗ cho ảnh và tiêu đề video ngay từ đầu để nội dung không nhảy khi dữ liệu đến.",
+    "limit": "Thay khung chờ bằng thông báo kèm nút thử lại ngay tại danh sách. Hãy phân biệt danh sách thật sự trống với lỗi tải. Đo riêng thời gian có thể thao tác và thời gian tải xong, vì cảm giác nhanh hơn chưa nói lên tốc độ mạng."
+  },
+  "tan-communication": {
+    "analysis": "“Bạn làm việc cẩu thả” khiến người nghe phải tự đoán vấn đề. “Hai lần chạy gần nhất đều dừng ở bước nhập ngày” cho cả hai người cùng một điểm để bắt đầu. Tan gợi ý lắng nghe và xác nhận mình hiểu đúng trước khi phản hồi.",
+    "example": "“Hai lần chạy gần nhất đều dừng ở bước nhập ngày. Mình lo bản phát hành sẽ bị hoãn vì đội cần kiểm tra đủ luồng đăng ký. Bạn có thể chạy lại với ngày trống và gửi kết quả trước cuộc họp chiều nay không?”",
+    "limit": "Câu cuối nêu rõ thao tác, kết quả cần gửi và thời hạn. Người nhận có thể trả lời hoặc đề xuất một mốc khác. Trong sự cố khẩn cấp, cần nói rõ ngay việc nào phải dừng."
+  },
+  "tan-lead": {
+    "analysis": "Người dẫn dắt kỹ thuật vẫn lập trình nhưng còn phải làm rõ lựa chọn và giúp người khác tiến lên, đôi khi không có quyền quản lý trực tiếp. Tan gợi ý xét khả năng quay lại vai trò cũ khi đứng trước một quyết định nghề nghiệp.",
+    "example": "Xin dẫn dắt một thay đổi nhỏ có hai người cùng làm. Ghi lại lúc phải giải quyết bất đồng, lúc cần gỡ vướng cho đồng đội và phần việc kỹ thuật tự hoàn thành. Cuối kỳ hỏi cả hai người quyết định nào đã giúp họ đỡ phải chờ.",
+    "limit": "Chốt với quản lý quyền quyết định, cách đánh giá và lựa chọn quay lại vị trí cũ. Nếu tổ chức không hỗ trợ quay lại, rủi ro thực tế cao hơn giả định của bài tập."
+  },
+  "tan-interviews": {
+    "analysis": "“Thiết kế ô tìm người.” Trước khi chọn cơ sở dữ liệu, hỏi có bao nhiêu hồ sơ, người dùng tìm theo tên hay nội dung và khi nào dữ liệu phải được cập nhật. Mỗi câu trả lời có thể thay đổi phương án.",
+    "example": "“Với 500 hồ sơ tĩnh, tôi sẽ thử tìm trong trình duyệt. Nếu kho tăng lên hàng triệu mục hoặc phải kiểm tra quyền đọc, tôi chuyển sang dịch vụ tìm kiếm.” Cách trình bày này để người phỏng vấn góp thêm ràng buộc.",
+    "limit": "Nói rõ phần mình biết, phần đang giả định và cách kiểm tra giả định đó. Các con số trong ví dụ chỉ minh họa cách lập luận, không phải ngưỡng hiệu năng áp dụng cho mọi ứng dụng."
+  },
+  "tan-narrowing": {
+    "analysis": "Giả sử tên người dùng có kiểu string hoặc undefined. Khi giao diện vẫn hoạt động nếu thiếu tên, kiểm tra kiểu rồi chọn nhánh hiển thị phù hợp. Khi tác vụ bắt buộc có tên, hàm xác nhận có thể ném lỗi để sau đó TypeScript biết tên đã là chuỗi.",
+    "example": "Thẻ xem trước có thể ghi “Chưa đặt tên”. Khi tạo đường dẫn công khai, hãy dừng và báo thiếu trường. Với hàm xác nhận có chữ ký asserts name is string, kiểm tra ở thời điểm chạy phải thực sự loại được giá trị sai.",
+    "limit": "Có. Kiểu string vẫn cho phép chuỗi rỗng. Nếu cần một tên có nội dung, hãy thêm phép kiểm sau khi bỏ khoảng trắng và một ca thử chỉ gồm dấu cách."
   }
 }

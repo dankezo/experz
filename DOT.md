@@ -30,3 +30,7 @@ Nếu mới chỉ gửi đề xuất, báo đã xếp hàng. Không báo đã xu
 Tra cả kênh cá nhân, trang tác giả, phỏng vấn do đối tác đăng, tài liệu dự án và bài giảng. Ghi rõ nguồn nào không truy cập được. Chạy `python tools/video_queue.py --person ID` sau khi quét, kiểm các video chưa gắn danh tính và tránh gán tất cả sản phẩm của tổ chức cho một người. Xem [quy trình đọc từng đoạn](tools/TRANSCRIPTS.md). Với video dài, đối chiếu cả đầu, giữa và cuối với nguồn. Ghi lại phần đã đọc, phần chỉ có tóm lược và phần còn bỏ sót. Không đánh dấu đọc hết dựa vào mục lục.
 
 Thêm tiểu sử vào `data/lives/{id}.json`, mỗi mốc có nguồn và liên kết liên quan nếu có. Mỗi nguồn mới cần phân tích, ví dụ riêng và giới hạn trong `data/studies.json`. Ghi giây thực vào `data/durations.json`. Lưu ID video phụ cho bài phỏng vấn ở `data/recordings.json`. Đưa các đoạn đã đối chiếu vào đúng một trong các tệp chương, cùng URL của bản chép hoặc bản tóm lược. Giữ văn bản thô ngoài Git. Xem lại trang bài, nút sao chép và mốc YouTube trước khi gửi PR.
+
+## Đọc sâu một hồ sơ
+
+Chạy [quét lịch sử](tools/README.md) với ID người, đối chiếu các loại nguồn trong review và dùng [experz-study](.agents/skills/experz-study/SKILL.md) cho từng bài. Báo số đầu mối, tài liệu chưa ghi chú và bài đã kiểm riêng. Ghi các khoảng trống theo nguồn. Gộp đợt biên tập vào PR để chủ kho duyệt.

@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "andrej-d960b863bf47",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/",
+    "via": "https://karpathy.github.io/",
+    "title": "Lessons learned from manually classifying CIFAR-10",
+    "date": "2011-04-27"
+  },
+  {
+    "id": "andrej-f8ee8fb6dda8",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2012/10/22/state-of-computer-vision/",
+    "via": "https://karpathy.github.io/",
+    "title": "The state of Computer Vision and AI: we are really, really far away.",
+    "date": "2012-10-22"
+  },
+  {
+    "id": "andrej-7543ee25da9d",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2013/11/23/chrome-extension-programming/",
+    "via": "https://karpathy.github.io/",
+    "title": "Chrome Extension Programming: Illustrating a Basic Survival Skill with a Twitter Case Study",
+    "date": "2013-11-23"
+  },
+  {
+    "id": "andrej-8c98160718c1",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2013/11/27/quantifying-hacker-news/",
+    "via": "https://karpathy.github.io/",
+    "title": "Quantifying Hacker News with 50 days of data",
+    "date": "2013-11-27"
+  },
+  {
+    "id": "andrej-2782eae34e00",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/04/26/datascience-weekly-interview/",
+    "via": "https://karpathy.github.io/",
+    "title": "Interview with Data Science Weekly on Neural Nets and ConvNetJS",
+    "date": "2014-04-26"
+  },
+  {
+    "id": "andrej-0a5c17960d52",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/01/switching-to-jekyll/",
+    "via": "https://karpathy.github.io/",
+    "title": "Switching Blog from Wordpress to Jekyll",
+    "date": "2014-07-01"
+  },
+  {
+    "id": "andrej-34461313afac",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/02/visualizing-top-tweeps-with-t-sne-in-Javascript/",
+    "via": "https://karpathy.github.io/",
+    "title": "Visualizing Top Tweeps with t-SNE, in Javascript",
+    "date": "2014-07-02"
+  },
+  {
+    "id": "andrej-ebf8975e6856",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/03/feature-learning-escapades/",
+    "via": "https://karpathy.github.io/",
+    "title": "Feature Learning Escapades",
+    "date": "2014-07-03"
+  },
+  {
+    "id": "andrej-335adb05af04",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/08/03/quantifying-productivity/",
+    "via": "https://karpathy.github.io/",
+    "title": "Quantifying Productivity",
+    "date": "2014-08-03"
+  },
+  {
+    "id": "andrej-4fccd041a35b",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/",
+    "via": "https://karpathy.github.io/",
+    "title": "What I learned from competing against a ConvNet on ImageNet",
+    "date": "2014-09-02"
+  },
+  {
+    "id": "andrej-ccc76d676be4",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/03/30/breaking-convnets/",
+    "via": "https://karpathy.github.io/",
+    "title": "Breaking Linear Classifiers on ImageNet",
+    "date": "2015-03-30"
+  },
+  {
+    "id": "andrej-63d7dedf6dd9",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+    "via": "https://karpathy.github.io/",
+    "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+    "date": "2015-05-21"
+  },
+  {
+    "id": "andrej-81e4a7872bc0",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/10/25/selfie/",
+    "via": "https://karpathy.github.io/",
+    "title": "What a Deep Neural Network thinks about your #selfie",
+    "date": "2015-10-25"
+  },
+  {
+    "id": "andrej-e643ca6b89e7",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/11/14/ai/",
+    "via": "https://karpathy.github.io/",
+    "title": "Short Story on AI: A Cognitive Discontinuity.",
+    "date": "2015-11-14"
+  },
+  {
+    "id": "andrej-9580f2bad9dc",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2016/05/31/rl/",
+    "via": "https://karpathy.github.io/",
+    "title": "Deep Reinforcement Learning: Pong from Pixels",
+    "date": "2016-05-31"
+  },
+  {
+    "id": "andrej-1853af579923",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2016/09/07/phd/",
+    "via": "https://karpathy.github.io/",
+    "title": "A Survival Guide to a PhD",
+    "date": "2016-09-07"
+  },
+  {
+    "id": "andrej-6e7f4c86eeab",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2020/06/11/biohacking-lite/",
+    "via": "https://karpathy.github.io/",
+    "title": "Biohacking Lite",
+    "date": "2020-06-11"
+  },
+  {
+    "id": "andrej-ead67a553b59",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2021/03/27/forward-pass/",
+    "via": "https://karpathy.github.io/",
+    "title": "Short Story on AI: Forward Pass",
+    "date": "2021-03-27"
+  },
+  {
+    "id": "andrej-12faa11def50",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2021/06/21/blockchain/",
+    "via": "https://karpathy.github.io/",
+    "title": "A from-scratch tour of Bitcoin in Python",
+    "date": "2021-06-21"
+  },
+  {
+    "id": "andrej-b6df9df05e02",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2022/03/14/lecun1989/",
+    "via": "https://karpathy.github.io/",
+    "title": "Deep Neural Nets: 33 years ago and 33 years from now",
+    "date": "2022-03-14"
+  },
+  {
+    "id": "andrej-af70afbbbbb0",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+    "via": "https://karpathy.github.io/",
+    "title": "microgpt",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "boris-031cb5c47994",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/2022/09/07/time-and-timing.html",
+    "via": "https://borischerny.com/",
+    "title": "Time and Timing",
+    "date": "2022-09-07"
+  },
+  {
+    "id": "boris-f0730d102410",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/css/sass/ruby/2012/11/11/Automatically-generating-base64-inline-images-with-SASS.html",
+    "via": "https://borischerny.com/",
+    "title": "Automatically Generating Base64 Inline Images With SASS",
+    "date": "2012-11-11"
+  },
+  {
+    "id": "boris-d8c9b4e78b99",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/food/2022/01/17/Dinosaur-food.html",
+    "via": "https://borischerny.com/",
+    "title": "Dinosaur Food: 100 million year old foods we still eat today",
+    "date": "2022-01-17"
+  },
+  {
+    "id": "boris-e821f1011cc5",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript,/typescript/2024/06/19/ES-Modules-Are-A-Mess.html",
+    "via": "https://borischerny.com/",
+    "title": "NPM and NodeJS should do more to make ES Modules easy to use",
+    "date": "2024-06-19"
+  },
+  {
+    "id": "boris-29e1f6263191",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html",
+    "via": "https://borischerny.com/",
+    "title": "The Best Frontend JavaScript Interview Questions (written by a Frontend Engineer)",
+    "date": "2017-06-09"
+  },
+  {
+    "id": "boris-6b2345842138",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/%22functional/programming%22/clojure/scala/haskell/2017/06/09/Lazy-arr.html",
+    "via": "https://borischerny.com/",
+    "title": "Introducing: Lazy Arrays in JavaScript",
+    "date": "2017-06-09"
+  },
+  {
+    "id": "boris-aa36cbcd7d91",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/2017/07/14/The-8-Worst-Things-About-Angular-1.html",
+    "via": "https://borischerny.com/",
+    "title": "Angular 1: 8 Lessons For Designing JavaScript Frameworks",
+    "date": "2017-07-14"
+  },
+  {
+    "id": "boris-8cc32941c477",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/2021/03/13/Data-Fetching.html",
+    "via": "https://borischerny.com/",
+    "title": "Data Management on the Web Still Sucks",
+    "date": "2021-03-13"
+  },
+  {
+    "id": "boris-cf7003f26da9",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/2017/12/26/JavaScript-in-2017.html",
+    "via": "https://borischerny.com/",
+    "title": "JavaScript in 2017: Year in Review, Predictions for 2018",
+    "date": "2017-12-26"
+  },
+  {
+    "id": "boris-6647420dbb38",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/react/2018/08/10/On-Derived-State.html",
+    "via": "https://borischerny.com/",
+    "title": "On Derived State",
+    "date": "2018-08-10"
+  },
+  {
+    "id": "boris-ba7aa73a80fc",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/reactjs/2017/10/30/Towards-a-safer-redux.html",
+    "via": "https://borischerny.com/",
+    "title": "Towards a Safer Redux",
+    "date": "2017-10-30"
+  },
+  {
+    "id": "boris-3d2d642278fd",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/philosophy/of/programming/2019/09/08/On-Contagion.html",
+    "via": "https://borischerny.com/",
+    "title": "On Contagion",
+    "date": "2019-09-08"
+  },
+  {
+    "id": "boris-a3070a6f445d",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/tech/2023/12/10/Working-Remotely.html",
+    "via": "https://borischerny.com/",
+    "title": "Learning to work (very) remotely",
+    "date": "2023-12-10"
+  },
+  {
+    "id": "boris-021041bac021",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/typescript/javascript/%22functional/programming%22/scala/haskell/2017/07/14/Options-in-TypeScript.html",
+    "via": "https://borischerny.com/",
+    "title": "Options in TypeScript",
+    "date": "2017-07-14"
+  },
+  {
+    "id": "boris-01c217bb170c",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/typescript/react/2019/12/24/Use-unions-of-objects.html",
+    "via": "https://borischerny.com/",
+    "title": "React+TypeScript: Use unions of objects for props",
+    "date": "2019-12-24"
+  },
+  {
+    "id": "boris-544418c48984",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/writing/2019/05/26/Tips-For-Writing-A-Technical-Book.html",
+    "via": "https://borischerny.com/",
+    "title": "13 Tips for Writing a Technical Book",
+    "date": "2019-05-26"
+  },
+  {
+    "id": "lauren-81d49ccfde2a",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/applying-the-adapter-pattern-for-analytics-in-ember-dot-js-apps",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Applying the Adapter Pattern for Analytics in Ember.js Apps",
+    "date": null
+  },
+  {
+    "id": "lauren-d83d2f22e219",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/black-swans-what-they-can-teach-us-about-the-future",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Black Swans: What They Can Teach Us about the Future",
+    "date": null
+  },
+  {
+    "id": "lauren-895c4b795681",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/boston-ember-dot-js-lazy-loading-videos",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Boston Ember.js - Lazy Loading Videos",
+    "date": null
+  },
+  {
+    "id": "lauren-d18c45e62ec1",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/codeeurope-2017-monoliths-to-services-with-elixir-and-phoenix",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Code Europe 2017 · Monoliths to Services with Elixir and Phoenix",
+    "date": null
+  },
+  {
+    "id": "lauren-a30f77a3f165",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/dotjs-2018-learning-to-love-type-systems",
+    "via": "https://www.no.lol/speaking/",
+    "title": "dotJS 2018 · Learning to Love Type Systems",
+    "date": null
+  },
+  {
+    "id": "lauren-57e67c8784f2",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/elixirconf-2016-from-front-end-to-full-stack-with-elixir-and-phoenix",
+    "via": "https://www.no.lol/speaking/",
+    "title": "ElixirConf 2016 · From Front End to Full Stack",
+    "date": null
+  },
+  {
+    "id": "lauren-419ab8a40c54",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/embercamp-2016-i-can-write-my-app-with-no-handlebars-declarative-templating-in-ember",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberCamp 2016 · Declarative Templating in Ember",
+    "date": null
+  },
+  {
+    "id": "lauren-fecb4466d8cf",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2015-ambitious-ux-for-ambitious-apps",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2015 · Ambitious UX for Ambitious Apps",
+    "date": null
+  },
+  {
+    "id": "lauren-5e4f4a6256d9",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2016-idiomatic-ember-finding-the-sweet-spot-of-performance-and-productivity",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2016 · Idiomatic Ember",
+    "date": null
+  },
+  {
+    "id": "lauren-a4cd7f6f4904",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2016-idiomatic-ember-speaker-notes",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "EmberConf 2016 – Idiomatic Ember (Speaker Notes)",
+    "date": null
+  },
+  {
+    "id": "lauren-4be3ed78559f",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2017-confessions-of-an-ember-addon-author",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2017 · Confessions of an Ember Addon Author",
+    "date": null
+  },
+  {
+    "id": "lauren-157cc6ac6ff7",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberfest-2017-ember-at-netflix",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "EmberFest 2017 - Ember @ Netflix",
+    "date": null
+  },
+  {
+    "id": "lauren-a806060f8bbc",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/just-use-any-js-dot-la-edition",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Just Use Any: js.la Edition",
+    "date": null
+  },
+  {
+    "id": "lauren-3be029977935",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/melbjs-march-2015-the-ember-developer-experience",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "MelbJS March 2015 – The Ember Developer Experience",
+    "date": null
+  },
+  {
+    "id": "lauren-fb496b22f173",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/swipe-left-uncaught-typeerror-learning-to-love-type-systems",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Swipe Left · Learning to Love Type Systems",
+    "date": null
+  },
+  {
+    "id": "lauren-c40f29796249",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/the-science-of-ice-cream",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "The Science of Ice Cream",
+    "date": null
+  },
+  {
+    "id": "lauren-6a2a0ef30a47",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/tsconf-2019-just-use-any-how-to-win-colleagues-and-influence-your-boss",
+    "via": "https://www.no.lol/speaking/",
+    "title": "TSConf 2019 · Just Use Any",
+    "date": null
+  },
+  {
+    "id": "lauren-4bca902bbcac",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://vimeo.com/190951820",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Øredev — Idiomatic Ember: Finding the Sweet Spot of Performance & Productivity",
+    "date": "2016-03-03"
+  },
+  {
+    "id": "lauren-9a53f3a70336",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://vimeo.com/191064998",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Øredev — Declarative Templating in Ember.js",
+    "date": "2016-03-04"
+  },
+  {
+    "id": "lauren-017bf7c5e482",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-09-25-ember-js-and-html5-drag-and-drop/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js and HTML5 Drag and Drop",
+    "date": "2014-09-25"
+  },
+  {
+    "id": "lauren-8c57834a93c6",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-13-using-highcharts-js-in-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Using Highcharts.js in an Ember app",
+    "date": "2014-11-13"
+  },
+  {
+    "id": "lauren-f5413fd1e4fa",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-15-slack-style-loading-messages-in-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Slack-style loading messages in an Ember app",
+    "date": "2014-11-15"
+  },
+  {
+    "id": "lauren-2ee2163315c1",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-19-ember-simple-text-search-computed-property-macro/",
+    "via": "https://www.no.lol/",
+    "title": "Ember – Simple text search computed property macro",
+    "date": "2014-11-19"
+  },
+  {
+    "id": "lauren-ad839261a666",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-21-ember-js-detecting-if-a-dom-element-is-in-the-viewport/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Detecting if a DOM Element is in the Viewport",
+    "date": "2014-11-21"
+  },
+  {
+    "id": "lauren-bca2608fe1de",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-30-adding-flash-messages-to-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Adding Flash Messages to an Ember App",
+    "date": "2014-11-30"
+  },
+  {
+    "id": "lauren-eb392bfc2bea",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-14-lazy-loading-videos-in-ember/",
+    "via": "https://www.no.lol/",
+    "title": "Lazy Loading Videos in Ember",
+    "date": "2014-12-14"
+  },
+  {
+    "id": "lauren-af6514f34e3c",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-22-submit-an-ember-textarea-with-command-or-ctrl-enter/",
+    "via": "https://www.no.lol/",
+    "title": "Submit an Ember TextArea with Command or Ctrl + Enter",
+    "date": "2014-12-22"
+  },
+  {
+    "id": "lauren-f567cde4764a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/",
+    "via": "https://www.no.lol/",
+    "title": "My 2014 in Review — Or How I Beat Impostor Syndrome",
+    "date": "2014-12-28"
+  },
+  {
+    "id": "lauren-b6d9e0b63564",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-01-16-ember-js-reactive-programming-computed-properties-and-observers/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js & Reactive Programming — Computed Properties and Observers",
+    "date": "2015-01-16"
+  },
+  {
+    "id": "lauren-3906d178b15a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-04-10-the-importance-of-being-experience-first/",
+    "via": "https://www.no.lol/",
+    "title": "The Importance of Being Experience First",
+    "date": "2015-04-10"
+  },
+  {
+    "id": "lauren-e2db37ef943a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-04-17-creating-an-ember-cli-addon-detecting-ember-js-components-entering-or-leaving-the-viewport/",
+    "via": "https://www.no.lol/",
+    "title": "Creating an Ember CLI addon — Detecting Ember.js Components Entering or Leaving the Viewport",
+    "date": "2015-04-17"
+  },
+  {
+    "id": "lauren-f787282e7a86",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-06-01-declarative-breadcrumb-navigation-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Declarative Breadcrumb Navigation in Ember.js",
+    "date": "2015-06-01"
+  },
+  {
+    "id": "lauren-1215fa57ee38",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-08-07-applying-the-adapter-pattern-for-analytics-in-ember-js-apps/",
+    "via": "https://www.no.lol/",
+    "title": "Applying the Adapter Pattern for Analytics in Ember.js Apps",
+    "date": "2015-08-07"
+  },
+  {
+    "id": "lauren-108cccf967de",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-11-16-ember-js-functional-programming-and-the-observer-effect/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Functional Programming and the Observer Effect",
+    "date": "2015-11-16"
+  },
+  {
+    "id": "lauren-e7598da91f9f",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-12-03-ember-js-goodbye-mvc/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Goodbye MVC",
+    "date": "2015-12-03"
+  },
+  {
+    "id": "lauren-e34595dfdf6f",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-01-13-warning-breaking-changes/",
+    "via": "https://www.no.lol/",
+    "title": "Warning — Breaking Changes",
+    "date": "2016-01-13"
+  },
+  {
+    "id": "lauren-e4a553c00a3b",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-04-21-declarative-templating-in-ember-with-composable-helpers/",
+    "via": "https://www.no.lol/",
+    "title": "Declarative Templating in Ember with Composable Helpers",
+    "date": "2016-04-21"
+  },
+  {
+    "id": "lauren-1c842c268df2",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-04-21-route-closure-actions-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Route Closure Actions in Ember.js",
+    "date": "2016-04-21"
+  },
+  {
+    "id": "lauren-e0c1c42a2d62",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-06-17-bringing-ecto-changesets-into-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Bringing Ecto Changesets into Ember.js",
+    "date": "2016-06-17"
+  },
+  {
+    "id": "lauren-a02660f998a6",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-06-28-component-dependency-injection-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Component dependency injection in Ember.js",
+    "date": "2016-06-28"
+  },
+  {
+    "id": "lauren-b4e484e9db10",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-08-12-rise-from-the-ashes-incremental-apis-with-phoenix/",
+    "via": "https://www.no.lol/",
+    "title": "Rise From the Ashes — Incremental APIs With Phoenix",
+    "date": "2016-08-12"
+  },
+  {
+    "id": "lauren-0595a6b70bb3",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2017-05-30-i-am-still-learning/",
+    "via": "https://www.no.lol/",
+    "title": "I Am Still Learning",
+    "date": "2017-05-30"
+  },
+  {
+    "id": "lauren-9b0227f4d647",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2018-02-28-commit-to-commit/",
+    "via": "https://www.no.lol/",
+    "title": "Commit to Commit",
+    "date": "2018-02-28"
+  },
+  {
+    "id": "lauren-2540e2b67f0e",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2018-10-28-exploring-the-strongly-typed-graph/",
+    "via": "https://www.no.lol/",
+    "title": "Exploring the Strongly Typed Graph",
+    "date": "2018-10-28"
+  },
+  {
+    "id": "lauren-1c7d27b7469e",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2019-03-16-medium-to-gatsby/",
+    "via": "https://www.no.lol/",
+    "title": "Migrating from Medium to Gatsby",
+    "date": "2019-03-17"
+  },
+  {
+    "id": "lauren-503316ca0508",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+    "via": "https://www.no.lol/",
+    "title": "Does It Spark Joy?",
+    "date": "2020-02-17"
+  },
+  {
+    "id": "lauren-796cda70a05a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
+    "via": "https://www.no.lol/",
+    "title": "This Time Is Different",
+    "date": "2020-05-12"
+  },
+  {
+    "id": "lauren-bd170740233e",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5_Xj7okmauc",
+    "via": "https://www.no.lol/speaking/",
+    "title": "RubyConf — Building the World's Largest Studio at Netflix",
+    "date": "2018-03-08"
+  },
+  {
+    "id": "lauren-d1a5f9f5ba11",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=CPECnlUwk-c",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Reactathon — Learning to Love Type Systems",
+    "date": "2018-09-08"
+  },
+  {
+    "id": "lauren-ef47339f3305",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LtrXwX81CPE",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Netflix UI JS Talks — Ambitious UIs for Pitch to Play Workflows",
+    "date": "2019-11-13"
+  },
+  {
+    "id": "lauren-64e2a382aebb",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=TlU0m18Pr-Y",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Ambitious UX for Ambitious Apps",
+    "date": "2015-03-03"
+  },
+  {
+    "id": "lauren-3d4a76de9a87",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ZWhrlOWjbqU",
+    "via": "https://www.no.lol/speaking/",
+    "title": "js.la Meetup — Just Use Any: js.la Edition",
+    "date": "2020-01-30"
+  },
+  {
+    "id": "lauren-d873e547d08a",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ZpM4cV7rfj0",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberCamp — I Can Write My App with no Handlebars",
+    "date": "2016-07-12"
+  },
+  {
+    "id": "lauren-5191f05b07fd",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=cj07Fwzamy0",
+    "via": "https://www.no.lol/speaking/",
+    "title": "dotJS — Learning to Love Type Systems",
+    "date": "2018-11-28"
+  },
+  {
+    "id": "lauren-9b2e33dd9f78",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=g2ATsmnkjbs",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Code Europe — Monoliths to Services with Elixir & Phoenix",
+    "date": "2017-05-25"
+  },
+  {
+    "id": "lauren-8cefa7d18abc",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=lP9ap-AKBAM",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Idiomatic Ember: Finding the Sweet Spot of Performance & Productivity",
+    "date": "2016-03-30"
+  },
+  {
+    "id": "lauren-e6ccfa5bb23b",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ln_DvmQsvis",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Confessions of an Ember Addon Author",
+    "date": "2017-03-29"
+  },
+  {
+    "id": "lauren-4924cce9b3e3",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=p5Hwb1YbNMY",
+    "via": "https://www.no.lol/speaking/",
+    "title": "TSConf — Just Use Any: How to Win Colleagues & Influence Your Boss",
+    "date": "2019-10-11"
+  },
+  {
+    "id": "lauren-641a88d9754f",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=r4ulu8wo_GI",
+    "via": "https://www.no.lol/speaking/",
+    "title": "ElixirConf — From Front End to Full Stack",
+    "date": "2016-09-02"
+  },
+  {
+    "id": "lauren-fd6e335bd318",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=y3uXazpAdwo",
+    "via": "https://www.no.lol/speaking/",
+    "title": "React Rally — Learning to Love Type Systems",
+    "date": "2018-08-17"
+  },
+  {
+    "id": "lauren-678cda3dd5fe",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zlZdOwAWcbo",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Erlang and Elixir Factory — From Front End to Full Stack",
+    "date": "2017-03-23"
+  },
+  {
+    "id": "ryan-2f7a3b7f3e64",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/LaTeX-escapism/",
+    "via": "https://hyperbo.la/w/",
+    "title": "LaTeX Escapism",
+    "date": "2023-08-26"
+  },
+  {
+    "id": "ryan-804937dabbbd",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/agents-agents-agents/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Agent Utilization Is the New Performance Ceiling",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-e0f2a4adbc29",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/artichoke-pernosco/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Debugging an mruby Heap Corruption in Artichoke with Pernosco",
+    "date": "2021-09-19"
+  },
+  {
+    "id": "ryan-f64a1badbef7",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/aws-org-chart/",
+    "via": "https://hyperbo.la/w/",
+    "title": "AWS Is Your Org Chart",
+    "date": "2018-10-27"
+  },
+  {
+    "id": "ryan-da3bd7ccef4f",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/cactus-harvesting/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Cactus Harvesting: Cycle-Aware Reference Counting in Rust",
+    "date": "2019-07-15"
+  },
+  {
+    "id": "ryan-0b25f5f5f4e1",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/chatgpt-4000/",
+    "via": "https://hyperbo.la/w/",
+    "title": "I Wrote 4,000 Lines of Code with ChatGPT in a Weekend",
+    "date": "2023-06-13"
+  },
+  {
+    "id": "ryan-b7b44781598a",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/code-is-not-the-artifact/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Stop Treating Code as the Artifact",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-6138c764925b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/code-reds-need-maintenance-loops/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Code Reds Need Maintenance Loops",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "ryan-bcb4deb22efe",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/codex-copypasta/",
+    "via": "https://hyperbo.la/w/",
+    "title": "It’s Not Codex, It’s Codex/GPT-5-Codex",
+    "date": "2025-12-13"
+  },
+  {
+    "id": "ryan-ef654a74cd7b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/coding-agents-for-technical-non-engineers/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Coding Agents for Technical Non-Engineers",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "ryan-c802ca1ea9cd",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/debazeling/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Debazeling the blog",
+    "date": "2025-08-03"
+  },
+  {
+    "id": "ryan-9e882c22b852",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/do-the-simplest-thing/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Do the Simplest Thing That Could Possibly Work",
+    "date": "2023-08-25"
+  },
+  {
+    "id": "ryan-7c8d9f46d23b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/engineering-finance-partnership/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Productive Engineering–Finance Partnership",
+    "date": "2018-10-27"
+  },
+  {
+    "id": "ryan-e05dc5b75bd0",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/feedback-windows/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Feedback Windows",
+    "date": "2023-06-14"
+  },
+  {
+    "id": "ryan-09f298b07911",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/harness-engineering-the-blog-build/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Harness Engineering the Blog Build (Again)",
+    "date": "2026-02-17"
+  },
+  {
+    "id": "ryan-50d3061c66b2",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/harness-engineering-the-homelab/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Harness Engineering the Homelab",
+    "date": "2026-08-30"
+  },
+  {
+    "id": "ryan-105735e04fa3",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/iterator-destiny/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Ruby Enumerable: Manifest Destiny",
+    "date": "2025-08-10"
+  },
+  {
+    "id": "ryan-22ba4e749c3d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/lazy-prompt-rustsec/",
+    "via": "https://hyperbo.la/w/",
+    "title": "A Lazy Prompt Turned Into a RustSec Advisory",
+    "date": "2026-03-30"
+  },
+  {
+    "id": "ryan-25e2d2f0b032",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/nemawashi/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Senior Engineers Build Consensus",
+    "date": "2019-03-03"
+  },
+  {
+    "id": "ryan-9bdcb24e4fe0",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/production-function-changed/",
+    "via": "https://hyperbo.la/w/",
+    "title": "The Production Function Changed",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-2a5939e48940",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/reflections-on-learning-rust/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Reflections on Learning Rust By Building Punchtop",
+    "date": "2019-01-27"
+  },
+  {
+    "id": "ryan-9bcaba034bed",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/robot-vacuum-canary-tailscale/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Enabling Codex to Upgrade My Robot Vacuum",
+    "date": "2026-04-19"
+  },
+  {
+    "id": "ryan-2e0ad19cc1cc",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/scaling-bespoke-work-with-agents/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Scaling Bespoke Work With Agents",
+    "date": "2026-08-27"
+  },
+  {
+    "id": "ryan-b08db1a87c0d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/scaling-impact-senior-staff/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Scaling Myself by Letting My Team Fail",
+    "date": "2023-07-27"
+  },
+  {
+    "id": "ryan-061cd3141b04",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/secrets-in-parameter-store-postmortem/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Postmortem: 502s During Parameter Store Rollout",
+    "date": "2018-11-16"
+  },
+  {
+    "id": "ryan-d7bec012d531",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/service-mesh/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Service meshes are organization tools, not technical ones",
+    "date": "2025-08-03"
+  },
+  {
+    "id": "ryan-c50f5f197cc5",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/social-coding-2018/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Social Coding 2018 Recap",
+    "date": "2018-12-28"
+  },
+  {
+    "id": "ryan-527f103c8173",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/software-work-not-scheduled/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Software Work Is No Longer Scheduled",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-5d7ab39d3224",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/source-level-polymorphism/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Source-level Polymorphism in Rust",
+    "date": "2020-12-24"
+  },
+  {
+    "id": "ryan-909dbfcc74f2",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/sprint-log-2019-03-08/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Sprint Log, 2019-03-08",
+    "date": "2019-03-09"
+  },
+  {
+    "id": "ryan-d834f999d537",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/synthesis/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Communicating with the Synthesis Step",
+    "date": "2019-08-20"
+  },
+  {
+    "id": "ryan-6042c0538d8b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/tell-the-model-how-to-work/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Tell the Model How to Work, Not What to Do",
+    "date": "2026-08-31"
+  },
+  {
+    "id": "ryan-ca0cbc9c6933",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/terraform-blue-green/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Blue-Green Deployments With Autoscaling Groups and Terraform",
+    "date": "2018-11-05"
+  },
+  {
+    "id": "ryan-4bc56ec2926d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/the-conjoined-villages/",
+    "via": "https://hyperbo.la/w/",
+    "title": "The Conjoined Villages: Baarle-Hertog and Baarle-Nassau",
+    "date": "2019-06-29"
+  },
+  {
+    "id": "ryan-5f3115598f74",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/token-mandates/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Please Go Brr, on Token Mandates",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "ryan-476903ea910c",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/tool-discovery/",
+    "via": "https://hyperbo.la/w/",
+    "title": "MCP Solves Tool Discovery for LLMs",
+    "date": "2025-08-10"
+  },
+  {
+    "id": "ryan-34362ce6a93b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/what-does-it-mean-to-do-a-good-job/",
+    "via": "https://hyperbo.la/w/",
+    "title": "What Does It Mean to Do a Good Job?",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "ryan-6dc1ecc55a87",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/winding-down-artichoke-ruby/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Winding Down Artichoke Ruby",
+    "date": "2026-02-15"
+  }
+]

@@ -64,3 +64,54 @@ test("source editions bind to a published PR and a source revision", () => {
     assert.ok(e.version >= 1 && e.vi.trim());
   }
 });
+
+test("reading guides, source-only material and appearances have distinct, traceable entries", () => {
+  const read = (name) =>
+    JSON.parse(readFileSync("data/" + name + ".json", "utf8"));
+  const lives = loadLives(items);
+  const ids = new Set(items.map((i) => i.id));
+  const seen = new Set(items.map((i) => i.person + "|" + i.url));
+  assert.deepEqual(new Set(Object.keys(read("guides"))), ids);
+  for (const { study, id } of items) {
+    assert.ok(study.guide.length >= 2, id);
+    for (const [title, body] of study.guide) {
+      assert.ok(title.trim() && body.trim(), id);
+      assert.doesNotMatch(body, /@[ael]\b/, id);
+    }
+  }
+  for (const entry of read("library")) {
+    const key = entry.person + "|" + entry.url;
+    assert.ok(!ids.has(entry.id) && !seen.has(key), entry.url);
+    assert.ok(lives[entry.person] && entry.title.trim());
+    for (const url of [entry.url, entry.via])
+      assert.equal(new URL(url).protocol, "https:");
+    assert.ok(["writing", "slides", "video"].includes(entry.kind));
+    ids.add(entry.id);
+    seen.add(key);
+  }
+  for (const e of read("upcoming")) {
+    assert.doesNotThrow(
+      () => new Intl.DateTimeFormat("en", { timeZone: e.timeZone }),
+    );
+    assert.equal(new Date(e.date).toISOString().slice(0, 10), e.date);
+    assert.ok(
+      e.checked <= e.date && e.people.length && e.people.every((p) => lives[p]),
+    );
+    assert.equal(new URL(e.url).protocol, "https:");
+  }
+  for (const life of Object.values(lives)) {
+    if (!life?.early) continue;
+    assert.ok(
+      life.early.text &&
+        life.early.sources.length &&
+        life.early.sources.every(
+          (s) => s.label && new URL(s.url).protocol === "https:",
+        ),
+    );
+    if (life.early.born)
+      assert.equal(
+        new Date(life.early.born).toISOString().slice(0, 10),
+        life.early.born,
+      );
+  }
+});

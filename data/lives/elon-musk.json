@@ -174,5 +174,20 @@
       "from": 8,
       "story": "Thương vụ Twitter đưa Musk trở lại điều hành một nền tảng Internet quy mô lớn. Từ năm 2023, ông đồng thời lãnh đạo xAI, công ty phát triển Grok. Hai thương vụ liên tiếp sau đó đưa mạng xã hội X và xAI về cùng SpaceX. Trong hồ sơ năm 2026, doanh nghiệp tên lửa mà Musk khởi lập đã có thêm một mảng kinh doanh AI."
     }
-  ]
+  ],
+  "early": {
+    "born": "1971-06-28",
+    "place": "Pretoria, Nam Phi",
+    "text": "Musk lớn lên ở Nam Phi đúng lúc máy tính cá nhân bắt đầu phổ biến. Ông kể đã dành dụm tiền và thuyết phục cha mua chiếc Commodore VIC-20. Những cuốn sách đi kèm là giáo trình lập trình đầu tiên của ông. Khi biết tạp chí mua mã chương trình, ông viết và bán hai chương trình, trong đó có trò chơi không gian Blastar. Năm 1989, ông rời Nam Phi sang Canada.",
+    "sources": [
+      {
+        "label": "Wikipedia · Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "label": "Wharton · Phỏng vấn về máy tính đầu tiên",
+        "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/entrepreneur-elon-musk-why-its-important-to-pinch-pennies-on-the-road-to-riches/"
+      }
+    ]
+  }
 }

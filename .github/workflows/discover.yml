@@ -27,12 +27,16 @@ jobs:
         with:
           path: |
             .experz/state.json
+            .experz/archives.json
             .experz/health-cache.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             watch-v1-${{ github.ref_name }}-
       - name: Scan feeds and public pages
         run: python tools/experz.py discover > scan.json
+      - name: Backfill public author archives and conference recordings
+        if: always()
+        run: python tools/archives.py
       - name: Reconcile video sources and missing transcript work
         if: always()
         run: python tools/video_queue.py
@@ -45,6 +49,7 @@ jobs:
           name: discovery-review
           path: |
             .experz/candidates.json
+            .experz/archives.json
             .experz/video-queue.json
             .experz/health.json
           include-hidden-files: true
@@ -55,5 +60,6 @@ jobs:
         with:
           path: |
             .experz/state.json
+            .experz/archives.json
             .experz/health-cache.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}

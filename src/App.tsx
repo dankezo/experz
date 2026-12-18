@@ -1,5 +1,12 @@
+import {
+  archive,
+  ArchiveReader,
+  Library,
+  Calendar,
+  ProfileLinks,
+} from "./Library";
 import { SourceReader } from "./SourceReader";
-import { Sprite } from "./Sprite";
+import { Sprite, Thumbnail } from "./Sprite";
 import { depth, Study, Journey, LessonVideo, videoFrom, clock } from "./Depth";
 import {
   useEffect,
@@ -31,7 +38,6 @@ import {
   GitCompareArrows,
   FileJson2,
   CheckCircle2,
-  Terminal,
   ExternalLink,
   SquareDashedMousePointer,
   BrainCircuit,
@@ -143,6 +149,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   const search = useRef<HTMLInputElement>(null);
   const modal = useRef<HTMLDialogElement>(null);
   const [page, id, tab = "0"] = route.split("/");
+  const original = archive.find((a) => a.id === id);
   const person = experts.find((p) => p.id === id);
   const lesson = cards.find((c) => c.id === id);
   const article = items.find((a) => a.id === id);
@@ -196,6 +203,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     if (lesson) track(uniq([lesson.id, ...recent]).slice(0, 8));
     document.title =
       ((article && (lang === "vi" ? article.headline : article.title)) ||
+        original?.title ||
         lesson?.title ||
         person?.name ||
         navNames[nav.indexOf(page)] ||
@@ -279,7 +287,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     );
   }
   const active =
-    page === "discover" || page === "person"
+    page === "discover" || page === "person" || page === "original"
       ? 0
       : page === "lesson"
         ? 1
@@ -375,6 +383,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             a.note,
             a.locator,
             a.study.analysis,
+            ...(a.study.guide || []).flat(),
             a.study.example,
             ...a.study.chapters.flatMap((c) => [c.title, c.note]),
           ]) &&
@@ -412,7 +421,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {list.map((c) => (
           <article key={c.id} className="row" style={styleFor(c.person)}>
             <a href={"#lesson/" + c.id}>
-              <Sprite
+              <Thumbnail
+                video={videoFrom(c.source.url)?.id}
                 base={base}
                 className="art lessonArt"
                 width={144}
@@ -604,47 +614,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   }
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
-      tree = [...all].sort((a, b) => a.level - b.level);
-    const feed = items.filter((a) => a.person === p.id);
-    const videos = feed.filter((a) => a.study.video);
-    const standalone = all.filter((c) => {
-      const v = videoFrom(c.source.url);
-      return v && !videos.some((a) => a.study.video === v.id);
-    });
-    const films =
-      videos.length +
-      new Set(standalone.map((c) => videoFrom(c.source.url)?.id)).size;
-    const groupItems = (kind: Activity["kind"]) =>
-      kind === "video" ? videos : feed.filter((a) => a.kind === kind);
-    const count = feed.length + all.length;
-    const library = feed.flatMap((a) =>
-      a.study.chapters.map((c) => ({ ...c, item: a })),
-    );
-    const lessonsFound = tree.filter((c) =>
-      match(query, [
-        c.title,
-        c.summary,
-        c.topic,
-        ...c.steps,
-        ...c.tools.map((l) => l.label),
-      ]),
-    );
-    const sourcesFound = feed.filter((a) =>
-      match(query, [
-        a.headline,
-        a.title,
-        a.note,
-        a.study.analysis,
-        a.study.example,
-      ]),
-    );
-    const notesFound = library.filter((c) =>
-      match(query, [c.title, c.note, c.item.title, c.item.headline]),
-    );
-    const groups = ["post", "talk", "video"] as const;
-    const show = (a: Activity) => (
-      <Story key={a.id} item={a} base={base} expert={p} lang={lang} />
-    );
+      feed = items.filter((a) => a.person === p.id);
+    const names = [t.lessons, depth(lang)[0]];
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
@@ -660,222 +631,52 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             </h1>
             <b>{p.role}</b>
             <p>{p.bio}</p>
-            <div className="profileCounts">
-              {[
-                [1, count, t.lessons],
-                [2, feed.filter((a) => a.kind === "post").length, w.post],
-                [4, films, w.video],
-              ].map(([key, num, name]) => (
-                <a href={"#person/" + p.id + "/" + key} key={key}>
-                  <strong>{num}</strong>
-                  {name}
-                </a>
-              ))}
-            </div>
+
             <div className="bioLinks">
               <CopyAgent lang={lang} base={base} person={p} lessons={all} />
-              {links(p.links.slice(0, 3))}
+              <ProfileLinks
+                list={[
+                  ...p.links,
+                  ...all.flatMap((c) => c.tools),
+                  ...feed.flatMap((a) => a.resources || []),
+                ]}
+                lang={lang}
+              />
             </div>
           </div>
         </div>
+        <Calendar p={p} lang={lang} />
         <div className="tabs">
-          {[0, 8, 1, 2, 3, 4, 5, 6, 7].map((i) => {
-            const x = [
-              t.overview,
-              t.lessons,
-              w.post,
-              w.talk,
-              w.video,
-              "Agent",
-              t.links,
-              t.sources,
-              depth(lang)[0],
-            ][i];
+          {[1, 8].map((n, i) => {
+            const current = n === 8 ? tab === "8" : tab !== "8";
             return (
               <a
-                key={x}
-                href={"#person/" + p.id + "/" + i}
-                aria-current={Number(tab) === i ? "page" : undefined}
-                className={Number(tab) === i ? "active" : ""}
+                key={n}
+                href={"#person/" + p.id + "/" + n}
+                aria-current={current ? "page" : undefined}
+                className={current ? "active" : ""}
               >
-                {x}
+                {names[i]}
               </a>
             );
           })}
         </div>
-
-        {tab === "0" && (
-          <>
-            <div className="starter">
-              {heading(
-                t.lessons + " · " + count,
-                <a href={"#person/" + p.id + "/1"}>
-                  {t.seeAll} <ArrowRight size={16} />
-                </a>,
-              )}
-              {lessonRows(tree.slice(0, 2))}
-            </div>
-            <Journey expert={p} lang={lang} items={items} />
-            {groups.map((kind, i) => {
-              const group =
-                kind === "video"
-                  ? videos.filter((a) => a.kind === "video")
-                  : groupItems(kind);
-              return (
-                <div key={kind} className="group">
-                  {heading(
-                    w[kind] + " · " + (kind === "video" ? films : group.length),
-                    <a href={"#person/" + p.id + "/" + (i + 2)}>
-                      {t.seeAll} <ArrowRight size={16} />
-                    </a>,
-                  )}
-                  <div className="stream">{group.slice(0, 2).map(show)}</div>
-                </div>
-              );
-            })}
-          </>
-        )}
-        {tab === "8" && <Journey expert={p} lang={lang} items={items} full />}
-        {tab === "1" && (
-          <>
-            {heading(
-              t.lessons,
-              <small>
-                {[...all, ...feed].filter((c) => done.includes(c.id)).length} /{" "}
-                {count}
-              </small>,
-            )}
-            {searchBox}
-            <div className="contentsLinks">
-              {[
-                [t.techniques, lessonsFound.length, "methods"],
-                [depth(lang)[4], sourcesFound.length, "sources"],
-                [depth(lang)[6], notesFound.length, "moments"],
-              ].map(([label, n, key]) => (
-                <button
-                  key={key}
-                  disabled={!n}
-                  onClick={() =>
-                    document
-                      .getElementById(String(key))
-                      ?.scrollIntoView({ block: "start" })
-                  }
-                >
-                  <b>{n}</b>
-                  {label}
-                </button>
-              ))}
-            </div>
-            {!lessonsFound.length &&
-              !sourcesFound.length &&
-              !notesFound.length &&
-              nothing}
-            <div id="methods">{lessonRows(lessonsFound)}</div>
-            {!!sourcesFound.length &&
-              heading(depth(lang)[4] + " · " + sourcesFound.length)}
-            <div id="sources" className="studyIndex">
-              {sourcesFound.map((a) => (
-                <a href={"#read/" + a.id} key={a.id}>
-                  <Sprite
-                    base={base}
-                    path={"stories/" + a.id + ".svg"}
-                    width={76}
-                    height={51}
-                    alt=""
-                  />
-                  <span>
-                    <small>
-                      {w[a.kind]} · {a.date || w.undated}
-                    </small>
-                    {done.includes(a.id) && "✓ "}
-                    {lang === "vi" ? a.headline : a.title}
-                  </span>
-                  <ChevronRight size={16} />
-                </a>
-              ))}
-            </div>
-            {!!notesFound.length && (
-              <>
-                {heading(depth(lang)[6] + " · " + notesFound.length + " · VI")}
-                <div id="moments" className="studyIndex">
-                  {notesFound.map((c) => (
-                    <a
-                      href={"#read/" + c.item.id + "/" + c.time}
-                      key={c.item.id + c.time}
-                    >
-                      <b>{clock(c.time)}</b>
-                      <span>
-                        <small>{c.item.headline}</small>
-                        {c.title}
-                      </span>
-                      <ChevronRight size={16} />
-                    </a>
-                  ))}
-                </div>
-              </>
-            )}
-          </>
-        )}
-        {groups.map(
-          (kind, i) =>
-            String(i + 2) === tab && (
-              <div key={kind}>
-                {kind === "video" &&
-                  heading(
-                    w.video + " · " + films,
-                    <small>
-                      {depth(lang)[6]} · {library.length}
-                    </small>,
-                  )}
-                <div className="stream">{groupItems(kind).map(show)}</div>
-                {kind === "video" && standalone.length > 0 && (
-                  <>
-                    {heading(standalone[0].source.title)}
-                    {lessonRows(standalone)}
-                  </>
-                )}
-              </div>
-            ),
-        )}
-        {tab === "6" &&
-          links([
-            ...p.links,
-            ...all.flatMap((c) => c.tools),
-            ...feed.flatMap((a) => a.resources || []),
-          ])}
-        {tab === "7" &&
-          links(feed.map((a) => ({ label: a.title, url: "#read/" + a.id })))}
-        {tab === "7" &&
-          all.map((c) => (
-            <div key={c.id}>
-              <h3>{c.title}</h3>
-              {evidence(c)}
-            </div>
-          ))}
-        {tab === "5" && (
-          <div className="agent">
-            <Terminal />
-            <h2>Agent · {p.name}</h2>
-            {links([
-              {
-                label: "Markdown · " + lang.toUpperCase(),
-                url: base + "people/" + p.id + "/context." + lang + ".md",
-              },
-              { label: "Manifest", url: base + "manifest.json" },
-              {
-                label: depth(lang)[0] + " · JSON",
-                url: base + "people/" + p.id + "/profile.json",
-              },
-              {
-                label: t.feed + " · JSON",
-                url: base + "people/" + p.id + "/activity.json",
-              },
-              ...all.map((c) => ({
-                label: c.title + " · JSON",
-                url: base + "techniques/" + c.id + ".json",
-              })),
-            ])}
-          </div>
+        {tab === "8" ? (
+          <Journey full expert={p} items={items} lang={lang} />
+        ) : (
+          <Library
+            p={p}
+            lang={lang}
+            base={base}
+            query={query}
+            search={searchBox}
+            match={match}
+            cards={all}
+            feed={feed}
+            rows={lessonRows}
+            tab={tab}
+            empty={nothing}
+          />
         )}
       </section>
     );
@@ -1161,6 +962,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           </>
         )}
         {page === "person" && person && profile(person)}
+        {page === "original" && original && (
+          <ArchiveReader
+            entry={original}
+            p={experts.find((p) => p.id === original.person)!}
+            lang={lang}
+          />
+        )}
         {page === "read" && article && (
           <div style={styleFor(article.person)}>
             <Study
@@ -1169,7 +977,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               lang={lang}
               base={base}
               items={items}
-              lesson={cards.find((c) => c.id === article.lesson)!}
+              lesson={cards.find((c) => c.id === article.lesson)}
               seek={route.split("/")[2]}
               save={bookmark(article.id)}
               mark={
@@ -1246,9 +1054,18 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           </div>
         )}
         {((page === "person" && !person) ||
+          (page === "read" && !article) ||
+          (page === "original" && !original) ||
           (page === "lesson" && !lesson) ||
           !nav
-            .concat(["person", "lesson", "latest", "compare"])
+            .concat([
+              "person",
+              "lesson",
+              "latest",
+              "compare",
+              "read",
+              "original",
+            ])
             .includes(page)) && (
           <>
             {back("discover", t.discover)}

@@ -1,0 +1,80 @@
+[
+  {
+    "person": "lauren-tan",
+    "url": "https://www.no.lol/",
+    "kind": "writing",
+    "pattern": "^/\\d{4}-"
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://www.no.lol/speaking/",
+    "kind": "talk",
+    "pattern": "^/speaking/\\d{4}/"
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://speakerdeck.com/poteto",
+    "kind": "slides",
+    "pattern": "^/poteto/(?!followers|following|stars)[^/]+-"
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/poteto",
+    "kind": "github",
+    "pattern": "poteto"
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://borischerny.com/",
+    "kind": "writing",
+    "pattern": "/\\d{4}/\\d{2}/"
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://github.com/bcherny",
+    "kind": "github",
+    "pattern": "bcherny"
+  },
+  {
+    "person": "ryan-lopopolo",
+    "url": "https://hyperbo.la/w/",
+    "kind": "writing",
+    "pattern": "^/w/[^/]+/$"
+  },
+  {
+    "person": "ryan-lopopolo",
+    "url": "https://github.com/lopopolo",
+    "kind": "github",
+    "pattern": "lopopolo"
+  },
+  {
+    "person": "andrej-karpathy",
+    "url": "https://karpathy.github.io/",
+    "kind": "writing",
+    "pattern": "^/\\d{4}/"
+  },
+  {
+    "person": "andrej-karpathy",
+    "url": "https://karpathy.ai/",
+    "kind": "research",
+    "pattern": "^/[^/]+/"
+  },
+  {
+    "person": "andrej-karpathy",
+    "url": "https://github.com/karpathy",
+    "kind": "github",
+    "pattern": "karpathy"
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://www.elonmuskarchive.org/videos",
+    "kind": "interview",
+    "pattern": "^/video/"
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://www.elonmuskarchive.org/sitemap.xml",
+    "kind": "interview",
+    "pattern": "^/video/"
+  }
+]

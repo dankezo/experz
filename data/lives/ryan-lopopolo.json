@@ -127,5 +127,14 @@
       "from": 5,
       "story": "Ở OpenAI, Lopopolo tham gia phát triển cách người dùng tương tác với Code Interpreter, tính năng ghi âm và các kết nối dữ liệu trong ChatGPT. Trong dự án xây trợ lý khoa học dữ liệu, các agent rà mã liên tục đòi sửa những chi tiết nhỏ. Nhóm phải viết rõ loại lỗi nào đủ nghiêm trọng để chặn một thay đổi."
     }
-  ]
+  ],
+  "early": {
+    "text": "Tài liệu học tập năm 2012 tại MIT ghi tên Lopopolo trong nhóm làm Woodrow, nguyên mẫu trang web giúp người dân liên hệ với đại biểu của mình. Nhóm cho người dùng đi qua các bước chọn văn phòng, điền biểu mẫu và hẹn cuộc gọi. Phần máy chủ được mô phỏng, nên người thử có thể đánh giá giao diện mà không đặt cuộc gọi thật.",
+    "sources": [
+      {
+        "label": "MIT · Nguyên mẫu Woodrow, 2012",
+        "url": "https://wikis.mit.edu/confluence/pages/viewpage.action?pageId=83068821"
+      }
+    ]
+  }
 }

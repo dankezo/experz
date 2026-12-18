@@ -27,10 +27,14 @@ class Studies(unittest.TestCase):
         row = dict(id="alpha", version="v1", url="studies/alpha.md", person="person",
                    title="Demo", summary="case", source="https://example.com",
                    hash=sha256(b"example").hexdigest(), video="https://www.youtube.com/watch?v=wyM8cSv85hk",
+                   locator="p.2", sections=[dict(heading="Example", body="blind comparison")],
                    chapters=[dict(time=42, title="ordered tokens", note="count tokens")])
         index = json.dumps(dict(items=[row], locale="vi", version="v2")).encode()
         with patch("retrieval.read_bytes", return_value=index):
             self.assertEqual(study("dist", "ordered tokens")["results"][0]["seconds"],42)
+            section=study("dist","blind comparison")["results"][0]
+            self.assertTrue(section["editorial"])
+            self.assertEqual(section["locator"], "p.2")
             self.assertEqual(study("dist","outofscope")["status"],"insufficient_evidence")
             with self.assertRaisesRegex(ValueError,"version mismatch"):
                 study("dist",None,key="alpha",version="wrong")

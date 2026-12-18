@@ -1186,3 +1186,55 @@ story("musk-starbase-process", "Steps on the pad", 0, "ridge", () => {
   });
   flash(80, 18, 114, 37);
 });
+
+story("tan-skeleton", "Loading the next shelf", 3, "woods", () => {
+  face(22, 15, 100, 65, blue, sea);
+  for (let j = 0; j < 3; j++) {
+    panel(31 + j * 28, 26, 22, 22, j ? steel : mint, j ? night : jade);
+    box(31 + j * 28, 53, 22, 3, steel);
+    box(31 + j * 28, 59, 16, 3, steel);
+  }
+  glow(() => {
+    box(61, 29, 18, 16, ice);
+    box(90, 29, 17, 16, lilac);
+  });
+  flash(15, 23, 129, 56);
+});
+story("tan-communication", "Listen and reply", 2, "ridge", () => {
+  float(() => {
+    balloon(18, 16, 66, cyan, blue);
+    balloon(62, 48, 58, lemon, orange);
+  });
+  flash(100, 22, 32, 59, 127, 39);
+});
+story("tan-lead", "Choose a branch", 1, "woods", () => {
+  panel(67, 21, 10, 58, peach, brown);
+  panel(36, 22, 57, 14, mint, jade);
+  panel(51, 40, 60, 14, lemon, orange);
+  float(() => {
+    star(26, 29, 7, mint);
+    star(121, 47, 7, lemon);
+  });
+  flash(35, 60, 110, 24);
+});
+story("tan-interviews", "Compare two approaches", 0, "ridge", () => {
+  book(70, 66, peach, brown);
+  float(() => {
+    panel(23, 22, 28, 24, cream, steel);
+    digit(1, 34, 28, ink);
+    panel(89, 17, 28, 24, cyan, blue);
+    digit(2, 99, 24, ink);
+  });
+  flash(65, 24, 117, 67);
+});
+story("tan-narrowing", "Only one path fits", 4, "woods", () => {
+  face(31, 14, 82, 65, violet, plum);
+  stroke(42, 31, 65, 51, 4, lemon);
+  stroke(100, 31, 77, 51, 4, mint);
+  float(() => {
+    xmark(45, 29);
+    check(98, 29, mint);
+  });
+  glow(() => box(66, 53, 11, 10, cyan));
+  flash(22, 44, 123, 57);
+});

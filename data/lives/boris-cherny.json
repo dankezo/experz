@@ -134,5 +134,14 @@
       "from": 5,
       "story": "Khi có thể giao nhiều việc cùng lúc, đội của Cherny gặp một vấn đề quen thuộc. Hai phiên làm việc có thể ghi đè lên cùng một tệp. Anh giữ các bản sao riêng của kho mã, còn nhiều đồng nghiệp dùng Git worktree để tách thư mục làm việc. Mỗi thay đổi có thể được kiểm tra độc lập trước khi gộp."
     }
-  ]
+  ],
+  "early": {
+    "text": "Ở tuổi học cấp hai, Cherny tự học BASIC trên máy tính bỏ túi TI-83. Anh mày mò viết chương trình cho chiếc máy rồi đăng cả một bài hướng dẫn lên mạng. Trong cuộc trò chuyện với Y Combinator, anh kể mình thường chỉ bắt đầu tìm hiểu một ngôn ngữ khi có sẵn một việc muốn làm với nó.",
+    "sources": [
+      {
+        "label": "Y Combinator · 32:39",
+        "url": "https://www.youtube.com/watch?v=qyPCVqFUyDo&t=1959s"
+      }
+    ]
+  }
 }

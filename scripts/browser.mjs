@@ -45,6 +45,12 @@ try {
   await page.route("https://karpathy.bearblog.dev/**", (r) =>
     r.fulfill({ contentType: "text/html", body: "<p>Blog</p>" }),
   );
+  await page.route("https://i.ytimg.com/**", (r) =>
+    r.fulfill({
+      contentType: "image/svg+xml",
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180"/>',
+    }),
+  );
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -81,8 +87,8 @@ try {
       ["news", ".news .story"],
       ["person/lauren-tan", ".profile"],
       ["person/lauren-tan/8", ".history article"],
-      ["person/lauren-tan/1", ".studyIndex"],
-      ["person/lauren-tan/4", ".profile + .tabs ~ div .stream"],
+      ["person/lauren-tan/1", ".libraryEntry"],
+      ["person/lauren-tan/4", ".library .youtubeThumb"],
       ["read/tan-judges", ".chapterPanel"],
       ["read/karpathy-hackertube", ".studyImage"],
       ["techniques", ".row"],
@@ -113,7 +119,7 @@ try {
   );
   await page.waitForFunction(() =>
     document
-      .querySelector(".story img")
+      .querySelector(".story picture img")
       ?.currentSrc.includes("/still/stories/"),
   );
   await page.emulateMedia({ reducedMotion: "no-preference" });
@@ -141,21 +147,19 @@ try {
   await el('a[href="#saved"]').click();
   await el(".saved .persona a").click();
   await el(".profile").waitFor();
-  await el('.tabs a[href$="/5"]').click();
-  for (const a of await page.locator(".agent a").all()) {
-    assert.equal(
-      (
-        await page.request.get(new URL(await a.getAttribute("href"), base).href)
-      ).status(),
-      200,
-    );
+
+  assert.equal(await page.locator(".tabs a").count(), 2);
+  await el(".profileLinks summary").click();
+  assert.ok((await page.locator(".profileLinks a").count()) >= 3);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator(".profileLinks[open]").count(), 0);
+  assert.equal(await page.locator(".profileCounts,.agent").count(), 0);
+  for (const kind of ["post", "talk", "video"]) {
+    await page.locator(".libraryTools select").selectOption(kind);
+    assert.ok((await page.locator(".libraryEntry").count()) > 0);
   }
-  for (const tab of [2, 3, 4]) {
-    await el('.tabs a[href$="/' + tab + '"]').click();
-    await el(".stream .story").waitFor();
-    assert.ok((await page.locator(".stream .story").count()) >= 3);
-  }
-  await el('.stream .story a[href="#read/tan-judges"]').click();
+  await page.waitForSelector('.library img[src*="wyM8cSv85hk/mqdefault.jpg"]');
+  await el('.library .story a[href="#read/tan-judges"]').click();
   await el(".chapterList a").click();
   await page.waitForURL("**/#read/tan-judges/442");
   await page.waitForSelector('iframe[src*="wyM8cSv85hk?start=442&"]');
@@ -169,7 +173,7 @@ try {
   await el(".studyTop a").click();
   await el('.tabs a[href$="/1"]').click();
   await el(".person .search input").fill("họ mô hình");
-  await page.locator('.studyIndex a[href="#read/tan-judges/1618"]').waitFor();
+  await page.locator('.bound a[href="#read/tan-judges/1618"]').waitFor();
   await el('.tabs a[href$="/8"]').click();
 
   for (const id of [
@@ -264,6 +268,9 @@ try {
     ),
   );
 
+  assert.equal(await page.locator(".studyText tbody tr").count(), 4);
+  await el(".quiz summary").click();
+  assert.ok(await el(".quiz p").isVisible());
   await page.getByText("Dịch trên máy").click();
   await page.locator('.sourceBody[lang="vi"]').waitFor();
   assert.match(

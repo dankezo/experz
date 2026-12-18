@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import { CopyAgent, words, type Activity } from "./News";
 import { strings, type Lang, type Person, type Lesson } from "./ui";
-import { Sprite } from "./Sprite";
+import { Sprite, Thumbnail } from "./Sprite";
 const local = {
   vi: [
     "Tiểu sử",
@@ -192,6 +192,29 @@ export function Journey({
           <p key={p}>{p}</p>
         ))}
       </div>
+      {full && life.early && (
+        <div className="early" lang="vi">
+          <strong>
+            {life.early.born
+              ? "Sinh ngày " +
+                life.early.born.split("-").reverse().join("/") +
+                " · " +
+                life.early.place
+              : expert.id === "ryan-lopopolo"
+                ? "Dự án thời sinh viên"
+                : "Những năm đầu"}
+          </strong>
+          <p>{life.early.text}</p>
+          <div className="citeRow">
+            {life.early.sources.map((s) => (
+              <a key={s.url} href={s.url} {...outbound}>
+                {s.label}
+                <ArrowUpRight size={14} />
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
       {full && (
         <div className="phaseLayout">
           <div className="phaseNav">
@@ -373,7 +396,7 @@ export function Study({
   lang: Lang;
   base: string;
   items: Activity[];
-  lesson: Lesson;
+  lesson?: Lesson;
   seek?: string;
   save: ReactNode;
   mark: ReactNode;
@@ -405,7 +428,7 @@ export function Study({
   return (
     <article className="studyPage">
       <div className="studyTop">
-        <a href={by + "/" + { post: 2, talk: 3, video: 4 }[item.kind]}>
+        <a href={by + "/1"}>
           <ArrowLeft size={17} />
           {expert.name}
         </a>
@@ -540,15 +563,52 @@ export function Study({
             </div>
           </div>
           <div className="studyText" lang="vi">
-            <h2>
-              {lang === "vi" ? "Cách áp dụng" : w[4]}{" "}
-              {lang !== "vi" && <small>VI</small>}
-            </h2>
-            <p>{s.analysis}</p>
-            <h2>{w[5]}</h2>
-            <p>{s.example}</p>
-            <h2>{t.limits}</h2>
-            <p>{s.limit}</p>
+            {s.guide?.map(([heading, text]) => {
+              const lines = text.split("\n");
+              if (heading.startsWith("?"))
+                return (
+                  <details key={heading} className="quiz">
+                    <summary>{heading.slice(1)}</summary>
+                    <p>{text}</p>
+                  </details>
+                );
+              return (
+                <section key={heading}>
+                  <h2>{heading}</h2>
+                  {lines.length > 1 &&
+                  lines.every((line) => line.includes(" / ")) ? (
+                    <div className="tableWrap">
+                      <table>
+                        <thead>
+                          <tr>
+                            {lines[0].split(" / ").map((th) => (
+                              <th key={th}>{th}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {lines.slice(1).map((line) => (
+                            <tr key={line}>
+                              {line.split(" / ").map((value, i) => (
+                                <td key={i}>{value}</td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : lines.length > 1 ? (
+                    <ul>
+                      {lines.map((line) => (
+                        <li key={line}>{line}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p>{text}</p>
+                  )}
+                </section>
+              );
+            })}
           </div>
           {item.resources?.length && (
             <div className="sourceTools">
@@ -594,16 +654,21 @@ export function Study({
               </div>
             </div>
           )}
-          <h2>{t.techniques}</h2>
-          <a className="toLesson" href={"#lesson/" + lesson.id}>
-            <BookOpen size={18} />
-            {lesson.title}
-            <ChevronRight size={16} />
-          </a>
+          {lesson && (
+            <>
+              <h2>{t.techniques}</h2>
+              <a className="toLesson" href={"#lesson/" + lesson.id}>
+                <BookOpen size={18} />
+                {lesson.title}
+                <ChevronRight size={16} />
+              </a>
+            </>
+          )}
           <h2>{w[10]}</h2>
           {more.map((a) => (
             <a key={a.id} className="readNext" href={"#read/" + a.id}>
-              <Sprite
+              <Thumbnail
+                video={a.study.video}
                 base={base}
                 path={"stories/" + a.id + ".svg"}
                 width={78}

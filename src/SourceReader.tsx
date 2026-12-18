@@ -93,7 +93,9 @@ export function SourceReader({
   url,
   lang,
   title,
+  hasNotes = true,
 }: {
+  hasNotes?: boolean;
   url: string;
   lang: Lang;
   title: string;
@@ -232,17 +234,19 @@ export function SourceReader({
               <ArrowUpRight size={14} />
             </a>
           ))}
-        <button
-          className="toNotes"
-          onClick={() =>
-            document
-              .querySelector<HTMLElement>(".editorial")
-              ?.scrollIntoView({ block: "start" })
-          }
-        >
-          {w[3]}
-          <ArrowDown size={15} />
-        </button>
+        {hasNotes && (
+          <button
+            className="toNotes"
+            onClick={() =>
+              document
+                .querySelector<HTMLElement>(".editorial")
+                ?.scrollIntoView({ block: "start" })
+            }
+          >
+            {w[3]}
+            <ArrowDown size={15} />
+          </button>
+        )}
       </div>
       <div className="publication">
         <a href={url} {...external}>

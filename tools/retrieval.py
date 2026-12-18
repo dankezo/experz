@@ -104,6 +104,9 @@ def study(base, query, person=None, top=5, key=None, version=None):
             continue
         common = {k: item[k] for k in ("id", "person", "url", "source", "version")}
         rows.append({**common, "title": item["title"], "summary": item["summary"]})
+        for section in item.get("sections", []):
+            rows.append({**common, "title": section["heading"], "summary": section["body"],
+                         "article": item["title"], "locator": item["locator"], "editorial": True})
         for chapter in item["chapters"]:
             rows.append({**common, "title": chapter["title"], "summary": chapter["note"],
                          "transcript": item.get("transcript"), "recap": item.get("recap"), "seconds": chapter["time"],

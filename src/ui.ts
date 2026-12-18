@@ -420,6 +420,7 @@ const rows = {
 export const strings = (lang: Lang) => rows[lang];
 export type Person = {
   life?: {
+    early?: { born?: string; place?: string; text: string; sources: Link[] };
     intro: string[];
     phases: { title: string; period: string; story: string; from: number }[];
     events: {

@@ -232,5 +232,95 @@
       "fr": "Regroupez les mises à jour courantes et signalez vite les PR bloquées ou prêtes à fusionner.",
       "es": "Agrupa avisos rutinarios y destaca las PR bloqueadas o listas para integrar."
     }
+  },
+  {
+    "id": "tan-skeleton",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2017-10-11-skeleton-screen-loading-in-ember-js/",
+    "title": "Skeleton Screen Loading in Ember.js",
+    "date": "2017-10-11",
+    "locator": "Move data loading out of your route",
+    "lesson": null,
+    "notes": {
+      "vi": "Hiển thị khung trang trước, để từng vùng chờ dữ liệu của mình.",
+      "en": "Render the page shell first and let each region wait for its own data.",
+      "zh": "先显示页面框架，各区域分别等待数据。",
+      "ru": "Покажите каркас страницы, пока блоки загружают данные отдельно.",
+      "fr": "Affichez la structure de la page, puis chargez les données de chaque zone.",
+      "es": "Muestra primero la estructura de la página y carga cada zona por separado."
+    }
+  },
+  {
+    "id": "tan-communication",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2018-02-26-an-engineers-guide-to-communication/",
+    "title": "An Engineer’s Guide to Communication",
+    "date": "2018-02-26",
+    "locator": "Communicating non-violently",
+    "lesson": null,
+    "notes": {
+      "vi": "Tách điều quan sát được khỏi nhận xét về người viết mã.",
+      "en": "Separate what you observed from your judgment of the author.",
+      "zh": "区分观察到的事实与对作者的评价。",
+      "ru": "Отделите наблюдение от оценки автора.",
+      "fr": "Distinguez les faits de votre jugement sur la personne.",
+      "es": "Separa los hechos de tu opinión sobre la persona."
+    }
+  },
+  {
+    "id": "tan-lead",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-03-09-should-i-become-a-tech-lead/",
+    "title": "#1 Should I Become a Tech Lead?",
+    "date": "2019-03-09",
+    "locator": "There are only 2 types of decisions",
+    "lesson": null,
+    "notes": {
+      "vi": "Xem quyết định có thể đảo ngược đến đâu, rồi thiết kế một lần thử.",
+      "en": "Check how reversible a role change is before designing a trial.",
+      "zh": "先判断角色变化能否撤回，再设计试行方案。",
+      "ru": "Оцените обратимость смены роли и договоритесь о пробном периоде.",
+      "fr": "Vérifiez si le changement de rôle est réversible avant de le tester.",
+      "es": "Evalúa si el cambio de rol es reversible antes de probarlo."
+    }
+  },
+  {
+    "id": "tan-interviews",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-03-25-maximizing-success-in-engineering-interviews/",
+    "title": "#2 Maximizing Success in Engineering Interviews",
+    "date": "2019-03-25",
+    "locator": "Work the question · Compare the tradeoffs",
+    "lesson": null,
+    "notes": {
+      "vi": "Làm rõ yêu cầu, chia sẻ giả định rồi so hai cách giải.",
+      "en": "Clarify requirements, explain assumptions and compare two approaches.",
+      "zh": "先澄清需求，说明假设，再比较两种方案。",
+      "ru": "Уточните задачу, изложите допущения и сравните два решения.",
+      "fr": "Clarifiez la demande et les hypothèses, puis comparez deux solutions.",
+      "es": "Aclara los requisitos, explica tus supuestos y compara dos soluciones."
+    }
+  },
+  {
+    "id": "tan-narrowing",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-12-27-type-narrowing/",
+    "title": "Type Narrowing in TypeScript",
+    "date": "2019-12-28",
+    "locator": "Type narrowing with assertion functions · Type narrowing with type guards",
+    "lesson": null,
+    "notes": {
+      "vi": "Dùng điều kiện để tách nhánh, dùng hàm xác nhận khi giá trị sai phải dừng.",
+      "en": "Use a guard to branch and an assertion when invalid input must stop execution.",
+      "zh": "类型守卫用于分支，断言函数用于必须拒绝无效输入的情况。",
+      "ru": "Условие разделяет ветви, а функция утверждения останавливает выполнение при ошибке.",
+      "fr": "Utilisez un garde pour bifurquer et une assertion pour interrompre le traitement.",
+      "es": "Usa una guarda para bifurcar y una aserción para detener entradas inválidas."
+    }
   }
 ]

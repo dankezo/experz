@@ -32,7 +32,7 @@
       "date": "2020",
       "track": "career",
       "title": "Rời vị trí quản lý ở Netflix để quay lại lập trình",
-      "detail": "Ở nhóm Talent Innovation Engineering, Tan từng tuyển và dẫn dắt đội 11 người làm công cụ tìm kiếm và quản lý nhân tài cho ngành giải trí. Tháng 1/2020, sau bốn năm ở Netflix và hai năm làm quản lý, cô thông báo nghỉ việc.",
+      "detail": "Ở nhóm Talent Innovation Engineering, Tan từng tuyển và dẫn dắt đội 11 người làm công cụ tìm kiếm và quản lý nhân tài cho ngành giải trí. Năm 2020, sau bốn năm ở Netflix và hai năm làm quản lý, cô thông báo nghỉ việc.",
       "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
       "label": "Lauren Tan · Does It Spark Joy?",
       "impact": "Tan chọn tiếp tục dẫn dắt bằng các quyết định kỹ thuật và dành phần lớn thời gian trực tiếp xây sản phẩm.",
@@ -120,5 +120,14 @@
       "from": 5,
       "story": "Ở Cursor, Tan bắt đầu ghi lại cách cô phân tích và xử lý từng loại nhiệm vụ để agent có thể làm theo. Trong các buổi giới thiệu Grok Bot, cô cho thấy một bước xa hơn. Một bot có thể rà cấu hình của bot khác và chỉ ra chỗ thiếu điều kiện kiểm tra."
     }
-  ]
+  ],
+  "early": {
+    "text": "Khi còn học phổ thông ở Singapore, Tan mải thử HTML, CSS, cách đưa tệp lên máy chủ bằng FTP và thiết kế đồ họa đến mức điểm số sa sút. Cô thích vẽ nhưng ít thấy cơ hội làm nghề vẽ ý tưởng ở Singapore. Vào lúc ấy, ngay cả sau khi học thiết kế, cô vẫn chưa hình dung xây trang web có thể trở thành một nghề lâu dài.",
+    "sources": [
+      {
+        "label": "Lauren Tan · My 2014 in Review",
+        "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/"
+      }
+    ]
+  }
 }

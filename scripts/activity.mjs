@@ -133,6 +133,7 @@ function snapshot(entry, stat) {
 }
 export function loadActivity() {
   const folder = "data/activity/";
+  const guides = read("data/guides.json");
   const headlines = read("data/headlines.json");
   const metrics = read("data/metrics.json");
   const studies = read("data/studies.json"),
@@ -162,7 +163,7 @@ export function loadActivity() {
       if (
         !people.has(person) ||
         entry.resources?.some((r) => !r.label || !secure(r.url)) ||
-        owners.get(lesson) !== person ||
+        (lesson !== null && owners.get(lesson) !== person) ||
         !["post", "talk", "video"].includes(kind) ||
         !title ||
         !locator ||
@@ -187,6 +188,24 @@ export function loadActivity() {
         durations[id],
         recordings[id],
       );
+      const guide = guides[id];
+      if (
+        !guide?.length ||
+        guide.some(
+          (row) =>
+            row.length !== 2 ||
+            row.some((v) => typeof v !== "string" || !v.trim()),
+        )
+      )
+        throw Error("Missing reading guide " + id);
+      study.guide = guide.map(([heading, text]) => [
+        heading,
+        text.replace(
+          /@([ael])\b/g,
+          (_, key) =>
+            ({ a: study.analysis, e: study.example, l: study.limit })[key],
+        ),
+      ]);
       return {
         ...entry,
         headline,

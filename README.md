@@ -7,8 +7,8 @@ Kho kỹ thuật có thể đọc trên điện thoại hoặc tra cứu từ m�
 ## Khám phá
 
 - [Tin nóng](https://dankezo.github.io/experz/#news) xếp riêng điểm Hacker News và lượt xem YouTube. Chọn 90 ngày, một năm hoặc toàn bộ theo ngày đăng. Điểm và lượt xem là số tích lũy tại ngày đo. Mở **Mới đăng** để xem cả các mục chưa có số liệu.
-- Trong hồ sơ, chọn **Bài đăng**, **Phát biểu** hoặc **Video** để đọc ghi chú, mở nguồn gốc và tìm kỹ thuật của cùng tác giả. [Sổ kiểm hoạt động](data/activity/NOTES.md) ghi phạm vi và những mốc còn thiếu.
-- Nút **Agent** chép hướng dẫn, ngữ cảnh và liên kết nguồn của thẻ đang đọc. Lấy dữ liệu trực tiếp qua `activity.json`, `people/{id}/activity.json` hoặc theo dõi `activity.xml`.
+- Hồ sơ có hai mục **Bài học** và **Tiểu sử**. Trong Bài học, tìm theo vấn đề hoặc lọc bài đăng, phát biểu, video và slide. Tài liệu chưa có ghi chú nằm cuối danh sách. Lịch đã xác nhận hiện trên hồ sơ đến hết ngày diễn ra theo giờ địa phương. [Sổ kiểm hoạt động](data/activity/NOTES.md) ghi phạm vi và những mốc còn thiếu.
+- Nút **Sao chép cho agent** chép hướng dẫn, ngữ cảnh và liên kết nguồn của thẻ đang đọc. Lấy dữ liệu trực tiếp qua `activity.json`, `people/{id}/activity.json` hoặc theo dõi `activity.xml`.
 
 ## Chạy trên máy
 
@@ -39,7 +39,7 @@ Tách ngày nguồn và ngày biên tập. Bản EN đầu tiên là diễn gi�
 
 ## Từ video đến bài học
 
-[Một mốc trong cuộc trò chuyện của Lauren Tan](https://dankezo.github.io/experz/#read/tan-judges/1618) mở thẳng bài đọc kèm trình phát. Thử chuyển mốc để đổi ghi chú và liên kết. Nút Agent kèm đoạn đang chọn. [Tiểu sử theo giai đoạn](https://dankezo.github.io/experz/#person/lauren-tan/8) cho phép tra từng mốc kèm nguồn. YouTube có thể yêu cầu đăng nhập hoặc chặn nhúng. Khi ấy dùng liên kết YouTube ngay dưới khung phát.
+[Một mốc trong cuộc trò chuyện của Lauren Tan](https://dankezo.github.io/experz/#read/tan-judges/1618) mở thẳng bài đọc kèm trình phát. Thử chuyển mốc để đổi ghi chú và liên kết. Nút sao chép kèm đoạn đang chọn. [Tiểu sử theo giai đoạn](https://dankezo.github.io/experz/#person/lauren-tan/8) cho phép tra từng mốc kèm nguồn. YouTube có thể yêu cầu đăng nhập hoặc chặn nhúng. Khi ấy dùng liên kết YouTube ngay dưới khung phát.
 
 Mỗi hồ sơ chia theo những lần đổi hướng học tập, công việc hoặc công nghệ. Trong `people/{id}/profile.json`, `life.phases[].from` là chỉ số của mốc đầu tiên trong `life.events`, bắt đầu từ 0 và kết thúc trước giai đoạn kế. Mỗi mốc ghi sự kiện, hệ quả và nguồn. Bài đăng và bản sửa nhỏ nằm trong thư viện bài đọc.
 
@@ -64,7 +64,7 @@ node scripts/browser.mjs
 
 Đặt cùng `BASE_PATH=/experz/` khi build và kiểm tra trình duyệt để mô phỏng Pages. Mỗi PR chạy lại kiểm định. Merge vào main kích hoạt xuất bản. Dùng revert PR để khôi phục phiên bản trước.
 
-GitHub Actions quét watchlist lúc 06:17 giờ Bangkok hằng ngày. Tải artifact discovery-review để kiểm tra ứng viên mới và health.json. Cache chứa dấu vân tay công khai và có thể hết hạn. Thay đổi hash chỉ là tín hiệu cần đọc lại. Trang chặn bot được ghi là chưa kiểm chứng. Quét không sử dụng API mô hình. Agent hiện có thực hiện nghiên cứu, dịch và mở PR khi được giao việc.
+GitHub Actions quét watchlist lúc 06:17 giờ Bangkok hằng ngày. Quét bổ sung 13 danh mục lịch sử theo [hướng dẫn](tools/README.md). Tải artifact discovery-review để kiểm tra ứng viên mới và health.json. Cache chứa dấu vân tay công khai và có thể hết hạn. Thay đổi hash chỉ là tín hiệu cần đọc lại. Trang chặn bot được ghi là chưa kiểm chứng. Quét không sử dụng API mô hình. Agent hiện có thực hiện nghiên cứu, dịch và mở PR khi được giao việc.
 
 Sau khi merge, workflow Pages chạy thêm lúc 06:35 giờ Bangkok để cập nhật số đo của những liên kết đã duyệt. Nội dung mới vẫn qua PR. Xem [cách đo](tools/README.md#số-đo-công-khai).
 
