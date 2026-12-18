@@ -1,0 +1,108 @@
+{
+  "person": "ryan-lopopolo",
+  "intro": [
+    "Một câu hỏi theo Ryan Lopopolo qua nhiều công việc là làm sao để một quyết định kỹ thuật tốt có ích nhiều hơn một lần. Ở Brex, anh phải chọn việc nào trong năm nhóm thực sự cần mình tham gia. Ở OpenAI, anh gặp những agent cứ tranh luận mãi về những chi tiết mà một người duyệt có kinh nghiệm sẽ cho qua.",
+    "Câu trả lời của anh thường nằm ngay trong môi trường làm việc. Viết rõ mức lỗi nào đủ nghiêm trọng để chặn một bản sửa. Cho agent đọc log, tự mở ứng dụng và chạy phép thử. Khi một lời nhắc phải lặp lại, xem có thể chuyển nó thành quy tắc kiểm tra được hay không."
+  ],
+  "events": [
+    {
+      "date": "2007–2012",
+      "track": "study",
+      "title": "Học khoa học và kỹ thuật máy tính tại MIT",
+      "detail": "Lopopolo nhận bằng Bachelor of Science ngành Computer Science and Engineering tại Viện Công nghệ Massachusetts. Đây là giai đoạn học chính quy anh ghi trong lý lịch nghề nghiệp công khai.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Education"
+    },
+    {
+      "date": "2012–2016",
+      "track": "career",
+      "title": "Phát triển phần mềm tại Box",
+      "detail": "Trong giai đoạn ở Box, anh làm việc với Scala, PHP, Objective-C và Go. Lý lịch của anh ghi nhận vai trò kỹ sư phần mềm cấp cao trong thời gian này.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Box"
+    },
+    {
+      "date": "2016–2017",
+      "track": "career",
+      "title": "Chuyển sang hạ tầng tại Citadel",
+      "detail": "Ở vị trí kỹ sư nền tảng, anh dùng Python cùng các công cụ Ansible, Packer và Terraform. Bộ công cụ này cho phép mô tả cách tạo máy, cấu hình và triển khai môi trường bằng mã.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Citadel"
+    },
+    {
+      "date": "2017–2021",
+      "track": "career",
+      "title": "Từ hóa đơn điện toán đến thanh toán tại Stripe",
+      "detail": "Lopopolo tham gia lập đội tối ưu chi phí AWS và xây hệ thống phân bổ chi phí sử dụng. Ở mảng thanh toán, anh phụ trách kỹ thuật cho hai nhóm tại Mỹ Latinh và dẫn dắt việc viết lại hệ thống thu phí ở Brazil.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Stripe"
+    },
+    {
+      "date": "2019",
+      "track": "study",
+      "title": "Học Rust bằng cách viết lại trò chơi âm thanh",
+      "detail": "Anh chọn Punchtop, trò chơi mình từng viết bằng Ruby, để học Rust. Khi chuyển sang Rust, anh phải quyết định lúc nào mượn dữ liệu, lúc nào sao chép và lúc nào chuyển quyền sở hữu. Anh kể rằng những khái niệm ấy chỉ thật sự rõ khi tự sửa mã.",
+      "url": "https://hyperbo.la/w/reflections-on-learning-rust/",
+      "label": "Ryan · Learning Rust"
+    },
+    {
+      "date": "2019–2025",
+      "track": "tech",
+      "title": "Tự xây một trình thông dịch Ruby",
+      "detail": "Artichoke bắt đầu từ thử nghiệm kết nối Ruby với Rust. Khi bổ sung biểu thức chính quy rồi triển khai chuỗi, anh phải tái hiện cả cách Ruby xử lý byte và ký tự. Tháng 11/2025, anh lưu trữ dự án sau nhiều năm theo đuổi tính tương thích với Ruby.",
+      "url": "https://hyperbo.la/w/winding-down-artichoke-ruby/",
+      "label": "Ryan · Winding Down Artichoke Ruby"
+    },
+    {
+      "date": "2021",
+      "track": "tech",
+      "title": "Lần ngược lỗi bộ nhớ qua nhiều lần dọn rác",
+      "detail": "Lỗi trong Artichoke chỉ lộ ra sau nhiều lần máy ảo thu hồi bộ nhớ. Dùng Pernosco để xem lại diễn tiến chương trình, anh lần đến dòng Ruby kích hoạt sự cố và đề xuất cách sửa cho dự án mruby.",
+      "url": "https://hyperbo.la/w/artichoke-pernosco/",
+      "label": "Ryan · Debugging mruby"
+    },
+    {
+      "date": "2021",
+      "track": "career",
+      "title": "Dẫn dắt công cụ cho kỹ sư tại Brex",
+      "detail": "Tại Brex, anh phụ trách kỹ thuật cho năm nhóm phục vụ khoảng 350 kỹ sư. Một quyết định đáng chú ý là dừng việc di chuyển kho mã đang gặp trở ngại để chuyển công sức sang rút ngắn thời gian dựng phần mềm.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Brex"
+    },
+    {
+      "date": "2023",
+      "track": "study",
+      "title": "Chọn việc cần duyệt theo hậu quả nếu sai",
+      "detail": "Khi mỗi nhóm theo đuổi nhiều mục tiêu, duyệt mọi tài liệu trở thành điểm nghẽn. Anh mô tả cách thống nhất trước các dự án có rủi ro lớn với quản lý, dành thời gian cho chúng và để nhóm tự thử ở nơi sai sót có thể sửa được.",
+      "url": "https://hyperbo.la/w/scaling-impact-senior-staff/",
+      "label": "Ryan · Scaling Myself"
+    },
+    {
+      "date": "2025",
+      "track": "tech",
+      "title": "Giúp agent tìm thấy công cụ có sẵn",
+      "detail": "Theo Lopopolo, một agent biết dùng dòng lệnh vẫn có thể bỏ sót chương trình nội bộ vì chưa từng gặp tên lệnh. Anh phân tích vai trò của MCP trong việc công bố các công cụ hiện có và cách gọi chúng.",
+      "url": "https://hyperbo.la/w/tool-discovery/",
+      "label": "Ryan · MCP Solves Tool Discovery",
+      "related": "repo-map"
+    },
+    {
+      "date": "2026",
+      "track": "tech",
+      "title": "Công bố kinh nghiệm xây phần mềm cùng Codex",
+      "detail": "Trong bài tháng 2 của OpenAI, anh mô tả dự án thử nghiệm kéo dài năm tháng. Nhóm tách môi trường chạy theo từng thay đổi, cho Codex đọc giao diện và log. Một lỗi kiến trúc thường gặp có thể trở thành luật kiểm tra tự động kèm gợi ý sửa.",
+      "url": "https://openai.com/index/harness-engineering/",
+      "label": "OpenAI · Harness engineering",
+      "related": "ryan-harness"
+    },
+    {
+      "date": "2026",
+      "track": "career",
+      "title": "Đưa kinh nghiệm về agent đến Google Cloud",
+      "detail": "Trong chương trình The Agent Factory tháng 9, Lopopolo xuất hiện với vai trò kỹ sư Google Cloud. Anh giải thích cách dời việc kiểm tra lên sớm hơn, chẳng hạn dùng một công cụ quen thuộc để thu thập dữ kiện thay vì yêu cầu mô hình tự ghép chúng sau mỗi lượt.",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding",
+      "label": "Google Cloud · The Agent Factory",
+      "related": "ryan-agent-factory"
+    }
+  ]
+}

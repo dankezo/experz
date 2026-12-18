@@ -196,5 +196,247 @@
       "fr": "Partez d’une erreur pour trouver des exemples similaires à annoter.",
       "es": "Usa un fallo reciente para localizar ejemplos similares que merezcan etiquetarse."
     }
+  },
+  {
+    "id": "karpathy-everyday",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw&t=1860s",
+    "title": "How I use LLMs",
+    "date": "2025-02-27",
+    "locator": "31:00 · Andrej Karpathy",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "Đặt cùng một câu hỏi có ngày tháng hai lần, một lần dùng web và một lần không. Kiểm tra nguồn nào thực sự xác nhận câu trả lời.",
+      "en": "Ask a dated question with and without web search, then check which sources actually support the answer.",
+      "zh": "分别开启和关闭搜索，问同一个有时间限制的问题，核对来源。",
+      "ru": "Задайте вопрос о конкретной дате с поиском и без него, затем проверьте источники.",
+      "fr": "Posez une question datée avec puis sans recherche et vérifiez les sources.",
+      "es": "Haz la misma pregunta sobre una fecha con y sin búsqueda y comprueba las fuentes."
+    }
+  },
+  {
+    "id": "karpathy-micrograd",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=VMj-3S1tku0&t=4948s",
+    "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+    "date": "2022-08-16",
+    "locator": "1:22:28 · Andrej Karpathy",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Khi một giá trị đi vào hai nhánh, cộng đóng góp từ cả hai trước khi truyền ngược.",
+      "en": "Accumulate both gradient contributions when a value feeds two branches.",
+      "zh": "同一个值进入两条路径时，反向传播前要累加两个梯度贡献。",
+      "ru": "Если значение идёт по двум ветвям, сложите вклады обеих в градиент.",
+      "fr": "Additionnez les contributions au gradient quand une valeur alimente deux branches.",
+      "es": "Suma las contribuciones al gradiente cuando un valor alimenta dos ramas."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/micrograd",
+        "label": "micrograd"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/tree/master/lectures/micrograd",
+        "label": "micrograd · notebooks"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-makemore",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=PaCmpygFfXo&t=3650s",
+    "title": "The spelled-out intro to language modeling: building makemore",
+    "date": "2022-09-07",
+    "locator": "1:00:50 · Andrej Karpathy",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Cộng một lượng nhỏ vào từng ô trước khi chuẩn hóa hàng để cặp chưa gặp vẫn có xác suất.",
+      "en": "Add a small count to each cell before normalizing a row so unseen pairs retain probability.",
+      "zh": "行归一化前给每格加一个小计数，让未见过的组合也有概率。",
+      "ru": "Перед нормировкой строки добавьте малое число в каждую ячейку для невиданных пар.",
+      "fr": "Ajoutez un petit compte à chaque case avant de normaliser la ligne pour couvrir les paires inédites.",
+      "es": "Añade una pequeña cantidad a cada celda antes de normalizar para cubrir pares nuevos."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/makemore",
+        "label": "makemore"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part1_bigrams.ipynb",
+        "label": "makemore_part1_bigrams.ipynb"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-mlp",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=TCH_1BHY58I&t=2740s",
+    "title": "Building makemore Part 2: MLP",
+    "date": "2022-09-12",
+    "locator": "45:40 · Andrej Karpathy",
+    "lesson": "overfit-one-batch",
+    "notes": {
+      "vi": "Thử dần tốc độ học trên thang log và tìm vùng loss giảm ổn định.",
+      "en": "Sweep learning rates on a log scale and find a region of steady loss reduction.",
+      "zh": "按对数尺度试探学习率，寻找损失稳定下降的区间。",
+      "ru": "Проверьте шаги обучения в логарифмической шкале и найдите область стабильного снижения ошибки.",
+      "fr": "Balayez les taux en échelle logarithmique et recherchez une baisse stable de la perte.",
+      "es": "Prueba tasas en escala logarítmica y busca una caída estable de la pérdida."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/makemore",
+        "label": "makemore"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part2_mlp.ipynb",
+        "label": "makemore_part2_mlp.ipynb"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-batchnorm",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc&t=779s",
+    "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
+    "date": "2022-10-04",
+    "locator": "12:59 · Andrej Karpathy",
+    "lesson": "visualize-predictions",
+    "notes": {
+      "vi": "Vẽ phân bố đầu ra tanh để xem bao nhiêu nơ-ron kẹt gần hai cực.",
+      "en": "Plot tanh outputs to see how many neurons are near saturation.",
+      "zh": "画出 tanh 输出分布，检查多少神经元接近饱和。",
+      "ru": "Постройте распределение выходов tanh и оцените долю насыщенных нейронов.",
+      "fr": "Tracez la distribution des sorties tanh pour repérer les neurones saturés.",
+      "es": "Dibuja la distribución de tanh y estima cuántas neuronas están saturadas."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/makemore",
+        "label": "makemore"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part3_bn.ipynb",
+        "label": "makemore_part3_bn.ipynb"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-gradcheck",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI&t=781s",
+    "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+    "date": "2022-10-11",
+    "locator": "13:01 · Andrej Karpathy",
+    "lesson": "check-initial-loss",
+    "notes": {
+      "vi": "Tách biểu thức thành từng bước rồi so gradient thủ công với autograd tại mỗi nút.",
+      "en": "Break the expression down and compare manual gradients against autograd node by node.",
+      "zh": "拆开表达式，逐个节点比较手算梯度与自动微分。",
+      "ru": "Сравните ручные градиенты с автодифференцированием в каждом узле.",
+      "fr": "Décomposez le calcul et comparez chaque gradient manuel à celui d’autograd.",
+      "es": "Descompón el cálculo y compara cada gradiente manual con autograd."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/makemore",
+        "label": "makemore"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part4_backprop.ipynb",
+        "label": "makemore_part4_backprop.ipynb"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-wavenet",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0&t=1296s",
+    "title": "Building makemore Part 5: Building a WaveNet",
+    "date": "2022-11-20",
+    "locator": "21:36 · Andrej Karpathy",
+    "lesson": "visualize-predictions",
+    "notes": {
+      "vi": "Gộp từng cặp ký tự ở lớp đầu rồi gộp các nhóm nhỏ thành ngữ cảnh dài hơn.",
+      "en": "Merge character pairs first, then combine small groups into a longer context.",
+      "zh": "先合并相邻字符对，再逐层合并成更长的上下文。",
+      "ru": "Сначала объедините пары символов, затем соберите длинный контекст из групп.",
+      "fr": "Regroupez les caractères par paires puis fusionnez les groupes en contexte plus long.",
+      "es": "Agrupa caracteres por parejas y combina los grupos para abarcar más contexto."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/makemore",
+        "label": "makemore"
+      },
+      {
+        "url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part5_cnn1.ipynb",
+        "label": "makemore_part5_cnn1.ipynb"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-reproduce",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=l8pRSuU81PU&t=1688s",
+    "title": "Let's reproduce GPT-2 (124M)",
+    "date": "2024-06-09",
+    "locator": "28:08 · Andrej Karpathy",
+    "lesson": "overfit-one-batch",
+    "notes": {
+      "vi": "Nạp trọng số tham chiếu rồi so đầu ra trên cùng một tiền tố trước khi tự huấn luyện.",
+      "en": "Load reference weights and compare outputs on the same prefix before training.",
+      "zh": "先加载参考权重，比较相同前缀的输出，再开始训练。",
+      "ru": "Загрузите эталонные веса и сравните результаты на одном префиксе до обучения.",
+      "fr": "Chargez les poids de référence et comparez les sorties pour un même préfixe avant l’entraînement.",
+      "es": "Carga los pesos de referencia y compara las salidas del mismo prefijo antes de entrenar."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/build-nanogpt",
+        "label": "build-nanogpt"
+      },
+      {
+        "url": "https://github.com/karpathy/nanoGPT",
+        "label": "nanoGPT"
+      },
+      {
+        "url": "https://github.com/karpathy/llm.c",
+        "label": "llm.c"
+      }
+    ]
+  },
+  {
+    "id": "karpathy-intro",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=854s",
+    "title": "[1hr Talk] Intro to Large Language Models",
+    "date": "2023-11-22",
+    "locator": "14:14 · Andrej Karpathy",
+    "lesson": "inspect-training-data",
+    "notes": {
+      "vi": "So dữ liệu văn bản liên tục với dữ liệu có vai người hỏi và người trả lời.",
+      "en": "Compare continuous text with conversations labeled by user and assistant roles.",
+      "zh": "比较连续文本与带有用户和助手角色的对话数据。",
+      "ru": "Сравните сплошной текст с диалогом, где выделены роли пользователя и помощника.",
+      "fr": "Comparez du texte continu à un dialogue avec rôles utilisateur et assistant.",
+      "es": "Compara texto continuo con conversaciones etiquetadas por usuario y asistente."
+    },
+    "resources": [
+      {
+        "url": "https://github.com/karpathy/llama2.c/blob/master/run.c",
+        "label": "run.c"
+      }
+    ]
   }
 ]

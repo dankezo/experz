@@ -1,0 +1,112 @@
+{
+  "person": "boris-cherny",
+  "intro": [
+    "Boris Cherny học kinh tế và tự học lập trình để giải những bài toán gặp trước mắt. Khi làm sản phẩm ở Facebook, anh có lần mang tính năng trò chuyện xuống căng tin để xem người lần đầu sử dụng có tìm được nút mở hội thoại hay không. Bằng chứng anh cần là thao tác người ta làm được khi không có ai đứng cạnh chỉ dẫn.",
+    "Nhiều năm sau, để học API của Anthropic, Cherny viết một chương trình nhỏ chạy trong terminal và đưa cho đồng nghiệp dùng thử. Thử nghiệm ấy phát triển thành Claude Code. Từ các ví dụ TypeScript đến quy trình kiểm tra mã do AI viết, anh thường tìm cách để phần mềm tự chỉ ra khi nào một thay đổi có vấn đề."
+  ],
+  "events": [
+    {
+      "date": "2009–2011",
+      "track": "study",
+      "title": "Theo học tại Đại học California ở San Diego",
+      "detail": "Cherny ghi giai đoạn 2009–2011 tại UC San Diego trong hồ sơ học tập. Trong cuộc phỏng vấn với Platformer được dẫn ở mốc 2024, anh kể về việc rời chương trình kinh tế để khởi nghiệp.",
+      "url": "https://www.linkedin.com/in/bcherny",
+      "label": "Boris Cherny · Education"
+    },
+    {
+      "date": "2012",
+      "track": "tech",
+      "title": "Cân nhắc kích thước ảnh và số lượt tải",
+      "detail": "Trong một bài viết về Sass, Cherny thử nhúng ảnh nhỏ vào CSS bằng Base64. Cách này khiến dữ liệu ảnh lớn hơn nhưng giảm số lượt yêu cầu đến máy chủ. Bài viết đặt lựa chọn đó trong giới hạn kết nối của trình duyệt thời bấy giờ.",
+      "url": "https://borischerny.com/css/sass/ruby/2012/11/11/Automatically-generating-base64-inline-images-with-SASS.html",
+      "label": "Boris Cherny · Base64 và Sass"
+    },
+    {
+      "date": "2017",
+      "track": "tech",
+      "title": "Để TypeScript phát hiện thao tác sai với Redux",
+      "detail": "Trong thử nghiệm Babydux, tên và kiểu dữ liệu ban đầu của từng trường quyết định cách đọc, ghi vào kho trạng thái. Khi lập trình viên gõ sai tên trường hoặc đưa vào giá trị sai kiểu, TypeScript có thể báo ngay lúc biên dịch.",
+      "url": "https://borischerny.com/javascript/typescript/reactjs/2017/10/30/Towards-a-safer-redux.html",
+      "label": "Boris Cherny · Towards a Safer Redux"
+    },
+    {
+      "date": "2019",
+      "track": "study",
+      "title": "Viết cuốn Programming TypeScript",
+      "detail": "Sau khoảng một năm rưỡi viết sách kỹ thuật đầu tiên cho O’Reilly, Cherny tổng kết cách kiểm tra xem người đọc có theo kịp lập luận hay không. Anh đề nghị đưa cả đề cương cho đồng nghiệp xem sớm và tìm người đủ chuyên môn để phản biện bản thảo.",
+      "url": "https://borischerny.com/writing/2019/05/26/Tips-For-Writing-A-Technical-Book.html",
+      "label": "Boris Cherny · 13 Tips"
+    },
+    {
+      "date": "2019",
+      "track": "tech",
+      "title": "Dùng kiểu dữ liệu để buộc người gọi chọn đúng",
+      "detail": "Với một nút React có thể mở liên kết hoặc xử lý cú nhấp, Cherny mô tả hai bộ thuộc tính hợp lệ. Nếu ai đó truyền đồng thời cả đường dẫn lẫn hàm xử lý, trình biên dịch có thể bác bỏ trước khi giao diện chạy.",
+      "url": "https://borischerny.com/typescript/react/2019/12/24/Use-unions-of-objects.html",
+      "label": "Boris Cherny · React và TypeScript"
+    },
+    {
+      "date": "2024",
+      "track": "career",
+      "title": "Từ Meta sang nhóm Labs của Anthropic",
+      "detail": "Sau thời gian làm kỹ sư cấp cao tại Meta, Cherny gia nhập Anthropic vào tháng 9. Để học API, anh chọn cách thử ít tốn công nhất là viết chương trình dòng lệnh. Chỉ trong vài tuần, nó được dùng từ nhóm đồng nghiệp ngồi cạnh đến nhiều người ở các nhóm khác.",
+      "url": "https://www.platformer.news/boris-cherny-interview-ai-jobs/",
+      "label": "Platformer · Phỏng vấn Cherny",
+      "related": "prototype-in-parallel"
+    },
+    {
+      "date": "2025",
+      "track": "tech",
+      "title": "Claude Code mở thử nghiệm giới hạn",
+      "detail": "Ngày 24/2, Anthropic công bố bản thử nghiệm nghiên cứu. Trong cùng một phiên terminal, công cụ có thể tìm mã liên quan, sửa tệp, viết kiểm thử và chạy thử. Người dùng có thể theo dõi cả quá trình đi từ yêu cầu đến thay đổi cụ thể.",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+      "label": "Anthropic · Claude 3.7 Sonnet and Claude Code",
+      "related": "verify-code"
+    },
+    {
+      "date": "2025",
+      "track": "tech",
+      "title": "Đưa thay đổi vào ngay trình soạn thảo",
+      "detail": "Tháng 5, Claude Code được phát hành rộng rãi. Tiện ích thử nghiệm cho VS Code và JetBrains hiển thị phần sửa đề xuất ngay trong tệp. SDK cũng mở đường cho ứng dụng chạy tác vụ lập trình ở chế độ nền.",
+      "url": "https://www.anthropic.com/news/claude-4",
+      "label": "Anthropic · Introducing Claude 4",
+      "related": "prototype-in-parallel"
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "title": "Kể lại cách thử tính năng ở Facebook Groups",
+      "detail": "Trong cuộc phỏng vấn tháng 12, Cherny kể về thời phát triển Chats in Groups với đội Messenger. Vì nhóm thiếu người nghiên cứu trải nghiệm, anh nhờ người dùng thử mở một cuộc trò chuyện, quan sát chỗ họ mắc kẹt rồi chỉ cho đồng đội cách làm tương tự.",
+      "url": "https://www.youtube.com/watch?v=AmdLVWMdjOk&t=188s",
+      "label": "The Peterman Post · 03:08",
+      "related": "prototype-in-parallel"
+    },
+    {
+      "date": "2026",
+      "track": "tech",
+      "title": "Công khai cách nhóm phối hợp nhiều phiên Claude",
+      "detail": "Tháng 1, Cherny phân biệt hai cách tách môi trường làm việc. Anh giữ nhiều bản sao riêng của kho mã, còn phần lớn đồng đội dùng các worktree của Git. Mục tiêu chung là để phiên này không ghi đè tệp phiên kia đang sửa.",
+      "url": "https://x.com/bcherny/status/2017742743125299476",
+      "label": "Boris Cherny · Claude Code team tips",
+      "related": "boris-team-worktrees"
+    },
+    {
+      "date": "2026",
+      "track": "study",
+      "title": "Sửa lại cả đề bài khi có dữ kiện mới",
+      "detail": "Trong ghi chú gửi đội sản phẩm tháng 9, Cherny viết rằng sau khi tìm thêm dữ liệu, anh thường quay lại ba quyết định. Vấn đề thực sự là gì, giải pháp nào đủ đơn giản và mục tiêu cần đạt có còn phù hợp hay không.",
+      "url": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
+      "label": "Boris Cherny · I am often wrong",
+      "related": "boris-reconsider"
+    },
+    {
+      "date": "2026",
+      "track": "tech",
+      "title": "Chia nhỏ kiểm thử mà vẫn giữ điều kiện đạt",
+      "detail": "Trong đề xuất ngày 15/12 cho sandbox-runtime, Cherny chia bộ kiểm thử Windows thành ba phần và Linux thành hai phần chạy song song. Mỗi nền tảng vẫn có một kết quả tổng hợp và chỉ được báo đạt nếu tất cả các phần đều thành công.",
+      "url": "https://github.com/anthropics/sandbox-runtime/pull/902",
+      "label": "Anthropic · PR 902",
+      "related": "boris-split-ci"
+    }
+  ]
+}

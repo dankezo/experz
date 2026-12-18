@@ -1,0 +1,68 @@
+{
+  "tan-aie-constraints": {
+    "video": "ZZ19zhYnDKY",
+    "start": 4601,
+    "title": "AIE CODE: Google DeepMind, Anthropic, SpaceXSI, TypeSafe, Lovable, Ramp, etc (System One theme)",
+    "channel": "AI Engineer"
+  },
+  "karpathy-dwarkesh-reliability": {
+    "video": "lXUZvyajciY",
+    "start": 6223,
+    "title": "Andrej Karpathy — “We’re summoning ghosts, not building animals”",
+    "channel": "Dwarkesh Patel"
+  },
+  "karpathy-sequoia-ascent": {
+    "video": "96jN2OCOfLs",
+    "start": 581,
+    "title": "Andrej Karpathy: From Vibe Coding to Agentic Engineering w/ Stephanie Zhan",
+    "channel": "Sequoia Capital"
+  },
+  "karpathy-lex-data": {
+    "video": "cdiD-9MMpb0",
+    "start": 5310,
+    "title": "Andrej Karpathy: Tesla AI, Self-Driving, Optimus, Aliens, and AGI | Lex Fridman Podcast #333",
+    "channel": "Lex Fridman"
+  },
+  "boris-pragmatic": {
+    "video": "julbw1JuAz0",
+    "start": 2187,
+    "title": "Building Claude Code with Boris Cherny",
+    "channel": "The Pragmatic Engineer"
+  },
+  "boris-spotify": {
+    "video": "9DHZLw5653E",
+    "start": 998,
+    "title": "How Spotify runs agents across 20M+ lines of code, with Niklas Gustavsson",
+    "channel": "Claude"
+  },
+  "ryan-quality-loops": {
+    "video": "MFQIKbr1IEo",
+    "start": 1355,
+    "title": "Ryan Lopopolo: OpenAI's Framework for Shipping Code at 70 PRs/Week",
+    "channel": "AI Native Dev"
+  },
+  "ryan-product-growth": {
+    "video": "8suwvrF0Lv0",
+    "start": 0,
+    "title": "I got an inside look at how OpenAI PMs ship code",
+    "channel": "Aakash Gupta"
+  },
+  "ryan-agent-factory": {
+    "video": "F8EZJAm9iO8",
+    "start": 410,
+    "title": "Harness Engineering Explained: Inside the Stack Behind Antigravity, Claude Code & Cursor",
+    "channel": "Google Cloud Tech"
+  },
+  "musk-dwarkesh-shared-components": {
+    "video": "BYXbuik3dgA",
+    "start": 4641,
+    "title": "Elon Musk – \"In 36 months, the cheapest place to put AI will be space”",
+    "channel": "Dwarkesh Patel"
+  },
+  "musk-lex-conflicting-goals": {
+    "video": "Kbk9BiPhm7o",
+    "start": 3377,
+    "title": "Elon Musk: Neuralink and the Future of Humanity | Lex Fridman Podcast #438",
+    "channel": "Lex Fridman"
+  }
+}

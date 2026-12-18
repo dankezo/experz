@@ -7,6 +7,7 @@ from collections import Counter
 from discovery import save
 from registry import by_id, get_card, load_index, read_bytes, require
 import json
+from hashlib import sha256
 
 STOP = set("""
 how why what where should when who which for is do a of the an if that to in with on about i it can my
@@ -81,6 +82,35 @@ def search(base, query, lang, top):
     return {"status": "matches" if hits else "insufficient_evidence",
             "version": manifest["version"], "lang": lang,
             "results": [{**row, "version": entries[row["id"]]["version"]} for row in hits]}
+
+
+def study(base, query, person=None, top=5, key=None, version=None):
+    """Locate a study or exact chapter and verify only the selected Markdown."""
+    index = json.loads(read_bytes(base, "studies/index.json"))
+    entries = by_id(index["items"])
+    if key:
+        item = entries.get(key)
+        if not item or (person and item["person"] != person):
+            return {"status": "insufficient_evidence"}
+        require(not version or item["version"] == version, "Study version mismatch")
+        body = read_bytes(base, "studies/" + key + ".md")
+        require(sha256(body).hexdigest() == item["hash"], "Study hash mismatch")
+        return {"id": key, "lang": index["locale"], "version": item["version"],
+                "source": item["source"], "markdown": body.decode("utf8")}
+    require(query and not version, "Supply a query or --id ID [--version VERSION]")
+    rows = []
+    for item in entries.values():
+        if person and person != item["person"]:
+            continue
+        common = {k: item[k] for k in ("id", "person", "url", "source", "version")}
+        rows.append({**common, "title": item["title"], "summary": item["summary"]})
+        for chapter in item["chapters"]:
+            rows.append({**common, "title": chapter["title"], "summary": chapter["note"],
+                         "transcript": item.get("transcript"), "recap": item.get("recap"), "seconds": chapter["time"],
+                         "jump": item["video"] + "&t=" + str(chapter["time"]) + "s"})
+    hits = rank(rows, query, top)
+    return {"status": "matches" if hits else "insufficient_evidence",
+            "lang": index["locale"], "version": index["version"], "results": hits}
 
 
 def get(base, key, version, lang):

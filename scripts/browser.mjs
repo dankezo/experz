@@ -38,6 +38,10 @@ const base = "http://127.0.0.1:" + server.address().port + prefix;
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
 try {
   const page = await browser.newPage({ reducedMotion: "reduce" });
+  // Keep CI deterministic and verify the iframe destination independently of YouTube availability.
+  await page.route("https://www.youtube-nocookie.com/embed/**", (r) =>
+    r.fulfill({ contentType: "text/html", body: "<body>player</body>" }),
+  );
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -73,7 +77,11 @@ try {
     for (const [hash, selector] of [
       ["news", ".news .story"],
       ["person/lauren-tan", ".profile"],
-      ["person/lauren-tan/4", ".profile + .tabs ~ .stream"],
+      ["person/lauren-tan/8", ".history article"],
+      ["person/lauren-tan/1", ".studyIndex"],
+      ["person/lauren-tan/4", ".profile + .tabs ~ div .stream"],
+      ["read/tan-judges", ".chapterPanel"],
+      ["read/karpathy-hackertube", ".studyImage"],
       ["techniques", ".row"],
       ["lesson/question-requirements", ".readerBottom"],
       ["discover", ".persona"],
@@ -144,12 +152,36 @@ try {
     await el(".stream .story").waitFor();
     assert.ok((await page.locator(".stream .story").count()) >= 3);
   }
+  await el('.stream .story a[href="#read/tan-judges"]').click();
+  await el(".chapterList a").click();
+  await page.waitForURL("**/#read/tan-judges/442");
+  await page.waitForSelector('iframe[src*="wyM8cSv85hk?start=442&"]');
+  assert.ok(await el(".focusNote").isVisible());
+  await el(".studyTop .agentCopy").click();
+  await el(".studyTop .agentCopy.success").waitFor();
+  assert.match(await clipboard(), /wyM8cSv85hk&t=442s/);
+  await el(".studyTop .bookmark").click();
+  await el('a[href="#saved"]').click();
+  await el(".saved .story .headline").click();
+  await el(".studyTop a").click();
+  await el('.tabs a[href$="/1"]').click();
+  await el(".person .search input").fill("họ mô hình");
+  await page.locator('.studyIndex a[href="#read/tan-judges/1618"]').waitFor();
+  await el('.tabs a[href$="/8"]').click();
+  await page.locator(".plot button").nth(1).click();
+  assert.equal(
+    await el(".event h3").innerText(),
+    await page.locator(".history h3").nth(1).innerText(),
+  );
   await el('a[href="#news"]').click();
   await el(".news .story .agentCopy").click();
   await el(".news .story .agentCopy.success").waitFor();
   assert.ok(
     (await clipboard()).includes(
-      await el(".news .story .cover").getAttribute("href"),
+      (await el(".news .story .cover").getAttribute("href")).replace(
+        "#read/",
+        "studies/",
+      ) + ".md",
     ),
   );
   for (const [index, key] of [
@@ -169,7 +201,7 @@ try {
       await page
         .locator(".news .cover")
         .evaluateAll((nodes) => nodes.map((n) => n.getAttribute("href"))),
-      expected.map((a) => a.url),
+      expected.map((a) => "#read/" + a.id),
     );
   }
   await el('a[href="#techniques"]').click();

@@ -7,15 +7,30 @@
 | Lauren Tan | 6 | 3 | 4 | [04/12/2026 · pstack](https://github.com/cursor/plugins/pull/1422) |
 | Ryan Lopopolo | 4 | 4 | 3 | [25/09/2026 · The Agent Factory](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding) |
 | Boris Cherny | 4 | 3 | 3 | [15/12/2026 · CI](https://github.com/anthropics/sandbox-runtime/pull/902) |
-| Elon Musk | 4 | 3 | 3 | [14/12/2026 · X](https://x.com/elonmusk/status/2132602904376680898) |
-| Andrej Karpathy | 5 | 3 | 3 | [31/10/2026 · HackerTube](https://karpathy.bearblog.dev/hacker-tube/) |
+| Elon Musk | 4 | 3 | 4 | [14/12/2026 · X](https://x.com/elonmusk/status/2132602904376680898) |
+| Andrej Karpathy | 5 | 3 | 12 | [31/10/2026 · HackerTube](https://karpathy.bearblog.dev/hacker-tube/) |
 
 ## Cách đọc
 
 - Bài viết gồm bài chuyên môn, bài mạng xã hội, thuyết minh PR và tài liệu do tác giả công bố. Với bài X thiếu tiêu đề, dùng một đoạn ngắn trong bài để nhận diện. Ngày PR là ngày mở, chưa đủ để kết luận thay đổi đã phát hành.
-- Phát biểu gồm phần hỏi đáp, phỏng vấn, thảo luận và tham luận, kể cả khi nguồn là bản ghi hội nghị. Video dẫn đến nội dung nghe nhìn có chương hoặc mốc xem riêng. Mỗi cuộc trao đổi chỉ vào một nhóm.
+- Phát biểu gồm phần hỏi đáp, phỏng vấn, thảo luận và tham luận, kể cả khi nguồn là bản ghi hội nghị. Mỗi nguồn chỉ được đếm một lần trong bảng trên. Tab Video còn cho phép xem các phát biểu đã xác nhận được bản ghi tương ứng.
+- Mỗi bản ghi có trang phân tích. Ghi chú theo mốc là diễn giải chọn lọc, có cả ví dụ biên tập. Mốc có thể là đầu chương. Không coi mọi câu trong cuộc phỏng vấn là lời nhân vật. Chỉ mục ghi rõ bản chép hoặc bản tóm lược được dùng. Một số trang chép lời tự động có thể gán nhầm người nói.
 - Sáu bản ghi chú là gợi ý thực hành do Experz biên soạn. Trường `lesson` trỏ đến kỹ thuật cùng người gần nhất về chủ đề. Mỗi mục có nguồn riêng, có thể khác nguồn của bài học. Không suy ra tác giả đã dùng mọi ví dụ, công cụ hay quy tắc của bài học.
 - Dùng ngày xuất bản trên trang liên kết, ngày buổi nói chuyện hoặc mốc UTC từ ID bài X. Giữ `null` khi không xác nhận được. Ngày của bản video có thể khác bản podcast. Số liệu tương tác, nếu có, thuộc đợt đo riêng.
+
+## Phạm vi ghi chú ngày 18/12/2026
+
+| Người | Bài phân tích | Bản ghi có thể mở trong bài | Ghi chú theo mốc |
+| --- | ---: | ---: | ---: |
+| Elon Musk | 11 | 7 | 39 |
+| Lauren Tan | 13 | 5 | 36 |
+| Andrej Karpathy | 20 | 15 | 102 |
+| Ryan Lopopolo | 11 | 6 | 42 |
+| Boris Cherny | 10 | 5 | 32 |
+
+Đối chiếu từng phần với bản chép của 37 bản ghi, một bản ghi dựa trên tóm lược của Google Cloud. Ghi chú theo mốc là một phần của bài phân tích, không cộng vào số bài. Không coi số mốc là tỷ lệ thời lượng đã kiểm. Số liệu hiện hành do lệnh build xuất trong `coverage.json`.
+
+Đợt quét [kênh Karpathy](https://www.youtube.com/@AndrejKarpathy/videos) tìm thấy 17 mục. Đã đưa 12 bài giảng và hướng dẫn vào kho, gồm cả 5 phần makemore. Năm video thử nghiệm hình ảnh Stable Diffusion chưa có bài học được trích. Ba bản ghi khác trong hồ sơ là phỏng vấn bên ngoài. Với video của các kênh tổ chức, cần xác nhận từng người nói trước khi thêm. Các bản ghi tìm được qua trang phỏng vấn nằm ở [recordings.json](../recordings.json).
 
 ## Lưu ý kiểm chứng
 
@@ -25,7 +40,7 @@
 
 **Lauren Tan.** Đối chiếu PR với tài khoản GitHub `poteto`. Bài React Compiler ghi cả ba tác giả. Nguồn X ngày 19/08 được đối chiếu qua [bản lưu bài viết](https://pstack.ganhai.cloud/en/from-poteto/shipped-1000-prs-zh/). Mốc bài nói ngày 21/09 dựa vào [bản chép lại](https://www.textpurr.com/transcript/how-i-shipped-2000-prs-last-month-trusting-ai-agentsgrok-botlauren-tan) và [mục lục phỏng vấn](https://poteto.fyi/en/interviews/). Tiêu đề bản đăng lại có con số khác bài X nên không dùng con số này làm bằng chứng năng suất. Video Latent Space đăng 03/12, bản podcast ghi 04/12. Trang Engineering Lead không ghi ngày.
 
-**Ryan Lopopolo.** Bài OpenAI tháng 2 và buổi phỏng vấn Google Cloud tháng 9 mô tả hai giai đoạn công việc khác nhau. Ba bài cá nhân lấy từ [blog tác giả](https://hyperbo.la/w/). Mốc phát biểu trong phiên Berkeley là khoảng thời gian theo [ghi chú phân vai](https://berkeley-agentic-ai-summit-2026.peteraim.com/talk/sat-plenary/panel--future-of-software-engineering.html). Chưa phát lại được bản ghi đó. Mốc video AI Engineer theo [mục lục của ban tổ chức](https://ai.engineer/talks/am_oeAoUhew-harness-engineering). Với buổi AI Native Dev, chỉ xác minh phần mô tả, không gán phút giây giả định.
+**Ryan Lopopolo.** Bài OpenAI tháng 2 và buổi phỏng vấn Google Cloud tháng 9 mô tả hai giai đoạn công việc khác nhau. Ba bài cá nhân lấy từ [blog tác giả](https://hyperbo.la/w/). Mốc 03:19 của [ghi chú Berkeley](https://berkeley-agentic-ai-summit-2026.peteraim.com/talk/sat-plenary/panel--future-of-software-engineering.html) vượt thời lượng 03:05:30 của bản YouTube tìm thấy. Đã bỏ mốc và bản nhúng không khớp. Video AI Engineer đã đối chiếu [dữ liệu chép lời của ban tổ chức](https://ai.engineer/api/data/transcript?format=json&slug=harness-engineering). Buổi AI Native Dev có [bản chép tại Tessl](https://tessl.io/registry/ainativedev/latest-aidevcon-speakers-london-2026/files/talk-lopopolo-harness-engineering-humans-steer-agents-execute/transcript.md). Tập Agent Factory dùng bài tổng kết có mốc của Google Cloud.
 
 **Boris Cherny.** Đối chiếu hai luồng X với [bản ngày 02/01](https://threadreaderapp.com/thread/2007179832300581177.html) và [bản ngày 31/01](https://threadreaderapp.com/thread/2017742741636321619). Tách quy trình của nhóm khỏi thói quen cá nhân. Hai trang Office Hours không ghi ngày phát hành. Chỉ lấy nội dung từ lượt nói của Boris trong bản chép.
 

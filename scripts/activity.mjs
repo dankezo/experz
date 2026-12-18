@@ -1,6 +1,91 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { hash } from "./version.mjs";
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
+const secure = (url) => new URL(url).protocol === "https:";
+export function loadLives(items) {
+  const owners = new Map(
+    [...items, ...read("data/techniques.json")].map((i) => [i.id, i.person]),
+  );
+  return Object.fromEntries(
+    read("data/people.json").map(({ id }) => {
+      const path = "data/lives/" + id + ".json";
+      if (!existsSync(path)) return [id, null];
+      const life = read(path);
+      if (
+        life.person !== id ||
+        !life.intro.length ||
+        life.events.some(
+          (e) =>
+            !e.title ||
+            !e.date ||
+            !e.detail ||
+            !e.label ||
+            !secure(e.url) ||
+            !["career", "study", "tech"].includes(e.track) ||
+            (e.related && owners.get(e.related) !== id),
+        )
+      )
+        throw Error("Invalid biography " + id);
+      return [
+        id,
+        {
+          ...life,
+          locale: "vi",
+          version: hash(JSON.stringify(life)).slice(0, 12),
+        },
+      ];
+    }),
+  );
+}
+const second = (t) => t.split(":").reduce((s, n) => s * 60 + Number(n), 0);
+function studyFor(entry, study, transcriptData, duration, recording) {
+  const url = new URL(entry.url);
+  const video =
+    recording?.video ??
+    (url.hostname === "www.youtube.com" ? url.searchParams.get("v") : null);
+  if (!study || !study.analysis || !study.limit || !study.example)
+    throw Error("Missing case study " + entry.id);
+  const start =
+    recording?.start ??
+    Number((url.searchParams.get("t") || "0").replace(/s$/, ""));
+  if (
+    video &&
+    (!/^[\w-]{11}$/.test(video) ||
+      !Number.isInteger(duration) ||
+      duration <= 0 ||
+      !Number.isInteger(start) ||
+      start < 0 ||
+      start >= duration)
+  )
+    throw Error("Invalid video timestamp " + entry.id);
+  let previous = -1;
+  const chapters = (transcriptData?.chapters || []).map(([at, title, note]) => {
+    const time = second(at);
+    if (
+      !video ||
+      !secure(transcriptData.transcript || transcriptData.recap) ||
+      !title ||
+      !note ||
+      !/^(?:\d+:)?[0-5]?\d:[0-5]\d$/.test(at) ||
+      time <= previous ||
+      time >= duration
+    )
+      throw Error("Invalid chapter " + entry.id + " " + at);
+    previous = time;
+    return { time, title, note };
+  });
+  return {
+    ...study,
+    locale: "vi",
+    video,
+    start,
+    duration,
+    recording,
+    transcript: transcriptData?.transcript,
+    recap: transcriptData?.recap,
+    chapters,
+  };
+}
 function snapshot(entry, stat) {
   if (!stat) return null;
   const url = new URL(entry.url);
@@ -35,6 +120,15 @@ export function loadActivity() {
   const folder = "data/activity/";
   const headlines = read("data/headlines.json");
   const metrics = read("data/metrics.json");
+  const studies = read("data/studies.json"),
+    durations = read("data/durations.json");
+  const transcripts = {
+    ...read("data/chapters.json"),
+    ...read("data/talk-chapters.json"),
+    ...read("data/extra-chapters.json"),
+    ...read("data/lectures.json"),
+  };
+  const recordings = read("data/recordings.json");
   const people = new Set(read("data/people.json").map((p) => p.id));
   const owners = new Map(
     read("data/techniques.json").map((t) => [t.id, t.person]),
@@ -52,6 +146,7 @@ export function loadActivity() {
         key = person + ":" + url;
       if (
         !people.has(person) ||
+        entry.resources?.some((r) => !r.label || !secure(r.url)) ||
         owners.get(lesson) !== person ||
         !["post", "talk", "video"].includes(kind) ||
         !title ||
@@ -70,10 +165,18 @@ export function loadActivity() {
       ids.add(id);
       urls.add(key);
       const headline = headlines[id] || title;
+      const study = studyFor(
+        entry,
+        studies[id],
+        transcripts[id],
+        durations[id],
+        recordings[id],
+      );
       return {
         ...entry,
         headline,
-        version: hash(JSON.stringify([entry, headline])).slice(0, 12),
+        study,
+        version: hash(JSON.stringify([entry, headline, study])).slice(0, 12),
         metrics: snapshot(entry, metrics[id]),
       };
     })

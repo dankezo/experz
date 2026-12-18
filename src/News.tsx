@@ -18,6 +18,18 @@ import {
 } from "lucide-react";
 import { strings, accent, type Person, type Lesson, type Lang } from "./ui";
 export type Activity = {
+  resources?: { url: string; label: string }[];
+  study: {
+    analysis: string;
+    example: string;
+    limit: string;
+    video: string | null;
+    start: number;
+    duration?: number;
+    transcript?: string;
+    recap?: string;
+    chapters: { time: number; title: string; note: string }[];
+  };
   id: string;
   person: string;
   kind: "post" | "talk" | "video";
@@ -255,6 +267,7 @@ export function CopyAgent({
   person,
   card,
   activity,
+  chapter,
   lessons = [],
   compact = false,
 }: {
@@ -263,6 +276,7 @@ export function CopyAgent({
   person: Person;
   card?: Lesson;
   activity?: Activity;
+  chapter?: Activity["study"]["chapters"][number];
   lessons?: Lesson[];
   compact?: boolean;
 }) {
@@ -294,7 +308,23 @@ export function CopyAgent({
           " · v" +
           activity.version,
         activity.note,
+        "[Experz · VI] " + activity.study.analysis,
+        activity.study.example,
+        t.limits + " · " + activity.study.limit,
         activity.url + " · " + activity.locator,
+        link("studies/" + activity.id + ".md"),
+        ...(activity.resources || []).map((r) => r.url),
+      );
+    if (activity && chapter)
+      lines.push(
+        chapter.title,
+        chapter.note,
+        "https://www.youtube.com/watch?v=" +
+          activity.study.video +
+          "&t=" +
+          chapter.time +
+          "s",
+        activity.study.transcript || "",
       );
     if (card)
       lines.push(
@@ -332,6 +362,7 @@ export function CopyAgent({
     );
     lines.push(
       link("people/" + person.id + "/activity.json"),
+      link("people/" + person.id + "/profile.json"),
       link("llms.txt"),
     );
     const text = lines.join("\n");
@@ -388,6 +419,17 @@ type FeedProps = {
   items: Activity[];
 };
 const icon = { post: Newspaper, talk: Quote, video: Play };
+const depthLabel = (lang: Lang, n: number) =>
+  ({
+    vi: "Ghi chú theo mốc",
+    en: "Chapter notes",
+    fr: "Notes",
+    es: "Notas por capítulo",
+    ru: "Заметки",
+    zh: "章节笔记",
+  })[lang] +
+  " · " +
+  n;
 const dateText = (s: string, lang: Lang) =>
   new Intl.DateTimeFormat(lang, {
     day: "numeric",
@@ -418,13 +460,7 @@ export function Story({
       className={"story " + (feature ? "feature" : "")}
       style={{ "--accent": accent[item.person] } as CSSProperties}
     >
-      <a
-        className="cover"
-        href={item.url}
-        target="_blank"
-        rel="noreferrer"
-        aria-label={item.title}
-      >
+      <a className="cover" href={"#read/" + item.id} aria-label={item.title}>
         <Sprite
           base={base}
           path={"stories/" + item.id + ".svg"}
@@ -444,23 +480,18 @@ export function Story({
           <a href={"#person/" + item.person}>{expert.name}</a>
           <time>{item.date ? dateText(item.date, lang) : w.undated}</time>
         </div>
-        <a
-          className="headline"
-          href={item.url}
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a className="headline" href={"#read/" + item.id}>
           <h3 title={item.title}>
             {lang === "vi" ? item.headline : item.title}
           </h3>
-          <ArrowUpRight size={16} />
+          <ChevronRight size={16} />
         </a>
         <p>{item.note}</p>
         <div className="origin">
           {stat && (
             <a
-              href={stat.reference}
-              target="_blank"
+              href={stat.site === "HN" ? stat.reference : "#read/" + item.id}
+              target={stat.site === "HN" ? "_blank" : undefined}
               rel="noreferrer"
               title={stat.site + " · " + stat.measured}
             >
@@ -474,11 +505,17 @@ export function Story({
               <time>· {dateText(stat.measured, lang)}</time>
             </a>
           )}
-          {!feature && <span>{item.locator}</span>}
+          {!feature && (
+            <span>
+              {item.study.chapters.length
+                ? depthLabel(lang, item.study.chapters.length)
+                : item.locator}
+            </span>
+          )}
         </div>
         <div className="storyActions">
-          <a href={"#lesson/" + item.lesson}>
-            {w.related}
+          <a href={"#read/" + item.id}>
+            {strings(lang).read}
             <ChevronRight size={15} />
           </a>
           <CopyAgent
@@ -691,13 +728,11 @@ export function Ticker({ items, experts, lang }: FeedProps) {
         className="dispatch"
         key={item.id}
         style={{ "--accent": accent[item.person] } as CSSProperties}
-        href={item.url}
-        target="_blank"
-        rel="noreferrer"
+        href={"#read/" + item.id}
       >
         <b>{author.name}</b>
         <span>{lang === "vi" ? item.headline : item.title}</span>
-        <ArrowUpRight size={14} />
+        <ChevronRight size={14} />
       </a>
       <button
         aria-label="Previous"

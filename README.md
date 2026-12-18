@@ -29,11 +29,21 @@ Mở http://127.0.0.1:4321/. Dùng `npm run dev` khi sửa UI. Chạy preview đ
 python tools/experz.py search "nhãn sai trước khi huấn luyện" --lang vi
 python tools/experz.py get inspect-training-data --lang en
 python tools/experz.py sync --lang zh
+python tools/experz.py study "đạo hàm" --person andrej-karpathy --top 3
+python tools/experz.py study --id tan-judges
 ```
 
 Tra cứu theo từng ngôn ngữ qua `llms.txt`, `manifest.json` và `index/{lang}/search.json`. Bản phát hành kèm hash SHA-256 cho mỗi kỹ thuật. Các gói ngắn trong `people/{id}/context.{lang}.md` trỏ về bài đầy đủ. Tải `techniques/{id}.json` để xem trạng thái bản dịch, hash phiên bản và bằng chứng. Mỗi phiên bản Git tái tạo được bộ tài liệu tương ứng.
 
 Tách ngày nguồn và ngày biên tập. Bản EN đầu tiên là diễn giải có kiểm nguồn. Những bản dịch lỗi thời tự chuyển về ngôn ngữ gốc. Xem nguồn trước khi viện dẫn hoặc đưa ra khuyến nghị.
+
+## Từ video đến bài học
+
+[Một mốc trong cuộc trò chuyện của Lauren Tan](https://dankezo.github.io/experz/#read/tan-judges/1618) mở thẳng bài đọc kèm trình phát. Thử chuyển mốc để đổi ghi chú và liên kết. Nút Agent kèm đoạn đang chọn. [Tiểu sử và đồ thị](https://dankezo.github.io/experz/#person/lauren-tan/8) cho phép tra từng mốc kèm nguồn. YouTube có thể yêu cầu đăng nhập hoặc chặn nhúng. Khi ấy dùng liên kết YouTube ngay dưới khung phát.
+
+Phần phân tích, ví dụ, tiểu sử dài và ghi chú theo mốc có bản gốc VI, được đánh dấu trong cả sáu giao diện. Ghi chú ngắn của mỗi nguồn có sáu bản. Tìm theo đoạn trong `studies/index.json`, lấy `studies/{id}.md` hoặc truyền `--id ID --version VERSION` để kiểm SHA-256 và phiên bản. Xem danh sách công trình và nguồn nghề nghiệp ở `people/{id}/profile.json`. `coverage.json` chỉ thống kê nội dung đã xuất bản.
+
+Lệnh `python tools/video_queue.py` đối chiếu danh sách đã phát hiện với ID từng video và tiến độ đọc cục bộ. Xem `.experz/video-queue.json` hoặc artifact discovery-review. Trạng thái verify_identity cần kiểm tra đúng người xuất hiện trong video trước khi trích. Dùng [công cụ đọc transcript](tools/TRANSCRIPTS.md) để kiểm từng gói, gắn người nói và phát hiện đoạn thay đổi. Một video đã có ghi chú vẫn có thể còn nhiều đoạn chưa đọc.
 
 ## Kiểm tra trước khi merge
 

@@ -1,0 +1,187 @@
+{
+  "karpathy-pretraining-corpus": {
+    "transcript": "https://www.textpurr.com/transcript/deep-dive-into-llms-like-chatgpt",
+    "chapters": [
+      [
+        "01:00",
+        "Từ web thô đến tập huấn luyện",
+        "Karpathy dùng FineWeb để lần ngược nguồn văn bản. Trước khi đánh giá câu trả lời của mô hình, thử truy một đoạn dữ liệu từ trang gốc qua từng bước lọc."
+      ],
+      [
+        "04:48",
+        "Ngôn ngữ nào biến mất sau lọc?",
+        "Bộ phân loại quyết định trang nào được giữ. Một trang tài liệu tiếng Việt có nhiều mã tiếng Anh có thể bị xếp nhầm. Kiểm tra riêng các trang trộn ngôn ngữ."
+      ],
+      [
+        "05:39",
+        "Tách việc khử trùng khỏi loại thông tin cá nhân",
+        "Hai bộ lọc giải quyết hai rủi ro khác nhau. Kiểm một trang sao chép nhiều lần và một trang duy nhất có thông tin nhận dạng bằng dữ liệu giả."
+      ],
+      [
+        "07:47",
+        "Biến câu thành dãy số",
+        "Mỗi token có một mã trong bảng từ vựng. Giữ cố định bảng đó khi so hai chuỗi, nếu không cùng một ID có thể mang hai nghĩa khác nhau."
+      ],
+      [
+        "09:42",
+        "Đổi chiều dài chuỗi lấy kích thước bảng mã",
+        "Gộp tám bit thành một byte rút ngắn chuỗi tám lần nhưng tăng số ký hiệu lên 256. Từ đó có thể thấy lý do người ta còn gộp các cụm thường gặp."
+      ],
+      [
+        "14:27",
+        "Xác định đầu ra ở từng bước",
+        "Mạng nhận một cửa sổ token và dự đoán phân bố cho token tiếp theo. Hãy thử che phần cuối một câu và nêu nhiều khả năng hợp lý thay vì tìm một đáp án duy nhất."
+      ],
+      [
+        "18:11",
+        "Dùng chính văn bản làm nhãn",
+        "Dữ liệu đã có ký hiệu nối tiếp sau mỗi cửa sổ. Dịch chuỗi đích một vị trí để kiểm tra cặp đầu vào và nhãn trước khi huấn luyện."
+      ]
+    ]
+  },
+  "tan-judges": {
+    "transcript": "https://podcasts.opennash.com/shows/latent-space/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-0a665d/",
+    "chapters": [
+      [
+        "07:22",
+        "Bot trong một kênh có nhiều người",
+        "Một bot nhóm cần nhận ra ai đang đề nghị, ai đang phản hồi và luồng nào chứa quyết định cuối. Thử một hội thoại có hai yêu cầu trái nhau để thấy phần ngữ cảnh còn thiếu."
+      ],
+      [
+        "15:29",
+        "Đọc đằng sau số lượng PR",
+        "Trong trao đổi của Tan, một phần lớn công việc là sửa lỗi, tăng độ tin cậy và tinh chỉnh. Tách loại thay đổi và tỷ lệ hoàn tác khi so các nhóm thay vì dùng tổng số PR làm năng suất."
+      ],
+      [
+        "17:24",
+        "Yêu cầu bot tự diễn đạt lại đề bài",
+        "Đọc bản diễn giải ngắn trước khi bot hành động. Nếu nó nhắc đúng đối tượng nhưng bỏ mất điều kiện nghiệm thu, bổ sung điều kiện đó vào yêu cầu."
+      ],
+      [
+        "24:22",
+        "Tìm quy tắc từ những lần đã làm",
+        "Cuộc trò chuyện đối chiếu nhiều cách tạo kỹ năng. Chọn vài phiên đã hoàn tất cùng một việc, đánh dấu bước lặp và thử quy trình rút gọn trên một nhiệm vụ mới."
+      ],
+      [
+        "26:58",
+        "Tách người viết khỏi người chấm",
+        "Tan mô tả cách xây bộ tiêu chí rồi đối chiếu với mô hình chấm thuộc họ khác. Khi hai bên bất đồng, đọc lại từng tiêu chí để biết bên nào có bằng chứng."
+      ],
+      [
+        "31:34",
+        "Phần mềm xung quanh mô hình chịu trách nhiệm gì?",
+        "Trong hội thoại nhiều người, cần truyền được danh tính người nói và phạm vi tác vụ. Kiểm tra dữ liệu thực sự tới mô hình trước khi sửa prompt."
+      ],
+      [
+        "44:02",
+        "Cho bot môi trường để kiểm tra kết quả",
+        "Khi bot có trình duyệt và không gian làm việc riêng, nó có thể thao tác trên sản phẩm. Yêu cầu lưu lại trạng thái cuối để người duyệt thấy chính xác điều đã được thử."
+      ]
+    ]
+  },
+  "ryan-latent-space": {
+    "transcript": "https://ulisten.ai/channels/latent-space/extreme-harness-engineering-1m-loc-1b-toks-day-0-human-code_CeOXx-XTYek/transcript",
+    "chapters": [
+      [
+        "08:48",
+        "Tìm chỗ con người phải chờ",
+        "Theo dõi thời điểm agent cần hỏi người hoặc chờ quan sát hệ thống. Một đường phản hồi thiếu log có thể tốn nhiều thời gian hơn cả đoạn code phải viết."
+      ],
+      [
+        "10:34",
+        "Làm cho kết quả quan sát được",
+        "Một thay đổi phía sau cần thể hiện được trên giao diện đang chạy. Tạo một kịch bản có đầu vào biết trước để agent so hành vi quan sát được với mong đợi."
+      ],
+      [
+        "21:04",
+        "Giữ cho quy tắc nghiệp vụ có thể gọi lại",
+        "Ryan nêu ví dụ gom thao tác nghiệp vụ thành lệnh. Khi cùng một hành động cần dùng trên nhiều giao diện, cho các giao diện gọi chung hành động đó."
+      ],
+      [
+        "24:27",
+        "Chạy nhiều phiên bằng worktree",
+        "Mỗi nhánh có thư mục riêng nên agent có thể tiếp tục thử trong lúc một PR khác đợi duyệt. Vẫn phải kiểm xung đột khi đồng bộ lại."
+      ],
+      [
+        "24:55",
+        "Giao cả giai đoạn chờ CI",
+        "Ryan mô tả một kỹ năng theo dõi PR qua phản hồi, test và cập nhật nhánh. Với kho yêu cầu chủ duyệt, giữ bước gộp cho chủ kho."
+      ],
+      [
+        "25:59",
+        "Viết thành tiêu chí điều kỹ sư giỏi thường tự biết",
+        "Lấy một quyết định hiệu năng từng bị bỏ sót và định nghĩa ngưỡng đo được. Đặt nó vào test, hướng dẫn hoặc bước review tùy tính chất."
+      ],
+      [
+        "43:43",
+        "Rút kỹ năng từ phiên đã hoàn thành",
+        "Đọc lại đường đi của agent để tìm nơi lạc hướng hoặc lặp thao tác. Tạo một hướng dẫn ngắn và thử lại với phiên mới không có lịch sử cũ."
+      ],
+      [
+        "44:35",
+        "Dùng bình luận PR như tín hiệu cải thiện",
+        "Một góp ý cho thấy kết quả lệch kỳ vọng của người duyệt ở đâu. Khi góp ý tái diễn, đưa ví dụ đúng vào bộ tài liệu dùng chung."
+      ]
+    ]
+  },
+  "boris-lenny": {
+    "transcript": "https://bringnoise.com/s/lennys-podcast-product-career-growth/e/lennys-podcast-product-career-growth-20/transcript",
+    "chapters": [
+      [
+        "08:41",
+        "Thử giới hạn trước khi chọn sản phẩm",
+        "Cherny kể lại các bản thử ban đầu, nhiều bản không phát hành. Mỗi bản thử nên trả lời một câu hỏi nhỏ về điều mô hình làm được."
+      ],
+      [
+        "15:01",
+        "Đo lại điều từng thất bại",
+        "Năng lực mô hình đổi nhanh khiến một cách làm đã bỏ có thể trở nên hữu ích. Giữ đầu vào của ca thất bại và chạy lại khi nâng cấp."
+      ],
+      [
+        "16:17",
+        "Tìm đúng chỗ cần người đọc lại",
+        "Phân biệt bản mẫu có thể bỏ đi với thay đổi người khác sẽ dùng. Đặt mức kiểm tra theo hậu quả nếu kết quả sai."
+      ],
+      [
+        "40:41",
+        "Quan sát công cụ người dùng tự chọn",
+        "Người thiết kế và kỹ sư có thể dùng cùng năng lực qua hai giao diện khác nhau. Hãy ghi xem họ tự chuyển sang công cụ nào và khi nào."
+      ],
+      [
+        "46:32",
+        "Tìm cách dùng ngoài dự kiến",
+        "Nếu nhiều người phải dùng một công cụ phức tạp chỉ để hoàn thành một việc đơn giản, thử làm một lối vào riêng cho việc đó."
+      ],
+      [
+        "50:15",
+        "Kiểm tra rào cản của giao diện",
+        "Đoạn trao đổi về terminal gợi ý rằng nhu cầu có thể tồn tại dù người dùng tránh giao diện hiện tại. Thử cùng tác vụ qua giao diện quen thuộc và đo tỷ lệ hoàn thành."
+      ]
+    ]
+  },
+  "musk-starfactory-tour": {
+    "transcript": "https://www.elonmuskarchive.org/video/everyday-astronaut-starfactory-2024-06-22",
+    "chapters": [
+      [
+        "00:28",
+        "Tách mục tiêu sản xuất khỏi khả năng hiện tại",
+        "Trong chuyến tham quan, Musk mô tả nhà xưởng đang hoàn thiện và kỳ vọng sản xuất hàng loạt. Khi đọc một kế hoạch, tách hạ tầng đã có khỏi sản lượng dự kiến."
+      ],
+      [
+        "21:24",
+        "Phân biệt làm được mẫu đầu và làm đều đặn",
+        "Một mẫu có thể cần nhiều nhóm thay nhau làm ở cùng một vị trí. Để đánh giá khả năng lặp lại, quan sát số lần chờ giữa các nhóm trong nhiều chu kỳ."
+      ],
+      [
+        "23:50",
+        "Đo cả thời gian quay vòng",
+        "Tái sử dụng chỉ tạo thêm công suất khi thiết bị trở lại trạng thái sẵn sàng đủ nhanh. Tính cả thời gian đưa về, kiểm tra và chuẩn bị lần sau."
+      ],
+      [
+        "49:07",
+        "Nhìn hàng chờ để phát hiện điểm nghẽn",
+        "Ở phần bên trong xưởng, Musk nói về việc tách các trạm để thấy nơi công việc dồn lại. Với một nhóm phần mềm, thử đếm số PR chờ từng bước qua nhiều ngày."
+      ]
+    ]
+  }
+}

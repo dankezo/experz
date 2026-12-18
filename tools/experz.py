@@ -11,7 +11,7 @@ from xml.etree.ElementTree import ParseError
 from discovery import discover, draft
 from public_web import check_url, request_once
 from registry import ROOT, LANGS, read_json, require, validate
-from retrieval import evaluate, get, search, sync
+from retrieval import evaluate, get, search, study, sync
 
 STATUSES = ("pending", "researching", "review", "published", "rejected")
 
@@ -56,6 +56,14 @@ def parser():
     c.add_argument("url")
     c.add_argument("--name", required=True)
     c.add_argument("--out", type=Path, default=Path(".experz/drafts"))
+    c = sub.add_parser("study", help="Find a study or chapter and retrieve reviewed notes")
+    c.add_argument("--base", default="dist")
+    group = c.add_mutually_exclusive_group(required=True)
+    group.add_argument("query", nargs="?")
+    group.add_argument("--id")
+    c.add_argument("--person")
+    c.add_argument("--version")
+    c.add_argument("--top", type=int, choices=range(1,21), default=5)
     for command in ("search", "get", "sync", "eval"):
         c = sub.add_parser(command)
         c.add_argument("--base", default="dist")
@@ -80,6 +88,7 @@ def run(a):
         "discover": lambda: discover(a.watchlist, a.state),
         "draft": lambda: draft(a.url, a.name, a.out),
         "search": lambda: search(a.base, a.query, a.lang, a.top),
+        "study": lambda: study(a.base, a.query, a.person, a.top, a.id, a.version),
         "get": lambda: get(a.base, a.id, a.version, a.lang),
         "sync": lambda: sync(a.base, a.lang, a.cache),
         "eval": lambda: evaluate(a.base, read_json(a.cases)),

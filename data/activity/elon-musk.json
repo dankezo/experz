@@ -178,5 +178,23 @@
       "fr": "Si le premier modèle est cher, précisez quelles recettes réduiront le coût du suivant.",
       "es": "Si el primer modelo es caro, indica qué ingresos ayudarán a abaratar el siguiente."
     }
+  },
+  {
+    "id": "musk-starbase-process",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=956s",
+    "title": "Starbase Tour with Elon Musk [PART 1 // Summer 2021]",
+    "date": "2021-08-03",
+    "locator": "15:56 · Everyday Astronaut",
+    "lesson": "question-requirements",
+    "notes": {
+      "vi": "Xem ai đặt yêu cầu, thử bỏ bước thừa rồi mới tối ưu, rút ngắn chu kỳ và tự động hóa.",
+      "en": "Identify who set a requirement, remove unnecessary steps, then optimize, speed up and automate.",
+      "zh": "先找出需求的提出者，删除多余步骤，再优化、加速和自动化。",
+      "ru": "Уточните автора требования, уберите лишние шаги, затем оптимизируйте, ускоряйте и автоматизируйте.",
+      "fr": "Identifiez qui demande chaque étape, supprimez le superflu, puis optimisez, accélérez et automatisez.",
+      "es": "Identifica quién pide cada paso, elimina lo innecesario, optimiza, acelera y automatiza."
+    }
   }
 ]

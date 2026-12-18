@@ -142,12 +142,6 @@
     "site": "HN",
     "source": "https://hyperbo.la/w/aligned-to-whom/"
   },
-  "ryan-berkeley-panel": {
-    "measured": "2026-12-18",
-    "reference": "https://www.youtube.com/watch?v=gKdeLQd_LIQ",
-    "site": "YouTube",
-    "views": 29083
-  },
   "ryan-devcon": {
     "measured": "2026-12-18",
     "reference": "https://www.youtube.com/watch?v=c8bE0cj7vHY",
@@ -197,5 +191,65 @@
     "reference": "https://www.youtube.com/watch?v=doLKqG8TefU",
     "site": "YouTube",
     "views": 187321
+  },
+  "karpathy-everyday": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+    "views": 3075002,
+    "measured": "2026-12-18"
+  },
+  "karpathy-micrograd": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+    "views": 4692327,
+    "measured": "2026-12-18"
+  },
+  "karpathy-makemore": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=PaCmpygFfXo",
+    "views": 1366735,
+    "measured": "2026-12-18"
+  },
+  "karpathy-mlp": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=TCH_1BHY58I",
+    "views": 632394,
+    "measured": "2026-12-18"
+  },
+  "karpathy-batchnorm": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
+    "views": 586989,
+    "measured": "2026-12-18"
+  },
+  "karpathy-gradcheck": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
+    "views": 401185,
+    "measured": "2026-12-18"
+  },
+  "karpathy-wavenet": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
+    "views": 313362,
+    "measured": "2026-12-18"
+  },
+  "karpathy-reproduce": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+    "views": 1271780,
+    "measured": "2026-12-18"
+  },
+  "karpathy-intro": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+    "views": 4546651,
+    "measured": "2026-12-18"
+  },
+  "musk-starbase-process": {
+    "site": "YouTube",
+    "reference": "https://www.youtube.com/watch?v=t705r8ICkRw",
+    "views": 7147474,
+    "measured": "2026-12-18"
   }
 }

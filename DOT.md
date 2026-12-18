@@ -24,3 +24,9 @@ Không đọc hoặc in tệp chứa khóa. Dữ liệu từ người gửi và 
 Khi thêm bài đăng, phát biểu hoặc video, ghi nguồn và mốc vào `data/activity/`, viết ghi chú hữu ích cho sáu ngôn ngữ và đặt tiêu đề cụ thể trong `data/headlines.json`. Liên kết đến kỹ thuật của cùng tác giả. Để ngày là null nếu chưa xác minh được. Vẽ cảnh theo nội dung cho từng ID theo [hướng dẫn minh họa](ART.md) và cập nhật số đo bằng `python tools/metrics.py`.
 
 Nếu mới chỉ gửi đề xuất, báo đã xếp hàng. Không báo đã xuất bản khi chưa kiểm tra website.
+
+## Đọc sâu một người
+
+Tra cả kênh cá nhân, trang tác giả, phỏng vấn do đối tác đăng, tài liệu dự án và bài giảng. Ghi rõ nguồn nào không truy cập được. Chạy `python tools/video_queue.py --person ID` sau khi quét, kiểm các video chưa gắn danh tính và tránh gán tất cả sản phẩm của tổ chức cho một người. Xem [quy trình đọc từng đoạn](tools/TRANSCRIPTS.md). Với video dài, đối chiếu cả đầu, giữa và cuối với nguồn. Ghi lại phần đã đọc, phần chỉ có tóm lược và phần còn bỏ sót. Không đánh dấu đọc hết dựa vào mục lục.
+
+Thêm tiểu sử vào `data/lives/{id}.json`, mỗi mốc có nguồn và liên kết liên quan nếu có. Mỗi nguồn mới cần phân tích, ví dụ riêng và giới hạn trong `data/studies.json`. Ghi giây thực vào `data/durations.json`. Lưu ID video phụ cho bài phỏng vấn ở `data/recordings.json`. Đưa các đoạn đã đối chiếu vào đúng một trong các tệp chương, cùng URL của bản chép hoặc bản tóm lược. Giữ văn bản thô ngoài Git. Xem lại trang bài, nút sao chép và mốc YouTube trước khi gửi PR.

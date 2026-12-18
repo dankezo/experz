@@ -1,0 +1,342 @@
+{
+  "karpathy-everyday": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_EWvNQjAaOHw.html",
+    "chapters": [
+      [
+        "00:02:54",
+        "Xem lại những gì mô hình đang đọc",
+        "Karpathy biểu diễn cuộc trò chuyện dưới dạng chuỗi token gồm cả câu hỏi lẫn những câu trả lời trước. Thử đặt cùng câu hỏi trong cuộc trò chuyện cũ và một cuộc mới để xem chi tiết nào đang ảnh hưởng đến câu trả lời."
+      ],
+      [
+        "00:22:54",
+        "Khi nào đáng chờ mô hình suy luận",
+        "Karpathy phân biệt câu hỏi có thể trả lời ngay với bài toán cần thử nhiều bước trung gian. Chọn một bài có đáp án kiểm chứng được rồi so độ chính xác và thời gian chờ giữa hai chế độ."
+      ],
+      [
+        "00:31:00",
+        "Kiểm tra xem câu trả lời có dựa vào tìm kiếm",
+        "Với thông tin mới, Karpathy cho mô hình tìm trên mạng và xem các nguồn được dẫn. Mở trang gốc, tìm ngày công bố và kiểm tra xem đoạn được dẫn có thực sự trả lời đúng câu hỏi hay không."
+      ],
+      [
+        "00:50:57",
+        "Đọc PDF cùng mô hình",
+        "Karpathy lưu ý cách ứng dụng xử lý tài liệu có thể làm mất thông tin trong hình hoặc sơ đồ. Thử hỏi về một biểu đồ bạn đã biết đáp án, rồi mở đúng trang để so lại trục, đơn vị và chú giải."
+      ],
+      [
+        "00:59:00",
+        "Để Python thực hiện phép tính",
+        "Trong ví dụ của Karpathy, mô hình có thể viết và chạy chương trình cho một phép tính khó làm nhẩm. Xem lại các số đầu vào trong mã và chạy thử một trường hợp nhỏ đã biết kết quả."
+      ],
+      [
+        "01:04:35",
+        "Kiểm tra đường ngoại suy trên biểu đồ",
+        "Karpathy thử khớp một đường tăng trưởng với các mốc định giá rồi xem lại con số trên đồ thị. Tách điểm quan sát thật khỏi phần dự báo và thử bỏ điểm cuối để xem kết quả nhạy đến mức nào."
+      ],
+      [
+        "01:09:00",
+        "Biến đoạn đọc thành bộ thẻ ôn tập",
+        "Karpathy đưa một đoạn tiểu sử vào Claude để tạo câu hỏi và dựng ứng dụng lật thẻ. Trước khi học, thử tìm câu chứa đáp án của từng thẻ trong đoạn gốc và loại thẻ nào không có căn cứ."
+      ]
+    ]
+  },
+  "karpathy-micrograd": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_VMj-3S1tku0.html",
+    "chapters": [
+      [
+        "00:08:08",
+        "Ước lượng đạo hàm bằng hai lần tính",
+        "Thay đầu vào x bằng x cộng một lượng nhỏ h rồi chia độ thay đổi của đầu ra cho h. Thử vài giá trị h để thấy khi nào kết quả ổn định và khi nào phép trừ hai số gần nhau bắt đầu mất chính xác."
+      ],
+      [
+        "00:19:09",
+        "Giữ dấu vết của từng phép toán",
+        "Đối tượng Value trong micrograd lưu giá trị số, phép toán tạo ra nó và các đầu vào trước đó. Vẽ đồ thị của biểu thức (a + b) × c rồi kiểm tra từ kết quả có thể lần về đủ ba biến hay chưa."
+      ],
+      [
+        "00:32:10",
+        "Lần ngược một biểu thức bằng quy tắc dây chuyền",
+        "Đặt đạo hàm của kết quả theo chính nó bằng 1 rồi lần ngược qua từng nút. Với nhánh đi qua phép nhân, nhân đạo hàm vừa nhận với giá trị của thừa số còn lại và đối chiếu bằng sai phân nhỏ."
+      ],
+      [
+        "01:17:32",
+        "Chọn thứ tự tính ngược trên đồ thị",
+        "Karpathy sắp các nút sao cho đầu vào đứng trước phép toán sử dụng nó, rồi duyệt danh sách theo chiều ngược lại. In thứ tự duyệt để chắc rằng một nút đã nhận đủ đóng góp từ các nhánh dùng nó trước khi truyền tiếp."
+      ],
+      [
+        "01:22:28",
+        "Bắt lỗi ghi đè khi một biến xuất hiện hai lần",
+        "Thử biểu thức a + a với cùng một đối tượng Value ở cả hai phía. Nếu đạo hàm theo a chỉ bằng 1, hãy kiểm tra xem hàm tính ngược có cộng dồn hai đóng góp để được 2 hay không."
+      ],
+      [
+        "01:39:31",
+        "Đối chiếu một nơ-ron với PyTorch",
+        "Dựng lại cùng một nơ-ron trong PyTorch với đúng đầu vào, trọng số và độ lệch của bản micrograd. So giá trị đầu ra trước, sau đó so từng đạo hàm để khoanh vùng lỗi trong lượt tính ngược."
+      ],
+      [
+        "02:01:12",
+        "Xóa gradient cũ trước bước học mới",
+        "Trong vòng lặp tối ưu thủ công, gradient trên tham số có thể còn giữ đóng góp của lần trước. Đặt chúng về 0 trước mỗi lần tính gradient độc lập rồi theo dõi xem hàm mất mát thay đổi thế nào sau từng bước."
+      ]
+    ]
+  },
+  "karpathy-makemore": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_PaCmpygFfXo.html",
+    "chapters": [
+      [
+        "00:06:24",
+        "Đọc tên thành các cặp ký tự",
+        "Karpathy học quy luật viết tên bằng cách đếm ký tự nào thường đứng sau ký tự nào. Thử với tên An và thêm dấu mốc hai đầu để mô hình còn học được cách bắt đầu và kết thúc một tên."
+      ],
+      [
+        "00:12:45",
+        "Dựng bảng đếm hai chiều",
+        "Dùng ký tự hiện tại làm chỉ số hàng và ký tự kế tiếp làm chỉ số cột. Mỗi lần đọc được một cặp, tăng ô tương ứng lên một rồi so tổng các ô với số cặp đã đọc."
+      ],
+      [
+        "00:20:54",
+        "Dùng một dấu chấm cho cả hai đầu",
+        "Một dấu chấm đứng trước tên biểu thị điểm bắt đầu, còn dấu chấm được dự đoán sau một chữ báo hiệu kết thúc. Đọc hàng dấu chấm để tìm chữ đầu thường gặp, rồi đọc cột dấu chấm để tìm chữ cuối."
+      ],
+      [
+        "00:24:02",
+        "Sinh một tên bằng cách rút mẫu",
+        "Bắt đầu tại hàng dấu chấm và rút ký tự kế tiếp theo xác suất của hàng đó. Chuyển sang hàng vừa rút, lặp đến khi gặp dấu chấm và cố định hạt giống ngẫu nhiên nếu muốn chạy lại đúng chuỗi này."
+      ],
+      [
+        "00:36:17",
+        "Chuẩn hóa đúng chiều của bảng",
+        "Chia mỗi ô cho tổng hàng chứa nó và giữ tổng hàng dưới dạng một cột để PyTorch chia đúng chiều. Kiểm tra tổng từng hàng có dữ liệu bằng 1, đặc biệt khi bảng vuông khiến phép chia sai chiều vẫn chạy được."
+      ],
+      [
+        "00:50:14",
+        "Chấm điểm bằng xác suất của ký tự thật",
+        "Ở mỗi bước, đọc xác suất mô hình dành cho chữ thực sự xuất hiện tiếp theo. Lấy trung bình của âm log các xác suất ấy để so hai mô hình trên cùng tập tên, điểm càng thấp càng tốt."
+      ],
+      [
+        "01:00:50",
+        "Xử lý cặp chưa từng xuất hiện",
+        "Một cặp có số đếm bằng 0 khiến cả tên nhận xác suất 0 và mức mất mát vô hạn. Thử cộng một lượt đếm giả vào mỗi ô trước khi chuẩn hóa rồi đo tác động lên cả tên quen lẫn tên mới."
+      ]
+    ]
+  },
+  "karpathy-mlp": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_TCH_1BHY58I.html",
+    "chapters": [
+      [
+        "00:09:03",
+        "Tạo mẫu học từ ba chữ gần nhất",
+        "Trong bài này mỗi đầu vào chứa ba ký tự trước chữ cần đoán. Đệm dấu chấm ở đầu tên, dịch cửa sổ từng bước và in vài dòng để kiểm tra có cả mẫu dự đoán kết thúc tên."
+      ],
+      [
+        "00:12:19",
+        "Tra một vector cho mỗi ký tự",
+        "Bảng embedding có một hàng cho mỗi ký tự và các giá trị trong hàng được học dần. Tra cùng một chữ ở hai vị trí để thấy chúng dùng chung một hàng tham số."
+      ],
+      [
+        "00:18:35",
+        "Ghép biểu diễn mà vẫn giữ riêng từng mẫu",
+        "Với 32 mẫu, mỗi mẫu có ba ký tự và mỗi ký tự có hai tọa độ, lớp ẩn cần nhận bảng 32 × 6. Dùng view để đổi hình dạng tensor rồi đối chiếu hàng đầu với sáu giá trị ban đầu."
+      ],
+      [
+        "00:32:49",
+        "Tính mất mát trực tiếp từ điểm số",
+        "Karpathy thay chuỗi tính lũy thừa, chuẩn hóa rồi lấy log bằng hàm cross_entropy của PyTorch. Truyền điểm số thô vào hàm và thử với một điểm rất lớn để kiểm tra tính ổn định số."
+      ],
+      [
+        "00:37:56",
+        "Thử học thuộc một lô nhỏ",
+        "Cố định 32 ví dụ rồi cho mạng học lặp lại đúng lô đó. Nếu mất mát vẫn đứng yên, kiểm tra nhãn, gradient và bước cập nhật trước khi tốn thời gian chạy toàn bộ dữ liệu."
+      ],
+      [
+        "00:45:40",
+        "Tìm tốc độ học bằng một lần quét",
+        "Tăng dần tốc độ học qua nhiều bậc độ lớn và vẽ mức mất mát theo từng giá trị. Chọn một mức trong vùng giảm ổn định rồi khởi tạo lại mô hình trước lần huấn luyện chính."
+      ],
+      [
+        "00:53:20",
+        "Giữ riêng một tập để chấm cuối cùng",
+        "Chia danh sách tên thành tập học, tập chọn cấu hình và tập kiểm tra trước khi tạo các cửa sổ ký tự. Dùng tập thứ hai để so kích thước mạng và chỉ mở tập cuối khi đã chốt cách làm."
+      ]
+    ]
+  },
+  "karpathy-batchnorm": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_P6sfmUTpUmc.html",
+    "chapters": [
+      [
+        "00:04:19",
+        "So điểm ban đầu với cách đoán đều",
+        "Với 27 ký tự có xác suất bằng nhau, mức mất mát theo log tự nhiên xấp xỉ 3,30. Nếu mạng vừa khởi tạo có điểm cao hơn nhiều, xem các điểm số ở lớp cuối có khiến nó quá tự tin vào một chữ ngẫu nhiên hay không."
+      ],
+      [
+        "00:12:59",
+        "Nhận ra khi tanh gần như ngừng học",
+        "Khi đầu ra tanh dồn sát −1 và 1, đạo hàm tại đó rất nhỏ nên tín hiệu học khó truyền ngược. Vẽ phân bố đầu ra và thử giảm độ lớn của trọng số đầu vào để xem phần giữa có được sử dụng nhiều hơn không."
+      ],
+      [
+        "00:27:53",
+        "Khởi tạo theo số đầu vào của lớp",
+        "Karpathy thử khởi tạo trọng số với độ lệch chuẩn bằng một hệ số chia cho căn bậc hai số đầu vào của mỗi nơ-ron. Thay đổi độ rộng lớp rồi đo độ lệch chuẩn đầu ra để kiểm tra tín hiệu có giữ được độ lớn qua các lớp không."
+      ],
+      [
+        "00:40:40",
+        "Tách cách dùng BatchNorm khi học và khi dự đoán",
+        "Lúc học, BatchNorm dùng trung bình và phương sai theo từng đặc trưng trong lô. Lúc dự đoán, dùng thống kê đã tích lũy rồi thử một mẫu riêng lẻ và cùng mẫu đó trong một nhóm để kiểm tra tính nhất quán."
+      ],
+      [
+        "01:30:54",
+        "Tìm lớp làm gradient suy yếu",
+        "Karpathy vẽ phân bố gradient ở từng lớp tanh sau lượt tính ngược. Đọc từ lớp cuối về lớp đầu để tìm nơi độ phân tán đột ngột thu hẹp hoặc tăng vọt."
+      ],
+      [
+        "01:39:55",
+        "Đo bước cập nhật so với chính trọng số",
+        "Với từng ma trận trọng số, lấy độ lệch chuẩn của phần thay đổi chia cho độ lệch chuẩn của trọng số hiện tại. Vẽ tỉ số trên thang log qua nhiều bước để nhận ra lớp gần như đứng yên trong khi các lớp khác vẫn học."
+      ]
+    ]
+  },
+  "karpathy-gradcheck": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_q8SA3rM6ckI.html",
+    "chapters": [
+      [
+        "00:07:26",
+        "Giữ gradient trung gian làm đáp án",
+        "Karpathy tách phép tính thành các bước nhỏ và dùng retain_grad trên các tensor trung gian cần kiểm tra. Chạy lượt tính ngược của PyTorch một lần để có kết quả đối chiếu cho từng bước tự làm."
+      ],
+      [
+        "00:13:01",
+        "Cộng ngược qua phép mở rộng kích thước",
+        "Khi PyTorch dùng chung một giá trị cho nhiều phần tử nhờ broadcasting, mỗi phần tử đóng góp một phần vào gradient của giá trị đó. Cộng theo đúng chiều đã mở rộng rồi so cả hình dạng và sai số lớn nhất với kết quả tự động."
+      ],
+      [
+        "01:05:17",
+        "Kiểm tra mẫu số trong phương sai",
+        "Bài giảng dùng hiệu chỉnh Bessel, chia tổng bình phương độ lệch cho n − 1 để ước lượng phương sai từ mẫu. Nếu hai cách tính BatchNorm cho kết quả hơi khác nhau, kiểm tra xem một bên có đang dùng n làm mẫu số hay không."
+      ],
+      [
+        "01:26:31",
+        "Rút gọn gradient của cross entropy",
+        "Lấy xác suất softmax của từng hàng rồi trừ 1 tại cột mang nhãn đúng. Với hàm mất mát lấy trung bình trên n mẫu, chia tiếp cho n và kiểm tra tổng gradient trên mỗi hàng xấp xỉ 0."
+      ],
+      [
+        "01:36:37",
+        "Tính ngược qua BatchNorm theo từng cột",
+        "Một phần tử đầu vào ảnh hưởng đến cả trung bình và phương sai dùng chung cho mọi mẫu trong cột. Thử tính trên một cột trước rồi mở rộng sang nhiều cột và đối chiếu từng cột với PyTorch."
+      ],
+      [
+        "01:50:02",
+        "Ghép các đạo hàm vào vòng học",
+        "Karpathy thay lời gọi backward bằng những biểu thức vừa tự tính để huấn luyện mạng. Giữ nguyên trọng số ban đầu và lô dữ liệu, so một bước cập nhật với bản dùng autograd trước khi chạy dài."
+      ]
+    ]
+  },
+  "karpathy-wavenet": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_t3YJ5hKiMQ0.html",
+    "chapters": [
+      [
+        "00:06:56",
+        "Đọc xu hướng từ đường mất mát nhiều nhiễu",
+        "Karpathy gom các giá trị mất mát liên tiếp thành từng hàng và lấy trung bình mỗi hàng để vẽ lại. Thử vài độ rộng cửa sổ rồi đối chiếu với đường gốc để tránh che mất những lần tăng đột ngột."
+      ],
+      [
+        "00:17:11",
+        "Ghép ngữ cảnh theo từng cặp",
+        "Trong mô hình lấy cảm hứng từ WaveNet, tám ký tự được ghép thành bốn cặp, rồi hai nhóm lớn hơn và cuối cùng một nhóm. Vẽ sơ đồ tám ô để thấy từ lớp nào hai ký tự ở hai đầu mới ảnh hưởng được đến cùng một biểu diễn."
+      ],
+      [
+        "00:19:55",
+        "Đo riêng lợi ích của ngữ cảnh dài hơn",
+        "Karpathy chạy lại mạng cũ với tám ký tự đầu vào trước khi đổi kiến trúc. Giữ kết quả đó làm mốc để biết mức cải thiện nào đến từ việc đọc thêm ký tự và mức nào đến từ cách ghép mới."
+      ],
+      [
+        "00:21:36",
+        "Kiểm tra phép ghép bằng hình dạng tensor",
+        "Với bốn mẫu, tám ký tự mỗi mẫu và mười tọa độ mỗi ký tự, bảng ban đầu có dạng 4 × 8 × 10. Ghép đôi các vị trí liền kề thành 4 × 4 × 20 rồi kiểm tra cặp đầu chứa đúng dữ liệu của hai chữ đầu."
+      ],
+      [
+        "00:38:50",
+        "Bắt lỗi BatchNorm vẫn chạy mà sai chiều",
+        "Với tensor 32 × 4 × 68, chỉ lấy trung bình theo chiều đầu tạo ra bốn bộ thống kê riêng cho 68 kênh. Muốn mỗi kênh dùng chung thống kê trên mọi vị trí, tính theo cả chiều lô và chiều vị trí rồi kiểm tra kích thước kết quả."
+      ],
+      [
+        "00:46:58",
+        "Lưu điều kiện của mỗi lần thử",
+        "Khi một lần huấn luyện bắt đầu tốn thời gian, Karpathy nêu nhu cầu quản lý các thí nghiệm có hệ thống. Ghi cùng nhau kích thước mạng, tốc độ học, số bước và mức mất mát trên tập đánh giá để có thể chạy lại cấu hình tốt nhất."
+      ]
+    ]
+  },
+  "karpathy-reproduce": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_l8pRSuU81PU.html",
+    "chapters": [
+      [
+        "00:31:00",
+        "Kiểm tra đầu ra ở từng vị trí",
+        "Khi đưa vào B chuỗi, mỗi chuỗi dài T token, mô hình trả về một dãy điểm cho từng vị trí của từng chuỗi. Kiểm tra tensor có dạng B × T × V với V là số token trong từ vựng rồi lấy vị trí cuối nếu muốn sinh tiếp."
+      ],
+      [
+        "00:52:53",
+        "Ước lượng mức mất mát trước lần học đầu",
+        "Với từ vựng 50.257 token của GPT-2, cách đoán đều cho mức mất mát xấp xỉ 10,82 theo log tự nhiên. Nếu lệch quá xa, kiểm tra cách dịch nhãn sang token kế tiếp và độ lớn của điểm số ban đầu."
+      ],
+      [
+        "00:56:42",
+        "Cho GPT-2 học lặp một lô",
+        "Karpathy dùng đi dùng lại cùng một lô để kiểm tra vòng tối ưu có thể kéo mức mất mát xuống hay không. Khi bước thử này thành công, đổi sang lô mới để phân biệt khả năng ghi nhớ với khả năng dự đoán văn bản chưa gặp."
+      ],
+      [
+        "01:06:14",
+        "Dùng chung bảng token ở hai đầu mạng",
+        "GPT-2 dùng cùng ma trận để tra vector đầu vào và tính điểm cho từng token ở đầu ra. Kiểm tra hai lớp cùng tham chiếu một tham số để gradient từ cả hai đường cập nhật đúng ma trận đó."
+      ],
+      [
+        "02:21:06",
+        "Vẽ lịch tốc độ học trước khi chạy",
+        "Trong bài, tốc độ học tăng dần ở giai đoạn đầu rồi hạ theo đường cosin. In giá trị ở bước đầu, cuối giai đoạn tăng và bước cuối để phát hiện lỗi lệch chỉ số."
+      ],
+      [
+        "02:34:09",
+        "Mô phỏng lô lớn bằng nhiều lô nhỏ",
+        "Nếu chia một lô thành bốn phần bằng nhau, chia mức mất mát trung bình của mỗi phần cho bốn trước khi tính ngược. Cộng dồn gradient của bốn lượt rồi cập nhật tham số một lần và so với kết quả chạy nguyên lô."
+      ],
+      [
+        "03:28:23",
+        "Chấm khả năng chọn đoạn kết bằng HellaSwag",
+        "Mỗi câu hỏi có phần mở đầu chung và bốn cách viết tiếp. So mức mất mát trung bình trên token của riêng từng đoạn kết để chọn phương án có điểm thấp nhất, rồi đối chiếu với nhãn đúng."
+      ]
+    ]
+  },
+  "karpathy-intro": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_zjkBMFhNj_g.html",
+    "chapters": [
+      [
+        "00:00:20",
+        "Phân biệt trọng số với chương trình chạy mô hình",
+        "Karpathy minh họa một mô hình bằng hai tệp, một tệp chứa các tham số đã học và một tệp mô tả cách dùng chúng để tính đầu ra. Khi đọc một gói mô hình, thử tìm phần chứa trọng số và phần thực hiện phép tính trên đầu vào."
+      ],
+      [
+        "00:04:17",
+        "Hiểu mô hình học gì khi đọc văn bản",
+        "Trong giai đoạn huấn luyện ban đầu, mạng dự đoán phần tiếp theo của văn bản rồi điều chỉnh tham số theo lỗi dự đoán. Thử che từ cuối của vài câu để thấy cùng một đoạn mở đầu có thể gợi ra nhiều đáp án hợp lý."
+      ],
+      [
+        "00:08:58",
+        "Vì sao câu trôi chảy vẫn có thể sai",
+        "Mô hình chọn token tiếp theo rồi dùng chính token vừa sinh làm đầu vào cho lượt sau. Khi đọc một tiểu sử do mô hình viết, chọn một mốc ngày tháng và tìm bằng chứng độc lập trước khi dùng."
+      ],
+      [
+        "00:14:14",
+        "Từ viết tiếp văn bản đến trả lời người hỏi",
+        "Karpathy mô tả cách tinh chỉnh mô hình bằng các cuộc hội thoại mẫu có câu trả lời được biên soạn kỹ. Thử so hai ví dụ cho cùng một câu hỏi để chỉ ra cách dữ liệu dạy mô hình khi nào cần hỏi thêm thông tin."
+      ],
+      [
+        "00:27:43",
+        "Chọn công cụ theo phần việc còn thiếu",
+        "Trong ví dụ của Karpathy, trình duyệt giúp lấy dữ kiện còn máy tính thực hiện phép tính. Khi kiểm tra một kết quả có số liệu, đối chiếu riêng nguồn của từng con số và phép toán đã dùng."
+      ],
+      [
+        "00:51:30",
+        "Nhận ra chỉ dẫn lẫn trong tài liệu",
+        "Karpathy cho thấy chữ mờ trong ảnh có thể khiến mô hình trả lời lệch khỏi yêu cầu đọc ảnh. Khi dùng agent đọc tài liệu bên ngoài, coi nội dung bên trong là dữ liệu cần phân tích và giữ quyền thực hiện hành động ở bước riêng."
+      ]
+    ]
+  }
+}

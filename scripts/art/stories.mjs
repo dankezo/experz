@@ -1064,3 +1064,125 @@ story("ryan-harness", "Independent app instances", 6, "town", () => {
   }
   flash(74, 13, 127, 44, 17, 65);
 });
+
+story("karpathy-everyday", "Research lens", 3, "town", () => {
+  pages(32, 17, 49, 59);
+  stroke(91, 53, 115, 75, 6, peach);
+  float(() => {
+    bead(82, 42, 22, cyan, blue);
+    orb(82, 42, 15, night);
+    bars(70, 51, mint);
+  });
+  flash(31, 19, 105, 27, 117, 60);
+});
+story("karpathy-micrograd", "Gradient junction", 4, "mill", () => {
+  for (const y of [24, 68]) {
+    stroke(24, 46, 67, y, 4, ice);
+    stroke(67, y, 115, 46, 4, ice);
+    bead(67, y, 12, mint, jade);
+  }
+  bead(24, 46, 13, peach, brown);
+  bead(115, 46, 15, plum, violet);
+  glow(() => {
+    box(106, 44, 19, 5, cream);
+    box(113, 37, 5, 19, cream);
+  });
+});
+story("karpathy-makemore", "Pair counter", 1, "shelf", () => {
+  face(31, 8, 80, 79, ice, steel);
+  for (let i = 0; i < 5; i++)
+    for (let j = 0; j < 5; j++)
+      box(
+        42 + 12 * i,
+        17 + 12 * j,
+        10,
+        10,
+        [mint, jade, blue, violet, ink][(i * 3 + j * j) % 5],
+      );
+  glow(() => {
+    box(66, 41, 10, 10, gold);
+    digit(1, 68, 41, ink);
+  });
+});
+story("karpathy-mlp", "Choosing a slope", 6, "ridge", () => {
+  stroke(20, 16, 20, 74, 3, cream);
+  stroke(20, 74, 122, 74, 3, cream);
+  for (let i = 0; i < 92; i++) {
+    let y = Math.floor(62 - (i - 48) ** 2 / 55);
+    box(25 + i, y, 3, 4, mint);
+  }
+  float(() => {
+    marker(73, 39, gold, brown);
+  });
+  flash(68, 64, 114, 14, 31, 47);
+});
+story("karpathy-batchnorm", "Saturation", 0, "arcade", () => {
+  face(15, 10, 114, 76, plum, violet);
+  for (let i = 0; i < 94; i++) {
+    let y = Math.round(44 - 21 * Math.tanh((i - 46) / 12));
+    box(i + 25, y, 2, 4, cyan);
+  }
+  glow(() => {
+    box(28, 65, 19, 4, lemon);
+    box(99, 23, 18, 4, lemon);
+  });
+  flash(71, 44, 112, 34);
+});
+story("karpathy-gradcheck", "Two gradients", 5, "town", () => {
+  for (const i of [0, 1]) {
+    const x = 16 + i * 61;
+    face(x, 18, 50, 56, i ? cyan : peach, steel);
+    for (let j = 0; j < 4; j++)
+      box(x + 10, 29 + j * 8, [24, 17, 28, 12][j], 4, j === 2 ? gold : cream);
+  }
+  float(() => {
+    bead(72, 62, 13, mint, jade);
+    check(71, 61, ink);
+  });
+});
+story("karpathy-wavenet", "Causal pyramid", 2, "orbit", () => {
+  for (let i = 0; i < 3; i++)
+    for (let j = 0; j < 8 >> i; j++) {
+      const gap = 14 * 2 ** i,
+        x = 16 + gap * (j + 0.5),
+        y = 77 - 20 * i;
+      stroke(x, y, x + (j % 2 ? -1 : 1) * gap * 0.5, y - 20, 2, ice);
+      bead(x, y, 5 + i, [peach, cyan, plum][i], steel);
+    }
+  float(() => bead(72, 17, 10, gold, orange));
+  flash(32, 27, 103, 24);
+});
+story("karpathy-reproduce", "Checkpoint copy", 3, "mill", () => {
+  for (let x of [17, 82]) {
+    panel(x, 23, 43, 51, x < 20 ? cyan : lilac, steel);
+    box(x + 9, 23, 26, 17, ink);
+    box(x + 24, 25, 6, 12, cream);
+    box(x + 7, 50, 29, 18, cream);
+    bars(x + 11, 65, blue);
+  }
+  glow(() => {
+    box(62, 40, 17, 5, lemon);
+    box(62, 50, 17, 5, lemon);
+  });
+});
+story("karpathy-intro", "Learning dialogue", 4, "woods", () => {
+  book(69, 64, peach, brown);
+  float(() => {
+    balloon(23, 15, 48, cyan, blue);
+    balloon(72, 31, 46, mint, jade);
+  });
+  flash(23, 69, 92, 16, 111, 64);
+});
+story("musk-starbase-process", "Steps on the pad", 0, "ridge", () => {
+  for (let j = 0; j < 5; j++) {
+    const x = 13 + j * 19,
+      y = 66 - j * 10;
+    panel(x, y, 19, 18, cream, steel);
+    digit(j + 1, x + 6, y + 3, ink);
+  }
+  float(() => {
+    cog(45, 30, lemon, orange);
+    cog(112, 64, peach, brown);
+  });
+  flash(80, 18, 114, 37);
+});

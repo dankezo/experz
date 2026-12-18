@@ -419,6 +419,18 @@ const rows = {
 };
 export const strings = (lang: Lang) => rows[lang];
 export type Person = {
+  life?: {
+    intro: string[];
+    events: {
+      date: string;
+      track: "study" | "career" | "tech";
+      detail: string;
+      title: string;
+      label: string;
+      url: string;
+      related?: string;
+    }[];
+  };
   id: string;
   name: string;
   role: string;
