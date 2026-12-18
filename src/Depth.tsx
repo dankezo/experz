@@ -1,16 +1,16 @@
+import { sourcePlan } from "./source";
+import { SourceReader } from "./SourceReader";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
   ArrowRight,
-  ChevronLeft,
   ChevronRight,
   Play,
   BookOpen,
   BriefcaseBusiness,
   GraduationCap,
   Cpu,
-  FileText,
 } from "lucide-react";
 import { CopyAgent, words, type Activity } from "./News";
 import { strings, type Lang, type Person, type Lesson } from "./ui";
@@ -135,153 +135,139 @@ export function Journey({
   full?: boolean;
 }) {
   const [index, set] = useState(0);
-  const rail = useRef<HTMLDivElement>(null);
+
   const life = expert.life,
     w = depth(lang);
+  const chapters = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const el = rail.current;
-    if (!el) return;
-    const node = el.querySelector<HTMLElement>('[aria-pressed="true"]');
-    if (node)
-      el.scrollLeft =
-        node.offsetLeft - el.clientWidth / 2 + node.offsetWidth / 2;
-  }, [index]);
+    if (!full) return;
+    const sync = () => {
+      const nodes = chapters.current?.querySelectorAll(".phase");
+      if (!nodes) return;
+      let current = 0;
+      nodes.forEach((node, i) => {
+        if (node.getBoundingClientRect().top < innerHeight * 0.35) current = i;
+      });
+      set(current);
+    };
+    sync();
+    window.addEventListener("scroll", sync, { passive: true });
+    return () => window.removeEventListener("scroll", sync);
+  }, [full, expert.id]);
   if (!life) return null;
-  const events = life.events;
-  const selected = events[index] || events[0];
-  const lane = (entry: typeof selected) => tracks.indexOf(entry.track);
-  const path = events.map((e, i) => [32 + 60 * i, 24 + 44 * lane(e)]);
+  const { events, phases } = life;
+  const jump = (i: number) => {
+    const chapter =
+      chapters.current?.querySelectorAll<HTMLElement>(".phase")[i];
+    chapter?.focus({ preventScroll: true });
+    chapter?.scrollIntoView({ block: "start" });
+    set(i);
+  };
   const route = (id: string) =>
     items.some((a) => a.id === id) ? "#read/" + id : "#lesson/" + id;
-  const refs = (entry: typeof selected) => (
-    <div className="citeRow">
-      <a href={entry.url} {...outbound}>
-        {entry.label}
-        <ArrowUpRight size={14} />
-      </a>
-      {entry.related && (
-        <a href={route(entry.related)}>
-          {strings(lang).read}
-          <ArrowRight size={14} />
-        </a>
-      )}
-    </div>
-  );
+  const heading = {
+    vi: "Các giai đoạn",
+    en: "Chapters",
+    fr: "Étapes",
+    es: "Etapas",
+    ru: "Этапы",
+    zh: "阶段",
+  }[lang];
   return (
     <div className="journey">
       <div className="sectionTitle">
         <h2>
-          {w[0]} <small>· VI</small>
+          {w[0]}
+          {full && " · " + expert.name}
+          {lang !== "vi" && <small> VI</small>}
         </h2>
         {!full && (
           <a href={"#person/" + expert.id + "/8"}>
-            {w[13]}
-            <ArrowRight size={16} />
+            {w[13]} <ArrowRight size={16} />
           </a>
         )}
       </div>
-      <div className="careerGrid">
-        <div className="intro" lang="vi">
-          {life.intro.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </div>
-        <div className="mapBox">
-          <div className="mapTop">
-            {tracks.map((track, i) => {
-              const Icon = icons[i];
-              return (
-                <span className={track} key={track}>
-                  <Icon size={15} />
-                  {w[i + 1]}
-                </span>
-              );
-            })}
-          </div>
-          <div ref={rail} className="rail">
-            <div style={{ width: 60 * events.length + 4 }} className="plot">
-              <svg
-                aria-hidden="true"
-                width={60 * events.length + 4}
-                height={143}
-              >
-                {[24, 68, 112].map((y) => (
-                  <line
-                    key={y}
-                    x1={12}
-                    y1={y}
-                    x2="99%"
-                    y2={y}
-                    stroke="currentColor"
-                    strokeDasharray="3 5"
-                  />
-                ))}
-                <polyline
-                  points={path.map((p) => p.join(",")).join(" ")}
-                  fill="none"
-                  stroke="var(--accent)"
-                  opacity=".64"
-                  strokeWidth={2}
-                  strokeLinejoin="round"
-                />
-              </svg>
-              {events.map((e, i) => (
-                <button
-                  key={i}
-                  className={e.track}
-                  onClick={() => set(i)}
-                  aria-pressed={i === index}
-                  title={e.title}
-                  aria-label={e.date + " " + e.title}
-                  style={{ left: path[i][0] - 22, top: path[i][1] - 22 }}
-                >
-                  <i />
-                  <time style={{ top: 151 - path[i][1] }}>
-                    {e.date.slice(0, 4)}
-                  </time>
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="event" lang="vi">
-            <div className="eventNav">
-              <b className={selected.track}>
-                {selected.date} · {w[lane(selected) + 1]}
-              </b>
-              <button
-                disabled={index === 0}
-                onClick={() => set(index - 1)}
-                aria-label="Previous"
-              >
-                <ChevronLeft size={17} />
-              </button>
-              <button
-                disabled={index === events.length - 1}
-                onClick={() => set(index + 1)}
-                aria-label="Next"
-              >
-                <ChevronRight size={17} />
-              </button>
-            </div>
-            <h3>{selected.title}</h3>
-            <p>{selected.detail}</p>
-            {refs(selected)}
-          </div>
-        </div>
+      <div className="intro" lang="vi">
+        {life.intro.map((p) => (
+          <p key={p}>{p}</p>
+        ))}
       </div>
       {full && (
-        <div className="history" lang="vi">
-          {events.map((e, i) => (
-            <article key={i} className={e.track}>
-              <time>{e.date}</time>
-              <div>
-                <small>{w[lane(e) + 1]}</small>
-                <h3>{e.title}</h3>
-                <p>{e.detail}</p>
-                {refs(e)}
-              </div>
-            </article>
-          ))}
+        <div className="phaseLayout">
+          <div className="phaseNav">
+            <strong>{heading}</strong>
+            {phases.map((phase, i) => (
+              <button
+                key={phase.title}
+                aria-current={index === i ? "step" : undefined}
+                onClick={() => jump(i)}
+              >
+                <span>{String(i + 1).padStart(2, "0")}</span>
+                <div lang="vi">
+                  <small>{phase.period}</small>
+                  {phase.title}
+                </div>
+              </button>
+            ))}
+          </div>
+          <select
+            className="phaseSelect"
+            aria-label={heading}
+            value={index}
+            onChange={(e) => jump(Number(e.currentTarget.value))}
+          >
+            {phases.map((phase, i) => (
+              <option key={i} value={i}>
+                {i + 1}. {phase.title}
+              </option>
+            ))}
+          </select>
+          <div className="history" ref={chapters} lang="vi">
+            {phases.map((phase, i) => (
+              <section key={i} tabIndex={-1} className="phase">
+                <small>
+                  {String(i + 1).padStart(2, "0")} /{" "}
+                  {String(phases.length).padStart(2, "0")}　·　{phase.period}
+                </small>
+                <h3>{phase.title}</h3>
+                {phase.story.split("\n\n").map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+                {events.slice(phase.from, phases[i + 1]?.from).map((e) => {
+                  const lane = tracks.indexOf(e.track),
+                    Icon = icons[lane];
+                  return (
+                    <article key={e.title} className={e.track}>
+                      <div className="dateLine">
+                        <Icon size={16} />
+                        {e.date} · {w[lane + 1]}
+                      </div>
+                      <h4>{e.title}</h4>
+                      <p>{e.detail}</p>
+                      <p className="impact">
+                        <ArrowRight size={17} />
+                        {e.impact}
+                      </p>
+                      <div className="citeRow">
+                        {[e, ...(e.support || [])].map((r) => (
+                          <a key={r.url} href={r.url} {...outbound}>
+                            {r.label}
+                            <ArrowUpRight size={14} />
+                          </a>
+                        ))}
+                        {e.related && (
+                          <a href={route(e.related)}>
+                            {strings(lang).read}
+                            <ArrowRight size={14} />
+                          </a>
+                        )}
+                      </div>
+                    </article>
+                  );
+                })}
+              </section>
+            ))}
+          </div>
         </div>
       )}
     </div>
@@ -325,6 +311,8 @@ export function Player({
         "?start=" +
         time +
         "&playsinline=1&rel=0&hl=" +
+        lang +
+        "&cc_load_policy=1&cc_lang_pref=" +
         lang +
         (auto ? "&autoplay=1" : "")
       }
@@ -393,6 +381,7 @@ export function Study({
   const { study: s } = item,
     w = depth(lang),
     t = strings(lang);
+  const [transcriptOpen, openTranscript] = useState(false);
   const at =
     seek &&
     [0, s.start, ...s.chapters.map((c) => c.time)].includes(Number(seek))
@@ -436,8 +425,7 @@ export function Study({
             {words(lang)[item.kind]} · {item.date || words(lang).undated}
             {s.duration ? " · " + clock(s.duration) : ""}
           </div>
-          <h1>{lang === "vi" ? item.headline : item.title}</h1>
-          <p className="lead">{item.note}</p>
+          <h1 lang="en">{item.title}</h1>
           {s.video ? (
             <>
               <Player
@@ -495,8 +483,28 @@ export function Study({
                   </>
                 )}
               </div>
+
+              {s.transcript &&
+                sourcePlan(s.transcript, lang).kind !== "external" && (
+                  <details
+                    className="transcript"
+                    onToggle={(e) => openTranscript(e.currentTarget.open)}
+                  >
+                    <summary>
+                      {w[8]} · {new URL(s.transcript).hostname}
+                    </summary>
+                    {transcriptOpen && (
+                      <SourceReader
+                        url={s.transcript}
+                        title={w[8]}
+                        lang={lang}
+                      />
+                    )}
+                  </details>
+                )}
               {selected && (
                 <div className="focusNote" lang="vi">
+                  <small>EXPERZ · {w[6]} · VI</small>
                   <b>
                     {clock(at)} · {selected.title}
                   </b>
@@ -505,18 +513,36 @@ export function Study({
               )}
             </>
           ) : (
-            <Sprite
-              base={base}
-              className="studyImage"
-              path={"stories/" + item.id + ".svg"}
-              width={432}
-              height={288}
-              alt=""
+            <SourceReader
+              key={item.url}
+              url={item.url}
+              title={item.title}
+              lang={lang}
             />
           )}
+          <div className="editorial">
+            <div className="editorialHeader">
+              {!s.video && (
+                <Sprite
+                  base={base}
+                  className="studyImage"
+                  path={"stories/" + item.id + ".svg"}
+                  width={160}
+                  height={106}
+                  alt=""
+                />
+              )}
+              <div>
+                <small>EXPERZ　/　{w[4]}</small>
+                {lang === "vi" && <h2>{item.headline}</h2>}
+                <p className="lead">{item.note}</p>
+              </div>
+            </div>
+          </div>
           <div className="studyText" lang="vi">
             <h2>
-              {w[4]} <small>Experz · VI</small>
+              {lang === "vi" ? "Cách áp dụng" : w[4]}{" "}
+              {lang !== "vi" && <small>VI</small>}
             </h2>
             <p>{s.analysis}</p>
             <h2>{w[5]}</h2>
@@ -537,16 +563,6 @@ export function Study({
               </div>
             </div>
           )}
-          <a className="studySource" href={item.url} {...outbound}>
-            <FileText size={19} />
-            <span>
-              <small>
-                {w[14]} · {item.locator}
-              </small>
-              {item.title}
-            </span>
-            <ArrowUpRight size={18} />
-          </a>
           <div className="readerBottom">
             {mark}
             <a href={base + "studies/" + item.id + ".md"}>

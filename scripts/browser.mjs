@@ -42,6 +42,9 @@ try {
   await page.route("https://www.youtube-nocookie.com/embed/**", (r) =>
     r.fulfill({ contentType: "text/html", body: "<body>player</body>" }),
   );
+  await page.route("https://karpathy.bearblog.dev/**", (r) =>
+    r.fulfill({ contentType: "text/html", body: "<p>Blog</p>" }),
+  );
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -168,10 +171,128 @@ try {
   await el(".person .search input").fill("họ mô hình");
   await page.locator('.studyIndex a[href="#read/tan-judges/1618"]').waitFor();
   await el('.tabs a[href$="/8"]').click();
-  await page.locator(".plot button").nth(1).click();
+
+  for (const id of [
+    "andrej-karpathy",
+    "elon-musk",
+    "boris-cherny",
+    "ryan-lopopolo",
+    "lauren-tan",
+  ]) {
+    const life = JSON.parse(
+      await readFile("data/lives/" + id + ".json", "utf8"),
+    );
+    await page.goto(base + "#person/" + id + "/8");
+    await page
+      .locator(".journey .sectionTitle")
+      .getByText(life.person.split("-")[0], { exact: false })
+      .first()
+      .waitFor();
+    assert.equal(
+      await page.locator(".history .impact").count(),
+      life.events.length,
+    );
+    assert.equal(
+      await page.locator(".history .phase").count(),
+      life.phases.length,
+    );
+    assert.equal(await page.locator(".plot").count(), 0);
+    await page.locator(".phaseNav button").nth(1).click();
+    await page.waitForFunction(
+      () =>
+        document.querySelectorAll(".phase")[1].getBoundingClientRect().top <
+        150,
+    );
+    assert.equal(
+      await page
+        .locator(".phaseNav button")
+        .nth(1)
+        .getAttribute("aria-current"),
+      "step",
+    );
+    await page.setViewportSize({ width: 320, height: 720 });
+    await page.locator(".phaseSelect").selectOption("2");
+    await page.waitForFunction(
+      () =>
+        document.querySelectorAll(".phase")[2].getBoundingClientRect().top <
+        150,
+    );
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+      320,
+    );
+    await page.setViewportSize({ width: 1440, height: 860 });
+  }
+  await page.route(
+    "https://api.github.com/repos/cursor/plugins/pulls/1422",
+    (r) =>
+      r.fulfill({
+        json: {
+          body: "## Updated\n\nNew source text.\n\n<script>alert(1)</script>\n\n[bad](javascript:alert(2))",
+        },
+      }),
+  );
+
+  await page.evaluate(() =>
+    Object.defineProperty(window, "Translator", {
+      configurable: true,
+      value: {
+        create: async () => ({
+          translate: async (text) => "Translated " + text,
+          destroy: () => {},
+        }),
+      },
+    }),
+  );
+  await page.goto(base + "#read/tan-blind-controls");
+  await page.locator(".sourceBody p").first().waitFor();
+  assert.match(await el(".sourceBody").innerText(), /New source text/);
   assert.equal(
-    await el(".event h3").innerText(),
-    await page.locator(".history h3").nth(1).innerText(),
+    await page
+      .locator(
+        ".sourceBody script,.sourceBody a[href^='javascript:'],.readingBar [aria-pressed]",
+      )
+      .count(),
+    0,
+  );
+  assert.ok(
+    await page.evaluate(
+      () =>
+        document.querySelector(".sourceReader").getBoundingClientRect()
+          .bottom <=
+        document.querySelector(".editorial").getBoundingClientRect().top,
+    ),
+  );
+
+  await page.getByText("Dịch trên máy").click();
+  await page.locator('.sourceBody[lang="vi"]').waitFor();
+  assert.match(
+    await el(".sourceBody").innerText(),
+    /Translated New source text/,
+  );
+  await el('.readingBar button[aria-pressed="false"]').click();
+  assert.doesNotMatch(await el(".sourceBody").innerText(), /Translated/);
+  await page.route(
+    "https://api.github.com/repos/cursor/plugins/pulls/1326",
+    (r) => r.abort(),
+  );
+  await page.goto(base + "#read/tan-reframe");
+  await page.getByText("Không tải được bài tại đây.").waitFor();
+  assert.match(await el(".publication a").getAttribute("href"), /pull\/1326$/);
+  await page.route("https://karpathy.github.io/2019/04/25/recipe/**", (r) =>
+    r.fulfill({
+      contentType: "text/html",
+      body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
+    }),
+  );
+  await page.goto(base + "#lesson/inspect-training-data");
+  await page.getByText("Last paragraph.").waitFor();
+  assert.ok(
+    await page.evaluate(
+      () =>
+        document.querySelector(".sourceBody").getBoundingClientRect().bottom <=
+        document.querySelector(".editorial").getBoundingClientRect().top,
+    ),
   );
   await el('a[href="#news"]').click();
   await el(".news .story .agentCopy").click();

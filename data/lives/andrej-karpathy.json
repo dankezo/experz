@@ -1,137 +1,187 @@
 {
   "person": "andrej-karpathy",
   "intro": [
-    "Andrej Karpathy từng nghiên cứu cách máy tính hiểu một bức ảnh, rồi dẫn dắt nhóm đưa mạng thị giác lên xe Tesla. Ở cả hai nơi, câu hỏi khó là làm sao biết mô hình đang nhìn đúng thứ mình muốn nó nhìn.",
-    "Các bài giảng của ông cho người học tự kiểm tra điều đó. Bạn có thể sửa một ký tự để xem cách mô hình chia văn bản, cho mạng học thuộc vài mẫu để tìm lỗi, hoặc đo xem một thay đổi có đáng giữ sau năm phút huấn luyện."
+    "Andrej Karpathy nghiên cứu cách máy hiểu hình ảnh, phụ trách thị giác máy tính cho xe Tesla rồi chuyển sang huấn luyện mô hình ngôn ngữ. Các lớp học và dự án mã mở của ông cho phép người học thử lại những kỹ thuật ấy trên quy mô nhỏ."
   ],
   "events": [
     {
-      "date": "2005–2009",
+      "date": "2005–2011",
       "track": "study",
-      "title": "Làm quen với học sâu ở Toronto",
-      "detail": "Ở Đại học Toronto, Karpathy học hai ngành khoa học máy tính và vật lý, thêm ngành phụ toán. Ông kể mình bắt đầu tìm hiểu học sâu qua lớp của Geoffrey Hinton và những buổi đọc bài báo cùng nhóm.",
+      "title": "Từ vật lý đến mô phỏng chuyển động",
+      "detail": "Sau bậc cử nhân tại Toronto, Karpathy học thạc sĩ với Michiel van de Panne tại Đại học British Columbia.",
+      "impact": "Ông xây dựng phương pháp cho nhân vật mô phỏng dùng lại kỹ năng đã học để tập động tác khó hơn.",
       "url": "https://karpathy.ai/",
-      "label": "Hồ sơ Karpathy"
-    },
-    {
-      "date": "2009–2011",
-      "track": "study",
-      "title": "Dạy nhân vật mô phỏng học từng động tác",
-      "detail": "Trong luận văn thạc sĩ tại Đại học British Columbia, ông nghiên cứu cách học vận động theo giai đoạn. Nhân vật tập những kỹ năng đơn giản trước, rồi dùng chúng làm nền cho động tác phức tạp hơn.",
-      "url": "https://doi.org/10.14288/1.0051435",
-      "label": "Luận văn UBC"
+      "label": "Hồ sơ Karpathy",
+      "support": [
+        {
+          "url": "https://doi.org/10.14288/1.0051435",
+          "label": "Luận văn UBC"
+        }
+      ]
     },
     {
       "date": "2011–2015",
       "track": "study",
-      "title": "Từ chuyển động sang hình ảnh và ngôn ngữ",
-      "detail": "Tại Stanford Vision Lab, Karpathy làm nghiên cứu tiến sĩ dưới sự hướng dẫn của Fei-Fei Li. Ông kết hợp hai cách xử lý dữ liệu, một cách tìm đặc trưng trong ảnh và một cách theo dõi thứ tự các từ trong câu.",
-      "url": "https://karpathy.ai/",
-      "label": "Hồ sơ Karpathy"
-    },
-    {
-      "date": "2014",
-      "track": "tech",
-      "title": "Ghép từng cụm từ với từng vùng ảnh",
-      "detail": "Trong công trình cùng Fei-Fei Li, nhóm dùng các cặp ảnh và chú thích để học quan hệ giữa vùng ảnh và cụm từ. Nhờ vậy, mô hình có thể viết mô tả cho một phần bức ảnh, chẳng hạn một vật thể nằm ở góc hình.",
+      "title": "Nối hình ảnh với ngôn ngữ ở Stanford",
+      "detail": "Trong thời gian nghiên cứu tiến sĩ, Karpathy cùng Fei-Fei Li phát triển mô hình đối chiếu các vùng ảnh với cụm từ trong chú thích.",
+      "impact": "Mô hình có thể viết lời mô tả cho cả bức ảnh lẫn từng phần của ảnh.",
       "url": "https://arxiv.org/abs/1412.2306",
-      "label": "Bài báo trên arXiv"
+      "label": "Karpathy & Li · Bài báo",
+      "support": [
+        {
+          "url": "https://cs.stanford.edu/people/karpathy/index.html",
+          "label": "Hồ sơ Stanford"
+        }
+      ]
     },
     {
       "date": "2015",
       "track": "career",
-      "title": "Đưa việc gỡ lỗi vào lớp CS231n",
-      "detail": "Karpathy và Fei-Fei Li dạy học phần thị giác máy tính kéo dài mười tuần ở Stanford. Sinh viên tự viết mạng, huấn luyện và tìm lỗi trước khi thử mô hình hàng triệu tham số trên bộ ảnh ImageNet.",
-      "url": "https://cs231n.stanford.edu/2015/",
-      "label": "Stanford CS231n",
-      "related": "overfit-one-batch"
+      "title": "Đồng thiết kế và giảng dạy CS231n",
+      "detail": "Karpathy là giảng viên chính của khóa học sâu đầu tiên tại Stanford. Sinh viên tự huấn luyện mạng phân loại ảnh và thử sức với bộ dữ liệu ImageNet.",
+      "impact": "Từ 150 sinh viên năm đầu, lớp học tăng lên 750 người đăng ký vào năm 2017.",
+      "url": "https://cs.stanford.edu/people/karpathy/index.html",
+      "label": "Hồ sơ Stanford",
+      "support": [
+        {
+          "url": "https://cs231n.stanford.edu/2015/",
+          "label": "Đề cương CS231n"
+        }
+      ]
     },
     {
-      "date": "2015",
+      "date": "2015–2017",
       "track": "career",
-      "title": "Tham gia nhóm sáng lập OpenAI",
-      "detail": "Thông báo thành lập OpenAI tháng 12 ghi tên Karpathy trong nhóm nghiên cứu ban đầu. Nhóm đặt mục tiêu công bố công trình, chia sẻ mã và hợp tác với các cơ sở nghiên cứu khác.",
+      "title": "Gia nhập nhóm sáng lập OpenAI",
+      "detail": "Tháng 12/2015, Karpathy có tên trong nhóm nghiên cứu đầu tiên của OpenAI, cùng các đồng nghiệp như Durk Kingma và John Schulman.",
+      "impact": "Từ đề tài mô tả ảnh, ông mở rộng sang mô hình sinh và học tăng cường.",
       "url": "https://openai.com/index/introducing-openai/",
-      "label": "OpenAI"
+      "label": "OpenAI · Nhóm sáng lập",
+      "support": [
+        {
+          "url": "https://cs.stanford.edu/people/karpathy/index.html",
+          "label": "Hồ sơ Stanford"
+        }
+      ]
     },
     {
       "date": "2017–2022",
       "track": "career",
-      "title": "Phụ trách thị giác máy tính cho Autopilot",
-      "detail": "Ở Tesla, nhóm do Karpathy dẫn dắt chịu trách nhiệm từ gắn nhãn dữ liệu, huấn luyện mạng đến chạy mô hình trên chip của xe. Một lỗi nhận dạng ngoài đường có thể trở thành lý do tìm thêm cảnh tương tự để gắn nhãn.",
+      "title": "Lãnh đạo nhóm thị giác của Tesla",
+      "detail": "Trên cương vị giám đốc AI, Karpathy phụ trách nhóm phát triển mạng thần kinh cho hệ thống hỗ trợ lái Autopilot.",
+      "impact": "Phạm vi trách nhiệm của ông mở rộng tới cả việc tổ chức gắn nhãn dữ liệu và triển khai mô hình ngay trên xe.",
       "url": "https://karpathy.ai/",
       "label": "Hồ sơ Karpathy",
+      "support": [
+        {
+          "url": "https://lexfridman.com/andrej-karpathy/",
+          "label": "Lex Fridman · 1:28:30"
+        }
+      ],
       "related": "karpathy-lex-data"
     },
     {
-      "date": "2019",
-      "track": "tech",
-      "title": "Một phép thử nhỏ để tìm lỗi huấn luyện",
-      "detail": "Trong bài hướng dẫn huấn luyện mạng, ông khuyên thử cho mô hình học thuộc một nhóm rất ít mẫu. Nếu mạng đủ lớn mà vẫn làm sai ngay trên số mẫu ấy, hãy kiểm tra lại dữ liệu và mã huấn luyện trước khi chạy trên toàn bộ tập.",
-      "url": "https://karpathy.github.io/2019/04/25/recipe/",
-      "label": "Blog Karpathy",
-      "related": "overfit-one-batch"
-    },
-    {
-      "date": "2020",
-      "track": "tech",
-      "title": "Tách phép học của mạng thành từng phép tính",
-      "detail": "Với micrograd, Karpathy ghi lại từng phép toán trên từng con số thành một đồ thị. Người học có thể đi ngược từ sai số cuối cùng để thấy mỗi tham số ảnh hưởng thế nào đến kết quả.",
-      "url": "https://github.com/karpathy/micrograd",
-      "label": "GitHub · micrograd"
+      "date": "2022",
+      "track": "career",
+      "title": "Ra mắt loạt bài giảng Zero to Hero trên YouTube",
+      "detail": "Bài đầu tiên hướng dẫn xây micrograd, một chương trình nhỏ tính xem từng biến đầu vào ảnh hưởng đến kết quả ra sao.",
+      "impact": "Người học ngoài Stanford có thể tải mã của từng buổi, chạy lại thí nghiệm và tự làm bài tập.",
+      "url": "https://github.com/karpathy/nn-zero-to-hero",
+      "label": "Kho bài giảng",
+      "support": [
+        {
+          "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+          "label": "Bài mở đầu · 16/8/2022"
+        }
+      ],
+      "related": "karpathy-gpt-bigram"
     },
     {
       "date": "2023–2024",
       "track": "career",
-      "title": "Trở lại OpenAI để xây nhóm dữ liệu",
-      "detail": "Karpathy lập nhóm nghiên cứu dữ liệu tổng hợp và giai đoạn huấn luyện trung gian. Ở giai đoạn này, người xây mô hình phải quyết định nên cho nó học thêm loại ví dụ nào sau đợt huấn luyện nền.",
+      "title": "Trở lại OpenAI để lập nhóm nghiên cứu",
+      "detail": "Karpathy xây nhóm chuyên về dữ liệu tổng hợp và giai đoạn huấn luyện trung gian của mô hình.",
+      "impact": "Trọng tâm công việc của ông chuyển từ dữ liệu camera trên xe sang cách tạo thêm ví dụ cho mô hình học.",
       "url": "https://karpathy.ai/",
-      "label": "Hồ sơ Karpathy",
-      "related": "inspect-training-data"
+      "label": "Hồ sơ Karpathy"
     },
     {
       "date": "2024",
       "track": "career",
-      "title": "Thử mô hình lớp học có trợ giảng AI",
-      "detail": "Trong kế hoạch của Eureka Labs, giảng viên thiết kế tài liệu còn trợ giảng AI hỗ trợ từng người học. Đề cương đầu tiên, LLM101n, hướng tới việc để sinh viên tự huấn luyện một phiên bản nhỏ của chính trợ giảng đó.",
+      "title": "Thành lập Eureka Labs",
+      "detail": "Karpathy công bố dự án giáo dục với kế hoạch kết hợp học liệu do giảng viên soạn và trợ giảng AI.",
+      "impact": "Trong đề cương đầu tiên, LLM101n, sinh viên sẽ tự huấn luyện một phiên bản nhỏ của chính trợ giảng đó.",
       "url": "https://eurekalabs.ai/",
       "label": "Eureka Labs",
-      "related": "karpathy-gpt-bigram"
+      "support": [
+        {
+          "url": "https://github.com/karpathy/LLM101n",
+          "label": "Đề cương LLM101n"
+        }
+      ]
     },
     {
-      "date": "2025",
+      "date": "2025–2026",
       "track": "tech",
-      "title": "So tốc độ huấn luyện bằng một đích chung",
-      "detail": "Dự án nanochat cho phép chạy từ khâu chia văn bản thành token đến lúc trò chuyện với mô hình. Bảng thành tích đặt cùng một ngưỡng điểm CORE, rồi đo xem từng cách huấn luyện mất bao lâu để đạt ngưỡng đó.",
-      "url": "https://github.com/karpathy/nanochat",
-      "label": "GitHub · nanochat",
-      "related": "karpathy-nanochat"
-    },
-    {
-      "date": "2026",
-      "track": "tech",
-      "title": "Thu gọn GPT vào một tệp Python",
-      "detail": "Trong microgpt, mỗi ký tự có một mã riêng, thêm một mã để đánh dấu đầu chuỗi. Người đọc có thể lần theo đường đi từ tên trong tập dữ liệu, qua các phép tính huấn luyện, đến lúc chương trình sinh một tên mới.",
-      "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
-      "label": "GitHub · microgpt",
-      "related": "karpathy-microgpt"
-    },
-    {
-      "date": "2026",
-      "track": "tech",
-      "title": "Cho agent năm phút để thử một thay đổi",
-      "detail": "Trong autoresearch, agent sửa mã huấn luyện rồi chạy thử với cùng ngân sách thời gian. Trên cùng phần cứng, số bit cần để dự đoán mỗi byte của tập kiểm định giúp so các phương án ngay cả khi chúng chia token khác nhau.",
+      "title": "Từ nanochat đến autoresearch",
+      "detail": "Karpathy rút gọn quy trình huấn luyện trong nanochat để một agent có thể chạy thử trên một GPU, mỗi lượt năm phút.",
+      "impact": "Việc sửa mã, đo kết quả và giữ hay bỏ thay đổi đã có thể lặp lại tự động theo cùng một tiêu chí.",
       "url": "https://github.com/karpathy/autoresearch",
       "label": "GitHub · autoresearch",
+      "support": [
+        {
+          "url": "https://github.com/karpathy/nanochat",
+          "label": "GitHub · nanochat"
+        }
+      ],
       "related": "karpathy-autoresearch"
     },
     {
       "date": "2026",
       "track": "career",
-      "title": "Gia nhập Anthropic",
-      "detail": "Ngày 19 tháng 5, Karpathy thông báo gia nhập Anthropic và quay lại công việc nghiên cứu, phát triển. Ông cũng nói vẫn muốn tiếp tục công việc giáo dục vào một dịp sau.",
+      "title": "Chuyển sang nhóm tiền huấn luyện của Anthropic",
+      "detail": "Ngày 19/5, Karpathy thông báo trở lại công việc nghiên cứu và phát triển tại Anthropic.",
+      "impact": "Theo Anthropic, ông sẽ cùng xây dựng một nhóm dùng chính Claude để thử nghiệm cách cải tiến quá trình tiền huấn luyện.",
       "url": "https://x.com/karpathy/status/2056753169888334312",
-      "label": "Karpathy trên X"
+      "label": "Karpathy trên X",
+      "support": [
+        {
+          "url": "https://www.axios.com/2026/05/19/anthropic-openai-karpathy-andrej-claude",
+          "label": "Axios · Xác nhận của Anthropic"
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "title": "Vật lý và mô phỏng chuyển động",
+      "period": "2005–2011",
+      "from": 0,
+      "story": "Andrej Karpathy bắt đầu tìm hiểu học sâu trong lớp của Geoffrey Hinton ở Đại học Toronto. Lúc ấy ông học cả khoa học máy tính lẫn vật lý. Hai ngành gặp nhau trong đề tài thạc sĩ của ông ở British Columbia. Để một nhân vật trong môi trường mô phỏng thực hiện được động tác khó, Karpathy cho nó tập từng kỹ năng đơn giản rồi ghép chúng lại."
+    },
+    {
+      "title": "Thị giác máy tính ở Stanford",
+      "period": "2011–2015",
+      "from": 1,
+      "story": "Ở Stanford, Karpathy chuyển sang nghiên cứu cách máy tính hiểu hình ảnh. Giả sử một bức ảnh có chú thích “chú chó đuổi theo quả bóng”. Làm sao máy biết những điểm ảnh nào ứng với hai chữ “quả bóng”? Karpathy và Fei-Fei Li tìm cách để mạng tự học mối liên hệ ấy từ nhiều cặp ảnh và lời mô tả. Hai người cũng cùng xây dựng một lớp học kéo dài mười tuần về thị giác máy tính."
+    },
+    {
+      "title": "Từ OpenAI đến xe tự lái Tesla",
+      "period": "2015–2022",
+      "from": 3,
+      "story": "Sau thời gian đầu ở OpenAI, Karpathy sang Tesla phụ trách thị giác máy tính cho Autopilot. Ở đây, công việc của nhóm trải dài từ khâu chọn cảnh để gắn nhãn đến lúc mô hình chạy trên chip của xe. Trong cuộc trò chuyện với Lex Fridman, ông mô tả cách những tình huống hệ thống còn xử lý kém giúp đội ngũ quyết định nên tìm thêm dữ liệu nào."
+    },
+    {
+      "title": "Dạy cách xây mô hình từ đầu",
+      "period": "2022–2024",
+      "from": 5,
+      "story": "Rời Tesla, Karpathy đưa cách dạy lập trình từng bước lên YouTube. Người xem có thể theo ông từ một phép tính đạo hàm đến lúc tự viết mô hình sinh văn bản. Xen giữa các bài giảng là lần trở lại OpenAI để nghiên cứu dữ liệu huấn luyện. Năm 2024, ông lập Eureka Labs với ý tưởng để giáo viên xây chương trình, còn AI hướng dẫn riêng từng học viên."
+    },
+    {
+      "title": "Tự động hóa thí nghiệm huấn luyện",
+      "period": "2025–2026",
+      "from": 8,
+      "story": "Năm 2026, Karpathy thử giao cho AI một phần việc của chính người nghiên cứu. Trong dự án autoresearch, con người đặt mục tiêu và giới hạn thời gian, còn phần mềm tự sửa mã, chạy thử rồi so kết quả. Tháng 5, ông gia nhập Anthropic để nghiên cứu giai đoạn Claude tiếp thu kiến thức nền từ dữ liệu huấn luyện."
     }
   ]
 }

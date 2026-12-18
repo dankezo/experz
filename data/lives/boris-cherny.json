@@ -1,112 +1,138 @@
 {
   "person": "boris-cherny",
   "intro": [
-    "Boris Cherny học kinh tế và tự học lập trình để giải những bài toán gặp trước mắt. Khi làm sản phẩm ở Facebook, anh có lần mang tính năng trò chuyện xuống căng tin để xem người lần đầu sử dụng có tìm được nút mở hội thoại hay không. Bằng chứng anh cần là thao tác người ta làm được khi không có ai đứng cạnh chỉ dẫn.",
-    "Nhiều năm sau, để học API của Anthropic, Cherny viết một chương trình nhỏ chạy trong terminal và đưa cho đồng nghiệp dùng thử. Thử nghiệm ấy phát triển thành Claude Code. Từ các ví dụ TypeScript đến quy trình kiểm tra mã do AI viết, anh thường tìm cách để phần mềm tự chỉ ra khi nào một thay đổi có vấn đề."
+    "Boris Cherny tạo ra Claude Code từ một chương trình nhỏ để tự học API. Trước đó, anh từng làm sản phẩm cho Facebook Groups, làm việc với Instagram và viết sách về cách phát hiện lỗi bằng TypeScript."
   ],
   "events": [
     {
       "date": "2009–2011",
       "track": "study",
-      "title": "Theo học tại Đại học California ở San Diego",
-      "detail": "Cherny ghi giai đoạn 2009–2011 tại UC San Diego trong hồ sơ học tập. Trong cuộc phỏng vấn với Platformer được dẫn ở mốc 2024, anh kể về việc rời chương trình kinh tế để khởi nghiệp.",
+      "title": "Rời ngành kinh tế để khởi nghiệp",
+      "detail": "Hồ sơ học tập của Cherny ghi thời gian theo học ở UC San Diego từ 2009 đến 2011. Trong cuộc phỏng vấn với Platformer, anh cho biết đã rời trường để điều hành một công ty khởi nghiệp.",
       "url": "https://www.linkedin.com/in/bcherny",
-      "label": "Boris Cherny · Education"
+      "label": "Boris Cherny · Education",
+      "impact": "Cherny bước vào nghề qua các dự án thực tế, trong đó có một thời gian làm tại quỹ đầu tư.",
+      "support": [
+        {
+          "url": "https://www.platformer.news/boris-cherny-interview-ai-jobs/",
+          "label": "Platformer · Phỏng vấn Cherny"
+        },
+        {
+          "url": "https://borischerny.com/css/sass/ruby/2012/11/11/Automatically-generating-base64-inline-images-with-SASS.html",
+          "label": "Boris Cherny · Base64 và Sass"
+        }
+      ]
     },
     {
-      "date": "2012",
-      "track": "tech",
-      "title": "Cân nhắc kích thước ảnh và số lượt tải",
-      "detail": "Trong một bài viết về Sass, Cherny thử nhúng ảnh nhỏ vào CSS bằng Base64. Cách này khiến dữ liệu ảnh lớn hơn nhưng giảm số lượt yêu cầu đến máy chủ. Bài viết đặt lựa chọn đó trong giới hạn kết nối của trình duyệt thời bấy giờ.",
-      "url": "https://borischerny.com/css/sass/ruby/2012/11/11/Automatically-generating-base64-inline-images-with-SASS.html",
-      "label": "Boris Cherny · Base64 và Sass"
-    },
-    {
-      "date": "2017",
-      "track": "tech",
-      "title": "Để TypeScript phát hiện thao tác sai với Redux",
-      "detail": "Trong thử nghiệm Babydux, tên và kiểu dữ liệu ban đầu của từng trường quyết định cách đọc, ghi vào kho trạng thái. Khi lập trình viên gõ sai tên trường hoặc đưa vào giá trị sai kiểu, TypeScript có thể báo ngay lúc biên dịch.",
-      "url": "https://borischerny.com/javascript/typescript/reactjs/2017/10/30/Towards-a-safer-redux.html",
-      "label": "Boris Cherny · Towards a Safer Redux"
+      "date": "Trước 2024",
+      "track": "career",
+      "title": "Từ tính năng trò chuyện đến chất lượng mã ở Meta",
+      "detail": "Cherny làm ở Meta gần bảy năm. Ngoài công việc với Facebook Groups và Messenger, anh từng làm ở Instagram và đội phụ trách chất lượng mã.",
+      "url": "https://www.youtube.com/watch?v=AmdLVWMdjOk&t=188s",
+      "label": "The Peterman Post · 03:08",
+      "related": "prototype-in-parallel",
+      "impact": "Anh hướng dẫn đồng đội tự tổ chức những buổi thử tính năng ngắn khi nhóm thiếu người nghiên cứu trải nghiệm.",
+      "support": [
+        {
+          "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/11/15/meet-the-miso-making-engineer-behind-anthropics-biggest-hit/",
+          "label": "CNN · Boris Cherny"
+        }
+      ]
     },
     {
       "date": "2019",
-      "track": "study",
-      "title": "Viết cuốn Programming TypeScript",
+      "track": "tech",
+      "title": "Xuất bản Programming TypeScript",
       "detail": "Sau khoảng một năm rưỡi viết sách kỹ thuật đầu tiên cho O’Reilly, Cherny tổng kết cách kiểm tra xem người đọc có theo kịp lập luận hay không. Anh đề nghị đưa cả đề cương cho đồng nghiệp xem sớm và tìm người đủ chuyên môn để phản biện bản thảo.",
       "url": "https://borischerny.com/writing/2019/05/26/Tips-For-Writing-A-Technical-Book.html",
-      "label": "Boris Cherny · 13 Tips"
+      "label": "Boris Cherny · 13 Tips",
+      "impact": "Cuốn sách hệ thống hóa cách thiết kế kiểu dữ liệu để người gọi nhận ra một thao tác không hợp lệ ngay trong trình soạn thảo.",
+      "support": [
+        {
+          "url": "https://borischerny.com/javascript/typescript/reactjs/2017/10/30/Towards-a-safer-redux.html",
+          "label": "Boris Cherny · Towards a Safer Redux"
+        },
+        {
+          "url": "https://borischerny.com/typescript/react/2019/12/24/Use-unions-of-objects.html",
+          "label": "Boris Cherny · React và TypeScript"
+        }
+      ]
     },
     {
-      "date": "2019",
-      "track": "tech",
-      "title": "Dùng kiểu dữ liệu để buộc người gọi chọn đúng",
-      "detail": "Với một nút React có thể mở liên kết hoặc xử lý cú nhấp, Cherny mô tả hai bộ thuộc tính hợp lệ. Nếu ai đó truyền đồng thời cả đường dẫn lẫn hàm xử lý, trình biên dịch có thể bác bỏ trước khi giao diện chạy.",
-      "url": "https://borischerny.com/typescript/react/2019/12/24/Use-unions-of-objects.html",
-      "label": "Boris Cherny · React và TypeScript"
-    },
-    {
-      "date": "2024",
+      "date": "2024-09",
       "track": "career",
       "title": "Từ Meta sang nhóm Labs của Anthropic",
       "detail": "Sau thời gian làm kỹ sư cấp cao tại Meta, Cherny gia nhập Anthropic vào tháng 9. Để học API, anh chọn cách thử ít tốn công nhất là viết chương trình dòng lệnh. Chỉ trong vài tuần, nó được dùng từ nhóm đồng nghiệp ngồi cạnh đến nhiều người ở các nhóm khác.",
       "url": "https://www.platformer.news/boris-cherny-interview-ai-jobs/",
       "label": "Platformer · Phỏng vấn Cherny",
-      "related": "prototype-in-parallel"
+      "related": "prototype-in-parallel",
+      "impact": "Nhóm Labs có một mẫu thử mà chính kỹ sư trong công ty dùng được trên công việc hằng ngày."
     },
     {
-      "date": "2025",
+      "date": "2025-02",
       "track": "tech",
       "title": "Claude Code mở thử nghiệm giới hạn",
       "detail": "Ngày 24/2, Anthropic công bố bản thử nghiệm nghiên cứu. Trong cùng một phiên terminal, công cụ có thể tìm mã liên quan, sửa tệp, viết kiểm thử và chạy thử. Người dùng có thể theo dõi cả quá trình đi từ yêu cầu đến thay đổi cụ thể.",
       "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
       "label": "Anthropic · Claude 3.7 Sonnet and Claude Code",
-      "related": "verify-code"
+      "related": "verify-code",
+      "impact": "Lần đầu tiên người dùng ngoài công ty có thể thử giao cho Claude một chuỗi công việc ngay trong kho mã của họ."
     },
     {
-      "date": "2025",
+      "date": "2025-05",
       "track": "tech",
-      "title": "Đưa thay đổi vào ngay trình soạn thảo",
+      "title": "Phát hành rộng rãi Claude Code",
       "detail": "Tháng 5, Claude Code được phát hành rộng rãi. Tiện ích thử nghiệm cho VS Code và JetBrains hiển thị phần sửa đề xuất ngay trong tệp. SDK cũng mở đường cho ứng dụng chạy tác vụ lập trình ở chế độ nền.",
       "url": "https://www.anthropic.com/news/claude-4",
       "label": "Anthropic · Introducing Claude 4",
-      "related": "prototype-in-parallel"
+      "related": "prototype-in-parallel",
+      "impact": "Người dùng có thể rà lại từng dòng thay đổi trong công cụ họ vẫn dùng để đọc mã."
     },
     {
-      "date": "2025",
+      "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/11/15/meet-the-miso-making-engineer-behind-anthropics-biggest-hit/",
+      "label": "CNN · Boris Cherny",
+      "date": "2026",
       "track": "career",
-      "title": "Kể lại cách thử tính năng ở Facebook Groups",
-      "detail": "Trong cuộc phỏng vấn tháng 12, Cherny kể về thời phát triển Chats in Groups với đội Messenger. Vì nhóm thiếu người nghiên cứu trải nghiệm, anh nhờ người dùng thử mở một cuộc trò chuyện, quan sát chỗ họ mắc kẹt rồi chỉ cho đồng đội cách làm tương tự.",
-      "url": "https://www.youtube.com/watch?v=AmdLVWMdjOk&t=188s",
-      "label": "The Peterman Post · 03:08",
-      "related": "prototype-in-parallel"
-    },
-    {
-      "date": "2026",
-      "track": "tech",
-      "title": "Công khai cách nhóm phối hợp nhiều phiên Claude",
-      "detail": "Tháng 1, Cherny phân biệt hai cách tách môi trường làm việc. Anh giữ nhiều bản sao riêng của kho mã, còn phần lớn đồng đội dùng các worktree của Git. Mục tiêu chung là để phiên này không ghi đè tệp phiên kia đang sửa.",
-      "url": "https://x.com/bcherny/status/2017742743125299476",
-      "label": "Boris Cherny · Claude Code team tips",
-      "related": "boris-team-worktrees"
-    },
-    {
-      "date": "2026",
-      "track": "study",
-      "title": "Sửa lại cả đề bài khi có dữ kiện mới",
-      "detail": "Trong ghi chú gửi đội sản phẩm tháng 9, Cherny viết rằng sau khi tìm thêm dữ liệu, anh thường quay lại ba quyết định. Vấn đề thực sự là gì, giải pháp nào đủ đơn giản và mục tiêu cần đạt có còn phù hợp hay không.",
-      "url": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
-      "label": "Boris Cherny · I am often wrong",
+      "title": "Phụ trách mảng ứng dụng tại Anthropic",
+      "detail": "Trong bài chân dung tháng 11/2026, CNN ghi nhận Cherny giữ chức Head of Applications.",
+      "impact": "Phạm vi công việc mở rộng sang cách người dùng ở nhiều ngành giao việc cho Claude.",
+      "support": [
+        {
+          "url": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
+          "label": "Boris Cherny · I am often wrong"
+        },
+        {
+          "url": "https://x.com/bcherny/status/2017742743125299476",
+          "label": "Boris Cherny · Claude Code team tips"
+        }
+      ],
       "related": "boris-reconsider"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Từ kinh tế đến lập trình",
+      "period": "2009–2012",
+      "from": 0,
+      "story": "Cherny tự học lập trình để giải những bài toán anh gặp khi làm sản phẩm. Năm 2012, anh đã viết về việc nhúng ảnh nhỏ vào CSS. Người làm web khi ấy phải cân nhắc giữa một tệp lớn hơn và thời gian trình duyệt chờ nhiều lượt tải."
     },
     {
-      "date": "2026",
-      "track": "tech",
-      "title": "Chia nhỏ kiểm thử mà vẫn giữ điều kiện đạt",
-      "detail": "Trong đề xuất ngày 15/12 cho sandbox-runtime, Cherny chia bộ kiểm thử Windows thành ba phần và Linux thành hai phần chạy song song. Mỗi nền tảng vẫn có một kết quả tổng hợp và chỉ được báo đạt nếu tất cả các phần đều thành công.",
-      "url": "https://github.com/anthropics/sandbox-runtime/pull/902",
-      "label": "Anthropic · PR 902",
-      "related": "boris-split-ci"
+      "title": "Facebook Groups và TypeScript",
+      "period": "Đến 2024",
+      "from": 1,
+      "story": "Khi phát triển tính năng trò chuyện trong nhóm Facebook, Cherny mang bản thử xuống căng tin. Anh nhờ người lạ mở một cuộc hội thoại rồi đứng xem họ mắc ở đâu. Trong một ví dụ khác dành cho lập trình viên React, anh thiết kế hai cách sử dụng một nút bấm. Nếu cùng truyền cả đường dẫn và hàm xử lý, TypeScript sẽ báo lỗi."
+    },
+    {
+      "title": "Thử Claude trong terminal",
+      "period": "2024–2025",
+      "from": 3,
+      "story": "Vào Anthropic, Cherny cần làm quen với API của công ty. Giao diện dòng lệnh giúp anh thử ngay một ý tưởng mà không cần thiết kế màn hình. Những người ngồi gần bắt đầu dùng thử. Khi công cụ có thể tự tìm tệp, sửa mã và chạy kiểm thử, nhóm đã có một cách mới để thử khả năng lập trình của mô hình trên dự án thật."
+    },
+    {
+      "title": "Đưa Claude Code vào quy trình làm việc",
+      "period": "2025–2026",
+      "from": 5,
+      "story": "Khi có thể giao nhiều việc cùng lúc, đội của Cherny gặp một vấn đề quen thuộc. Hai phiên làm việc có thể ghi đè lên cùng một tệp. Anh giữ các bản sao riêng của kho mã, còn nhiều đồng nghiệp dùng Git worktree để tách thư mục làm việc. Mỗi thay đổi có thể được kiểm tra độc lập trước khi gộp."
     }
   ]
 }

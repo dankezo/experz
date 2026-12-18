@@ -1,133 +1,178 @@
 {
   "person": "elon-musk",
   "intro": [
-    "Elon Musk khởi nghiệp với bản đồ trực tuyến và thanh toán qua email. Sang SpaceX và Tesla, ông phải giải một bài toán khác. Sau khi làm được chiếc xe hay tên lửa đầu tiên, đội ngũ sẽ chế tạo chiếc tiếp theo nhanh hơn và ít tốn kém hơn bằng cách nào?",
-    "Có thể theo dõi cách ông trả lời qua hai bản kế hoạch của Tesla và một chuyến đi quanh nhà máy Starbase. Bản đầu bàn cách bán xe khi chi phí còn cao. Bản sau chuyển trọng tâm sang dây chuyền. Tại Starbase, ông giải thích vì sao nên thử bỏ một công đoạn trước khi đầu tư máy móc cho nó."
+    "Elon Musk khởi nghiệp với bản đồ trực tuyến và thanh toán qua email. Ông sáng lập SpaceX năm 2002 rồi tham gia Tesla năm 2004. Hai thập niên sau, việc tiếp quản Twitter đưa ông trở lại mảng dịch vụ Internet."
   ],
   "events": [
     {
       "date": "1995",
       "track": "study",
-      "title": "Từ Queen’s đến Đại học Pennsylvania",
-      "detail": "Từ Queen’s ở Canada, Musk chuyển sang Đại học Pennsylvania. Ông học vật lý tại Trường Khoa học và Nghệ thuật, đồng thời học kinh doanh tại Wharton. Theo trường, ông rời Penn năm 1995 và chính thức tốt nghiệp năm 1997.",
+      "title": "Từ vật lý và kinh doanh sang Internet",
+      "detail": "Sau hai năm đầu ở Queen’s, Musk chuyển sang Đại học Pennsylvania. Ông học vật lý tại Trường Khoa học và Nghệ thuật, đồng thời học kinh doanh tại Wharton.",
+      "impact": "Rời Penn năm 1995, ông gác kế hoạch học tiếp về vật liệu ở Stanford để khởi nghiệp.",
       "url": "https://knowledge.wharton.upenn.edu/article/harnessing-the-sun-and-outer-space-elon-musks-sky-high-vision/",
-      "label": "Knowledge at Wharton"
+      "label": "Knowledge at Wharton",
+      "support": [
+        {
+          "url": "https://www.queensu.ca/alumnireview/articles/2013-02-01/elon-musk",
+          "label": "Queen’s University"
+        }
+      ]
     },
     {
       "date": "1995–1999",
       "track": "career",
-      "title": "Đưa danh bạ doanh nghiệp lên bản đồ với Zip2",
-      "detail": "Musk gác kế hoạch nghiên cứu vật liệu ở Stanford để làm dịch vụ Internet. Zip2 ghép thông tin doanh nghiệp địa phương với bản đồ trực tuyến và cung cấp dịch vụ cho các nhà xuất bản, trong đó có The New York Times. Compaq mua lại Zip2 năm 1999.",
+      "title": "Đồng sáng lập Zip2",
+      "detail": "Zip2 cung cấp danh bạ địa phương kèm bản đồ trực tuyến cho các nhà xuất bản, trong đó có The New York Times.",
+      "impact": "Sau khi Compaq mua Zip2, Musk dùng một phần tiền thu về để lập công ty tài chính trực tuyến X.com.",
       "url": "https://knowledge.wharton.upenn.edu/article/harnessing-the-sun-and-outer-space-elon-musks-sky-high-vision/",
       "label": "Knowledge at Wharton"
     },
     {
-      "date": "1999–2000",
+      "date": "1999–2002",
       "track": "career",
-      "title": "Từ ngân hàng trực tuyến đến PayPal",
-      "detail": "Musk lập X.com tháng 3/1999. Một năm sau, công ty sáp nhập với Confinity. Musk điều hành PayPal từ tháng 5 đến tháng 9/2000. Sản phẩm cho phép người gửi dùng địa chỉ email để xác định người nhận tiền.",
+      "title": "Từ X.com đến PayPal",
+      "detail": "X.com sáp nhập với Confinity vào tháng 3/2000. Musk điều hành công ty sau sáp nhập từ tháng 5 đến tháng 9 cùng năm. Công ty sau đó đổi tên thành PayPal và được eBay mua lại năm 2002.",
+      "impact": "Dịch vụ chuyển tiền qua email trở thành phương thức thanh toán được nhiều người mua bán trên eBay sử dụng.",
       "url": "https://www.sec.gov/Archives/edgar/data/1103415/000091205702024992/a2082506zs-1a.htm",
-      "label": "PayPal · Hồ sơ SEC"
+      "label": "PayPal · Hồ sơ SEC",
+      "support": [
+        {
+          "url": "https://knowledge.wharton.upenn.edu/article/harnessing-the-sun-and-outer-space-elon-musks-sky-high-vision/",
+          "label": "Knowledge at Wharton"
+        }
+      ]
     },
     {
-      "date": "2002",
+      "date": "2002–2008",
       "track": "career",
-      "title": "Đảm nhiệm cả điều hành và kỹ thuật tại SpaceX",
-      "detail": "Từ tháng 5, Musk giữ vai trò tổng giám đốc và giám đốc công nghệ của SpaceX. Bài toán ban đầu là chế tạo tên lửa để đưa vệ tinh lên quỹ đạo, với mục tiêu xa hơn là vận chuyển con người.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000119312512162563/d333739ddef14a.htm",
-      "label": "Tesla · Hồ sơ SEC"
+      "title": "Thành lập SpaceX và đưa Falcon 1 lên quỹ đạo",
+      "detail": "Musk đảm nhiệm cả vị trí tổng giám đốc và giám đốc công nghệ từ tháng 5/2002. Tháng 9/2008, Falcon 1 trở thành tên lửa nhiên liệu lỏng đầu tiên do tư nhân phát triển bay vào quỹ đạo Trái Đất.",
+      "impact": "Tháng 12/2008, SpaceX có hợp đồng với NASA cho 12 chuyến tiếp tế trạm vũ trụ.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm",
+      "label": "SpaceX · Hồ sơ SEC",
+      "support": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2015/06/694074main_spacexcrs-1presskit.pdf#page=19",
+          "label": "NASA · Lịch sử chương trình"
+        }
+      ]
     },
     {
       "date": "2004–2008",
       "track": "career",
-      "title": "Từ dự án Roadster đến điều hành Tesla",
-      "detail": "Musk trở thành chủ tịch hội đồng quản trị Tesla vào tháng 4/2004. Ông tham gia tuyển kỹ sư, huy động vốn và thiết kế kỹ thuật cho mẫu xe điện Roadster. Tháng 10/2008, ông nhận thêm chức tổng giám đốc.",
+      "title": "Từ chủ tịch đến tổng giám đốc Tesla",
+      "detail": "Musk tham gia Tesla với vai trò chủ tịch hội đồng quản trị năm 2004. Ông huy động vốn, tuyển kỹ sư và tham gia thiết kế Roadster trước khi nhận chức tổng giám đốc vào tháng 10/2008.",
+      "impact": "Từ đây ông trực tiếp điều hành cả hãng xe điện lẫn công ty tên lửa.",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000119312512162563/d333739ddef14a.htm",
-      "label": "Tesla · Hồ sơ SEC"
-    },
-    {
-      "date": "2006",
-      "track": "tech",
-      "title": "Chọn khách hàng cho chiếc xe điện đầu tiên",
-      "detail": "Trong kế hoạch công bố năm 2006, Musk đề xuất bán xe thể thao giá cao khi công nghệ còn đắt. Tiền thu được sẽ hỗ trợ phát triển những mẫu xe có giá thấp hơn và sản lượng lớn hơn.",
-      "url": "https://www.tesla.com/secret-master-plan",
-      "label": "Tesla · Master Plan",
+      "label": "Tesla · Hồ sơ SEC",
+      "support": [
+        {
+          "url": "https://www.tesla.com/secret-master-plan",
+          "label": "Musk · Kế hoạch Tesla"
+        }
+      ],
       "related": "premium-first"
     },
     {
-      "date": "2008",
+      "date": "2015–2017",
       "track": "tech",
-      "title": "Falcon 1 lên quỹ đạo",
-      "detail": "Tháng 9, đội SpaceX đưa Falcon 1 lên quỹ đạo Trái Đất. NASA ghi nhận đây là tên lửa nhiên liệu lỏng đầu tiên do tư nhân phát triển đạt được mốc này. Tháng 12, NASA ký hợp đồng cho 12 chuyến tiếp tế trạm vũ trụ.",
-      "url": "https://www.nasa.gov/wp-content/uploads/2015/06/694074main_spacexcrs-1presskit.pdf#page=19",
-      "label": "NASA · Mốc SpaceX"
+      "title": "Đưa tầng đẩy Falcon 9 trở lại bệ phóng",
+      "detail": "SpaceX hạ cánh thành công tầng đầu Falcon 9 vào tháng 12/2015. Đến tháng 3/2017, hãng phóng vệ tinh SES-10 bằng một tầng đẩy đã bay trước đó.",
+      "impact": "SpaceX bắt đầu dùng lại tầng đẩy cho các chuyến chở hàng thương mại.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm",
+      "label": "SpaceX · Hồ sơ SEC",
+      "support": [
+        {
+          "url": "https://www.ses.com/sites/default/files/2018-02/180222_FY%202017_Press%20Release_FINAL_0.pdf#page=11",
+          "label": "SES · Báo cáo 2017"
+        }
+      ]
     },
     {
-      "date": "2012",
+      "date": "2018",
       "track": "tech",
-      "title": "Đưa hàng lên trạm vũ trụ và mang về",
-      "detail": "Tháng 5, tàu Dragon của SpaceX kết nối với Trạm Vũ trụ Quốc tế, giao hàng rồi quay về Trái Đất. Một chuyến tiếp tế hoàn chỉnh đòi hỏi cả khả năng tiếp cận trạm và đưa hàng trở lại an toàn.",
-      "url": "https://www.nasa.gov/wp-content/uploads/2015/06/694074main_spacexcrs-1presskit.pdf#page=19",
-      "label": "NASA · Dragon"
-    },
-    {
-      "date": "2016",
-      "track": "tech",
-      "title": "Thiết kế nhà máy như một sản phẩm",
-      "detail": "Trong bản kế hoạch thứ hai của Tesla, Musk đề xuất cải tiến chính hệ thống chế tạo xe qua nhiều phiên bản. Một cách kiểm tra ý tưởng này là đo xem cùng một diện tích nhà máy có thể làm ra bao nhiêu xe sau từng lần thay đổi.",
-      "url": "https://www.tesla.com/master-plan-part-deux",
-      "label": "Tesla · Part Deux",
-      "related": "factory-as-product"
+      "title": "Giảm tự động hóa trên dây chuyền Model 3",
+      "detail": "Tesla thừa nhận đã đưa máy móc vào quá nhanh ở khâu lắp mô-đun pin, vận chuyển vật liệu và hai công đoạn lắp ráp xe.",
+      "impact": "Hãng chuyển một số bước sang làm thủ công hoặc bán tự động trong lúc chỉnh lại dây chuyền.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018011086/tsla-10q_20180331.htm",
+      "label": "Tesla · Báo cáo quý I/2018",
+      "related": "automate-last"
     },
     {
       "date": "2020",
       "track": "tech",
-      "title": "Thử nghiệm chở người với Crew Dragon",
-      "detail": "Ngày 30 tháng 5, Falcon 9 đưa hai phi hành gia NASA lên đường tới trạm vũ trụ trong nhiệm vụ Demo-2. Đây là lần đầu SpaceX thử cả tên lửa và tàu Crew Dragon cùng phi hành đoàn trong chương trình bay thương mại của NASA.",
-      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/",
-      "label": "NASA · Demo-2"
-    },
-    {
-      "date": "2021",
-      "track": "tech",
-      "title": "Giải thích thứ tự cải tiến ở Starbase",
-      "detail": "Trong cuộc phỏng vấn với Tim Dodd, Musk bắt đầu bằng việc xác định ai đặt ra yêu cầu và thử bỏ những bước thừa. Sau đó mới đến đơn giản hóa, rút ngắn chu kỳ và tự động hóa phần việc còn lại.",
-      "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=956s",
-      "label": "Everyday Astronaut",
-      "related": "automate-last"
+      "title": "Crew Dragon được chứng nhận chở người",
+      "detail": "Chuyến thử nghiệm Demo-2 đưa hai phi hành gia NASA lên trạm vũ trụ rồi trở về Trái Đất. NASA hoàn tất chứng nhận hệ thống vận chuyển của SpaceX vào tháng 11.",
+      "impact": "Ngày 15/11, Crew-1 mở đầu các chuyến bay chở người thường lệ của chương trình phi hành đoàn thương mại NASA.",
+      "url": "https://www.nasa.gov/humans-in-space/nasa-and-spacex-complete-certification-of-first-human-rated-commercial-space-system/",
+      "label": "NASA · Chứng nhận",
+      "support": [
+        {
+          "url": "https://www.nasa.gov/humans-in-space/commercial-space/",
+          "label": "NASA · Crew-1"
+        }
+      ]
     },
     {
       "date": "2022",
       "track": "career",
       "title": "Tiếp quản Twitter",
-      "detail": "Thương vụ hoàn tất ngày 27 tháng 10. Theo hồ sơ gửi cơ quan quản lý chứng khoán Mỹ, Twitter trở thành công ty con thuộc sở hữu toàn bộ của X Holdings I và Musk trở thành thành viên duy nhất của hội đồng quản trị Twitter.",
+      "detail": "Ngày 27/10, thương vụ mua Twitter hoàn tất. Nền tảng này trở thành công ty con thuộc sở hữu toàn bộ của X Holdings I.",
+      "impact": "Musk trở thành thành viên duy nhất của hội đồng quản trị Twitter ngay sau khi giao dịch hoàn tất.",
       "url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522272772/d411753d8k.htm",
       "label": "Twitter · Hồ sơ SEC"
     },
     {
       "date": "2023",
       "track": "career",
-      "title": "Điều hành xAI",
-      "detail": "Theo hồ sơ Tesla, Musk đảm nhiệm vai trò tổng giám đốc xAI từ tháng 3/2023. Công việc này diễn ra song song với vai trò phụ trách công nghệ tại X và các vị trí điều hành ở Tesla, SpaceX.",
-      "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465925087882/tm2525295d1_defa14a-gen_0.pdf#page=21",
-      "label": "Tesla · HĐQT"
+      "title": "Lãnh đạo xAI và ra mắt Grok",
+      "detail": "Musk đảm nhiệm vị trí tổng giám đốc xAI từ tháng 3. Tháng 11, nhóm công bố trợ lý Grok sau khi phát triển mô hình thử nghiệm Grok-0 và phiên bản kế tiếp Grok-1.",
+      "impact": "Grok đưa dữ liệu cập nhật từ mạng xã hội X vào câu trả lời của trợ lý AI.",
+      "url": "https://x.ai/news/grok",
+      "label": "xAI · Giới thiệu Grok",
+      "support": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm",
+          "label": "SpaceX · Hồ sơ lãnh đạo"
+        }
+      ]
     },
     {
-      "date": "2024",
-      "track": "tech",
-      "title": "xAI công bố trọng số của Grok-1",
-      "detail": "Nhóm xAI công bố kiến trúc và trọng số của mô hình nền trước khi tinh chỉnh cho hội thoại. Grok-1 chia việc giữa nhiều mạng chuyên biệt. Với mỗi token, mô hình chỉ kích hoạt khoảng một phần tư tổng số trọng số.",
-      "url": "https://x.ai/news/grok-os",
-      "label": "xAI · Grok-1"
+      "date": "2025–2026",
+      "track": "career",
+      "title": "X và xAI về cùng SpaceX",
+      "detail": "xAI mua X Holdings ngày 28/3/2025. SpaceX hoàn tất mua lại xAI, bao gồm cả X, vào ngày 2/2/2026.",
+      "impact": "SpaceX đưa hoạt động AI vào báo cáo kinh doanh bên cạnh hai mảng không gian và kết nối vệ tinh.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm",
+      "label": "SpaceX · Hồ sơ đăng ký 2026",
+      "related": "musk-orbital-data-centers"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Bản đồ trực tuyến và chuyển tiền",
+      "period": "1995–2002",
+      "from": 0,
+      "story": "Năm 1995, khi rời Đại học Pennsylvania, Elon Musk định nghiên cứu vật liệu để tích trữ năng lượng. Ông lại chọn khởi nghiệp trên Internet. Zip2, công ty ông đồng sáng lập, giúp độc giả báo điện tử tra tên doanh nghiệp rồi tìm đường đến đó trên bản đồ. Bốn năm sau, ông lập X.com, nơi người dùng có thể gửi tiền cho nhau qua địa chỉ email."
     },
     {
-      "date": "2026",
-      "track": "tech",
-      "title": "Tìm điểm nghẽn khi huấn luyện trên nhiều máy",
-      "detail": "Tại TomorrowX Summit, Musk bàn về cách mạng kết nối ảnh hưởng đến việc huấn luyện AI. Khi các máy phải chờ nhau trao đổi dữ liệu, cần đo thời gian chờ để biết việc tăng thêm GPU có thực sự rút ngắn một lượt chạy hay không.",
-      "url": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=982s",
-      "label": "TomorrowX · 16:22",
-      "related": "musk-tomorrowx-training"
+      "title": "Những năm đầu của SpaceX và Tesla",
+      "period": "2002–2008",
+      "from": 3,
+      "story": "X.com hợp nhất với Confinity thành công ty sau này mang tên PayPal. Musk rời ghế tổng giám đốc vào tháng 9/2000. Đến năm 2002, khi eBay mua lại PayPal, ông đã bắt tay vào việc chế tạo tên lửa. Sáu năm sau, đội SpaceX đưa Falcon 1 lên quỹ đạo và nhận đơn hàng tiếp tế cho Trạm Vũ trụ Quốc tế từ NASA."
+    },
+    {
+      "title": "Tái sử dụng tên lửa và sản xuất xe hàng loạt",
+      "period": "2015–2020",
+      "from": 5,
+      "story": "Cùng những năm đó, Musk tham gia Tesla khi hãng đang phát triển chiếc Roadster. Trong kế hoạch năm 2006, ông đề xuất bắt đầu với xe thể thao cho nhóm khách có thể trả giá cao, sau đó dùng nguồn thu để phát triển xe rẻ hơn. Khi Tesla muốn sản xuất Model 3 với số lượng lớn, một phần dây chuyền tự động lại làm chậm tốc độ tăng sản lượng. Hãng phải đưa người trở lại một số công đoạn.\n\nTrong khi Tesla tìm cách làm ra nhiều xe hơn, SpaceX thử dùng lại cùng một tầng đẩy cho nhiều chuyến bay. Sau khi đưa được tầng đẩy Falcon 9 về mặt đất, hãng còn phải chứng minh nó đủ sức bay lần nữa với vệ tinh của khách hàng. Một đợt thử nghiệm khác kéo dài đến năm 2020, khi NASA chứng nhận toàn bộ hệ thống từ bệ phóng đến tàu Crew Dragon đủ điều kiện chở phi hành gia thường lệ."
+    },
+    {
+      "title": "Từ Twitter đến Grok",
+      "period": "2022–2026",
+      "from": 8,
+      "story": "Thương vụ Twitter đưa Musk trở lại điều hành một nền tảng Internet quy mô lớn. Từ năm 2023, ông đồng thời lãnh đạo xAI, công ty phát triển Grok. Hai thương vụ liên tiếp sau đó đưa mạng xã hội X và xAI về cùng SpaceX. Trong hồ sơ năm 2026, doanh nghiệp tên lửa mà Musk khởi lập đã có thêm một mảng kinh doanh AI."
     }
   ]
 }

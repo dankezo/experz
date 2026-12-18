@@ -26,7 +26,7 @@
       "Manufacturing"
     ],
     "bio": {
-      "vi": "Trong chuyến tham quan Starbase, Musk giải thích cách đội kỹ thuật xét lại từng yêu cầu trước khi tự động hóa dây chuyền.",
+      "vi": "Đồng sáng lập Zip2, sáng lập SpaceX và điều hành Tesla. Musk từng kể việc đưa người trở lại một số công đoạn đã giúp Tesla tháo gỡ khó khăn khi sản xuất Model 3.",
       "en": "On a tour of Starbase, Musk explained how engineers can challenge requirements before automating a production line.",
       "zh": "在参观星舰基地时，马斯克讲解了工程师如何在生产线自动化之前逐项审视需求。",
       "ru": "Во время экскурсии по Starbase Маск объяснил, как проверять требования до автоматизации производства.",
@@ -61,7 +61,7 @@
       "Evaluation"
     ],
     "bio": {
-      "vi": "Kỹ sư làm Grok Bot. Tan chia sẻ cách giao việc cho nhiều agent và thử xem một kỹ năng mới có giúp ích thật không.",
+      "vi": "Từ thiết kế giao diện đến nhóm React ở Meta, Tan từng tham gia viết lại React Compiler. Ở Grok Bot, cô xây các bot có thể tự kiểm tra công việc trước khi gộp mã.",
       "en": "An engineer on Grok Bot, Tan describes how she delegates work to agents and tests whether a new skill helps.",
       "zh": "Grok Bot 工程师。她分享了如何给多个智能体分工，以及如何判断新技能是否有效。",
       "ru": "Инженер Grok Bot. Тан рассказывает, как распределяет задачи между агентами и проверяет пользу новых навыков.",
@@ -96,7 +96,7 @@
       "Data"
     ],
     "bio": {
-      "vi": "Nhà nghiên cứu AI và giảng viên. Karpathy chỉ cách tìm lỗi huấn luyện bằng vài mẫu dữ liệu và một phép tính tay.",
+      "vi": "Thành viên nhóm sáng lập OpenAI và từng phụ trách thị giác máy tính ở Tesla. Karpathy dạy cách huấn luyện mạng nơ-ron từ đầu qua CS231n và Zero to Hero.",
       "en": "An AI researcher and educator, Karpathy teaches how to catch training bugs with a few examples and a hand calculation.",
       "zh": "人工智能研究者和教育者。他教你用少量样本和简单的手算发现训练错误。",
       "ru": "Исследователь и преподаватель в области ИИ. Карпаты показывает, как найти ошибки обучения на нескольких примерах с помощью простого расчёта.",
@@ -131,7 +131,7 @@
       "Architecture"
     ],
     "bio": {
-      "vi": "Kỹ sư tại Google Cloud. Trước đó ở OpenAI, Ryan tổ chức mã nguồn, tài liệu và kiểm thử để Codex tự kiểm tra thay đổi.",
+      "vi": "Principal Engineer tại Google Cloud, từng dẫn dắt công cụ cho 350 kỹ sư ở Brex. Tại OpenAI, Lopopolo cùng đồng đội thử giao toàn bộ việc viết mã một sản phẩm cho Codex.",
       "en": "An engineer at Google Cloud. At OpenAI he organized code, docs and tests so Codex could check its own changes.",
       "zh": "Google Cloud 工程师。他曾在 OpenAI 整理代码、文档与测试，让 Codex 能自行检查改动。",
       "ru": "Инженер Google Cloud. В OpenAI он организовал код, документацию и тесты так, чтобы Codex сам проверял изменения.",
@@ -162,7 +162,7 @@
       "Developer Tools"
     ],
     "bio": {
-      "vi": "Người tạo ra Claude Code. Cherny chia sẻ cách anh và đồng đội lên kế hoạch, chạy nhiều phiên và kiểm tra kết quả.",
+      "vi": "Tác giả Programming TypeScript và người tạo ra Claude Code. Cherny làm ở Facebook Groups và Instagram trước khi gia nhập Anthropic năm 2024.",
       "en": "Creator of Claude Code. Cherny shares how he and his team plan changes, run parallel sessions and check results.",
       "zh": "Claude Code 的创建者。他分享了自己和团队如何规划改动、并行运行会话并验证结果。",
       "ru": "Создатель Claude Code. Черни рассказывает, как он и его коллеги планируют изменения, ведут параллельные сеансы и проверяют результаты.",

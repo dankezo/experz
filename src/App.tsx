@@ -1,3 +1,4 @@
+import { SourceReader } from "./SourceReader";
 import { Sprite } from "./Sprite";
 import { depth, Study, Journey, LessonVideo, videoFrom, clock } from "./Depth";
 import {
@@ -535,20 +536,43 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
           {t.single}
         </small>
-        <h1>{c.title}</h1>
-        <p>{c.summary}</p>
-        {videoFrom(c.source.url) && page !== "compare" ? (
-          <LessonVideo card={c} lang={lang} items={items} />
-        ) : (
-          <Sprite
-            base={base}
-            className="lessonHero"
-            width={432}
-            height={288}
-            path={"lessons/" + c.id + ".svg"}
-            alt=""
-          />
+
+        {page !== "compare" && (
+          <>
+            <h1 lang="en">{c.source.title}</h1>
+            {videoFrom(c.source.url) ? (
+              <LessonVideo card={c} lang={lang} items={items} />
+            ) : (
+              <SourceReader
+                key={c.source.url}
+                title={c.source.title}
+                url={c.source.url}
+                lang={lang}
+              />
+            )}
+          </>
         )}
+        <div className={page === "compare" ? "" : "editorial"}>
+          {page === "compare" ? (
+            <>
+              <h1>{c.title}</h1>
+              <Sprite
+                base={base}
+                className="lessonHero"
+                width={432}
+                height={288}
+                path={"lessons/" + c.id + ".svg"}
+                alt=""
+              />
+            </>
+          ) : (
+            <>
+              <small>EXPERZ　/　{depth(lang)[4]}</small>
+              <h2>{c.title}</h2>
+            </>
+          )}
+          <p>{c.summary}</p>
+        </div>
         {page === "compare" && (
           <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
         )}
@@ -671,6 +695,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               <a
                 key={x}
                 href={"#person/" + p.id + "/" + i}
+                aria-current={Number(tab) === i ? "page" : undefined}
                 className={Number(tab) === i ? "active" : ""}
               >
                 {x}

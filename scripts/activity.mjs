@@ -14,11 +14,26 @@ export function loadLives(items) {
       if (
         life.person !== id ||
         !life.intro.length ||
+        !life.phases?.length ||
+        life.phases.some(
+          (p, i) =>
+            !p.title ||
+            !p.period ||
+            !p.story ||
+            !Number.isInteger(p.from) ||
+            (i === 0 ? p.from !== 0 : p.from <= life.phases[i - 1].from) ||
+            p.from >= life.events.length,
+        ) ||
+        new Set(life.events.map((e) => e.title)).size !== life.events.length ||
         life.events.some(
           (e) =>
             !e.title ||
             !e.date ||
             !e.detail ||
+            !e.impact ||
+            (e.support &&
+              (!Array.isArray(e.support) ||
+                e.support.some((r) => !r.label || !secure(r.url)))) ||
             !e.label ||
             !secure(e.url) ||
             !["career", "study", "tech"].includes(e.track) ||

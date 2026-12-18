@@ -54,3 +54,13 @@ test("each news item and lesson has its own motion-aware illustration", () => {
     }
   }
 });
+
+test("source editions bind to a published PR and a source revision", () => {
+  const editions = JSON.parse(readFileSync("data/editions.json", "utf8"));
+  for (const [url, e] of Object.entries(editions)) {
+    assert.ok(items.some((a) => a.url === url));
+    assert.match(url, /^https:\/\/github\.com\/[^/]+\/[^/]+\/pull\/\d+$/);
+    assert.match(e.digest, /^[a-f0-9]{64}$/);
+    assert.ok(e.version >= 1 && e.vi.trim());
+  }
+});

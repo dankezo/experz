@@ -138,13 +138,28 @@ const entries = cards.map((card) => {
   };
 });
 const lives = loadLives(activity);
-const version = hash(JSON.stringify([people, entries, activity, lives])).slice(
-  0,
-  12,
-);
+const editions = read("data/editions.json");
+const version = hash(
+  JSON.stringify([people, entries, activity, lives, editions]),
+).slice(0, 12);
 emit("activity.json", { version, items: activity });
 const studyIndex = activity.map((a) => {
   const s = a.study;
+  const edition = editions[a.url];
+  const translation = edition
+    ? "studies/" + a.id + ".translation.vi.json"
+    : undefined;
+  if (translation)
+    emit(translation, {
+      id: a.id,
+      original: a.url,
+      scope: "pull_request_body",
+      source_language: "en",
+      source_sha256: edition.digest,
+      language: "vi",
+      version: edition.version,
+      translation: edition.vi,
+    });
   const note =
     "# " +
     a.headline +
@@ -198,6 +213,7 @@ const studyIndex = activity.map((a) => {
     id: a.id,
     person: a.person,
     title: a.headline,
+    translation,
     source: a.url,
     summary: a.notes.vi,
     version: a.version,
@@ -219,6 +235,7 @@ emit("coverage.json", {
     return {
       person: p.id,
       events: lives[p.id]?.events.length || 0,
+      phases: lives[p.id]?.phases.length || 0,
       studies: feed.length,
       recordings_in_studies: sources.length,
       chapter_notes: sources.reduce((n, a) => n + a.study.chapters.length, 0),
@@ -304,9 +321,68 @@ const extra = {
     },
   },
 };
+
+const label = { type: "string", pattern: "\\S" };
+const sourceLink = read("schemas/people.schema.json").items.properties.links
+  .items;
+const biography = {
+  type: ["object", "null"],
+  required: ["intro", "phases", "events", "version", "locale"],
+  properties: {
+    intro: { type: "array", items: label, minItems: 1 },
+    locale: { const: "vi" },
+    version: stamp,
+    phases: {
+      type: "array",
+      minItems: 1,
+      items: {
+        type: "object",
+        required: ["title", "period", "from", "story"],
+        properties: {
+          title: label,
+          period: label,
+          story: label,
+          from: { type: "integer", minimum: 0 },
+        },
+      },
+    },
+    events: {
+      type: "array",
+      minItems: 1,
+      items: {
+        type: "object",
+        required: [
+          "date",
+          "title",
+          "detail",
+          "impact",
+          "url",
+          "label",
+          "track",
+        ],
+        properties: {
+          ...sourceLink.properties,
+          date: label,
+          title: label,
+          detail: label,
+          impact: label,
+          track: { enum: ["tech", "study", "career"] },
+          support: { type: "array", items: sourceLink },
+          related: label,
+        },
+      },
+    },
+  },
+};
 for (const [name, additions] of [
   ["technique", extra],
-  ["person", { techniques: { type: "array", items: { type: "string" } } }],
+  [
+    "person",
+    {
+      life: biography,
+      techniques: { type: "array", items: { type: "string" } },
+    },
+  ],
 ]) {
   const { $schema, $defs, items } = read(
     "schemas/" + (name === "person" ? "people" : "techniques") + ".schema.json",

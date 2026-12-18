@@ -39,7 +39,13 @@ Tách ngày nguồn và ngày biên tập. Bản EN đầu tiên là diễn gi�
 
 ## Từ video đến bài học
 
-[Một mốc trong cuộc trò chuyện của Lauren Tan](https://dankezo.github.io/experz/#read/tan-judges/1618) mở thẳng bài đọc kèm trình phát. Thử chuyển mốc để đổi ghi chú và liên kết. Nút Agent kèm đoạn đang chọn. [Tiểu sử và đồ thị](https://dankezo.github.io/experz/#person/lauren-tan/8) cho phép tra từng mốc kèm nguồn. YouTube có thể yêu cầu đăng nhập hoặc chặn nhúng. Khi ấy dùng liên kết YouTube ngay dưới khung phát.
+[Một mốc trong cuộc trò chuyện của Lauren Tan](https://dankezo.github.io/experz/#read/tan-judges/1618) mở thẳng bài đọc kèm trình phát. Thử chuyển mốc để đổi ghi chú và liên kết. Nút Agent kèm đoạn đang chọn. [Tiểu sử theo giai đoạn](https://dankezo.github.io/experz/#person/lauren-tan/8) cho phép tra từng mốc kèm nguồn. YouTube có thể yêu cầu đăng nhập hoặc chặn nhúng. Khi ấy dùng liên kết YouTube ngay dưới khung phát.
+
+Mỗi hồ sơ chia theo những lần đổi hướng học tập, công việc hoặc công nghệ. Trong `people/{id}/profile.json`, `life.phases[].from` là chỉ số của mốc đầu tiên trong `life.events`, bắt đầu từ 0 và kết thúc trước giai đoạn kế. Mỗi mốc ghi sự kiện, hệ quả và nguồn. Bài đăng và bản sửa nhỏ nằm trong thư viện bài đọc.
+
+Trang đọc ưu tiên nội dung của nhà xuất bản. Trình duyệt tải phần mô tả PR, README, Gist hoặc phần văn bản của bài khi nguồn hỗ trợ. Hình trong Markdown mở qua liên kết. Một số nguồn dùng trình phát hoặc chuyển sang trang gốc. Nút dịch ngoài chỉ mở dịch vụ khi người đọc bấm. Khi trình duyệt hỗ trợ dịch trên thiết bị, gói ngôn ngữ có thể cần tải lần đầu.
+
+Bốn bản dịch VI cho phần mô tả PR có phiên bản riêng trong `data/editions.json`. Trước khi hiển thị, đối chiếu SHA-256 của nội dung gốc UTF-8 đã bỏ bình luận HTML, ký tự CR và khoảng trắng hai đầu. Khi nguồn đổi, giao diện ẩn bản dịch cũ. Agent tra trường `translation` trong `studies/index.json` và cần kiểm tra lại hash trước khi dùng.
 
 Phần phân tích, ví dụ, tiểu sử dài và ghi chú theo mốc có bản gốc VI, được đánh dấu trong cả sáu giao diện. Ghi chú ngắn của mỗi nguồn có sáu bản. Tìm theo đoạn trong `studies/index.json`, lấy `studies/{id}.md` hoặc truyền `--id ID --version VERSION` để kiểm SHA-256 và phiên bản. Xem danh sách công trình và nguồn nghề nghiệp ở `people/{id}/profile.json`. `coverage.json` chỉ thống kê nội dung đã xuất bản.
 
