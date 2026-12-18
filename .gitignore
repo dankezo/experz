@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+.experz/
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.coverage
+.venv/
+test-results/
+playwright-report/

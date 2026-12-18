@@ -1,0 +1,169 @@
+[
+  {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "role": "Tesla · SpaceX",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/elonmusk"
+      },
+      {
+        "label": "SpaceX",
+        "url": "https://www.spacex.com/"
+      },
+      {
+        "label": "Tesla",
+        "url": "https://www.tesla.com/elon-musk"
+      },
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "topics": [
+      "Engineering",
+      "Manufacturing"
+    ],
+    "bio": {
+      "vi": "Trong chuyến tham quan Starbase, Musk giải thích cách đội kỹ thuật xét lại từng yêu cầu trước khi tự động hóa dây chuyền.",
+      "en": "On a tour of Starbase, Musk explained how engineers can challenge requirements before automating a production line.",
+      "zh": "在参观星舰基地时，马斯克讲解了工程师如何在生产线自动化之前逐项审视需求。",
+      "ru": "Во время экскурсии по Starbase Маск объяснил, как проверять требования до автоматизации производства.",
+      "fr": "Lors d’une visite de Starbase, Musk a expliqué comment réexaminer les exigences avant d’automatiser la production.",
+      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción."
+    }
+  },
+  {
+    "id": "lauren-tan",
+    "name": "Lauren Tan",
+    "role": "Grok Bot",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/poteto"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/poteto"
+      },
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/marketplace/bots/engineering-lead"
+      },
+      {
+        "label": "Latent Space",
+        "url": "https://www.youtube.com/watch?v=wyM8cSv85hk"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Evaluation"
+    ],
+    "bio": {
+      "vi": "Kỹ sư làm Grok Bot. Tan chia sẻ cách giao việc cho nhiều agent và thử xem một kỹ năng mới có giúp ích thật không.",
+      "en": "An engineer on Grok Bot, Tan describes how she delegates work to agents and tests whether a new skill helps.",
+      "zh": "Grok Bot 工程师。她分享了如何给多个智能体分工，以及如何判断新技能是否有效。",
+      "ru": "Инженер Grok Bot. Тан рассказывает, как распределяет задачи между агентами и проверяет пользу новых навыков.",
+      "fr": "Ingénieure sur Grok Bot, Tan explique comment elle répartit le travail entre agents et évalue l’utilité d’une compétence.",
+      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil."
+    }
+  },
+  {
+    "id": "andrej-karpathy",
+    "name": "Andrej Karpathy",
+    "role": "Neural Networks",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/karpathy"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@AndrejKarpathy"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/karpathy"
+      },
+      {
+        "label": "Blog",
+        "url": "https://karpathy.github.io/"
+      }
+    ],
+    "topics": [
+      "Deep Learning",
+      "Data"
+    ],
+    "bio": {
+      "vi": "Nhà nghiên cứu AI và giảng viên. Karpathy chỉ cách tìm lỗi huấn luyện bằng vài mẫu dữ liệu và một phép tính tay.",
+      "en": "An AI researcher and educator, Karpathy teaches how to catch training bugs with a few examples and a hand calculation.",
+      "zh": "人工智能研究者和教育者。他教你用少量样本和简单的手算发现训练错误。",
+      "ru": "Исследователь и преподаватель в области ИИ. Карпаты показывает, как найти ошибки обучения на нескольких примерах с помощью простого расчёта.",
+      "fr": "Chercheur et enseignant en IA, Karpathy montre comment repérer les erreurs d’entraînement avec quelques exemples et un calcul à la main.",
+      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano."
+    }
+  },
+  {
+    "id": "ryan-lopopolo",
+    "name": "Ryan Lopopolo",
+    "role": "OpenAI · Codex",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/lopopolo"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/harness-engineering/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/_lopopolo"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Architecture"
+    ],
+    "bio": {
+      "vi": "Kỹ sư OpenAI. Lopopolo kể cách đội của anh tổ chức tài liệu, mã và môi trường kiểm thử để Codex tự kiểm tra thay đổi.",
+      "en": "An OpenAI engineer, Lopopolo documents how his team set up code, documentation and test environments so Codex could check its work.",
+      "zh": "OpenAI 工程师。他记录了团队如何组织代码、文档和测试环境，让 Codex 自行验证改动。",
+      "ru": "Инженер OpenAI. Лопополо описывает, как команда организовала код, документацию и тестовую среду, чтобы Codex мог проверять свои изменения.",
+      "fr": "Ingénieur chez OpenAI, Lopopolo décrit comment son équipe organise le code, la documentation et les tests pour que Codex vérifie ses modifications.",
+      "es": "Ingeniero de OpenAI. Lopopolo explica cómo su equipo organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
+    }
+  },
+  {
+    "id": "boris-cherny",
+    "name": "Boris Cherny",
+    "role": "Anthropic · Claude Code",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bcherny"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/bcherny"
+      },
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "bio": {
+      "vi": "Người tạo ra Claude Code. Cherny chia sẻ cách anh và đồng đội lên kế hoạch, chạy nhiều phiên và kiểm tra kết quả.",
+      "en": "Creator of Claude Code. Cherny shares how he and his team plan changes, run parallel sessions and check results.",
+      "zh": "Claude Code 的创建者。他分享了自己和团队如何规划改动、并行运行会话并验证结果。",
+      "ru": "Создатель Claude Code. Черни рассказывает, как он и его коллеги планируют изменения, ведут параллельные сеансы и проверяют результаты.",
+      "fr": "Créateur de Claude Code, Cherny présente les méthodes de son équipe pour planifier les modifications, mener plusieurs sessions et vérifier les résultats.",
+      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados."
+    }
+  }
+]
