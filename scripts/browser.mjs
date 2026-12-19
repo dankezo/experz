@@ -67,6 +67,17 @@ try {
         () => document.documentElement.scrollWidth > innerWidth,
       );
       assert.equal(overflow, false, locale + " width " + width);
+      const shelf = await page.locator(".shelf").evaluate((e) => ({
+        rows: new Set(
+          [...e.querySelectorAll(".persona")].map((x) => x.offsetTop),
+        ).size,
+        overflow: e.scrollWidth > e.clientWidth,
+        first: e.querySelector(".persona").clientWidth,
+      }));
+      assert.ok(
+        shelf.rows === 3 && shelf.overflow && shelf.first > 130,
+        JSON.stringify({ width, locale, shelf }),
+      );
       const overlapping = await page
         .locator(".persona")
         .evaluateAll((cards) =>
@@ -130,6 +141,66 @@ try {
       );
     }
   }
+  const rail = page.locator(".shelf");
+  await page.locator(".shelfArrows button").last().click();
+  await page.waitForFunction(
+    () => document.querySelector(".shelf").scrollLeft > 0,
+  );
+  await rail.focus();
+  await page.keyboard.press("ArrowLeft");
+  await page.waitForFunction(
+    () => document.querySelector(".shelf").scrollLeft === 0,
+  );
+  await page.clock.setFixedTime(new Date("2027-01-20T08:00:00Z"));
+  await page.reload();
+  await page.locator('.eventSpot[data-status="ongoing"]').click();
+  await page.waitForURL("**/#person/tim-berners-lee/9");
+  await page.locator('.events [data-status="ongoing"]').waitFor();
+  await page.goto(base + "#read/musk-tomorrowx-training");
+  const experiment = page.locator(".gpuExperiment");
+  await experiment.locator("input").fill("50");
+  assert.match(await experiment.innerText(), /Cùng tốc độ/);
+  await experiment.locator("button").click();
+  assert.match(await experiment.innerText(), /1,25 lần/);
+  assert.equal(await page.locator(".studyText ul").count(), 0);
+  assert.ok(await page.locator('.studyText a[href^="https://"]').count());
+  await page.setViewportSize({ width: 1440, height: 860 });
+  await page.locator(".studyContents button").nth(1).click();
+  await page.locator("#passage-1:focus").waitFor();
+  await page
+    .locator('.studyContents button[aria-current="location"]')
+    .nth(0)
+    .waitFor();
+  assert.ok(
+    await page
+      .locator(".studyText")
+      .evaluate((e) => e.getBoundingClientRect().width > innerWidth * 0.56),
+  );
+  await page.locator('.relatedStudies a[href="#read/hotz-scheduling"]').click();
+  await page.locator(".studyText h3").first().waitFor();
+  await page.setViewportSize({ width: 360, height: 760 });
+  await page.goto(base + "#person/tibo-louis-lucas/7");
+  const revid = page.locator(
+    'a.archiveRow[href="#original/tibo-f50b9aba6db3"]',
+  );
+  assert.match(await revid.locator(".briefTag").innerText(), /Revid/);
+  const preview = await revid.locator(".briefLine").innerText();
+  assert.match(preview, /19%/);
+  await revid.click();
+  assert.equal(await page.locator(".briefBox p").first().innerText(), preview);
+  assert.match(await page.locator(".briefBox").innerText(), /ChatGPT/);
+  assert.ok(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await page.locator(".archiveDetail .studyTop a").click();
+  await revid.waitFor();
+  await page.goto(base + "#discover");
+  await page.locator(".search input").first().fill("Revid");
+  await revid.waitFor();
+  await page.locator(".search input").first().fill("");
+  await page.goto(base + "#discover");
   await page.setViewportSize({ width: 1440, height: 860 });
   const el = (s) => page.locator(s).first();
   assert.match(
@@ -202,6 +273,10 @@ try {
   await el('.tabs a[href$="/8"]').click();
 
   for (const id of [
+    "anthony-fu",
+    "jacky-zhao",
+    "julia-evans",
+    "george-hotz",
     "bill-gates",
     "alexandr-wang",
     "matt-deitke",

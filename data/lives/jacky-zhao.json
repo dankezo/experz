@@ -1,0 +1,111 @@
+{
+  "person": "jacky-zhao",
+  "intro": [
+    "Tác giả Quartz, công cụ xuất bản ghi chú Markdown thành website. Ở Replit, Zhao làm hạ tầng cho agent lập trình và viết về những gì xảy ra sau mỗi lần agent sửa tệp."
+  ],
+  "early": {
+    "text": "Trong bốn năm học đại học, Zhao tham gia nwPlus, nhóm đứng sau các cuộc thi lập trình ở Vancouver. Có lúc anh phụ trách một đội 48 người. Một trong những dự án anh nhắc lại là HackCamp, nơi hơn 500 người tham gia một cuộc thi trực tuyến dành cho người mới. Năm 2023, tại Đại học British Columbia (UBC), anh còn tham gia tổ chức các buổi làm dự án cá nhân vào thứ Bảy.",
+    "sources": [
+      {
+        "label": "Craft",
+        "url": "https://jzhao.xyz/thoughts/craft"
+      },
+      {
+        "label": "Jacky Zhao",
+        "url": "https://jzhao.xyz/"
+      },
+      {
+        "label": "Replit",
+        "url": "https://frontier.replit.com/author/jacky-zhao/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Từ hackathon đến khu vườn ghi chú",
+      "period": "2019–2022",
+      "story": "Ở một cuộc thi lập trình, người mới có thể hỏi đồng đội ngay khi mắc kẹt. Đến lúc đọc ghi chú của người khác, họ chỉ có các liên kết để lần theo. Với Quartz, Zhao thử biến chính những liên kết giữa ghi chú thành đường đi trên một website.",
+      "from": 0
+    },
+    {
+      "title": "Làm việc trong cùng một trình soạn thảo",
+      "period": "2023–2024",
+      "story": "Trong một môi trường lập trình trực tuyến, máy chủ có thể còn đang chạy lệnh khi trình duyệt mất mạng. Các dự án River và Shell2 ở Replit đặt ra hai câu hỏi đi liền nhau. Làm sao truyền kết quả liên tục, và người vừa quay lại sẽ đọc được những gì?",
+      "from": 2
+    },
+    {
+      "title": "Khi người sửa mã là một agent",
+      "period": "2025–2026",
+      "story": "Một agent có thể sửa hàng nghìn dòng rồi lập tức bắt đầu bước tiếp theo. Zhao và các cộng sự ở Replit tìm cách kiểm tra sản phẩm ngay trong trình duyệt. Anh còn lần theo một lần khựng kéo dài vài giây tới đoạn mã vẽ bảng thay đổi cho người đọc.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "2019–2023",
+      "track": "study",
+      "title": "Tổ chức hackathon cùng nwPlus",
+      "detail": "Zhao tham gia vận hành các cuộc thi trong bốn năm đại học, trong đó có HackCamp.",
+      "impact": "Việc tổ chức cho người mới cũng xuất hiện trong các buổi anh hướng dẫn React và Docker ở Hack the North.",
+      "label": "Craft",
+      "url": "https://jzhao.xyz/thoughts/craft"
+    },
+    {
+      "date": "2021",
+      "track": "tech",
+      "title": "Xây Quartz để xuất bản ghi chú",
+      "detail": "Quartz tạo các trang tĩnh từ tệp Markdown, giữ lại đường dẫn qua lại giữa các ghi chú.",
+      "impact": "Người viết có thể duy trì một bộ ghi chú và chọn phần muốn đưa lên web.",
+      "label": "Craft",
+      "url": "https://jzhao.xyz/thoughts/craft"
+    },
+    {
+      "date": "2023",
+      "track": "tech",
+      "title": "Thiết kế River tại Replit",
+      "detail": "River cho phép trình duyệt và máy chủ duy trì trao đổi dữ liệu qua các lời gọi dài, kể cả khi cần thử lại.",
+      "impact": "Trình soạn thảo và cửa sổ chat có thể nhận kết quả thành từng phần.",
+      "label": "Craft",
+      "url": "https://jzhao.xyz/thoughts/craft"
+    },
+    {
+      "date": "10/2024",
+      "track": "tech",
+      "title": "Viết về Shell2 cùng Szymon Kaliski",
+      "detail": "Nhóm đưa lịch sử lệnh và khả năng làm việc chung vào cửa sổ dòng lệnh trên web.",
+      "impact": "Người vào sau có thể đọc lại đầu ra đã có từ trước khi họ kết nối.",
+      "label": "Replit Engineering",
+      "url": "https://frontier.replit.com/shell2/"
+    },
+    {
+      "date": "12/2025",
+      "track": "career",
+      "title": "Cùng nhóm Agent 3 công bố cách tự kiểm thử",
+      "detail": "Peter Zhong, Jacky Zhao và Ryan Carelli mô tả môi trường chạy mã giữ lại trạng thái trình duyệt qua nhiều bước.",
+      "impact": "Nhóm có thể thử cả chuỗi tương tác để bắt những giao diện chỉ phản hồi trên bề mặt.",
+      "label": "Replit Engineering",
+      "url": "https://frontier.replit.com/automated-self-testing/",
+      "related": "zhao-self-test"
+    },
+    {
+      "date": "07/2026",
+      "track": "tech",
+      "title": "Tìm ra chỗ nghẽn khi hiện thay đổi mã",
+      "detail": "Zhao nhận thấy thao tác so sánh lại toàn bộ tệp có thể làm agent khựng vài giây.",
+      "impact": "Ghi lại vị trí ngay khi sửa cho phép dựng bảng thay đổi trực tiếp.",
+      "label": "Jacky Zhao",
+      "url": "https://jzhao.xyz/posts/beating-myers-on-large-diffs",
+      "related": "zhao-diff"
+    },
+    {
+      "date": "08/2026",
+      "track": "tech",
+      "title": "Mô phỏng vệt nắng dưới tán cây",
+      "detail": "Sau khi gặp lỗi hiển thị lúc phóng to trang trên Chrome, Zhao thử vẽ lại bóng cây bằng các quy tắc phân nhánh.",
+      "impact": "Anh công bố từng phiên bản để độc giả thấy rõ tác dụng của màu, độ mờ và hình dáng cành.",
+      "label": "Jacky Zhao",
+      "url": "https://jzhao.xyz/posts/dappled-light",
+      "related": "zhao-light"
+    }
+  ]
+}

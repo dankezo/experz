@@ -410,5 +410,202 @@
       "fr": "Inventeur du Web, il étudie les adresses durables et les données liées.",
       "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados."
     }
+  },
+  {
+    "id": "jacky-zhao",
+    "name": "Jacky Zhao",
+    "role": "Quartz · Replit",
+    "topics": [
+      "Web",
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "links": [
+      {
+        "label": "Jacky Zhao",
+        "url": "https://jzhao.xyz/"
+      },
+      {
+        "label": "Quartz",
+        "url": "https://github.com/jackyzha0/quartz"
+      },
+      {
+        "label": "Replit",
+        "url": "https://frontier.replit.com/author/jacky-zhao/"
+      },
+      {
+        "label": "River",
+        "url": "https://github.com/replit/river"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jackyzha0"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/_jzhao"
+      },
+      {
+        "label": "Craft",
+        "url": "https://jzhao.xyz/thoughts/craft"
+      }
+    ],
+    "bio": {
+      "vi": "Tác giả Quartz, công cụ xuất bản ghi chú Markdown thành website. Ở Replit, Zhao làm hạ tầng cho agent lập trình và viết về những gì xảy ra sau mỗi lần agent sửa tệp.",
+      "en": "Creator of Quartz, which turns Markdown notes into websites. At Replit, Zhao has built infrastructure for coding agents and written about what happens after each edit.",
+      "zh": "Quartz 作者，用 Markdown 笔记生成网站。在 Replit 参与编程智能体基础设施建设，记录了智能体编辑文件后的处理过程。",
+      "ru": "Автор Quartz, генератора сайтов из заметок Markdown. В Replit работал над инфраструктурой агентов и описал, как обрабатываются правки кода.",
+      "fr": "Créateur de Quartz, qui transforme des notes Markdown en sites web. Chez Replit, il a travaillé sur les outils des agents de programmation et décrit le traitement de leurs modifications.",
+      "es": "Creador de Quartz, que convierte notas Markdown en sitios web. En Replit trabajó en la infraestructura de agentes de programación y explicó cómo se procesan sus cambios."
+    }
+  },
+  {
+    "id": "anthony-fu",
+    "name": "Anthony Fu",
+    "role": "Vue · Vite · Nuxt",
+    "topics": [
+      "Web",
+      "Developer Tools",
+      "Open Source"
+    ],
+    "links": [
+      {
+        "label": "Anthony Fu",
+        "url": "https://antfu.me/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/antfu"
+      },
+      {
+        "label": "Talks",
+        "url": "https://antfu.me/talks"
+      },
+      {
+        "label": "Vitest",
+        "url": "https://vitest.dev/"
+      },
+      {
+        "label": "VueUse",
+        "url": "https://vueuse.org/"
+      },
+      {
+        "label": "Slidev",
+        "url": "https://sli.dev/"
+      },
+      {
+        "label": "UnoCSS",
+        "url": "https://unocss.dev/"
+      },
+      {
+        "label": "Vite",
+        "url": "https://vite.dev/"
+      },
+      {
+        "label": "Nuxt",
+        "url": "https://nuxt.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Thành viên nhóm nòng cốt của Vue, Vite và Nuxt. Fu tạo công cụ để lập trình viên kiểm thử mã với Vitest và trình bày cách mã thay đổi qua từng slide với Slidev.",
+      "en": "Vue, Vite and Nuxt core team member. Fu created tools for testing code with Vitest and showing code changes in presentations with Slidev.",
+      "zh": "Vue、Vite 和 Nuxt 核心团队成员。他开发了测试工具 Vitest 和演示代码变化的幻灯片工具 Slidev。",
+      "ru": "Участник основных команд Vue, Vite и Nuxt. Создал Vitest для тестирования и Slidev для показа изменений кода в презентациях.",
+      "fr": "Membre des équipes principales de Vue, Vite et Nuxt, il a créé Vitest pour les tests et Slidev pour présenter les changements de code.",
+      "es": "Miembro de los equipos principales de Vue, Vite y Nuxt. Creó Vitest para hacer pruebas y Slidev para mostrar cambios de código en presentaciones."
+    }
+  },
+  {
+    "id": "julia-evans",
+    "name": "Julia Evans",
+    "role": "Wizard Zines · rbspy",
+    "topics": [
+      "Engineering",
+      "Git",
+      "Debugging",
+      "Linux"
+    ],
+    "bio": {
+      "vi": "Tác giả Wizard Zines và công cụ đo hiệu năng Ruby rbspy. Julia Evans lần theo những chuyện quen thuộc như một tệp vừa đổi tên hay một trang web trả về dữ liệu cũ để giải thích điều diễn ra bên dưới.",
+      "en": "Creator of Wizard Zines and the Ruby profiler rbspy. Evans explains Git, Linux and debugging through small experiments.",
+      "zh": "Wizard Zines 和 Ruby 性能分析工具 rbspy 的作者。她用小实验讲解 Git、Linux 和调试。",
+      "ru": "Создательница Wizard Zines и профилировщика Ruby rbspy. Объясняет Git, Linux и отладку на небольших опытах.",
+      "fr": "Créatrice de Wizard Zines et du profileur Ruby rbspy. Elle explique Git, Linux et le débogage par de petites expériences.",
+      "es": "Creadora de Wizard Zines y del perfilador de Ruby rbspy. Explica Git, Linux y la depuración con pequeños experimentos."
+    },
+    "links": [
+      {
+        "label": "Blog",
+        "url": "https://jvns.ca/"
+      },
+      {
+        "label": "Talks",
+        "url": "https://jvns.ca/talks/"
+      },
+      {
+        "label": "Projects",
+        "url": "https://jvns.ca/projects/"
+      },
+      {
+        "label": "Wizard Zines",
+        "url": "https://wizardzines.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jvns"
+      },
+      {
+        "label": "rbspy",
+        "url": "https://github.com/rbspy/rbspy"
+      }
+    ]
+  },
+  {
+    "id": "george-hotz",
+    "name": "George Hotz",
+    "role": "tinygrad · comma.ai",
+    "topics": [
+      "Systems",
+      "Deep Learning",
+      "GPU"
+    ],
+    "bio": {
+      "vi": "Lập trình viên còn được biết đến với tên geohot, sáng lập comma.ai và tiny corp. Các bài viết về tinygrad đặt ra hai câu hỏi thiết kế. Phần mềm nào thật sự cần để chạy mô hình trên GPU? Có thể tìm được cách chạy nhanh hơn bằng thử nghiệm không?",
+      "en": "Also known as geohot, founder of comma.ai and tiny corp. He writes about tinygrad, GPU scheduling and software complexity.",
+      "zh": "又名 geohot，创办了 comma.ai 和 tiny corp。他撰文讨论 tinygrad、GPU 调度和软件复杂性。",
+      "ru": "Основатель comma.ai и tiny corp, известный как geohot. Пишет о tinygrad, планировании вычислений на GPU и сложности ПО.",
+      "fr": "Aussi connu sous le nom de geohot, il a fondé comma.ai et tiny corp. Il écrit sur tinygrad, l’ordonnancement sur GPU et la complexité du logiciel.",
+      "es": "Conocido como geohot, fundó comma.ai y tiny corp. Escribe sobre tinygrad, la planificación de tareas en GPU y la complejidad del software."
+    },
+    "links": [
+      {
+        "label": "Blog",
+        "url": "https://geohot.github.io/blog/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/geohot"
+      },
+      {
+        "label": "tinygrad",
+        "url": "https://github.com/tinygrad/tinygrad"
+      },
+      {
+        "label": "tiny corp",
+        "url": "https://tinygrad.org/"
+      },
+      {
+        "label": "comma.ai",
+        "url": "https://comma.ai/"
+      },
+      {
+        "label": "Twitch",
+        "url": "https://www.twitch.tv/georgehotz"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/realgeorgehotz"
+      }
+    ]
   }
 ]

@@ -1,0 +1,114 @@
+{
+  "person": "george-hotz",
+  "intro": [
+    "Lập trình viên còn được biết đến với tên geohot, sáng lập comma.ai và tiny corp. Các bài viết về tinygrad đặt ra hai câu hỏi thiết kế. Phần mềm nào thật sự cần để chạy mô hình trên GPU? Có thể tìm được cách chạy nhanh hơn bằng thử nghiệm không?"
+  ],
+  "early": {
+    "born": "1989-10-02",
+    "place": "Glen Rock, New Jersey, Hoa Kỳ",
+    "text": "George Francis Hotz học ở chương trình kỹ thuật và thiết kế của Bergen County Academies tại New Jersey và từng tham gia Center for Talented Youth của Johns Hopkins. Anh theo học một thời gian ngắn ở Rochester Institute of Technology và Carnegie Mellon. Tên geohot được biết đến trong cộng đồng phần cứng từ thời những chiếc iPhone đầu tiên.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_Hotz"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "2015–2016",
+      "title": "Từ thiết bị bán rời đến phần mềm mở",
+      "story": "Hotz lập comma.ai để phát triển hệ thống hỗ trợ lái xe bằng học máy. Khi kế hoạch bán thiết bị comma one bị hủy, nhóm công bố mã nguồn openpilot. Phần mềm trở thành thứ cộng đồng có thể đọc và thảo luận độc lập với một lần ra mắt phần cứng."
+    },
+    {
+      "from": 2,
+      "period": "2020–2023",
+      "title": "Tự xây công cụ chạy mạng nơ-ron",
+      "story": "Dự án tinygrad khởi đầu bằng mã nguồn trước khi có công ty riêng. Trong kế hoạch huy động vốn, Hotz đặt công cụ học máy và máy tính bán cho người dùng vào cùng một bài toán chi phí."
+    },
+    {
+      "from": 5,
+      "period": "2025–2026",
+      "title": "Phân chia việc giữa trình biên dịch và GPU",
+      "story": "Hotz muốn thu gọn các tầng phần mềm từ mô hình đến phần cứng. Các bài viết của anh phân biệt những phần đã xây với tham vọng xa hơn về máy tính có thể tiếp tục huấn luyện mô hình cho từng người dùng."
+    }
+  ],
+  "events": [
+    {
+      "date": "09/2015",
+      "track": "career",
+      "title": "Thành lập comma.ai",
+      "detail": "Nhóm thử dùng học máy cho hệ thống hỗ trợ người lái.",
+      "impact": "Bài toán chuyển từ một mẫu thử sang việc đưa phần mềm lên thiết bị thực.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/George_Hotz"
+    },
+    {
+      "date": "11/2016",
+      "track": "tech",
+      "title": "Công bố mã nguồn openpilot",
+      "detail": "Sau khi hủy kế hoạch bán comma one, comma.ai phát hành phần mềm hỗ trợ lái dưới dạng mã nguồn mở.",
+      "impact": "Các kỹ sư có thể nghiên cứu cách nhóm tổ chức phần mềm của thiết bị.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/George_Hotz"
+    },
+    {
+      "date": "17/10/2020",
+      "track": "tech",
+      "title": "Commit đầu tiên của tinygrad",
+      "detail": "Theo hồi tưởng của Hotz, dự án học máy bắt đầu vào tháng 10 năm 2020.",
+      "impact": "Dự án có hơn hai năm phát triển trước khi tiny corp ra đời.",
+      "label": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html",
+      "related": "hotz-dependencies"
+    },
+    {
+      "date": "11/2022",
+      "track": "career",
+      "title": "Lập tiny corp",
+      "detail": "Sau khi rời vai trò điều hành hằng ngày ở comma.ai, Hotz lập công ty mới tập trung vào hạ tầng tính toán.",
+      "impact": "Nhóm có thể theo đuổi đồng thời phần mềm và máy tính dành cho học máy.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/George_Hotz"
+    },
+    {
+      "date": "05/2023",
+      "track": "career",
+      "title": "Công bố khoản đầu tư 5,1 triệu USD",
+      "detail": "Hotz công bố số tiền huy động và mô tả kế hoạch bán máy tính để tài trợ hoạt động.",
+      "impact": "Bài viết ghi lại bài toán chi phí mà nhóm muốn giải quyết khi xây phần cứng.",
+      "label": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2023/05/24/the-tiny-corp-raised-5M.html"
+    },
+    {
+      "date": "07/2025",
+      "track": "tech",
+      "title": "Đề xuất tìm kiếm lịch chạy cho tinygrad",
+      "detail": "Hotz đặt câu hỏi liệu nhiều tầng lập lịch trên máy và GPU có thể dùng chung một cách mô tả hay không.",
+      "impact": "Giả thuyết có thể được thử bằng cách đo thời gian chạy của các lịch cho cùng một phép tính.",
+      "label": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2025/07/06/can-tinygrad-win.html",
+      "related": "hotz-scheduling"
+    },
+    {
+      "date": "12/2025",
+      "track": "tech",
+      "title": "Nhìn lại năm năm tinygrad",
+      "detail": "Anh mô tả việc nhóm bắt đầu giảm phụ thuộc vào LLVM khi điều khiển GPU AMD.",
+      "impact": "Bài viết giúp phân biệt kế hoạch loại bỏ thành phần với kết quả đã hoàn thành.",
+      "label": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html",
+      "related": "hotz-dependencies"
+    },
+    {
+      "date": "02/2026",
+      "track": "tech",
+      "title": "Đặt mục tiêu cho máy huấn luyện cá nhân",
+      "detail": "Hotz mô tả tầm nhìn máy tính có thể cập nhật trọng số mô hình theo tương tác với chủ máy.",
+      "impact": "Tác giả nói rõ đây là mục tiêu dài hạn, chưa phải tính năng có thể trông đợi khi mua máy.",
+      "label": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/02/15/tiny-corp-product.html"
+    }
+  ]
+}

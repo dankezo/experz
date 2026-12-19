@@ -16,10 +16,25 @@ import { words, Story, type Activity } from "./News";
 import { clock, videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
 import appearances from "../data/appearances.json";
-import upcoming from "../data/upcoming.json";
+import { Calendar } from "./EventCalendar";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
 export const archive = library;
+const briefs = {
+  vi: ["Tóm tắt", "Theo mô tả nguồn", "Gợi ý từ tiêu đề"],
+  en: ["Summary", "From the description", "Topic from the title"],
+  fr: ["Résumé", "D’après la description", "Sujet selon le titre"],
+  es: ["Resumen", "Según la descripción", "Tema según el título"],
+  ru: ["Кратко", "По описанию", "Тема по заголовку"],
+  zh: ["摘要", "根据原文简介", "根据标题推测的主题"],
+};
+export const archiveTerms = (a: (typeof library)[number]) => [
+  a.title,
+  a.brief.tag,
+  a.brief.short,
+  a.brief.detail,
+];
+
 const labels = {
   vi: [
     "Tất cả",
@@ -128,53 +143,6 @@ export function ProfileLinks({ list, lang }: { list: Link[]; lang: Lang }) {
     </details>
   );
 }
-function Calendar({ p, lang }: { p: Person; lang: Lang }) {
-  const [at, now] = useState(() => new Date());
-  useEffect(() => {
-    const timer = setInterval(() => now(new Date()), 60000);
-    return () => clearInterval(timer);
-  }, []);
-  return (
-    <>
-      {upcoming
-        .filter(
-          (e) =>
-            e.people.includes(p.id) &&
-            e.date >=
-              new Intl.DateTimeFormat("sv-SE", { timeZone: e.timeZone }).format(
-                at,
-              ),
-        )
-        .sort((a, b) => a.date.localeCompare(b.date))
-        .map((e) => (
-          <a
-            key={e.url}
-            className="upcoming"
-            href={e.url}
-            rel="noreferrer"
-            target="_blank"
-          >
-            <CalendarDays size={22} />
-            <div>
-              <small>
-                {labels[lang][1]} ·{" "}
-                {new Date(e.date + "T12:00:00Z").toLocaleDateString(lang, {
-                  dateStyle: "long",
-                  timeZone: "UTC",
-                })}
-              </small>
-              <strong>{e.title}</strong>
-              <span>{e.location}</span>
-            </div>
-            <b>
-              {labels[lang][6]}
-              <ArrowUpRight size={15} />
-            </b>
-          </a>
-        ))}
-    </>
-  );
-}
 export function ArchiveReader({
   entry,
   p,
@@ -186,9 +154,9 @@ export function ArchiveReader({
 }) {
   const video = videoFrom(entry.url);
   return (
-    <article className="studyPage">
+    <article className="studyPage archiveDetail">
       <div className="studyTop">
-        <a href={"#person/" + p.id + "/1"}>
+        <a href={"#person/" + p.id + "/7"}>
           <ArrowLeft size={17} />
           {p.name}
         </a>
@@ -199,6 +167,25 @@ export function ArchiveReader({
             {labels[lang][2]} {entry.date && " · " + entry.date}
           </div>
           <h1 lang="en">{entry.title}</h1>
+          <div className="briefBox">
+            <div className="briefMeta">
+              <span className="briefTag" lang="vi">
+                {entry.brief.tag}
+              </span>
+              {
+                briefs[lang][
+                  entry.brief.basis === "text"
+                    ? 0
+                    : entry.brief.basis === "description"
+                      ? 1
+                      : 2
+                ]
+              }{" "}
+              · VI
+            </div>
+            <p lang="vi">{entry.brief.short}</p>
+            <p lang="vi">{entry.brief.detail}</p>
+          </div>
           {video ? (
             <>
               <Player id={video.id} time={0} title={entry.title} lang={lang} />
@@ -240,7 +227,6 @@ export function ArchiveReader({
               {p.name} · {new URL(entry.via).hostname}
               <ArrowUpRight size={14} />
             </a>
-            <small>{labels[lang][4]}</small>
           </div>
         </section>
       </div>
@@ -261,6 +247,103 @@ export function libraryCount(
     library.filter((a) => a.person === person).length +
     cards.filter((c) => c.person === person && !grouped.has(key(c.source.url)))
       .length
+  );
+}
+type Original = (typeof library)[number];
+function formatOf(a: Original) {
+  return a.kind === "writing"
+    ? Object.hasOwn(appearances, a.id)
+      ? "talk"
+      : "post"
+    : a.kind;
+}
+function ArchiveRow({
+  a,
+  lang,
+  author,
+}: {
+  a: Original;
+  lang: Lang;
+  author?: string;
+}) {
+  const vid = videoFrom(a.url),
+    kind = formatOf(a),
+    w = words(lang);
+  const kindLabel =
+    kind === "slides"
+      ? labels[lang][5]
+      : kind === "talk"
+        ? w.talk
+        : kind === "post"
+          ? w.post
+          : w.video;
+  const Icon =
+    kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
+  return (
+    <a className="archiveRow" href={"#original/" + a.id}>
+      {vid ? (
+        <Thumbnail
+          video={vid.id}
+          width={120}
+          height={68}
+          alt=""
+          loading="lazy"
+        />
+      ) : (
+        <div>
+          <Icon size={22} />
+        </div>
+      )}
+      <span>
+        <small className="briefMeta">
+          <span className="briefTag" lang="vi">
+            {a.brief.tag}
+          </span>
+          {author && author + " · "}
+          {kindLabel} · {a.date || new URL(a.url).hostname}
+          {a.brief.basis === "title" && " · " + briefs[lang][2]}
+          {lang !== "vi" ? " · VI" : ""}
+        </small>
+        <strong lang="en">{a.title}</strong>
+        <span className="briefLine" lang="vi">
+          {a.brief.short}
+        </span>
+      </span>
+      <ChevronRight size={17} />
+    </a>
+  );
+}
+export function ArchiveMatches({
+  results,
+  lang,
+  experts,
+}: {
+  results: Original[];
+  lang: Lang;
+  experts: Person[];
+}) {
+  const [limit, show] = useState(6);
+  const l = labels[lang];
+  return (
+    <section className="library">
+      <h2 className="sourceDivider">
+        {l[2]} · {results.length}
+      </h2>
+      {results.slice(0, limit).map((a) => (
+        <ArchiveRow
+          key={a.id}
+          a={a}
+          lang={lang}
+          author={experts.find((p) => p.id === a.person)?.name}
+        />
+      ))}
+      {results.length > limit && (
+        <button className="loadMore" onClick={() => show(limit + 12)}>
+          {l[7]} · {results.length - limit}
+          <ChevronDown size={16} />
+        </button>
+      )}
+    </section>
   );
 }
 export function Library({
@@ -401,55 +484,13 @@ export function Library({
     });
   }
   for (const a of collection) {
-    if (!match(query, [a.title, a.url])) continue;
-    const vid = videoFrom(a.url),
-      kind =
-        a.kind === "writing"
-          ? Object.hasOwn(appearances, a.id)
-            ? "talk"
-            : "post"
-          : a.kind,
-      Icon =
-        kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
-    const inline =
-      vid ||
-      kind === "talk" ||
-      a.kind === "video" ||
-      ["karpathy.github.io", "hyperbo.la", "borischerny.com"].includes(
-        new URL(a.url).hostname,
-      );
+    if (!match(query, [...archiveTerms(a), a.url])) continue;
+    const kind = formatOf(a);
     results.push({
       id: a.id,
       date: a.date || "",
       types: ["source", kind, ...(a.kind === "video" ? ["talk"] : [])],
-      entry: (
-        <a
-          className="archiveRow"
-          href={inline ? "#original/" + a.id : a.url}
-          {...(inline ? {} : { target: "_blank", rel: "noreferrer" })}
-        >
-          {vid ? (
-            <Thumbnail
-              video={vid.id}
-              width={120}
-              height={68}
-              alt=""
-              loading="lazy"
-            />
-          ) : (
-            <div>
-              <Icon size={22} />
-            </div>
-          )}
-          <span>
-            <small>
-              {types[kind]} · {a.date || new URL(a.url).hostname}
-            </small>
-            <strong lang="en">{a.title}</strong>
-          </span>
-          {inline ? <ChevronRight size={17} /> : <ArrowUpRight size={17} />}
-        </a>
-      ),
+      entry: <ArchiveRow a={a} lang={lang} />,
     });
   }
   const selected = results
@@ -493,9 +534,7 @@ export function Library({
         <div className="libraryEntry" key={r.id}>
           {r.types.includes("source") &&
             !selected[i - 1]?.types.includes("source") && (
-              <h2 className="sourceDivider">
-                {l[2]} <small>{l[4]}</small>
-              </h2>
+              <h2 className="sourceDivider">{l[2]}</h2>
             )}
           {r.entry}
         </div>

@@ -1,0 +1,8 @@
+[
+  ["musk-tomorrowx-training", "hotz-scheduling"],
+  ["hotz-scheduling", "boris-split-ci"],
+  ["tan-judges", "tan-blind-controls"],
+  ["evans-debug", "zhao-self-test"],
+  ["linus-objects", "evans-git-objects"],
+  ["karpathy-hackertube", "karpathy-llm-wiki"]
+]

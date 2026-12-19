@@ -12,7 +12,7 @@ from hashlib import sha256
 STOP = set("""
 how why what where should when who which for is do a of the an if that to in with on about i it can my
 lam nao sao the gi khi de cho toi la mot cua co duoc cach phai nen khi vao nhu va khong cac can muon
-que quel comment pour la le les et des du au un une en qui ce je sur mon dans de ne pas faut il
+que quel quels quelle quelles sous comment pour la le les et des du au un une en qui ce je sur mon dans de ne pas faut il
 como que para el los las al por un una con sin mi se del una puedo es donde cuando
 как мне для на почему ли за или при что по где не и у в из а с от до если я когда зачем
 怎样 怎么 如何 哪些 什么 为什么 是否

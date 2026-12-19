@@ -22,7 +22,17 @@ Chọn một quyết định mà người đọc có thể đưa ra sau khi đ�
 
 Chọn cách kể phù hợp. Nếu bảng giúp đọc nhanh, đặt tên cột rõ ràng. Nếu có thể tự kiểm, cho người đọc dự đoán trước khi lật đáp án. Đáp án phải trực tiếp trả lời câu hỏi. Không bắt mọi bài dùng cùng mục lục.
 
+## Viết như một bài blog
+
+Dẫn người đọc qua một tình huống cụ thể từ câu hỏi ban đầu đến quyết định cuối. Giải thích vì sao kết quả xảy ra, dùng cùng ví dụ để thử một cách giải thích khác rồi chỉ ra dấu hiệu giúp phân biệt. Cho biết chi tiết nào đến từ nguồn và phần nào do Experz dựng. Nếu nhắc tới biểu đồ, dữ liệu hay đoạn mã, hãy đặt chúng ngay trong bài hoặc chỉ đúng chỗ người đọc có thể mở.
+
+Giữ các đoạn liên quan trong cùng một mục, cách đoạn bằng một dòng trống. Mỗi tiêu đề cần mở ra một bước suy luận. Bản Markdown phải đủ dữ kiện để người đọc tự kiểm lại khi không dùng được phần tương tác. Xem musk-tomorrowx-training, evans-debug và zhao-diff. Nếu có một bài trả lời trực tiếp câu hỏi tiếp theo, thêm cặp ID vào data/related.json.
+
 ## Ghi và kiểm
+
+Mỗi mục trong `data/library.json` có `brief` với `lang` là `vi`, một chủ đề ngắn trong `tag`, câu giới thiệu riêng trong `short` và phần giải thích bổ sung trong `detail`. Người đọc thấy câu đầu ở danh sách và cả hai khi mở thẻ. Ghi `basis` theo phần đã đọc. Dùng `text` khi đã đối chiếu nội dung, `description` khi chỉ có mô tả của nguồn và `title` khi chỉ có tiêu đề. Với tiêu đề, nêu chủ đề và một câu hỏi để người đọc tự kiểm. Không gán câu trả lời hay kết luận cho diễn giả.
+
+Trong bài phân tích, đặt liên kết ngay ở chi tiết có thể kiểm chứng bằng `[mốc hoặc tên tài liệu](@source)`. Dẫn tới tài liệu bổ trợ bằng URL HTTPS và kết nối một bài giải thích bước tiếp theo bằng `[câu hỏi cụ thể](#read/id-bai)`. Dùng dấu backtick cho lệnh hoặc tên biến. Kiểm tra cả đích lẫn ý nghĩa liên kết. Không đưa HTML vào đoạn văn.
 
 Trong data/guides.json mỗi ID chứa các cặp tiêu đề và nội dung VI. Dấu ? đầu tiêu đề tạo câu hỏi đóng mở. Các dòng có cùng số cột phân cách bằng dấu cách, dấu / và dấu cách tạo thành bảng. Có thể dùng @a, @e, @l để tham chiếu analysis, example, limit trong data/studies.json. Xem tan-blind-controls, karpathy-micrograd và tan-communication.
 

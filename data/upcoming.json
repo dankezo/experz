@@ -2,6 +2,7 @@
   {
     "title": "The Pragmatic Summit",
     "date": "2027-02-10",
+    "startsAt": "2027-02-10T08:00:00-08:00",
     "timeZone": "America/Los_Angeles",
     "location": "Convene · San Francisco",
     "url": "https://www.pragmaticsummit.com/",
@@ -14,9 +15,11 @@
   {
     "title": "Davos AI Summit",
     "date": "2027-01-20",
+    "startsAt": "2027-01-20T08:30:00+01:00",
+    "endsAt": "2027-01-20T17:30:00+01:00",
     "timeZone": "Europe/Zurich",
     "location": "The Dome · Davos",
-    "url": "https://imaginationinaction.co/2701davos/speakers/sir-tim-berners-lee",
+    "url": "https://imaginationinaction.co/2701davos/main",
     "people": [
       "tim-berners-lee"
     ],

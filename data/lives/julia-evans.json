@@ -1,0 +1,133 @@
+{
+  "person": "julia-evans",
+  "intro": [
+    "Tác giả Wizard Zines và công cụ đo hiệu năng Ruby rbspy. Julia Evans lần theo những chuyện quen thuộc như một tệp vừa đổi tên hay một trang web trả về dữ liệu cũ để giải thích điều diễn ra bên dưới."
+  ],
+  "early": {
+    "text": "Năm 2004, giáo viên toán đưa Evans một chiếc máy tính cầm tay TI-83. Cô viết chương trình BASIC ngay trong giờ toán. Khi bố mua cho cô cuốn Learning Perl, hai điều gây ấn tượng nhất là được tự đặt tên biến và gom nhiều lệnh thành một hàm có tên. Năm sau, cô viết một chương trình Perl chuyển các chữ số của π thành nhạc MIDI để làm đĩa quà tặng.",
+    "sources": [
+      {
+        "label": "Julia Evans · 2015",
+        "url": "https://jvns.ca/blog/2015/02/17/how-i-learned-to-program-in-10-years/"
+      },
+      {
+        "label": "Julia Evans · About",
+        "url": "https://jvns.ca/about/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "2006–2013",
+      "title": "Học bằng cách vận hành một phòng máy",
+      "story": "Quản lý tài khoản cho một phòng máy ở trường là dịp Evans dùng Perl vào việc có người trông đợi mỗi ngày. Sau khi học toán và khoa học máy tính, cô tích lũy kinh nghiệm qua hai công việc lập trình rồi dành một mùa thu tự học cùng cộng đồng Recurse Center."
+    },
+    {
+      "from": 2,
+      "period": "2014–2018",
+      "title": "Nhìn vào một chương trình đang chạy",
+      "story": "Trên sân khấu, Evans dùng strace để quan sát những gì một chương trình yêu cầu hệ điều hành làm. Khi viết rbspy, cô muốn trả lời một câu khác. Một ứng dụng Ruby đang chạy dành thời gian ở những đoạn mã nào?"
+    },
+    {
+      "from": 4,
+      "period": "2019–nay",
+      "title": "Từ sổ tay minh họa đến tài liệu Git",
+      "story": "Cô thử dành trọn một năm để giải thích máy tính bằng những cuốn sổ nhỏ có hình vẽ. Sau nhiều bài về Git, Evans và Marie Flanagan đem các câu hỏi độc giả thường gặp trở lại tài liệu chính thức của công cụ."
+    }
+  ],
+  "events": [
+    {
+      "date": "2006–2011",
+      "track": "study",
+      "title": "Học toán và khoa học máy tính",
+      "detail": "Tại trường đại học, Evans viết mã quản lý người dùng cho phòng có bốn máy Linux và ba máy Windows.",
+      "impact": "Một công việc lặp lại cho cô cơ hội thử Perl trên nhiều hệ điều hành.",
+      "label": "Julia Evans · 2015",
+      "url": "https://jvns.ca/blog/2015/02/17/how-i-learned-to-program-in-10-years/"
+    },
+    {
+      "date": "2013",
+      "track": "study",
+      "title": "Viết nhật ký ở Recurse Center",
+      "detail": "Trong mùa thu ở New York, cô ghi lại công việc mỗi ngày ở chương trình khi ấy mang tên Hacker School.",
+      "impact": "Người đọc có thể theo dõi cả lúc cô chưa hiểu một khái niệm và cách cô tự đi tìm câu trả lời.",
+      "label": "Julia Evans · About",
+      "url": "https://jvns.ca/about/"
+    },
+    {
+      "date": "2014",
+      "track": "tech",
+      "title": "Trình diễn strace tại !!Con",
+      "detail": "Evans trình bày cách theo dõi những lần chương trình gọi vào hệ điều hành.",
+      "impact": "Khi một ứng dụng không tìm thấy tệp, có thể quan sát chính đường dẫn nó đã thử mở.",
+      "label": "Talks",
+      "url": "https://jvns.ca/talks/"
+    },
+    {
+      "date": "2018",
+      "track": "tech",
+      "title": "Xây dựng rbspy",
+      "detail": "Công cụ lấy mẫu ngăn xếp lời gọi của một tiến trình Ruby đang chạy. Evans kể lại cách xây dựng nó ở Localhost.",
+      "impact": "Các mẫu cho biết đoạn mã nào thường xuất hiện khi chương trình chạy chậm.",
+      "label": "Projects",
+      "url": "https://jvns.ca/projects/",
+      "support": [
+        {
+          "label": "Talks",
+          "url": "https://jvns.ca/talks/"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "track": "career",
+      "title": "Dành một năm để viết và vẽ",
+      "detail": "Sau sáu năm viết blog và 11 cuốn zine, Evans nghỉ việc và công bố kế hoạch tập trung vào việc giải thích kỹ thuật.",
+      "impact": "Wizard Zines trở thành công việc chính của cô.",
+      "label": "Julia Evans",
+      "url": "https://jvns.ca/blog/2019/09/13/a-year-explaining-computer-things/",
+      "support": [
+        {
+          "label": "Julia Evans · About",
+          "url": "https://jvns.ca/about/"
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "track": "study",
+      "title": "Hệ thống hóa cách học gỡ lỗi",
+      "detail": "Cô đọc nghiên cứu về dạy gỡ lỗi và diễn giải năm nhóm kiến thức thành những việc lập trình viên có thể tập.",
+      "impact": "Người học có thể nhận ra mình đang thiếu hiểu biết về hệ thống hay thiếu một cách kiểm tra giả thuyết.",
+      "label": "Julia Evans",
+      "url": "https://jvns.ca/blog/2022/08/30/a-way-to-categorize-debugging-skills/",
+      "related": "evans-debug"
+    },
+    {
+      "date": "2023–2024",
+      "track": "tech",
+      "title": "Lần theo một tệp rồi viết How Git Works",
+      "detail": "Evans xem cách Git lưu một bài blog của chính mình trong kho mã. Năm sau cô phát hành cuốn sách minh họa về Git.",
+      "impact": "Độc giả có thể so sánh cách Git lưu nội dung với cách công cụ hiển thị khác biệt.",
+      "label": "Julia Evans",
+      "url": "https://jvns.ca/blog/2023/09/14/in-a-git-repository--where-do-your-files-live-/",
+      "related": "evans-git-objects",
+      "support": [
+        {
+          "label": "Julia Evans",
+          "url": "https://jvns.ca/blog/2024/04/25/new-zine--how-git-works-/"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "track": "tech",
+      "title": "Giải thích mô hình dữ liệu ngay trong tài liệu Git",
+      "detail": "Evans kể lại những thay đổi cô thực hiện cùng Marie Flanagan trong tài liệu Git.",
+      "impact": "Người đọc có chỗ tra mối quan hệ giữa đối tượng, tham chiếu và lịch sử trước khi học từng lệnh.",
+      "label": "Julia Evans",
+      "url": "https://jvns.ca/blog/2026/01/08/a-data-model-for-git/"
+    }
+  ]
+}

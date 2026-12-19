@@ -34,7 +34,7 @@ python tools/experz.py discover
 python tools/experz.py draft https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/ --name "Elon Musk"
 ```
 
-Danh sách `tools/watchlist.json` có 37 mục theo dõi cho 12 người, gồm blog, hoạt động GitHub, bản phát hành, podcast và các trang video. Chỉ thu thập HTTPS công khai khi robots.txt cho phép. Không dùng cookie, đăng nhập hay chuyển tiếp thông tin xác thực. Mỗi lần chuyển hướng đều kiểm tra lại địa chỉ.
+Danh sách `tools/watchlist.json` có 44 mục theo dõi cho 16 người, gồm blog, hoạt động GitHub, bản phát hành, podcast và các trang video. Chỉ thu thập HTTPS công khai khi robots.txt cho phép. Không dùng cookie, đăng nhập hay chuyển tiếp thông tin xác thực. Mỗi lần chuyển hướng đều kiểm tra lại địa chỉ.
 
 - `feed` đọc RSS/Atom. Đặt `allow_empty` cho luồng GitHub có thể chưa phát sinh hoạt động.
 - `page` theo dõi thay đổi nội dung tĩnh. Thay đổi giao diện có thể tạo báo động giả.
@@ -85,7 +85,7 @@ python tools/read_archive.py --person lauren-tan
 python tools/read_archive.py
 ```
 
-1. `tools/archives.json` khai báo 21 đường vào kho bài, trang diễn giả, sitemap, dự án và lịch sử PR. Lệnh đầu lưu `.experz/archives.json` và hợp nhất theo người cùng URL. Xem `warnings` và `cursors` trước khi kết luận về độ phủ. Mỗi lượt đọc tối đa 6 trang PR mỗi người, luôn kiểm tra trang mới, rồi tiếp tục về trước theo thời điểm tạo. Nếu GitHub trả thiếu hoặc robots.txt không kiểm tra được, giữ mốc cho lượt sau.
+1. `tools/archives.json` khai báo 27 đường vào kho bài, trang diễn giả, sitemap, dự án và lịch sử PR. Lệnh đầu lưu `.experz/archives.json` và hợp nhất theo người cùng URL. Xem `warnings` và `cursors` trước khi kết luận về độ phủ. Mỗi lượt đọc tối đa 6 trang PR mỗi người, luôn kiểm tra trang mới, rồi tiếp tục về trước theo thời điểm tạo. Nếu GitHub trả thiếu hoặc robots.txt không kiểm tra được, giữ mốc cho lượt sau.
 2. Trong `review`, lọc theo người và loại nguồn. Với mỗi dự án, lấy tối đa ba PR ưu tiên thay đổi kỹ thuật theo tiêu đề. Toàn bộ đầu mối vẫn ở `items`. Kiểm tra danh tính, tác giả, người nói và ngày trong nguồn gốc trước khi thêm vào `data/library.json`. Đối chiếu lịch sự kiện tại trang ban tổ chức trước khi ghi `data/upcoming.json`.
 3. `.experz/video-queue.json` kết hợp nguồn phát hiện, liên kết YouTube và Vimeo đã biết cùng [tiến độ transcript](TRANSCRIPTS.md). Tách trạng thái cần xác minh, thiếu transcript và mới ghi chú một phần.
 4. Hai lệnh đọc bài cuối chạy cục bộ theo người hoặc toàn kho đã chọn. Trafilatura chỉ nhận HTML từ bộ tải HTTPS của Experz. Các đoạn 2.400 ký tự có vị trí và SHA-256 trong `.experz/articles/{id}.json`. Xem danh mục `.experz/article-queue*.json`. Đọc cả đoạn liền trước và sau nếu câu bị cắt. Chỉ gói cục bộ có văn bản nguồn. Không đẩy lên Git hay đính kèm vào Actions.
@@ -93,7 +93,7 @@ python tools/read_archive.py
 
 ## Sổ đọc theo từng người
 
-Sau khi quét nguồn và chạy `python tools/video_queue.py`, có thể chạy `python tools/read_archive.py --reuse` để chỉ tải bài chưa có bản lưu. Bỏ `--reuse` để kiểm tra tài liệu đã thay đổi. Sau đó chạy `python tools/dossier.py`. Mục lục ở `.experz/dossiers/index.md`. Đường dẫn mặc định mở trên bản xem thử cục bộ cổng 4321. Dùng `--base https://dankezo.github.io/experz/` khi đã xuất bản. Sổ đọc chỉ lưu cục bộ. Kiểm tra cảnh báo quét trong archives.json trước khi đánh giá độ phủ.
+Sau khi quét nguồn và chạy `python tools/video_queue.py`, có thể chạy `python tools/read_archive.py --reuse` để chỉ tải bài chưa có bản lưu. Trang jvns.ca chỉ lưu liên kết và thông tin thư mục, không đưa toàn văn vào kho đọc tự động. Bỏ `--reuse` để kiểm tra tài liệu đã thay đổi. Sau đó chạy `python tools/dossier.py`. Mục lục ở `.experz/dossiers/index.md`. Đường dẫn mặc định mở trên bản xem thử cục bộ cổng 4321. Dùng `--base https://dankezo.github.io/experz/` khi đã xuất bản. Sổ đọc chỉ lưu cục bộ. Kiểm tra cảnh báo quét trong archives.json trước khi đánh giá độ phủ.
 
 ## Sự kiện
 

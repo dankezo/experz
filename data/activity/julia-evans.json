@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evans-debug",
+    "person": "julia-evans",
+    "kind": "post",
+    "notes": {
+      "vi": "Lần theo một lần đổi tên từ nút Lưu đến lúc tải lại để biết chính xác bước nào cần kiểm tra.",
+      "en": "Trace a name change from Save to reload and find the first unexpected result.",
+      "zh": "从点击保存到刷新页面，追踪改名流程中第一个偏离预期的结果。",
+      "ru": "Проследите изменение имени от сохранения до перезагрузки и найдите первое расхождение.",
+      "fr": "Suivez un changement de nom de l’enregistrement au rechargement pour repérer le premier écart.",
+      "es": "Sigue el cambio de nombre desde el guardado hasta la recarga y localiza la primera discrepancia."
+    },
+    "resources": [
+      {
+        "label": "Chrome DevTools · Network",
+        "url": "https://developer.chrome.com/docs/devtools/network/"
+      },
+      {
+        "label": "The Pocket Guide to Debugging",
+        "url": "https://wizardzines.com/zines/debugging-guide/"
+      }
+    ],
+    "lesson": "trace-first-mismatch",
+    "url": "https://jvns.ca/blog/2022/08/30/a-way-to-categorize-debugging-skills/",
+    "title": "Some ways to get better at debugging",
+    "date": "2022-08-30",
+    "locator": "§2 learn the system · §3 learn your tools · §4 learn strategies · §5 get experience"
+  },
+  {
+    "id": "evans-git-objects",
+    "person": "julia-evans",
+    "kind": "post",
+    "notes": {
+      "vi": "So mã đối tượng của hai tệp trùng nội dung để thấy Git lưu tên ở đâu.",
+      "en": "Compare object IDs for identical files to see where Git keeps names.",
+      "zh": "比较内容相同的文件的对象 ID，看看 Git 在哪里保存文件名。",
+      "ru": "Сравните идентификаторы файлов с одинаковым содержимым, чтобы узнать, где Git хранит имена.",
+      "fr": "Comparez les identifiants de deux fichiers identiques pour voir où Git conserve les noms.",
+      "es": "Compara los identificadores de dos archivos idénticos para ver dónde guarda Git los nombres."
+    },
+    "resources": [
+      {
+        "label": "git ls-tree",
+        "url": "https://git-scm.com/docs/git-ls-tree"
+      },
+      {
+        "label": "git cat-file",
+        "url": "https://git-scm.com/docs/git-cat-file"
+      },
+      {
+        "label": "git diff · find-renames",
+        "url": "https://git-scm.com/docs/git-diff"
+      },
+      {
+        "label": "Git objects",
+        "url": "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects"
+      }
+    ],
+    "lesson": null,
+    "url": "https://jvns.ca/blog/2023/09/14/in-a-git-repository--where-do-your-files-live-/",
+    "title": "In a git repository, where do your files live?",
+    "date": "2023-09-14",
+    "locator": "commit step 1–5 · this tree traversal is how git log works"
+  }
+]
