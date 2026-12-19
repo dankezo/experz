@@ -1,3 +1,5 @@
+import { PeopleShelf } from "./PeopleShelf";
+import { EventSpotlight } from "./EventCalendar";
 import {
   archive,
   ArchiveReader,
@@ -650,6 +652,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           </div>
         </div>
 
+        {tab !== "9" && (
+          <EventSpotlight lang={lang} experts={[p]} person={p.id} />
+        )}
         <div className="tabs">
           {[1, 8, 9].map((n, i) => {
             const current =
@@ -810,32 +815,42 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {page === "discover" && (
           <>
             {!query && !topic && <Ticker {...newsProps} />}
-            <div className="filters">
-              <div className="pills">
-                {[
-                  "",
-                  ...topics,
-                  ...uniq(experts.map((p) => p.topics[0])).filter(
-                    (a) => !topics.includes(a),
-                  ),
-                ].map((x, i) => {
-                  const Icon = topicIcons[i] || Cpu;
-                  return (
-                    <button
-                      key={x}
-                      className={topic === x ? "selected" : ""}
-                      onClick={() => filter(x)}
-                    >
-                      <Icon size={16} />
-                      {x || t.all}
-                      {i === 0 && <small>{experts.length}</small>}
-                    </button>
-                  );
-                })}
-              </div>
-              {toolbar}
-            </div>
-            {plist.length ? peopleGrid(plist) : nothing}
+            {!query && !topic && (
+              <EventSpotlight lang={lang} experts={experts} />
+            )}
+            <PeopleShelf
+              lang={lang}
+              viewKey={JSON.stringify([grid, sort, query, topic])}
+              filters={
+                <>
+                  <div className="pills">
+                    {[
+                      "",
+                      ...topics,
+                      ...uniq(experts.map((p) => p.topics[0])).filter(
+                        (a) => !topics.includes(a),
+                      ),
+                    ].map((x, i) => {
+                      const Icon = topicIcons[i] || Cpu;
+                      return (
+                        <button
+                          key={x}
+                          className={topic === x ? "selected" : ""}
+                          onClick={() => filter(x)}
+                        >
+                          <Icon size={16} />
+                          {x || t.all}
+                          {i === 0 && <small>{experts.length}</small>}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {toolbar}
+                </>
+              }
+            >
+              {plist.length ? peopleGrid(plist) : nothing}
+            </PeopleShelf>
             {query || topic ? (
               <>
                 {results.length > 0 && (

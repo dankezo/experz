@@ -22,6 +22,12 @@ Chọn một quyết định mà người đọc có thể đưa ra sau khi đ�
 
 Chọn cách kể phù hợp. Nếu bảng giúp đọc nhanh, đặt tên cột rõ ràng. Nếu có thể tự kiểm, cho người đọc dự đoán trước khi lật đáp án. Đáp án phải trực tiếp trả lời câu hỏi. Không bắt mọi bài dùng cùng mục lục.
 
+## Viết như một bài blog
+
+Dẫn người đọc qua một tình huống cụ thể từ câu hỏi ban đầu đến quyết định cuối. Giải thích vì sao kết quả xảy ra, dùng cùng ví dụ để thử một cách giải thích khác rồi chỉ ra dấu hiệu giúp phân biệt. Cho biết chi tiết nào đến từ nguồn và phần nào do Experz dựng. Nếu nhắc tới biểu đồ, dữ liệu hay đoạn mã, hãy đặt chúng ngay trong bài hoặc chỉ đúng chỗ người đọc có thể mở.
+
+Giữ các đoạn liên quan trong cùng một mục, cách đoạn bằng một dòng trống. Mỗi tiêu đề cần mở ra một bước suy luận. Bản Markdown phải đủ dữ kiện để người đọc tự kiểm lại khi không dùng được phần tương tác. Xem musk-tomorrowx-training, evans-debug và zhao-diff. Nếu có một bài trả lời trực tiếp câu hỏi tiếp theo, thêm cặp ID vào data/related.json.
+
 ## Ghi và kiểm
 
 Trong data/guides.json mỗi ID chứa các cặp tiêu đề và nội dung VI. Dấu ? đầu tiêu đề tạo câu hỏi đóng mở. Các dòng có cùng số cột phân cách bằng dấu cách, dấu / và dấu cách tạo thành bảng. Có thể dùng @a, @e, @l để tham chiếu analysis, example, limit trong data/studies.json. Xem tan-blind-controls, karpathy-micrograd và tan-communication.

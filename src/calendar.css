@@ -1,0 +1,86 @@
+.eventSpot {
+  --event-ink: var(--accent, #83dfef);
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  padding: 12px 15px;
+  margin: 16px 0;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--event-ink) 24%, var(--bg));
+  background: color-mix(in srgb, var(--event-ink) 6%, var(--bg));
+  color: var(--event-ink);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.ticker + .eventSpot {
+  margin: 12px 0 0;
+}
+.eventSpot + .filters {
+  margin-top: 18px;
+}
+.person .eventSpot {
+  max-width: 900px;
+  margin: 22px 0 0;
+}
+.person .eventSpot + .tabs {
+  margin-top: 14px;
+}
+.eventSpot[data-status="ongoing"] {
+  --event-ink: var(--lime);
+}
+.events .upcoming[data-status="ongoing"] {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+.spotWhen {
+  font-weight: 650;
+}
+.spotWho {
+  color: #c6c6cf;
+  overflow-wrap: anywhere;
+}
+.spotWho strong {
+  color: #f9f9ff;
+}
+.eventSpot:hover {
+  background: color-mix(in srgb, var(--event-ink) 12%, var(--bg));
+  color: var(--event-ink);
+  border-color: currentColor;
+}
+.quietWeek {
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+.events .upcoming:has(+ .quietWeek) {
+  margin-bottom: 8px;
+}
+.events .upcoming > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.events .upcoming span {
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .eventSpot {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    padding: 9px 10px;
+    gap: 2px 8px;
+    font-size: 12px;
+  }
+  .eventSpot svg {
+    grid-row: 1/3;
+  }
+  .spotWho,
+  .spotWhen {
+    grid-column: 2;
+  }
+  .eventSpot svg:last-child {
+    grid-column: 3;
+  }
+  .eventSpot + .filters {
+    margin-top: 12px;
+  }
+}

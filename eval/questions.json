@@ -66,5 +66,9 @@
   {"lang":"vi","id":"validate-paying-interest","query":"Đo hiệu quả kênh thu hút khách trả tiền và gia hạn"},
   {"lang":"en","id":"remove-special-case","query":"How do I delete the first node of a linked list?"},
   {"lang":"es","id":"stable-resource-ids","query":"¿Cómo cambiar de plataforma sin romper los enlaces?"},
+  {"lang":"en","id":"anchor-large-diffs","query":"Build a diff from tracked edits to a large file"},
+  {"lang":"fr","id":"categorize-deps","query":"Comment organiser les paquets pnpm par usage ?"},
+  {"lang":"vi","id":"trace-first-mismatch","query":"Đổi tên đã lưu nhưng tải lại lại thấy tên cũ"},
+  {"lang":"vi","id":"compare-execution-plans","query":"So sánh hai lịch chạy khi chia việc cho hai GPU"},
   {"lang":"vi","id":null,"query":"Độ ẩm lý tưởng để bảo quản hạt cà phê là bao nhiêu?"}
 ]

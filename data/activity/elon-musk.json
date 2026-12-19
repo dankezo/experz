@@ -27,13 +27,27 @@
     "locator": "16:22 · iConnections · AI training networks",
     "lesson": "shorten-cycle-time",
     "notes": {
-      "vi": "Khi thêm GPU mà huấn luyện vẫn chậm, đo thời gian các máy chờ trao đổi dữ liệu.",
+      "vi": "Trong ví dụ của Experz, hai GPU xử lý thêm 25% số ảnh mỗi giây mà chi phí cho mỗi ảnh lại tăng 60%. Cùng tính thử xem thời gian chờ đã ăn mất bao nhiêu lợi thế của chiếc GPU thứ hai.",
       "en": "If more GPUs fail to speed up training, measure time spent waiting for data transfers.",
       "zh": "增加 GPU 后训练仍然很慢，就测量等待数据传输的时间。",
       "ru": "Если дополнительные GPU не ускоряют обучение, измерьте время ожидания передачи данных.",
       "fr": "Si ajouter des GPU n’accélère pas l’entraînement, mesurez le temps d’attente des transferts.",
       "es": "Si añadir GPU no acelera el entrenamiento, mide la espera por transferencias de datos."
-    }
+    },
+    "resources": [
+      {
+        "label": "PyTorch · DistributedDataParallel",
+        "url": "https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html"
+      },
+      {
+        "label": "PyTorch · DDP internals",
+        "url": "https://docs.pytorch.org/docs/2.16/notes/ddp.html"
+      },
+      {
+        "label": "PyTorch Profiler",
+        "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html"
+      }
+    ]
   },
   {
     "id": "musk-economist-forecast",

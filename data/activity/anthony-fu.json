@@ -1,0 +1,62 @@
+[
+  {
+    "person": "anthony-fu",
+    "id": "fu-deps",
+    "lesson": "categorize-deps",
+    "title": "Categorize Your Dependencies",
+    "url": "https://antfu.me/posts/categorize-deps",
+    "date": "2025-04-28",
+    "kind": "post",
+    "locator": "Categorize Your Dependencies · PNPM Catalogs · Tooling Support",
+    "notes": {
+      "vi": "Đặt tên danh mục pnpm theo việc từng gói đảm nhiệm để người duyệt biết nên kiểm tra phần nào.",
+      "en": "Name pnpm catalogs by purpose so reviewers know which behavior to check after an upgrade.",
+      "zh": "按用途命名 pnpm 目录，让评审者知道升级后要检查什么。",
+      "ru": "Назовите каталоги pnpm по назначению пакетов, чтобы при обновлении было ясно, что проверять.",
+      "fr": "Nommez les catalogues pnpm selon le rôle des paquets pour orienter les tests après une mise à jour.",
+      "es": "Nombra los catálogos de pnpm por función para guiar las pruebas tras una actualización."
+    },
+    "resources": [
+      {
+        "label": "pnpm · Catalogs",
+        "url": "https://pnpm.io/catalogs"
+      },
+      {
+        "label": "pnpm",
+        "url": "https://github.com/pnpm/pnpm"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "id": "fu-shiki",
+    "lesson": null,
+    "title": "The Magic in Shiki Magic Move",
+    "url": "https://antfu.me/posts/shiki-magic-move",
+    "date": "2024-03-04",
+    "kind": "post",
+    "locator": "How it works · Transitions · Move Transition",
+    "notes": {
+      "vi": "Ghép các đoạn văn bản trùng nhau trước khi cho từng phần mã di chuyển giữa hai slide.",
+      "en": "Match shared text spans before moving code tokens from one slide to the next.",
+      "zh": "先匹配两页中相同的文本片段，再移动代码标记。",
+      "ru": "Сопоставьте общие фрагменты текста, прежде чем перемещать токены кода между слайдами.",
+      "fr": "Repérez les passages communs avant de déplacer les éléments de code entre deux diapositives.",
+      "es": "Identifica los fragmentos de texto comunes antes de mover los elementos de código entre diapositivas."
+    },
+    "resources": [
+      {
+        "label": "Shiki Magic Move",
+        "url": "https://github.com/shikijs/shiki-magic-move"
+      },
+      {
+        "label": "Playground",
+        "url": "https://shiki-magic-move.netlify.app/"
+      },
+      {
+        "label": "Slidev",
+        "url": "https://sli.dev/"
+      }
+    ]
+  }
+]

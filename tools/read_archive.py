@@ -37,6 +37,10 @@ def process(batch, reuse=False):
         if cached.get("url") != row["url"]:
             cached = {}
         record = {"id": row["id"], "url": row["url"], "person": row["person"]}
+        # Respect the publisher's request to keep this blog out of AI archives.
+        if urlsplit(row["url"]).hostname == "jvns.ca":
+            output.append({**record, "status": "link_only"})
+            continue
         if reuse and cached.get("chunks") and cached.get("sha256"):
             record.update(
                 sha256=cached["sha256"],

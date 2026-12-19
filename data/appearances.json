@@ -475,5 +475,299 @@
     "title": "Baron Capital Conference",
     "date": "2026-11-06",
     "evidence": "https://ir.spacex.com/events/"
+  },
+  "zhao-f4de6dbaf291": {
+    "title": "Hack the North",
+    "date": "2021",
+    "evidence": "https://jzhao.xyz/thoughts/craft"
+  },
+  "zhao-b5774c42ac8f": {
+    "title": "Hack the North 2020++",
+    "date": "2021",
+    "evidence": "https://jzhao.xyz/thoughts/craft"
+  },
+  "fu-f197d76a1369": {
+    "title": "Vue Fes Japan",
+    "date": "2025-10-25",
+    "evidence": "https://antfu.me/talks",
+    "place": "Tokyo, Japan"
+  },
+  "fu-d7a0b50c2111": {
+    "title": "ViteConf",
+    "date": "2025-10-09",
+    "evidence": "https://antfu.me/talks",
+    "place": "Amsterdam, Netherlands"
+  },
+  "fu-b9b24843f42a": {
+    "title": "VueConf China",
+    "date": "2025-07-12",
+    "evidence": "https://antfu.me/talks",
+    "place": "Shenzhen, China"
+  },
+  "fu-00d0c2c0260d": {
+    "title": "SquiggleConf",
+    "date": "2025-09-18",
+    "evidence": "https://antfu.me/talks",
+    "place": "Boston, USA"
+  },
+  "fu-4147e446d6d4": {
+    "title": "COSCUP",
+    "date": "2025-08-10",
+    "evidence": "https://antfu.me/talks",
+    "place": "Taipei, Taiwan"
+  },
+  "fu-f1b5e130a319": {
+    "title": "Vue Fes Japan",
+    "date": "2024-10-19",
+    "evidence": "https://antfu.me/talks",
+    "place": "Tokyo, Japan"
+  },
+  "fu-529f9407d898": {
+    "title": "VueConf Shenzhen",
+    "date": "2024-07-06",
+    "evidence": "https://antfu.me/talks",
+    "place": "Shenzhen, China"
+  },
+  "fu-45a48e3b5438": {
+    "title": "v-tokyo",
+    "date": "2025-06-13",
+    "evidence": "https://antfu.me/talks",
+    "place": "Tokyo, Japan"
+  },
+  "fu-85cddced296b": {
+    "title": "TSKaigi",
+    "date": "2025-05-23",
+    "evidence": "https://antfu.me/talks",
+    "place": "Tokyo, Japan"
+  },
+  "fu-79b8572c250e": {
+    "title": "WebConf Taiwan",
+    "date": "2024-12-28",
+    "evidence": "https://antfu.me/talks",
+    "place": "Taipei, Taiwan"
+  },
+  "fu-ee561af47ba9": {
+    "title": "FEDAY",
+    "date": "2024-12-07",
+    "evidence": "https://antfu.me/talks",
+    "place": "Xiamen, China"
+  },
+  "fu-6b7d1312cbaa": {
+    "title": "JS Nation",
+    "date": "2024-06-13",
+    "evidence": "https://antfu.me/talks",
+    "place": "Amsterdam, Netherlands"
+  },
+  "fu-0c8a56c5b58b": {
+    "title": "CityJS Athens",
+    "date": "2024-06-08",
+    "evidence": "https://antfu.me/talks",
+    "place": "Athens, Greece"
+  },
+  "fu-725d793616bd": {
+    "title": "Nuxt Nation",
+    "date": "2024-11-12",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-6fcc3337dfe9": {
+    "title": "Frontend Nation",
+    "date": "2024-06-01",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-7133555a45f1": {
+    "title": "Vue Amsterdam",
+    "date": "2024-02-29",
+    "evidence": "https://antfu.me/talks",
+    "place": "Amsterdam, Netherlands"
+  },
+  "fu-557fde237e96": {
+    "title": "React Summit",
+    "date": "2024-06-14",
+    "evidence": "https://antfu.me/talks",
+    "place": "Amsterdam, Netherlands"
+  },
+  "fu-f67695678e43": {
+    "title": "React Paris",
+    "date": "2024-03-22",
+    "evidence": "https://antfu.me/talks",
+    "place": "Paris, France"
+  },
+  "fu-bf2d2bcac7ef": {
+    "title": "Vue Fes Japan",
+    "date": "2023-10-28",
+    "evidence": "https://antfu.me/talks",
+    "place": "Tokyo, Japan"
+  },
+  "fu-54eb23f29d80": {
+    "title": "ViteConf",
+    "date": "2023-10-05",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-b70a202d36b8": {
+    "title": "Nuxt Nation",
+    "date": "2023-10-18",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-c7f053c01658": {
+    "title": "StrasbourgJS",
+    "date": "2023-05-25",
+    "evidence": "https://antfu.me/talks",
+    "place": "Strasbourg, France"
+  },
+  "fu-da8f8f80ff8d": {
+    "title": "Vue Amsterdam",
+    "date": "2023-02-09",
+    "evidence": "https://antfu.me/talks",
+    "place": "Amsterdam, Netherlands"
+  },
+  "fu-74bceef14d1b": {
+    "title": "GitHub Maintainer Summit",
+    "date": "2023-05-17",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-1d59c7075e6b": {
+    "title": "VueConf China",
+    "date": "2022-12-10",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-9977ee7cdbc2": {
+    "title": "Vue Fes Japan",
+    "date": "2022-10-16",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-71596ec7bfb9": {
+    "title": "ViteConf",
+    "date": "2022-10-11",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-4da522ae11d5": {
+    "title": "Vue.js Nation",
+    "date": "2022-01-26",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-91ba2eb3dc4d": {
+    "title": "Vue.js Live",
+    "date": "2021-10-20",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-56307b9b08e1": {
+    "title": "{ Laravel x Vue } Conf Taiwan",
+    "date": "2021-10-17",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-e0dfa81fb7ea": {
+    "title": "VueConf China",
+    "date": "2021-05-22",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-197c14d8a05e": {
+    "title": "VueDay",
+    "date": "2021-04-28",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-f577e7d78863": {
+    "title": "Vue Beijing",
+    "date": "2021-03-28",
+    "evidence": "https://antfu.me/talks"
+  },
+  "fu-69a6f6a999f2": {
+    "title": "滨江前端沙龙",
+    "date": "2020-09-26",
+    "evidence": "https://antfu.me/talks"
+  },
+  "evans-38bbb3d0a9fd": {
+    "title": "Strange Loop",
+    "date": "2023",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-4ec8d846eec1": {
+    "title": "RubyConf Mini,",
+    "date": "2022",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-23c99bf41e0a": {
+    "title": "KubeCon NA",
+    "date": "2018",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-3ed09285d308": {
+    "title": "Deconstruct",
+    "date": "2018",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-3c77545b1241": {
+    "title": "Localhost",
+    "date": "2018",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-5f644f90d960": {
+    "title": "SREcon",
+    "date": "2017",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-b4f89ca9a059": {
+    "title": "Strange Loop",
+    "date": "2016",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-63c3829cdca5": {
+    "title": "RustConf",
+    "date": "2016",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-47eaf1bea804": {
+    "title": "PyCon",
+    "date": "2015",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-ac548f48e848": {
+    "title": "Strange Loop",
+    "date": "2014",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-4c7b229cf975": {
+    "title": "!!Con",
+    "date": "2014",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "evans-08317c8ffac1": {
+    "title": "PyCon",
+    "date": "2014",
+    "evidence": "https://jvns.ca/talks/"
+  },
+  "hotz-lex-1": {
+    "title": "Lex Fridman Podcast",
+    "date": null,
+    "evidence": "https://lexfridman.com/george-hotz/"
+  },
+  "hotz-lex-2": {
+    "title": "Lex Fridman Podcast",
+    "date": null,
+    "evidence": "https://lexfridman.com/george-hotz-2/"
+  },
+  "hotz-lex-3": {
+    "title": "Lex Fridman Podcast",
+    "date": null,
+    "evidence": "https://lexfridman.com/george-hotz-3/"
+  },
+  "hotz-tour": {
+    "title": "George Hotz Archive · Programming",
+    "date": null,
+    "evidence": "https://www.youtube.com/watch?v=-MhwhiReY-s"
+  },
+  "hotz-teeny": {
+    "title": "George Hotz Archive · Programming",
+    "date": null,
+    "evidence": "https://www.youtube.com/watch?v=yyHU5SJ-BPA"
+  },
+  "hotz-update": {
+    "title": "George Hotz Archive · Programming",
+    "date": null,
+    "evidence": "https://www.youtube.com/watch?v=uDhu5Asklu8"
+  },
+  "hotz-torch": {
+    "title": "George Hotz Archive · Programming",
+    "date": "2025-02-22",
+    "evidence": "https://www.youtube.com/watch?v=zDwRrhQ9PDc"
   }
 }

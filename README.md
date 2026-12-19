@@ -6,8 +6,10 @@ Kho kỹ thuật có thể đọc trên điện thoại hoặc tra cứu từ m�
 
 ## Khám phá
 
+- Duyệt tối đa ba hàng chuyên gia trên trang chủ. Vuốt ngang, bấm mũi tên hoặc dùng phím trái/phải khi vùng thẻ có tiêu điểm. Lọc theo chủ đề để thu gọn kết quả.
+- Bài [GPU](https://dankezo.github.io/experz/#read/musk-tomorrowx-training) có biểu đồ thử thời gian chờ đồng bộ. Bản Markdown ghi cả cách tính và giả định. Mục đọc tiếp nối các bài cùng vấn đề, kể cả của tác giả khác.
 - [Tin nóng](https://dankezo.github.io/experz/#news) xếp riêng điểm Hacker News và lượt xem YouTube. Chọn 90 ngày, một năm hoặc toàn bộ theo ngày đăng. Điểm và lượt xem là số tích lũy tại ngày đo. Mở **Mới đăng** để xem cả các mục chưa có số liệu.
-- Hồ sơ có ba mục **Learn**, **Tiểu sử** và **Sự kiện**. Trong Learn, tìm theo vấn đề hoặc lọc bài đăng, phát biểu, video và slide. Tài liệu chưa có ghi chú nằm cuối danh sách. Sự kiện cho phép chọn năm và lọc bản ghi. Lịch tương lai hiện đến hết ngày diễn ra theo giờ địa phương. Bấm robot ở trang chủ để mở một thông tin theo ngôn ngữ đang dùng. Nút loa đọc “Wow!” khi trình duyệt hỗ trợ. [Sổ kiểm hoạt động](data/activity/NOTES.md) ghi phạm vi và những mốc còn thiếu.
+- Hồ sơ có ba mục **Learn**, **Tiểu sử** và **Sự kiện**. Trong Learn, tìm theo vấn đề hoặc lọc bài đăng, phát biểu, video và slide. Tài liệu chưa có ghi chú nằm cuối danh sách. Sự kiện cho phép chọn năm và lọc bản ghi. Trang chủ và hồ sơ làm nổi sự kiện gần nhất. Lịch dùng tuần từ thứ Hai đến Chủ nhật tại nơi tổ chức. Chỉ hiện “Đang diễn ra” khi có cả giờ bắt đầu và kết thúc đã xác nhận. Nếu thiếu giờ kết thúc, sự kiện hiện đến hết ngày tại địa điểm tổ chức. Bấm robot ở trang chủ để mở một thông tin theo ngôn ngữ đang dùng. Nút loa đọc “Wow!” khi trình duyệt hỗ trợ. [Sổ kiểm hoạt động](data/activity/NOTES.md) ghi phạm vi và những mốc còn thiếu.
 - Nút **Sao chép cho agent** chép hướng dẫn, ngữ cảnh và liên kết nguồn của thẻ đang đọc. Lấy dữ liệu trực tiếp qua `activity.json`, `people/{id}/activity.json` hoặc theo dõi `activity.xml`.
 
 ## Chạy trên máy
@@ -64,7 +66,7 @@ node scripts/browser.mjs
 
 Đặt cùng `BASE_PATH=/experz/` khi build và kiểm tra trình duyệt để mô phỏng Pages. Mỗi PR chạy lại kiểm định. Merge vào main kích hoạt xuất bản. Dùng revert PR để khôi phục phiên bản trước.
 
-GitHub Actions quét watchlist lúc 06:17 giờ Bangkok hằng ngày. Quét bổ sung 21 danh mục lịch sử theo [hướng dẫn](tools/README.md). Tải artifact discovery-review để kiểm tra ứng viên mới và health.json. Cache chứa dấu vân tay công khai và có thể hết hạn. Thay đổi hash chỉ là tín hiệu cần đọc lại. Trang chặn bot được ghi là chưa kiểm chứng. Quét không sử dụng API mô hình. Agent hiện có thực hiện nghiên cứu, dịch và mở PR khi được giao việc.
+GitHub Actions quét watchlist lúc 06:17 giờ Bangkok hằng ngày. Quét bổ sung 27 danh mục lịch sử theo [hướng dẫn](tools/README.md). Tải artifact discovery-review để kiểm tra ứng viên mới và health.json. Cache chứa dấu vân tay công khai và có thể hết hạn. Thay đổi hash chỉ là tín hiệu cần đọc lại. Trang chặn bot được ghi là chưa kiểm chứng. Quét không sử dụng API mô hình. Agent hiện có thực hiện nghiên cứu, dịch và mở PR khi được giao việc.
 
 Sau khi merge, workflow Pages chạy thêm lúc 06:35 giờ Bangkok để cập nhật số đo của những liên kết đã duyệt. Nội dung mới vẫn qua PR. Xem [cách đo](tools/README.md#số-đo-công-khai).
 

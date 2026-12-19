@@ -2,7 +2,7 @@
   "tan-blind-controls": [
     [
       "Vì sao phải chấm cùng một cặp hai lần?",
-      "Giả sử A trả lời đúng nhưng dài, B ngắn hơn và thiếu một điều kiện. Anh muốn biết giám khảo AI có phát hiện điều kiện đó hay chỉ chọn câu hiện ra trước. Trong PR 1422, Tan đề xuất giấu nhãn, đảo thứ tự và kiểm tra riêng ảnh hưởng của độ dài."
+      "Bạn đang cân nhắc giữ một bộ hướng dẫn mới cho trợ lý viết mã. Trên 20 bài thử, giám khảo AI chọn bản có hướng dẫn 13 lần. Sau đó bạn phát hiện bản có hướng dẫn luôn được đặt ở bên trái. Thử nghiệm vừa thay đổi hai thứ cùng lúc, nên chưa thể biết bảy lần thua và mười ba lần thắng đến từ đâu.\n\nTrong PR 1422, Lauren Tan bổ sung nhiều cách kiểm soát phép chấm, trong đó có giấu nhãn, đảo thứ tự và kiểm tra tác động của độ dài. Ta có thể bắt đầu với câu hỏi rất hẹp. Nếu chỉ đổi chỗ hai câu trả lời đã có, giám khảo còn chọn cùng một câu không?\n\nHãy gọi bản có hướng dẫn là A và bản cũ là B. Một lỗi dễ mắc là chạy lại cả trợ lý khi đổi thứ tự. Lần viết thứ hai có thể tình cờ sửa được lỗi lần đầu, thế là ta lại thay hai thứ cùng lúc. Trong ví dụ này, hãy lưu nguyên hai bản trả lời rồi chỉ chạy lại bước chấm."
     ],
     [
       "Giữ nguyên câu chữ, chỉ đổi vị trí",
@@ -14,7 +14,7 @@
     ],
     [
       "Đọc con số 3/20 thế nào?",
-      "Trong ví dụ giả định, 3 trên 20 cặp đổi người thắng, tức 15%. Tách các cặp đó để người thật đọc lại. Nếu cho phép hòa, ghi số cặp hòa riêng và công bố mẫu số. Một lần đảo kết quả chưa chứng minh nguyên nhân là vị trí. Hãy chấm lại ở cả thứ tự cũ để đo độ dao động tự nhiên."
+      "Giả sử ba trong số 20 cặp đổi người thắng sau khi đổi vị trí, tức 15%. Hãy tìm chính ba cặp đó. Nếu cả ba ban đầu thuộc về A, số lượt thắng của A có thể giảm từ 13 xuống 10. Nếu cả ba ban đầu thuộc về B thì A lại tăng lên 16. Cùng một tỷ lệ đảo kết quả có thể thay đổi quyết định theo hai hướng ngược nhau.\n\nBốn dòng trong bảng giả sử bắt buộc chọn một bên. Nếu cho phép hòa, hãy báo riêng những lượt chuyển từ thắng sang hòa hoặc ngược lại và giữ nguyên mẫu số. Thử chấm lại cả thứ tự ban đầu. Nếu kết quả cũng đổi thường xuyên khi chẳng đụng đến vị trí, ta cần xử lý sự thiếu ổn định của giám khảo trước khi quy nguyên nhân cho thứ tự."
     ],
     [
       "?Nếu AI luôn chọn A, đã biết A đúng chưa?",
@@ -23,16 +23,20 @@
   ],
   "tan-judges": [
     [
-      "Một chiếc bẫy khi nhờ AI chọn AI",
-      "@a"
+      "Một đoạn mã chưa chạy, hai lời phán trái ngược",
+      "Bạn nhờ hai trợ lý AI sửa một lỗi nhỏ. Khi người dùng xóa mục cuối cùng trong giỏ hàng, tổng tiền trên màn hình vẫn giữ nguyên. Trợ lý A gửi một đoạn mã ngắn, kèm đúng một câu giải thích. Trợ lý B viết một bài rất thuyết phục về cách đồng bộ dữ liệu giữa trình duyệt và máy chủ. Một giám khảo AI đọc cả hai và chọn B. Bạn có dám đưa bản sửa ấy lên trang bán hàng?\n\nTrong cuộc trò chuyện về Grok Bot, ở mốc 26:58, Lauren Tan kể về việc đặt tiêu chí đánh giá rồi dùng mô hình thuộc một họ khác để đối chiếu. Câu hỏi đáng quan tâm là liệu cách diễn đạt quen thuộc có khiến người chấm thấy một câu trả lời đáng tin hơn mức nó xứng đáng hay không. Một lần giám khảo chọn B chưa cho ta câu trả lời.\n\nTa có thể thử cách làm này với lỗi giỏ hàng ở trên. Đây là tình huống giả định do Experz dựng. Trước khi mở hai bản sửa, hãy viết ra một điều khách hàng có thể kiểm tra. Giỏ ban đầu có một cuốn sách giá 90.000 đồng. Sau khi xóa sách, số tiền phải về 0 đồng ngay và vẫn bằng 0 sau khi tải lại trang."
     ],
     [
-      "Tổ chức một vòng chấm chéo",
-      "@e Giả sử giám khảo X thích câu có giải thích dài, còn Y chọn đoạn mã ngắn. Nếu chỉ một đoạn chạy qua bộ test, ghi kết quả chạy trước rồi mới xét lối diễn đạt."
+      "Để hai người chấm chỉ ra đúng chỗ họ bất đồng",
+      "Giấu tên trợ lý. Đưa cùng đề và cùng hai bản sửa cho hai giám khảo độc lập. Yêu cầu mỗi bên chỉ ra dòng nào xử lý giỏ trống, dự đoán số tiền ngay sau khi xóa và dự đoán số tiền sau khi tải lại. Nếu thiếu dữ kiện, cho phép họ ghi chưa biết. Khi đó câu nhận xét “B xử lý đồng bộ tốt hơn” phải được cụ thể hóa thành một dự đoán có thể thử.\n\nGiả sử người chấm thứ nhất cho rằng cả hai bản đều đạt và thích lời giải thích của B. Người thứ hai nhận ra B chỉ đổi con số trên màn hình. Bạn chạy cả hai bản trên cùng dữ liệu thử. Cả hai đều hiện 0 ngay khi xóa. Sau khi tải lại, A vẫn hiện 0 còn B trở về 90.000 đồng. Mấu chốt của lần chấm này là thao tác tải lại. Nếu đề chỉ yêu cầu ảnh chụp sau khi xóa, cả hai có thể đạt và hai người chấm đều có lý.\n\nGiữ lại ca thử này cho lần đánh giá sau. Khi lỗi đã có thể tái hiện bằng mã, hãy cho kiểm thử tự động kiểm tra số tiền. Phần còn cần người đọc là bản sửa có dễ bảo trì không và lời giải thích có chỉ đúng nguyên nhân không. Cách tách này cũng giúp bạn biết tiêu chí nào đang quá mơ hồ khi hai bên tiếp tục bất đồng."
     ],
     [
-      "?Hai giám khảo đồng ý có đủ chưa?",
-      "@l"
+      "Làm sao biết giám khảo có ưu ái mô hình cùng họ?",
+      "Trở lại lựa chọn ban đầu. Ta đã tìm được một bản sửa sai, nhưng vẫn chưa biết giám khảo thiên vị vì cùng họ mô hình, vì thích câu dài hay vì luôn chọn phương án xuất hiện trước. Muốn phân biệt, hãy chấm nhiều cặp đã biết kết quả kiểm thử, đổi vị trí hai phương án và lặp lại cùng một thứ tự để đo độ dao động vốn có.\n\nGhi riêng số lần mỗi giám khảo chọn bản sửa sai do mô hình cùng họ viết và số cơ hội họ có thể mắc lỗi đó. So với những lượt có độ khó tương tự mà bản sai do họ khác viết. Nếu chỉ một bên thường xuyên được giao bài khó hơn, hai tỷ lệ vẫn chưa thể so trực tiếp. Đây là lý do nên giữ từng cặp, từng dự đoán và kết quả chạy bên cạnh điểm tổng."
+    ],
+    [
+      "?Cả hai đều chọn B. Có cần tải lại trang nữa không?",
+      "Có. Hai giám khảo có thể cùng bỏ qua việc dữ liệu chưa được lưu. Chỉ một lần tải lại đã kiểm tra được điều mà thêm giám khảo thứ ba vẫn phải suy đoán."
     ]
   ],
   "tan-reframe": [
@@ -191,16 +195,16 @@
   ],
   "boris-split-ci": [
     [
-      "Vì sao chia đôi số bài test chưa chắc nhanh gấp đôi?",
-      "Ví dụ có bốn nhóm kiểm thử. Nếu chia theo số lượng, một máy nhận 8 + 5 phút còn máy kia nhận 3 + 2 phút. Cả đội phải đợi máy chậm hơn, tức 13 phút."
+      "Vì sao một thay đổi nhỏ cũng phải chờ gần hai mươi phút?",
+      "Bạn vừa sửa một dòng mã. Máy chạy kiểm thử đã báo phần bạn sửa hoạt động đúng, nhưng nút gộp thay đổi vẫn bị khóa. Thứ quyết định lúc bạn có thể đi tiếp là nhóm kiểm thử bắt buộc về đích cuối cùng.\n\nTrong đề xuất số 902 của sandbox-runtime, Boris Cherny ghi nhận các bước trên Windows mất 16 đến 20 phút, còn trên Linux mất 9 đến 12 phút. Ông đề xuất chia việc trên Windows thành ba phần và Linux thành hai phần để những phần độc lập có thể chạy đồng thời. Các khoảng thời gian trên mô tả tình trạng ban đầu. Muốn biết cách chia mới giúp được bao nhiêu, ta phải nhìn vào thời gian chạy của từng phần.\n\nHãy thu nhỏ tình huống còn bốn nhóm kiểm thử mất 8, 5, 3 và 2 phút. Ta có hai máy trống và giả sử các nhóm chạy độc lập. Nếu dùng một máy thì tất cả mất 18 phút. Chia đôi danh sách theo thứ tự hiện có sẽ cho máy đầu 13 phút và máy sau 5 phút. Khi máy sau đã xong, bạn vẫn ngồi đợi thêm 8 phút."
     ],
     [
-      "Chia theo thời gian từng nhóm",
-      "@e Thời gian chờ giảm 8 phút nhưng tổng thời gian tính toán vẫn là 18 phút nếu bỏ qua chi phí khởi động."
+      "Cách đổi chỗ một nhóm để lấy lại ba phút",
+      "Giữ nhóm 8 phút trên máy đầu và chuyển nhóm 5 phút sang máy sau. Chuyển nhóm 2 phút về máy đầu. Bây giờ hai máy lần lượt mất 10 và 8 phút. Chỉ đổi cách phân việc đã rút thời gian đợi từ 13 xuống 10 phút, dù tổng số phút máy làm việc vẫn là 18.\n\nCon số 9 phút nghe có vẻ lý tưởng vì đó là một nửa của 18. Nhưng nhóm dài nhất đã chiếm 8 phút và nhóm ngắn nhất cũng mất 2 phút. Ghép chúng thì đã thành 10. Để riêng nhóm dài nhất, ba nhóm còn lại cũng mất 10. Với bốn nhóm nguyên vẹn, bạn đã chạm giới hạn của hai máy.\n\nTrước khi đưa vào dự án, hãy tính cả thời gian chờ cấp máy, cài thư viện và dựng dữ liệu. So danh sách kiểm thử trước và sau khi chia để tìm bài bị bỏ sót. Sau đó cố ý làm hỏng một bài ở nhóm kết thúc chậm nhất trên nhánh thử. Nếu hệ thống vẫn cho gộp mã, bạn vừa phát hiện một lỗi mà bảng thời gian đẹp đến mấy cũng không cho thấy."
     ],
     [
-      "?Một nhánh thất bại có được báo xanh?",
-      "Không. Trong PR, mỗi nền tảng giữ tên phép kiểm cũ và chỉ đạt khi mọi phần đều đạt. @l"
+      "?Khi nào thêm máy thứ ba gần như vô ích?",
+      "Nếu nhóm 8 phút vẫn phải chạy nguyên khối, máy thứ ba chỉ giúp giảm từ 10 xuống tối đa 8 phút trước chi phí khởi động. Khi chờ máy mới đã mất hơn phần tiết kiệm, hãy đo riêng nhóm 8 phút và tìm xem có thể chia nó tiếp được không."
     ]
   ],
   "boris-reconsider": [
@@ -499,16 +503,20 @@
   ],
   "musk-tomorrowx-training": [
     [
-      "Hai máy, bao nhiêu thời gian thật sự tính toán?",
-      "Một bước huấn luyện gồm nạp dữ liệu, tính toán và trao đổi kết quả. Thêm GPU có thể rút ngắn phần tính toán nhưng kéo dài thời gian chờ nhau."
+      "Vì sao một nhóm làm mạng vệ tinh lại đi huấn luyện AI?",
+      "Ở phút 16:22 của buổi TomorrowX, Elon Musk kể rằng những người từng phụ trách phần mềm Starlink và Starship tham gia viết lại phần mềm huấn luyện AI. Điều ông muốn tận dụng từ Starlink là kinh nghiệm làm cho rất nhiều thiết bị trao đổi dữ liệu hiệu quả. Nếu mỗi GPU tính nhanh hơn mà cả nhóm vẫn phải đợi nhau, phần cứng đắt tiền có thể nằm chờ ngay trong lúc đội vận hành cần nó nhất.\n\nĐể thấy chuyện đó xảy ra ở đâu, hãy thử huấn luyện một mô hình nhận diện mèo trên 1.000 tấm ảnh. Với một GPU, bạn cho nó xem đủ 1.000 ảnh rồi cập nhật mô hình một lần. Với hai GPU, bạn đặt một bản sao giống hệt nhau trên mỗi chiếc và giao cho mỗi bên 500 ảnh. Giả sử nửa đầu có rất nhiều mèo đen còn nửa sau toàn mèo trắng. Nếu mỗi bên tự sửa mô hình theo phần ảnh mình thấy, hai bản sao sẽ dần học khác nhau.\n\nTrong cách huấn luyện song song dữ liệu của PyTorch, mỗi bên tính ra một tập các con số cho biết nên chỉnh từng tham số theo hướng nào. Đó là gradient. Với hai phần bằng nhau, hai bên lấy trung bình các gradient rồi dùng cùng kết quả để cập nhật. Muốn làm xong bước này, cả hai cần phần đóng góp của nhau. Đây là lúc tốc độ liên lạc bắt đầu ảnh hưởng tới tốc độ học."
     ],
     [
-      "Đọc biểu đồ một bước",
-      "@e"
+      "20 mili giây tiết kiệm được đổi lấy bao nhiêu tiền?",
+      "Hãy giả sử một GPU xử lý 1.000 ảnh trong 100 mili giây. Chia đôi công việc một cách lý tưởng thì mỗi GPU chỉ còn tính trong 50 mili giây. Hai chiếc chạy cùng lúc, nên đến mili giây thứ 50 cả hai đã xong phần tính. Nhưng nếu phải chờ thêm 30 mili giây để nhận đủ kết quả chung, đồng hồ dừng ở 80 mili giây.\n\nTrong một giây, hệ thống cũ xử lý được 10 lô ảnh, hệ thống mới xử lý được 12,5 lô. Thông lượng tăng 25%. Hóa đơn lại tính trên cả hai GPU trong suốt 80 mili giây. Với cùng giá thuê theo thời gian, chi phí cho một lô tăng từ 100 lên 160 GPU-mili giây, tức tăng 60%. Nếu bạn cần kịp một hạn chót, khoản chênh này có thể đáng trả. Nếu ngân sách cố định, một GPU lại xử lý được nhiều ảnh hơn trên mỗi đồng bỏ ra.\n\nKéo thanh bên dưới đến 50 mili giây. Đó là lúc toàn bộ thời gian vừa tiết kiệm được nhờ chia việc đã bị tiêu hết vào chờ đợi. Các con số ở đây do Experz đặt ra để thử phép tính, không phải số đo từ cụm máy của Musk."
     ],
     [
-      "Cách đọc một phép đo giả định",
-      "Một bước từ 100 ms xuống 80 ms với cùng lượng dữ liệu tương ứng nhanh hơn 1,25 lần. @l"
+      "Đọc biểu đồ thật mà không đổ oan cho đường truyền",
+      "Giả sử công cụ đo báo hoạt động truyền dữ liệu kéo dài 40 mili giây. Bạn có nên cộng cả 40 vào thời gian tính toán? Khi một phần gradient đã sẵn sàng, PyTorch có thể gửi phần đó đi trong lúc GPU còn tính các phần khác. Nếu quá trình truyền bắt đầu ở mili giây 40 và kết thúc ở 80, trong khi phép tính cuối cùng kết thúc ở 50, chỉ 30 mili giây còn lại làm bước này kết thúc muộn. Cộng cả 40 sẽ tính trùng đoạn từ 40 đến 50.\n\nKhi thử trên máy của mình, giữ nguyên mô hình và tổng số ảnh trong mỗi lần cập nhật. Chạy vài bước cho máy ổn định rồi ghi nhiều bước liên tiếp bằng PyTorch Profiler trên từng máy. Đặt hai dòng thời gian cạnh nhau, tìm lúc mỗi máy bắt đầu tính, lúc nó bắt đầu gửi kết quả và lúc cả nhóm có thể cập nhật. Chú ý chiếc bắt đầu muộn nhất.\n\nNếu một bên còn đang đọc ảnh lúc bên kia đã tính, hãy thử chạy lại với lô ảnh đã có sẵn trong bộ nhớ. Nếu khoảng chờ biến mất, hãy xem lại khâu đọc và xử lý ảnh. Nếu hai bên cùng bắt đầu, cùng tính xong mà vẫn phải đợi lâu ở cuối, lúc đó mới đáng kiểm tra lượng dữ liệu trao đổi và kết nối giữa các máy. Hai tình huống có thể hiện cùng một con số 80 mili giây nhưng dẫn đến hai quyết định mua sắm hoàn toàn khác nhau."
+    ],
+    [
+      "?Giảm thời gian chờ từ 30 xuống 10 mili giây thì đã tiết kiệm tiền chưa?",
+      "So với cấu hình hai GPU ban đầu thì có. Mỗi bước còn 60 mili giây và tốn 120 GPU-mili giây, giảm 25% so với 160. So với một GPU, chi phí vẫn cao hơn 20%. Phép tính giả sử cùng đơn giá, cùng số bước và bỏ qua chi phí khác. Muốn so chi phí để đạt một mức chất lượng, còn phải đo số bước cần thiết để đạt mức đó."
     ]
   ],
   "musk-economist-forecast": [
@@ -639,16 +647,16 @@
   ],
   "karpathy-hackertube": [
     [
-      "Bốn đường dẫn có thể chỉ là một video",
-      "@a"
+      "Một đường dẫn có phải là một lời giới thiệu?",
+      "Một người gửi video kèm lời nhắn “xem phút thứ bảy, cuối cùng tôi cũng hiểu cách Git lưu tệp”. Người khác dán lại chính video đó và viết “ví dụ ở đây sai rồi”. Nếu chỉ đếm liên kết, bạn vừa biến một lời phản bác thành một phiếu ủng hộ.\n\nKhi muốn tìm video từ những thảo luận trên Hacker News, Andrej Karpathy giao cho công cụ của mình đọc các bình luận và lọc thư rác. Trong bài HackerTube, ông cho biết quá trình này giữ lại khoảng 40.000 bình luận giới thiệu video. Bộ sưu tập cuối cùng gồm 6.454 video được nhiều người nhắc đến. Hai con số đếm hai thứ khác nhau. Bình luận giải thích tại sao nên xem, còn video là thứ người đọc có thể mở.\n\nTa có thể dùng cách đặt câu hỏi này để làm một danh sách nhỏ cho nhóm học của mình. Ví dụ sau là một cách triển khai của Experz, không phải mô tả thuật toán xếp hạng nội bộ của HackerTube."
     ],
     [
-      "Đếm người giới thiệu thay vì đếm liên kết",
-      "@e"
+      "Năm đường dẫn, hai người giới thiệu và một cảnh báo",
+      "Trong nhóm học Git, An gửi ba liên kết tới cùng một video. Một liên kết mở từ đầu, hai liên kết kia mở ở phút thứ bảy và thứ mười hai. Bình gửi bản rút gọn của đường dẫn. Chi trích lại một đoạn để đính chính lỗi. Hãy ghi cả năm dòng vào sổ, mỗi dòng có người gửi, mã video, thời điểm và câu bình luận đi kèm.\n\nBây giờ gom các dòng có cùng mã video. Ba dòng của An chỉ tính một phiếu, nhưng ta vẫn giữ hai mốc để mở đúng phần cần học. Bình thêm một phiếu. Dòng của Chi nằm cạnh đoạn bị phản bác để người xem biết điều gì cần kiểm tra. Cuối cùng trên trang chỉ hiện một thẻ video với hai người giới thiệu, hai đường tắt và một lưu ý.\n\nThử kiểm tra danh sách bằng cách mở mười video đứng đầu. Với từng video, bạn có chỉ được một câu nói rõ nó giải quyết câu hỏi nào không? Nếu phần lớn câu trả lời chỉ là “hay lắm”, hãy sửa bước đọc ngữ cảnh trước khi tinh chỉnh công thức tính điểm."
     ],
     [
-      "?Xếp theo số người gửi sẽ bỏ sót gì?",
-      "@l"
+      "?Một bài cực hay chỉ có một người gửi thì sao?",
+      "Nếu đặt ngưỡng hai người, bài đó sẽ biến mất. Hãy giữ một mục mới gửi song song với bảng xếp hạng. Người phụ trách có thể đọc riêng các đề cử ít phiếu nhưng có mô tả cụ thể, nhất là các chủ đề chuyên sâu chỉ vài người trong nhóm quan tâm."
     ]
   ],
   "karpathy-sequoia-ascent": [
@@ -1184,6 +1192,132 @@
     ],
     [
       "Điểm dễ nhầm",
+      "@l"
+    ]
+  ],
+  "zhao-diff": [
+    [
+      "Bốn giây sau khi mã đã viết xong",
+      "@a"
+    ],
+    [
+      "Một dấu xuống dòng khiến cách làm tưởng như đơn giản bị sai",
+      "@e"
+    ],
+    [
+      "Con số nhanh hơn 3.300 lần dành cho trường hợp nào?",
+      "@l"
+    ]
+  ],
+  "zhao-light": [
+    [
+      "Những vệt sáng có màu đúng mà hình vẫn sai",
+      "@a"
+    ],
+    [
+      "Thử vẽ một ngã ba trước khi vẽ cả khu rừng",
+      "@e"
+    ],
+    [
+      "Kiểm tra bóng cây ở đúng nơi người ta đọc chữ",
+      "@l"
+    ]
+  ],
+  "zhao-self-test": [
+    [
+      "Cái bẫy của dấu tích xanh",
+      "@a"
+    ],
+    [
+      "Đổi câu giao việc để bắt được một lần lưu giả",
+      "@e"
+    ],
+    [
+      "Mở lại ở đâu phụ thuộc vào lời hứa với người dùng",
+      "@l"
+    ]
+  ],
+  "fu-deps": [
+    [
+      "Hai gói cùng một cột, hai rủi ro khác nhau",
+      "@a"
+    ],
+    [
+      "Ghi lý do cài gói ngay cạnh nơi quản lý phiên bản",
+      "@e"
+    ],
+    [
+      "Một nhãn “test” không giữ thư viện khỏi bản phát hành",
+      "@l"
+    ]
+  ],
+  "fu-shiki": [
+    [
+      "Hai chữ giống nhau có thể cần đi hai hướng khác nhau",
+      "@a"
+    ],
+    [
+      "Tìm đoạn giữ nguyên trước, tính quãng đường sau",
+      "@e"
+    ],
+    [
+      "Khi chuyển động kể sai câu chuyện",
+      "@l"
+    ]
+  ],
+  "evans-debug": [
+    [
+      "Ba lời giải thích cho cùng một cái tên cũ",
+      "@a"
+    ],
+    [
+      "Hai lần gửi dữ liệu kể hai câu chuyện khác nhau",
+      "@e"
+    ],
+    [
+      "Nếu chính lần GET cũng trả về An thì sao?",
+      "@l"
+    ]
+  ],
+  "evans-git-objects": [
+    [
+      "Một bài viết nằm ở đâu trong kho Git?",
+      "@a"
+    ],
+    [
+      "Thử với hai bản hướng dẫn giống hệt nhau",
+      "@e"
+    ],
+    [
+      "Vì sao đôi khi Git lại báo xóa rồi thêm?",
+      "@l"
+    ]
+  ],
+  "hotz-scheduling": [
+    [
+      "Sáu mili giây nằm ở đâu?",
+      "@a"
+    ],
+    [
+      "Một giới hạn mà chia việc không thể vượt qua",
+      "@e"
+    ],
+    [
+      "Chọn lịch bằng phép đo nào?",
+      "@l"
+    ]
+  ],
+  "hotz-dependencies": [
+    [
+      "Từ câu hỏi của người dùng tới bộ xử lý",
+      "@a"
+    ],
+    [
+      "Hai đoạn mã cùng ngắn, hậu quả khi xóa lại rất khác",
+      "@e"
+    ],
+    [
+      "Khi nào nên dừng việc rút gọn?",
       "@l"
     ]
   ]

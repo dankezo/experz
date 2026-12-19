@@ -2887,5 +2887,1661 @@
     "via": "https://ir.spacex.com/events/",
     "title": "Elon Musk & Ron Baron · Interview",
     "date": null
+  },
+  {
+    "id": "zhao-e0cf9d2101f7",
+    "person": "jacky-zhao",
+    "title": "Making Eg-walker even faster",
+    "url": "https://jzhao.xyz/posts/eg-strider",
+    "date": "2026-10-25",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-16f145abe774",
+    "person": "jacky-zhao",
+    "title": "Free the models: Harness design at the frontier",
+    "url": "https://frontier.replit.com/free-the-models/",
+    "date": "2026-09-29",
+    "via": "https://frontier.replit.com/author/jacky-zhao/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-11086f83a3f4",
+    "person": "anthony-fu",
+    "title": "Pluggable, Extensible, and Playful DevTools",
+    "url": "https://antfu.me/posts/pluggable-extensible-playful-devtools",
+    "date": "2026-09-16",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-a6e129485948",
+    "person": "anthony-fu",
+    "title": "Ecosystem Sponsorship Forwarding",
+    "url": "https://antfu.me/posts/ecosystem-sponsorship-forwarding",
+    "date": "2026-08-25",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-5f7ed84b2df3",
+    "person": "jacky-zhao",
+    "title": "Building race telemetry for a '92 Honda Accord",
+    "url": "https://jzhao.xyz/posts/24h-lemons-telem",
+    "date": "2026-03-23",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-f197d76a1369",
+    "person": "anthony-fu",
+    "title": "Vue Fes Japan — Introducing Vite DevTools",
+    "url": "https://talks.antfu.me/2025/vuefes",
+    "date": "2025-10-25",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-d7a0b50c2111",
+    "person": "anthony-fu",
+    "title": "ViteConf — Introducing Vite DevTools",
+    "url": "https://www.youtube.com/watch?v=tVd0JeSr8kg",
+    "date": "2025-10-09",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-00d0c2c0260d",
+    "person": "anthony-fu",
+    "title": "SquiggleConf — Make Tools People Love",
+    "url": "https://talks.antfu.me/2025/squiggleconf",
+    "date": "2025-09-18",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-4147e446d6d4",
+    "person": "anthony-fu",
+    "title": "COSCUP — Anthony's Road to Open Source - Part 3 Yak Shaving",
+    "url": "https://www.youtube.com/watch?v=Hx4ubZxxQJg",
+    "date": "2025-08-10",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-b9b24843f42a",
+    "person": "anthony-fu",
+    "title": "VueConf China — Introducing Vite DevTools",
+    "url": "https://talks.antfu.me/2025/vueconf-china",
+    "date": "2025-07-12",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-45a48e3b5438",
+    "person": "anthony-fu",
+    "title": "v-tokyo — Vue と WebComponents で作る Agnostic UI",
+    "url": "https://talks.antfu.me/2025/v-tokyo",
+    "date": "2025-06-13",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-85cddced296b",
+    "person": "anthony-fu",
+    "title": "TSKaigi — ESLint One for All Made Easy",
+    "url": "https://www.youtube.com/watch?v=12njGF7etuo",
+    "date": "2025-05-23",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-7d44495b549c",
+    "person": "anthony-fu",
+    "title": "Photos Page",
+    "url": "https://antfu.me/posts/photos-page",
+    "date": "2025-03-12",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-5964bca872d5",
+    "person": "anthony-fu",
+    "title": "Async, Sync, in Between",
+    "url": "https://antfu.me/posts/async-sync-in-between",
+    "date": "2025-03-03",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-da689d0ce230",
+    "person": "anthony-fu",
+    "title": "Move on to ESM-only",
+    "url": "https://antfu.me/posts/move-on-to-esm-only",
+    "date": "2025-02-05",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-9bd5f72b85b4",
+    "person": "anthony-fu",
+    "title": "Epoch Semantic Versioning",
+    "url": "https://antfu.me/posts/epoch-semver",
+    "date": "2025-01-07",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-79b8572c250e",
+    "person": "anthony-fu",
+    "title": "WebConf Taiwan — ESLint One for All Made Easy",
+    "url": "https://talks.antfu.me/2024/webconf-tw",
+    "date": "2024-12-28",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-ee561af47ba9",
+    "person": "anthony-fu",
+    "title": "FEDAY — ESLint One for All Made Easy",
+    "url": "https://talks.antfu.me/2024/feday",
+    "date": "2024-12-07",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-057ea7691d8b",
+    "person": "anthony-fu",
+    "title": "Introducing Nuxt Icon v1",
+    "url": "https://nuxt.com/blog/nuxt-icon-v1-0",
+    "date": "2024-11-25",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-725d793616bd",
+    "person": "anthony-fu",
+    "title": "Nuxt Nation — Journey to Nuxt Icon",
+    "url": "https://talks.antfu.me/2024/nuxt-nation/",
+    "date": "2024-11-12",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-f1b5e130a319",
+    "person": "anthony-fu",
+    "title": "Vue Fes Japan — Anthony's Road to Open Source - Part 3 Yak Shaving",
+    "url": "https://www.youtube.com/watch?v=GpRzKOjckoU",
+    "date": "2024-10-19",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "zhao-bc8444cb560b",
+    "person": "jacky-zhao",
+    "title": "Shell2: 200× faster, persisted, multiplayer-native Shells",
+    "url": "https://frontier.replit.com/shell2/",
+    "date": "2024-10-11",
+    "via": "https://frontier.replit.com/author/jacky-zhao/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-529f9407d898",
+    "person": "anthony-fu",
+    "title": "VueConf Shenzhen — Anthony's Road to Open Source - Part 3 Yak Shaving",
+    "url": "https://talks.antfu.me/2024/vueconf-shenzhen",
+    "date": "2024-07-06",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-557fde237e96",
+    "person": "anthony-fu",
+    "title": "React Summit — Anthony's Road to Open Source - Part 1 The Set Theory",
+    "url": "https://talks.antfu.me/2024/react-summit",
+    "date": "2024-06-14",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-6b7d1312cbaa",
+    "person": "anthony-fu",
+    "title": "JS Nation — ESLint One for All Made Easy",
+    "url": "https://talks.antfu.me/2024/jsnation",
+    "date": "2024-06-13",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-0c8a56c5b58b",
+    "person": "anthony-fu",
+    "title": "CityJS Athens — ESLint One for All Made Easy",
+    "url": "https://www.youtube.com/watch?v=W26P4ss059E",
+    "date": "2024-06-08",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-6fcc3337dfe9",
+    "person": "anthony-fu",
+    "title": "Frontend Nation — Anthony's Road to Open Source - Part 2 The Progressive Path",
+    "url": "https://www.youtube.com/watch?v=YbyXsi4TPtc",
+    "date": "2024-06-01",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-c7f32d454ed1",
+    "person": "anthony-fu",
+    "title": "Initiative on Sponsorship Forwarding",
+    "url": "https://antfu.me/posts/sponsorship-forwarding",
+    "date": "2024-04-20",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-4b83e932c098",
+    "person": "anthony-fu",
+    "title": "Refreshed Nuxt ESLint Integrations",
+    "url": "https://nuxt.com/blog/eslint-module",
+    "date": "2024-04-10",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-309d320ca4c9",
+    "person": "anthony-fu",
+    "title": "Introducing ESLint Config Inspector",
+    "url": "https://eslint.org/blog/2024/04/eslint-config-inspector/",
+    "date": "2024-04-05",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-f67695678e43",
+    "person": "anthony-fu",
+    "title": "React Paris — Anthony's Road to Open Source - Part 1 The Set Theory",
+    "url": "https://www.youtube.com/watch?v=7JRa9S4aEEI",
+    "date": "2024-03-22",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-14a31633f136",
+    "person": "anthony-fu",
+    "title": "Mental Health in Open Source",
+    "url": "https://antfu.me/posts/mental-health-oss",
+    "date": "2024-03-16",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-662e74c13ca7",
+    "person": "anthony-fu",
+    "title": "The Evolution of Shiki v1.0",
+    "url": "https://nuxt.com/blog/shiki-v1",
+    "date": "2024-03-11",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-7133555a45f1",
+    "person": "anthony-fu",
+    "title": "Vue Amsterdam — Anthony's Road to Open Source - Part 2 The Progressive Path",
+    "url": "https://www.youtube.com/watch?v=67Pha7sZ6l0",
+    "date": "2024-02-29",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-d5ba9d228a39",
+    "person": "anthony-fu",
+    "title": "Nuxt Devtools v1.0",
+    "url": "https://nuxt.com/blog/nuxt-devtools-v1-0",
+    "date": "2023-11-13",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-bf2d2bcac7ef",
+    "person": "anthony-fu",
+    "title": "Vue Fes Japan — Anthony's Road to Open Source - Part 1 The Set Theory",
+    "url": "https://www.youtube.com/watch?v=8z2ZZFEsnQk",
+    "date": "2023-10-28",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-b70a202d36b8",
+    "person": "anthony-fu",
+    "title": "Nuxt Nation — Now, and the Future of Nuxt Devtools",
+    "url": "https://www.youtube.com/watch?v=E6kTiIbU3N8",
+    "date": "2023-10-18",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-54eb23f29d80",
+    "person": "anthony-fu",
+    "title": "ViteConf — Anthony's Road to Open Source - Part 1 The Set Theory",
+    "url": "https://www.youtube.com/watch?v=NJbCfAKtxUI",
+    "date": "2023-10-05",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "zhao-cc6f19e94042",
+    "person": "jacky-zhao",
+    "title": "The Digital Spaces We Want · Spencer Chang & Jacky Zhao",
+    "url": "https://campfire.we-b.site/",
+    "date": "2023-08-31",
+    "via": "https://jzhao.xyz/thoughts/craft",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-229536cd5566",
+    "person": "anthony-fu",
+    "title": "Animated SVG Logo",
+    "url": "https://antfu.me/posts/animated-svg-logo",
+    "date": "2023-07-19",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-47a247215569",
+    "person": "anthony-fu",
+    "title": "Stable Diffusion QR Code 101",
+    "url": "https://antfu.me/posts/ai-qrcode-101",
+    "date": "2023-07-10",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-d6bb481483c9",
+    "person": "anthony-fu",
+    "title": "Refining AI Generated QR Code",
+    "url": "https://antfu.me/posts/ai-qrcode-refine",
+    "date": "2023-06-30",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-403b63084ea7",
+    "person": "anthony-fu",
+    "title": "Stylistic QR Code with Stable Diffusion",
+    "url": "https://antfu.me/posts/ai-qrcode",
+    "date": "2023-06-25",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-c7f053c01658",
+    "person": "anthony-fu",
+    "title": "StrasbourgJS — Developer Experience with Nuxt",
+    "url": "https://www.youtube.com/watch?v=brXZw4HQBGY",
+    "date": "2023-05-25",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-74bceef14d1b",
+    "person": "anthony-fu",
+    "title": "GitHub Maintainer Summit — How I Manage GitHub Notifications",
+    "url": "https://www.youtube.com/watch?v=gu-0b6KCf80",
+    "date": "2023-05-17",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-1e2ed83f81ce",
+    "person": "anthony-fu",
+    "title": "Sliding Enter Animation",
+    "url": "https://antfu.me/posts/sliding-enter-animation",
+    "date": "2023-05-07",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-d329773dde33",
+    "person": "anthony-fu",
+    "title": "Introducing Nuxt Devtools",
+    "url": "https://nuxt.com/blog/introducing-nuxt-devtools",
+    "date": "2023-03-27",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-da8f8f80ff8d",
+    "person": "anthony-fu",
+    "title": "Vue Amsterdam — Developer Experience with Nuxt",
+    "url": "https://www.youtube.com/watch?v=W6hhU-Ws2Rg",
+    "date": "2023-02-09",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-1d59c7075e6b",
+    "person": "anthony-fu",
+    "title": "VueConf China — VueUse 最佳实践",
+    "url": "https://talks.antfu.me/2022/vueuse-best-practice/",
+    "date": "2022-12-10",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "zhao-5353589a046b",
+    "person": "jacky-zhao",
+    "title": "Agentic Computing",
+    "url": "https://jzhao.xyz/posts/agentic-computing",
+    "date": "2022-11-29",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-3e8248b29852",
+    "person": "jacky-zhao",
+    "title": "Building a BFT JSON CRDT",
+    "url": "https://jzhao.xyz/posts/bft-json-crdt",
+    "date": "2022-11-16",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-9977ee7cdbc2",
+    "person": "anthony-fu",
+    "title": "Vue Fes Japan — Patterns of VueUse",
+    "url": "https://talks.antfu.me/2022/patterns-vueuse/",
+    "date": "2022-10-16",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-71596ec7bfb9",
+    "person": "anthony-fu",
+    "title": "ViteConf — Vite, the on-demand DX",
+    "url": "https://www.youtube.com/watch?v=qXZzXvyqPpc",
+    "date": "2022-10-11",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-f8a930a236b8",
+    "person": "anthony-fu",
+    "title": "Dev SSR on Nuxt with Vite",
+    "url": "https://antfu.me/posts/dev-ssr-on-nuxt",
+    "date": "2022-10-04",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-9687a1762045",
+    "person": "anthony-fu",
+    "title": "Why I don't use Prettier",
+    "url": "https://antfu.me/posts/why-not-prettier",
+    "date": "2022-10-01",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-0e0ef550d480",
+    "person": "jacky-zhao",
+    "title": "On Digital Identity",
+    "url": "https://jzhao.xyz/posts/digital-identity",
+    "date": "2022-07-16",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-0dab0d3ff5c1",
+    "person": "jacky-zhao",
+    "title": "Towards Data Neutrality",
+    "url": "https://jzhao.xyz/posts/towards-data-neutrality",
+    "date": "2022-07-14",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-e10b5ecdd53b",
+    "person": "jacky-zhao",
+    "title": "Open Source and Politics",
+    "url": "https://jzhao.xyz/posts/open-source-and-politics",
+    "date": "2022-06-29",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-3ae683d65683",
+    "person": "anthony-fu",
+    "title": "Why Reproductions are Required",
+    "url": "https://antfu.me/posts/why-reproductions-are-required",
+    "date": "2022-05-30",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-4da522ae11d5",
+    "person": "anthony-fu",
+    "title": "Vue.js Nation — Introduction to Vitest",
+    "url": "https://talks.antfu.me/2022/vue-nation",
+    "date": "2022-01-26",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-cb073f8c9dab",
+    "person": "anthony-fu",
+    "title": "Ship ESM & CJS in one Package",
+    "url": "https://antfu.me/posts/publish-esm-and-cjs",
+    "date": "2021-11-29",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-14a753864be2",
+    "person": "anthony-fu",
+    "title": "Icons in Pure CSS",
+    "url": "https://antfu.me/posts/icons-in-pure-css",
+    "date": "2021-10-31",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-55e5e72f9897",
+    "person": "anthony-fu",
+    "title": "Reimagine Atomic CSS",
+    "url": "https://antfu.me/posts/reimagine-atomic-css",
+    "date": "2021-10-26",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-91ba2eb3dc4d",
+    "person": "anthony-fu",
+    "title": "Vue.js Live — New Ways to Vue",
+    "url": "https://www.youtube.com/watch?v=CyaJLrqE9tc",
+    "date": "2021-10-20",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-56307b9b08e1",
+    "person": "anthony-fu",
+    "title": "{ Laravel x Vue } Conf Taiwan — New Ways to Vue",
+    "url": "https://talks.antfu.me/2021/laravel-vue-taiwan",
+    "date": "2021-10-17",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-85f62e21a151",
+    "person": "anthony-fu",
+    "title": "Journey with Icons Continues",
+    "url": "https://antfu.me/posts/journey-with-icons-continues",
+    "date": "2021-09-10",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-0edb22c13ae2",
+    "person": "jacky-zhao",
+    "title": "Networked Thought",
+    "url": "https://jzhao.xyz/posts/networked-thought",
+    "date": "2021-07-22",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-356fd5d98898",
+    "person": "anthony-fu",
+    "title": "Async with Composition API",
+    "url": "https://antfu.me/posts/async-with-composition-api",
+    "date": "2021-07-16",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-7633188a1bec",
+    "person": "jacky-zhao",
+    "title": "Hacking the Hackathon",
+    "url": "https://jzhao.xyz/posts/hackathons",
+    "date": "2021-07-01",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-e0dfa81fb7ea",
+    "person": "anthony-fu",
+    "title": "VueConf China — Composable Vue",
+    "url": "https://talks.antfu.me/2021/vueconf-china",
+    "date": "2021-05-22",
+    "via": "https://antfu.me/talks",
+    "kind": "slides"
+  },
+  {
+    "id": "fu-c8a672359e43",
+    "person": "anthony-fu",
+    "title": "About Yak Shaving",
+    "url": "https://antfu.me/posts/about-yak-shaving",
+    "date": "2021-05-19",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-45001261233e",
+    "person": "jacky-zhao",
+    "title": "Framing and Context Collapse",
+    "url": "https://jzhao.xyz/posts/context-collapse",
+    "date": "2021-05-08",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-197c14d8a05e",
+    "person": "anthony-fu",
+    "title": "VueDay — Composable Vue",
+    "url": "https://www.youtube.com/watch?v=IMJjP6edHd0",
+    "date": "2021-04-28",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-f577e7d78863",
+    "person": "anthony-fu",
+    "title": "Vue Beijing — Develop with Vite",
+    "url": "https://www.youtube.com/watch?v=xx8gEHet6n8",
+    "date": "2021-03-28",
+    "via": "https://antfu.me/talks",
+    "kind": "video"
+  },
+  {
+    "id": "fu-2cdc4fd749e2",
+    "person": "anthony-fu",
+    "title": "Reflection of Speaking in Public",
+    "url": "https://antfu.me/posts/reflection-of-speaking-in-public",
+    "date": "2021-03-27",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-0fb013a55c49",
+    "person": "anthony-fu",
+    "title": "Windi CSS and Tailwind JIT",
+    "url": "https://antfu.me/posts/windicss-and-tailwind-jit",
+    "date": "2021-03-18",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-6f07612d739d",
+    "person": "anthony-fu",
+    "title": "Typed Provide and Inject in Vue",
+    "url": "https://antfu.me/posts/typed-provide-and-inject-in-vue",
+    "date": "2021-03-05",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-028fc781644a",
+    "person": "jacky-zhao",
+    "title": "A case for funding Open Source",
+    "url": "https://jzhao.xyz/posts/paid-open-source",
+    "date": "2021-02-27",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-43a615e2dacb",
+    "person": "jacky-zhao",
+    "title": "Digital Gardening",
+    "url": "https://jzhao.xyz/posts/digital-gardening",
+    "date": "2021-01-31",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-99b80493e752",
+    "person": "anthony-fu",
+    "title": "Rewrite in Vite",
+    "url": "https://antfu.me/posts/rewrite-in-vite",
+    "date": "2021-01-31",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-14c793d4b17c",
+    "person": "jacky-zhao",
+    "title": "Collaborative Thinking",
+    "url": "https://jzhao.xyz/posts/collaborative-thinking",
+    "date": "2020-12-28",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-fbcb64b5ee26",
+    "person": "jacky-zhao",
+    "title": "Humanistic AGI",
+    "url": "https://jzhao.xyz/posts/agi",
+    "date": "2020-11-03",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-11aab5974e66",
+    "person": "anthony-fu",
+    "title": "Destructuring... with object or array?",
+    "url": "https://antfu.me/posts/destructuring-with-object-or-array",
+    "date": "2020-10-21",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-69a6f6a999f2",
+    "person": "anthony-fu",
+    "title": "滨江前端沙龙 — import { reactive } from 'vue'",
+    "url": "https://antfu.me/posts/binfe-2020-zh",
+    "date": "2020-09-26",
+    "via": "https://antfu.me/talks",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-a11a7b1fe423",
+    "person": "anthony-fu",
+    "title": "Watch with @vue/reactivity",
+    "url": "https://antfu.me/posts/watch-with-reactivity",
+    "date": "2020-09-18",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-f90a5c4ef22c",
+    "person": "jacky-zhao",
+    "title": "On AI's 'Bias Bug'",
+    "url": "https://jzhao.xyz/posts/bias-bug",
+    "date": "2020-08-29",
+    "via": "https://jzhao.xyz/posts/",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-19fa30dca9e7",
+    "person": "anthony-fu",
+    "title": "Journey with Icons",
+    "url": "https://antfu.me/posts/journey-with-icons",
+    "date": "2020-08-16",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-1b5e2f94d205",
+    "person": "anthony-fu",
+    "title": "Make Libraries Working with Vue 2 and 3",
+    "url": "https://antfu.me/posts/make-libraries-working-with-vue-2-and-3",
+    "date": "2020-07-01",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-a5065bb087ec",
+    "person": "anthony-fu",
+    "title": "Vue 3 Migration Notes",
+    "url": "https://antfu.me/posts/vue-3-notes",
+    "date": "2020-07-01",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "fu-46fc3fd01b26",
+    "person": "anthony-fu",
+    "title": "Type Inferencing in Vue",
+    "url": "https://antfu.me/posts/type-inferencing-in-vue",
+    "date": "2020-06-28",
+    "via": "https://antfu.me/posts",
+    "kind": "writing"
+  },
+  {
+    "id": "zhao-f4de6dbaf291",
+    "person": "jacky-zhao",
+    "title": "React in an hour or your money back",
+    "url": "https://www.youtube.com/watch?v=1PFXBpJjjoc",
+    "date": null,
+    "via": "https://jzhao.xyz/thoughts/craft",
+    "kind": "video"
+  },
+  {
+    "id": "zhao-b5774c42ac8f",
+    "person": "jacky-zhao",
+    "title": "Intro to Docker",
+    "url": "https://www.youtube.com/watch?v=ONNQ5EDhXUk",
+    "date": null,
+    "via": "https://jzhao.xyz/thoughts/craft",
+    "kind": "video"
+  },
+  {
+    "id": "evans-6f15f8e19411",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
+    "via": "https://jvns.ca/",
+    "title": "Some more things about Django I've been enjoying",
+    "date": "2026-07-21"
+  },
+  {
+    "id": "evans-34111744bc3b",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/",
+    "via": "https://jvns.ca/",
+    "title": "Learning a few things about running SQLite",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "evans-17dceae0d030",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/",
+    "via": "https://jvns.ca/",
+    "title": "Moving away from Tailwind, and learning to structure my CSS",
+    "date": "2026-05-15"
+  },
+  {
+    "id": "evans-737867704797",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/05/02/testing-vue-components-in-the-browser/",
+    "via": "https://jvns.ca/",
+    "title": "Testing Vue components in the browser",
+    "date": "2026-05-02"
+  },
+  {
+    "id": "evans-d55372f2afb3",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/02/18/man-pages/",
+    "via": "https://jvns.ca/",
+    "title": "Notes on clarifying man pages",
+    "date": "2026-02-18"
+  },
+  {
+    "id": "evans-8f2e7ce9fe74",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/",
+    "via": "https://jvns.ca/",
+    "title": "Some notes on starting to use Django",
+    "date": "2026-01-27"
+  },
+  {
+    "id": "evans-ab76e494f469",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2026/01/08/a-data-model-for-git/",
+    "via": "https://jvns.ca/",
+    "title": "A data model for Git (and other docs updates)",
+    "date": "2026-01-08"
+  },
+  {
+    "id": "evans-a8237e8a65c5",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2025/06/24/new-zine--the-secret-rules-of-the-terminal/",
+    "via": "https://jvns.ca/",
+    "title": "New zine: The Secret Rules of the Terminal",
+    "date": null
+  },
+  {
+    "id": "evans-726fba19a1e2",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/12/04/mounting-git-commits-as-folders-with-nfs/",
+    "via": "https://jvns.ca/",
+    "title": "Mounting git commits as folders with NFS",
+    "date": null
+  },
+  {
+    "id": "evans-53b8415c4859",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2021/04/16/notes-on-debugging-puzzles/",
+    "via": "https://jvns.ca/",
+    "title": "Notes on building debugging puzzles",
+    "date": null
+  },
+  {
+    "id": "evans-dd1e7b498e90",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/04/10/notes-on-git-error-messages/",
+    "via": "https://jvns.ca/",
+    "title": "Notes on git's error messages",
+    "date": null
+  },
+  {
+    "id": "evans-269d0bf2da12",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/03/28/git-poll-results/",
+    "via": "https://jvns.ca/",
+    "title": "Some Git poll results",
+    "date": null
+  },
+  {
+    "id": "evans-cf27f4176106",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/03/22/the-current-branch-in-git/",
+    "via": "https://jvns.ca/",
+    "title": "The \"current branch\" in git",
+    "date": null
+  },
+  {
+    "id": "evans-f848d4acdce9",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/03/08/how-head-works-in-git/",
+    "via": "https://jvns.ca/",
+    "title": "How HEAD works in git",
+    "date": null
+  },
+  {
+    "id": "evans-bc63c4d214d6",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/02/16/popular-git-config-options/",
+    "via": "https://jvns.ca/",
+    "title": "Popular git config options",
+    "date": null
+  },
+  {
+    "id": "evans-eaefb9447cdd",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/02/01/dealing-with-diverged-git-branches/",
+    "via": "https://jvns.ca/",
+    "title": "Dealing with diverged git branches",
+    "date": null
+  },
+  {
+    "id": "evans-aec77d2bad46",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/01/26/inside-git/",
+    "via": "https://jvns.ca/",
+    "title": "Inside .git",
+    "date": null
+  },
+  {
+    "id": "evans-7e7370467d6e",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/01/05/do-we-think-of-git-commits-as-diffs--snapshots--or-histories/",
+    "via": "https://jvns.ca/",
+    "title": "Do we think of git commits as diffs, snapshots, and/or histories?",
+    "date": null
+  },
+  {
+    "id": "evans-9f03fbae8e3b",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/11/23/branches-intuition-reality/",
+    "via": "https://jvns.ca/",
+    "title": "git branches: intuition & reality",
+    "date": null
+  },
+  {
+    "id": "evans-ab8e636b4277",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/11/10/how-cherry-pick-and-revert-work/",
+    "via": "https://jvns.ca/",
+    "title": "How git cherry-pick and revert use 3-way merge",
+    "date": null
+  },
+  {
+    "id": "evans-5273d028bcce",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/11/06/rebasing-what-can-go-wrong-/",
+    "via": "https://jvns.ca/",
+    "title": "git rebase: what can go wrong?",
+    "date": null
+  },
+  {
+    "id": "evans-d1e95a4b7a8b",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/11/01/confusing-git-terminology/",
+    "via": "https://jvns.ca/",
+    "title": "Confusing git terminology",
+    "date": null
+  },
+  {
+    "id": "evans-6a51846bb8b7",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2023/10/20/some-miscellaneous-git-facts/",
+    "via": "https://jvns.ca/",
+    "title": "Some miscellaneous git facts",
+    "date": null
+  },
+  {
+    "id": "evans-93fcd0ba94dc",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2024/04/25/new-zine--how-git-works-/",
+    "via": "https://jvns.ca/",
+    "title": "New zine: How Git Works!",
+    "date": "2024-06-03"
+  },
+  {
+    "id": "evans-1328bb516c43",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2022/12/21/new-zine--the-pocket-guide-to-debugging/",
+    "via": "https://jvns.ca/",
+    "title": "New zine: The Pocket Guide to Debugging",
+    "date": "2022-12-21"
+  },
+  {
+    "id": "evans-4b8c6f21b548",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2015/04/14/strace-zine/",
+    "via": "https://jvns.ca/",
+    "title": "A zine about strace",
+    "date": null
+  },
+  {
+    "id": "evans-397d67f50f43",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2019/08/30/git-exercises--navigate-a-repository/",
+    "via": "https://jvns.ca/",
+    "title": "git exercises: navigate a repository",
+    "date": null
+  },
+  {
+    "id": "evans-1da4a1aa84d9",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2019/09/13/a-year-explaining-computer-things/",
+    "via": "https://jvns.ca/",
+    "title": "Taking a year to explain computer things",
+    "date": "2019-09-13"
+  },
+  {
+    "id": "evans-0cbc35ef2f2d",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/",
+    "via": "https://jvns.ca/",
+    "title": "A debugging manifesto",
+    "date": null
+  },
+  {
+    "id": "evans-1e8b173ac3f0",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2022/12/07/tips-for-analyzing-logs/",
+    "via": "https://jvns.ca/",
+    "title": "Tips for analyzing logs",
+    "date": null
+  },
+  {
+    "id": "evans-37b5447a12c7",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2021/09/16/debugging-in-a-repl-is-fun/",
+    "via": "https://jvns.ca/",
+    "title": "Debugging by starting a REPL at a breakpoint is fun",
+    "date": null
+  },
+  {
+    "id": "evans-0b0846a108fc",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2021/06/08/reasons-why-bugs-might-feel-impossible/",
+    "via": "https://jvns.ca/",
+    "title": "Reasons why bugs might feel \"impossible\"",
+    "date": null
+  },
+  {
+    "id": "evans-8a4a0acbd4ac",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/debugging-attitude-matters/",
+    "via": "https://jvns.ca/",
+    "title": "When debugging, your attitude matters",
+    "date": null
+  },
+  {
+    "id": "evans-84aac27f9194",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2019/06/23/a-few-debugging-resources/",
+    "via": "https://jvns.ca/",
+    "title": "What does debugging a program look like?",
+    "date": null
+  },
+  {
+    "id": "evans-22e713b22f64",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2015/11/22/how-i-got-better-at-debugging/",
+    "via": "https://jvns.ca/",
+    "title": "How I got better at debugging",
+    "date": null
+  },
+  {
+    "id": "evans-fd4a6e4beaa2",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2013/12/28/coding-strategies/",
+    "via": "https://jvns.ca/",
+    "title": "Coding strategies",
+    "date": null
+  },
+  {
+    "id": "evans-bcd2d40e1e4e",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2021/11/17/debugging-a-weird--file-not-found--error/",
+    "via": "https://jvns.ca/",
+    "title": "Debugging a weird 'file not found' error",
+    "date": null
+  },
+  {
+    "id": "evans-c30205c9c5d6",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/02/19/profiler-week-6-7--more-experiments--and-a--record--subcommand-/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 6/7: more experiments, and a `report` subcommand!",
+    "date": null
+  },
+  {
+    "id": "evans-3406d05f92f9",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/02/06/profiler-week-5/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 5: Mac support, experiments profiling memory allocations",
+    "date": null
+  },
+  {
+    "id": "evans-3b3211ca1f27",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/01/29/profiler-week-4/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 4: callgrind support, containers, Mac progress!",
+    "date": null
+  },
+  {
+    "id": "evans-d8e929324258",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/01/22/profiler-week-3--refactoring--better-testing--and-an-alpha-release/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 3: refactoring, better testing, and an alpha release!",
+    "date": null
+  },
+  {
+    "id": "evans-fa1179a7a05d",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/01/15/profiler-week-2--support-for-1-9-3----2-5-0--and-line-numbers/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 2: support for 1.9.3 -> 2.5.0, and line numbers!",
+    "date": null
+  },
+  {
+    "id": "evans-c879becf9da5",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2018/01/08/profiler-week-1--testing---handling-stripped-binaries/",
+    "via": "https://jvns.ca/",
+    "title": "Profiler week 1: testing & profiling stripped binaries",
+    "date": null
+  },
+  {
+    "id": "evans-0c036ec2c8c9",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2017/12/17/how-do-ruby---python-profilers-work-/",
+    "via": "https://jvns.ca/",
+    "title": "How do Ruby & Python profilers work?",
+    "date": null
+  },
+  {
+    "id": "hotz-60d13be11322",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Get in losers, we're building AI",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "hotz-539aea188642",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/07/12/i-love-llms.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "I love LLMs, I hate hype",
+    "date": "2026-07-12"
+  },
+  {
+    "id": "hotz-55db3f7a0e2c",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/07/11/ai-2040.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "AI 2040 and the Cult of Intelligence",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "hotz-eaacf2573945",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/05/20/what-will-better-mean.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "What will better AI mean?",
+    "date": "2026-05-20"
+  },
+  {
+    "id": "hotz-1d565232071b",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/04/22/ai-has-no-moat.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "AI has no moat",
+    "date": "2026-04-22"
+  },
+  {
+    "id": "hotz-2c20246083ca",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/03/31/free-intelligence.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Closed Source AI = Neofeudalism",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "hotz-218d59763fcf",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/03/11/running-69-agents.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Every minute you aren't running 69 agents, you are falling behind",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "hotz-e259be9c2bd6",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/02/15/tiny-corp-product.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "tiny corp's product -- a training box",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "hotz-54ead6b3c323",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/01/26/own-a-zettaflop.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Will I ever own a zettaflop?",
+    "date": "2026-01-26"
+  },
+  {
+    "id": "hotz-9b3b5dacf920",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/12/18/computer-use-models.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Computer Use Models",
+    "date": "2025-12-18"
+  },
+  {
+    "id": "hotz-e8ea272ed4db",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/11/29/bikeshedding-or-laptop.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Bikeshedding, or why I want to build a laptop",
+    "date": "2025-11-29"
+  },
+  {
+    "id": "hotz-a3c4f172ebb0",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/11/28/replacing-my-macbook.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Replacing my MacBook",
+    "date": "2025-11-28"
+  },
+  {
+    "id": "hotz-66a3d7c4ad96",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/09/12/ai-coding.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "AI Coding",
+    "date": "2025-09-12"
+  },
+  {
+    "id": "hotz-7a0c0d364ff9",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/03/24/tragic-intel.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "The Tragic Case of Intel AI",
+    "date": "2025-03-24"
+  },
+  {
+    "id": "hotz-93d3020e30ca",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/03/08/AMD-YOLO.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "AMD YOLO",
+    "date": "2025-03-08"
+  },
+  {
+    "id": "hotz-454b3cc4c6d2",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2024/03/27/where-the-bitter-lesson-ends.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Where the Bitter Lesson ends",
+    "date": "2024-03-27"
+  },
+  {
+    "id": "hotz-d1de8754b1ac",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2024/02/26/the-worlds-computer.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "The World's Computer",
+    "date": "2024-02-26"
+  },
+  {
+    "id": "hotz-8c1a248b7780",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2024/01/30/cruise.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Cruise",
+    "date": "2024-01-30"
+  },
+  {
+    "id": "hotz-5b447f12c479",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2023/11/18/imitation-learning.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Imitation Learning",
+    "date": "2023-11-18"
+  },
+  {
+    "id": "hotz-4448c391d401",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2023/08/08/a-really-big-computer.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "A Really Big Computer",
+    "date": "2023-08-08"
+  },
+  {
+    "id": "hotz-196c11b380ac",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2023/06/07/a-dive-into-amds-drivers.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "A dive into the AMD driver workflow",
+    "date": "2023-06-07"
+  },
+  {
+    "id": "hotz-d2061144752f",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2023/05/24/the-tiny-corp-raised-5M.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "the tiny corp raised $5.1M",
+    "date": "2023-05-24"
+  },
+  {
+    "id": "hotz-93d6650c7d4b",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2023/04/26/a-person-of-compute.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "A Person of Compute",
+    "date": "2023-04-26"
+  },
+  {
+    "id": "hotz-815d61b43b52",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2022/09/03/on-device-learning.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "On Device Learning",
+    "date": "2022-09-03"
+  },
+  {
+    "id": "hotz-9b5fd507eefc",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2022/02/17/brain-flops.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "Brain FLOPS",
+    "date": "2022-02-17"
+  },
+  {
+    "id": "hotz-4578e184e03d",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2021/12/12/a-correction-on-ai-chips.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "A Correction on my AI chip thoughts",
+    "date": "2021-12-12"
+  },
+  {
+    "id": "hotz-ac11688aa1e7",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2021/06/13/a-breakdown-of-ai-chip-companies.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "A Breakdown of AI Chip Companies",
+    "date": "2021-06-13"
+  },
+  {
+    "id": "hotz-8e55b9c001bf",
+    "person": "george-hotz",
+    "kind": "writing",
+    "url": "https://geohot.github.io/blog/jekyll/update/2021/02/28/the-ai-control-problem.html",
+    "via": "https://geohot.github.io/blog/",
+    "title": "The AI Control Problem",
+    "date": "2021-02-28"
+  },
+  {
+    "id": "evans-first-decade",
+    "person": "julia-evans",
+    "kind": "writing",
+    "url": "https://jvns.ca/blog/2015/02/17/how-i-learned-to-program-in-10-years/",
+    "via": "https://jvns.ca/blog/2015/02/17/how-i-learned-to-program-in-10-years/",
+    "title": "How I learned to program in 10 years",
+    "date": "2015-02-17"
+  },
+  {
+    "id": "evans-38bbb3d0a9fd",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=30YWsGDr8mA",
+    "via": "https://jvns.ca/talks/",
+    "title": "Making Hard Things Easy",
+    "date": null
+  },
+  {
+    "id": "evans-4ec8d846eec1",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=tsxjNsFu_2g",
+    "via": "https://jvns.ca/talks/",
+    "title": "Learning DNS in 10 years",
+    "date": null
+  },
+  {
+    "id": "evans-23c99bf41e0a",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=obB2IvCv-K0",
+    "via": "https://jvns.ca/talks/",
+    "title": "High Reliability Infrastructure Migrations",
+    "date": null
+  },
+  {
+    "id": "evans-3ed09285d308",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://vimeo.com/290376045",
+    "via": "https://jvns.ca/talks/",
+    "title": "Build impossible programs",
+    "date": null
+  },
+  {
+    "id": "evans-3c77545b1241",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=o6wWSPxYueU",
+    "via": "https://jvns.ca/talks/",
+    "title": "Building a Ruby profiler",
+    "date": null
+  },
+  {
+    "id": "evans-5f644f90d960",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=qj2j93L9564",
+    "via": "https://jvns.ca/talks/",
+    "title": "So you want to be a wizard",
+    "date": null
+  },
+  {
+    "id": "evans-b4f89ca9a059",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=HfD9IMZ9rKY",
+    "via": "https://jvns.ca/talks/",
+    "title": "A swiss army knife of debugging tools",
+    "date": null
+  },
+  {
+    "id": "evans-63c3829cdca5",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ftQfpAeyxPo",
+    "via": "https://jvns.ca/talks/",
+    "title": "Learning systems programming with Rust",
+    "date": null
+  },
+  {
+    "id": "evans-47eaf1bea804",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5v6o-VsLAew",
+    "via": "https://jvns.ca/talks/",
+    "title": "Systems programming as a swiss army knife",
+    "date": null
+  },
+  {
+    "id": "evans-ac548f48e848",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=0IQlpFWTFbM",
+    "via": "https://jvns.ca/talks/",
+    "title": "You can be a kernel hacker!",
+    "date": null
+  },
+  {
+    "id": "evans-4c7b229cf975",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=4pEHfGKB-OE",
+    "via": "https://jvns.ca/talks/",
+    "title": "Spying on your programs with strace",
+    "date": null
+  },
+  {
+    "id": "evans-08317c8ffac1",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=rEalbu8UGeo",
+    "via": "https://jvns.ca/talks/",
+    "title": "Diving into Open Data with IPython Notebook & Pandas",
+    "date": null
+  },
+  {
+    "id": "hotz-lex-1",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=iwcYp-XT7UI",
+    "via": "https://lexfridman.com/george-hotz/",
+    "title": "George Hotz: Comma.ai, OpenPilot, and Autonomous Vehicles",
+    "date": "2019-08-05"
+  },
+  {
+    "id": "hotz-lex-2",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=_L3gNaAVjQ4",
+    "via": "https://lexfridman.com/george-hotz-2/",
+    "title": "#132 - George Hotz: Hacking the Simulation & Learning to Drive with Neural Nets",
+    "date": "2020-10-21"
+  },
+  {
+    "id": "hotz-lex-3",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=dNrTrx42DGQ",
+    "via": "https://lexfridman.com/george-hotz-3/",
+    "title": "#387 – George Hotz: Tiny Corp, Twitter, AI Safety, Self-Driving, GPT, AGI & God",
+    "date": "2023-06-29"
+  },
+  {
+    "id": "hotz-tour",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-MhwhiReY-s",
+    "via": "https://www.youtube.com/watch?v=-MhwhiReY-s",
+    "title": "A tiny tour through tinygrad",
+    "date": "2022-07-04"
+  },
+  {
+    "id": "hotz-teeny",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=yyHU5SJ-BPA",
+    "via": "https://www.youtube.com/watch?v=yyHU5SJ-BPA",
+    "title": "teenygrad · because tinygrad is 4317 lines now!",
+    "date": null
+  },
+  {
+    "id": "hotz-update",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=uDhu5Asklu8",
+    "via": "https://www.youtube.com/watch?v=uDhu5Asklu8",
+    "title": "Updating teenygrad with the latest from tinygrad",
+    "date": null
+  },
+  {
+    "id": "hotz-torch",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zDwRrhQ9PDc",
+    "via": "https://www.youtube.com/watch?v=zDwRrhQ9PDc",
+    "title": "Working on the tinygrad backend for PyTorch",
+    "date": "2025-02-23"
   }
 ]

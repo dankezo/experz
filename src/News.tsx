@@ -21,6 +21,7 @@ export type Activity = {
   resources?: { url: string; label: string }[];
   study: {
     guide?: string[][];
+    related?: string[];
     analysis: string;
     example: string;
     limit: string;

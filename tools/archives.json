@@ -124,5 +124,41 @@
     "url": "https://lexfridman.com/podcast/",
     "kind": "guest",
     "pattern": "^/mark-zuckerberg(-[0-9]+)?/?$"
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://jzhao.xyz/posts/",
+    "kind": "writing",
+    "pattern": "^/posts/[^/]+"
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://antfu.me/posts",
+    "kind": "writing",
+    "pattern": "^/posts/[^/]+"
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://antfu.me/talks",
+    "kind": "talk",
+    "pattern": "^/posts/[^/]+"
+  },
+  {
+    "person": "julia-evans",
+    "url": "https://jvns.ca/",
+    "kind": "writing",
+    "pattern": "^/blog/"
+  },
+  {
+    "person": "julia-evans",
+    "url": "https://jvns.ca/talks/",
+    "kind": "talk",
+    "pattern": "^/blog/"
+  },
+  {
+    "person": "george-hotz",
+    "url": "https://geohot.github.io/blog/",
+    "kind": "writing",
+    "pattern": "^/blog/.+/[0-9]{4}/"
   }
 ]

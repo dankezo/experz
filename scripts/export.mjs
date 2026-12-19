@@ -259,6 +259,18 @@ const studyIndex = activity.map((a) => {
     url,
     note +
       (video ? "[Video](" + video + "&t=" + s.start + "s)\n" : "") +
+      (s.related || [])
+        .map(
+          (id) =>
+            "\n- [Đọc tiếp · " +
+            bySource.get(id).headline +
+            "](" +
+            root +
+            "#read/" +
+            id +
+            ")\n",
+        )
+        .join("") +
       (a.resources || [])
         .map((r) => "\n- [" + r.label + "](" + r.url + ")\n")
         .join(""),
@@ -271,6 +283,7 @@ const studyIndex = activity.map((a) => {
     source: a.url,
     summary: a.notes.vi,
     locator: a.locator,
+    related: s.related,
     sections: s.guide.map(([heading, body]) => ({
       heading: heading.replace(/^\?/, ""),
       body,

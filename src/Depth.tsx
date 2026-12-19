@@ -1,3 +1,4 @@
+import { GpuExperiment } from "./GpuExperiment";
 import { sourcePlan } from "./source";
 import { SourceReader } from "./SourceReader";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -420,8 +421,11 @@ export function Study({
     );
     if (container && current) container.scrollTop = current.offsetTop - 6;
   }, [at, item.id]);
+  const related = items.filter((a) => s.related?.includes(a.id));
   const more = items
-    .filter((a) => a.person === expert.id && a.id !== item.id)
+    .filter(
+      (a) => a.person === expert.id && a.id !== item.id && !related.includes(a),
+    )
     .sort((a, b) => Number(b.kind === item.kind) - Number(a.kind === item.kind))
     .slice(0, 4);
   const by = "#person/" + item.person;
@@ -563,7 +567,7 @@ export function Study({
             </div>
           </div>
           <div className="studyText" lang="vi">
-            {s.guide?.map(([heading, text]) => {
+            {s.guide?.map(([heading, text], index) => {
               const lines = text.split("\n");
               if (heading.startsWith("?"))
                 return (
@@ -573,8 +577,15 @@ export function Study({
                   </details>
                 );
               return (
-                <section key={heading}>
-                  <h2>{heading}</h2>
+                <section
+                  key={heading}
+                  className={
+                    lines.length === 1 && text.length < 330
+                      ? "briefPassage"
+                      : undefined
+                  }
+                >
+                  <h3>{heading}</h3>
                   {lines.length > 1 &&
                   lines.every((line) => line.includes(" / ")) ? (
                     <div className="tableWrap">
@@ -597,6 +608,10 @@ export function Study({
                         </tbody>
                       </table>
                     </div>
+                  ) : text.includes("\n\n") ? (
+                    text
+                      .split(/\n{2,}/)
+                      .map((paragraph, i) => <p key={i}>{paragraph}</p>)
                   ) : lines.length > 1 ? (
                     <ul>
                       {lines.map((line) => (
@@ -605,6 +620,9 @@ export function Study({
                     </ul>
                   ) : (
                     <p>{text}</p>
+                  )}
+                  {item.id === "musk-tomorrowx-training" && index === 1 && (
+                    <GpuExperiment />
                   )}
                 </section>
               );
@@ -622,6 +640,25 @@ export function Study({
                 ))}
               </div>
             </div>
+          )}
+          {related.length > 0 && (
+            <section className="relatedStudies">
+              <h2>{t.next}</h2>
+              {related.map((a) => (
+                <a key={a.id} href={"#read/" + a.id} className="readNext">
+                  <Thumbnail
+                    video={a.study.video}
+                    base={base}
+                    path={"stories/" + a.id + ".svg"}
+                    width={78}
+                    height={52}
+                    alt=""
+                  />
+                  <span>{lang === "vi" ? a.headline : a.title}</span>
+                  <ArrowRight size={16} />
+                </a>
+              ))}
+            </section>
           )}
           <div className="readerBottom">
             {mark}

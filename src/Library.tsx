@@ -16,7 +16,7 @@ import { words, Story, type Activity } from "./News";
 import { clock, videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
 import appearances from "../data/appearances.json";
-import upcoming from "../data/upcoming.json";
+import { Calendar } from "./EventCalendar";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
 export const archive = library;
@@ -126,53 +126,6 @@ export function ProfileLinks({ list, lang }: { list: Link[]; lang: Lang }) {
         ))}
       </div>
     </details>
-  );
-}
-function Calendar({ p, lang }: { p: Person; lang: Lang }) {
-  const [at, now] = useState(() => new Date());
-  useEffect(() => {
-    const timer = setInterval(() => now(new Date()), 60000);
-    return () => clearInterval(timer);
-  }, []);
-  return (
-    <>
-      {upcoming
-        .filter(
-          (e) =>
-            e.people.includes(p.id) &&
-            e.date >=
-              new Intl.DateTimeFormat("sv-SE", { timeZone: e.timeZone }).format(
-                at,
-              ),
-        )
-        .sort((a, b) => a.date.localeCompare(b.date))
-        .map((e) => (
-          <a
-            key={e.url}
-            className="upcoming"
-            href={e.url}
-            rel="noreferrer"
-            target="_blank"
-          >
-            <CalendarDays size={22} />
-            <div>
-              <small>
-                {labels[lang][1]} ·{" "}
-                {new Date(e.date + "T12:00:00Z").toLocaleDateString(lang, {
-                  dateStyle: "long",
-                  timeZone: "UTC",
-                })}
-              </small>
-              <strong>{e.title}</strong>
-              <span>{e.location}</span>
-            </div>
-            <b>
-              {labels[lang][6]}
-              <ArrowUpRight size={15} />
-            </b>
-          </a>
-        ))}
-    </>
   );
 }
 export function ArchiveReader({

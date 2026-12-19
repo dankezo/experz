@@ -1917,3 +1917,141 @@ button,
     max-width: calc(100% - 25px);
   }
 }
+
+/* Keep the video full width and the editorial copy at reading width. */
+.studyText,
+.studyPage .editorialHeader {
+  max-width: 72ch;
+  margin-inline: auto;
+}
+.studyText h3 {
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.35;
+  text-wrap: balance;
+  margin: 1.65em 0 0.65em;
+  letter-spacing: -0.025em;
+}
+.studyText p {
+  line-height: 1.78;
+  overflow-wrap: anywhere;
+}
+.studyText p + p {
+  margin-top: 1.02em;
+}
+.studyText section.briefPassage {
+  margin: 1.2em 0;
+  line-height: 1.78;
+}
+.studyText .briefPassage h3 {
+  font-size: 1.04em;
+  margin: 0 0 0.24em;
+  letter-spacing: -0.01em;
+}
+.gpuExperiment {
+  margin: 26px 0 0;
+  padding: clamp(14px, 3vw, 26px);
+  background: linear-gradient(120deg, #1b1d29, #17171c);
+  border: 1px solid #333541;
+  border-radius: 16px;
+  font-size: 14px;
+}
+.gpuExperiment figcaption {
+  font-size: 16px;
+  font-weight: 650;
+}
+.gpuExperiment small {
+  color: var(--soft);
+  margin-top: 4px;
+  font-weight: 400;
+}
+.gpuKey,
+.gpuKey span,
+.gpuResult,
+.gpuExperiment label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gpuKey {
+  margin: 20px 0 14px;
+  column-gap: 18px;
+  font-size: 12px;
+  color: #cbccd6;
+}
+.gpuKey span:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.gpuKey span:first-child:before,
+.gpuBar i:first-child {
+  background: #7bddc4;
+}
+.gpuKey span:last-child:before,
+.gpuBar i:last-child {
+  background: repeating-linear-gradient(
+    120deg,
+    #ff966d,
+    #ff966d 4px,
+    #da7951 4px,
+    #da7951 7px
+  );
+}
+.gpuBar {
+  display: grid;
+  grid-template-columns: 48px 1fr 54px;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+.gpuBar > div {
+  display: flex;
+  height: 18px;
+  background: #30313b;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.gpuBar span {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gpuExperiment label {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  justify-content: space-between;
+}
+.gpuExperiment output {
+  font-weight: 700;
+  color: #ffac84;
+}
+.gpuExperiment input {
+  width: 100%;
+  cursor: pointer;
+  accent-color: #ffa57d;
+  min-height: 28px;
+  margin: 0;
+}
+.gpuResult {
+  justify-content: space-between;
+  margin: 8px 0 14px;
+}
+.gpuResult strong {
+  font-size: 18px;
+}
+.gpuResult span {
+  color: #ffbd9c;
+}
+.gpuExperiment button {
+  color: var(--soft);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: 32px;
+}
+.gpuExperiment button:hover {
+  color: white;
+}
