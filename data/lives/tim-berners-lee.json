@@ -1,0 +1,98 @@
+{
+  "person": "tim-berners-lee",
+  "intro": [
+    "Phát minh World Wide Web tại CERN. Ông viết về cách đặt địa chỉ lâu bền, nối dữ liệu giữa các website và trao quyền kiểm soát dữ liệu cho người dùng."
+  ],
+  "early": {
+    "born": "1955-06-08",
+    "place": "London, Anh",
+    "text": "Cả cha lẫn mẹ Berners-Lee đều làm việc trong lĩnh vực máy tính từ rất sớm. Thuở nhỏ ông thích lắp đường tàu mô hình và mạch điều khiển. Khi học vật lý tại Oxford, ông tự ghép một máy tính có màn hình lấy từ tivi cũ.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+      },
+      {
+        "label": "CERN · Proposal",
+        "url": "https://www.w3.org/History/1989/proposal.html"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Giữ tri thức khi người tham gia dự án thay đổi",
+      "period": "1976–1989",
+      "story": "Khi tới CERN, Berners-Lee làm việc trong môi trường mà nhiều nhóm nghiên cứu chỉ gặp nhau trong thời gian ngắn. Một tài liệu cần trỏ được tới người, chương trình hay thiết bị liên quan ngay cả khi chúng nằm trong các hệ thống khác nhau.",
+      "from": 0
+    },
+    {
+      "title": "Từ nguyên mẫu tới tiêu chuẩn",
+      "period": "1990–1994",
+      "story": "Một đường dẫn chỉ có ích khi có máy phục vụ tài liệu và chương trình hiểu được cách yêu cầu tài liệu đó. Berners-Lee viết cả hai đầu để kiểm chứng thiết kế trên hệ thống NeXT.",
+      "from": 2
+    },
+    {
+      "title": "Giữ cho các liên kết có giá trị",
+      "period": "1998–nay",
+      "story": "Một website có thể thay bộ máy phía sau nhiều lần. Với người bên ngoài, địa chỉ là thứ họ lưu lại. Từ vấn đề duy trì địa chỉ tài liệu, Berners-Lee mở rộng sang cách dùng địa chỉ để nhận biết và nối dữ liệu.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "1980",
+      "track": "tech",
+      "title": "Viết ENQUIRE tại CERN",
+      "detail": "Chương trình cho phép ghi các mục thông tin và quan hệ giữa chúng.",
+      "impact": "Đây là một thử nghiệm liên kết thông tin trước khi Web ra đời.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    },
+    {
+      "date": "03/1989",
+      "track": "study",
+      "title": "Đề xuất hệ thống quản lý thông tin",
+      "detail": "Bản đề xuất mô tả việc kiến thức có thể thất lạc khi nhân sự và cấu trúc tổ chức thay đổi.",
+      "impact": "Liên kết giữa các tài liệu trở thành cơ chế điều hướng không cần một cây phân cấp duy nhất.",
+      "label": "CERN · Proposal",
+      "url": "https://www.w3.org/History/1989/proposal.html"
+    },
+    {
+      "date": "1990",
+      "track": "tech",
+      "title": "Viết trình duyệt và máy chủ Web đầu tiên",
+      "detail": "Trình duyệt WorldWideWeb còn cho phép biên tập trang.",
+      "impact": "Việc tạo và đọc liên kết có thể diễn ra trong cùng một công cụ.",
+      "label": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/"
+    },
+    {
+      "date": "1994",
+      "track": "career",
+      "title": "Thành lập W3C",
+      "detail": "Berners-Lee tập hợp các tổ chức để cùng phát triển tiêu chuẩn cho Web.",
+      "impact": "Trình duyệt và máy chủ của các nhóm khác nhau có cơ sở để tương tác.",
+      "label": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/"
+    },
+    {
+      "date": "1998",
+      "track": "tech",
+      "title": "Viết Cool URIs don’t change",
+      "detail": "Ông phân tích vì sao tên đội, trạng thái bản thảo và đuôi tệp dễ khiến địa chỉ lỗi thời.",
+      "impact": "Người thiết kế có một danh sách cụ thể để rà lại cấu trúc URL.",
+      "label": "W3C · URIs",
+      "url": "https://www.w3.org/Provider/Style/URI",
+      "related": "tim-cool-uris"
+    },
+    {
+      "date": "2006",
+      "track": "tech",
+      "title": "Phác thảo các nguyên tắc Linked Data",
+      "detail": "Bài viết mô tả cách dùng HTTP URI để tra cứu thực thể và theo tiếp các liên kết liên quan.",
+      "impact": "Một tập dữ liệu có thể dẫn người dùng sang các tập dữ liệu khác.",
+      "label": "W3C · Linked Data",
+      "url": "https://www.w3.org/DesignIssues/LinkedData.html"
+    }
+  ]
+}

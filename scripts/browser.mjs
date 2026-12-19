@@ -1,0 +1,393 @@
+import { chromium } from "playwright";
+import assert from "node:assert/strict";
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+import { extname, resolve, sep } from "node:path";
+const prefix = (process.env.BASE_PATH || "/").replace(/\/?$/, "/");
+const types = {
+  ".js": "text/javascript",
+  ".css": "text/css",
+  ".html": "text/html",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".webp": "image/webp",
+  ".woff2": "font/woff2",
+  ".json": "application/json",
+};
+const server = createServer(async (req, res) => {
+  const path = new URL(req.url, "http://localhost").pathname;
+  const file = resolve(
+    "dist",
+    path.slice(prefix.length) + (path.endsWith("/") ? "index.html" : ""),
+  );
+  try {
+    if (!path.startsWith(prefix) || !file.startsWith(resolve("dist") + sep))
+      throw Error();
+    const data = await readFile(file);
+    res.writeHead(200, {
+      "Content-Type": types[extname(file)] || "text/plain",
+    });
+    res.end(data);
+  } catch {
+    res.writeHead(404);
+    res.end();
+  }
+});
+await new Promise((r) => server.listen(0, "127.0.0.1", r));
+const base = "http://127.0.0.1:" + server.address().port + prefix;
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
+try {
+  const page = await browser.newPage({ reducedMotion: "reduce" });
+  // Keep CI deterministic and verify the iframe destination independently of YouTube availability.
+  await page.route("https://www.youtube-nocookie.com/embed/**", (r) =>
+    r.fulfill({ contentType: "text/html", body: "<body>player</body>" }),
+  );
+  await page.route("https://karpathy.bearblog.dev/**", (r) =>
+    r.fulfill({ contentType: "text/html", body: "<p>Blog</p>" }),
+  );
+  await page.route("https://i.ytimg.com/**", (r) =>
+    r.fulfill({
+      contentType: "image/svg+xml",
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180"/>',
+    }),
+  );
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("response", (r) => {
+    if (r.status() >= 400) errors.push(r.url());
+  });
+  page.setDefaultTimeout(6000);
+  const facts = JSON.parse(await readFile("data/facts.json", "utf8"));
+  for (const locale of ["en/", "ru/", "zh/", "fr/", "es/", ""]) {
+    await page.goto(base + locale);
+    await page.locator(".persona").first().waitFor();
+    for (const width of [320, 360, 390, 768, 1024, 1440]) {
+      await page.setViewportSize({ width, height: 860 });
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth > innerWidth,
+      );
+      assert.equal(overflow, false, locale + " width " + width);
+      const overlapping = await page
+        .locator(".persona")
+        .evaluateAll((cards) =>
+          cards
+            .filter(
+              (card) =>
+                card.querySelector(".companion").getBoundingClientRect().left <
+                card
+                  .querySelector(".stat span:last-child")
+                  .getBoundingClientRect().right,
+            )
+            .map((card) => card.querySelector("h2").innerText),
+        );
+      assert.deepEqual(overlapping, [], locale + " companion width " + width);
+    }
+    assert.ok((await page.locator(".persona").count()) >= 5);
+    await page.setViewportSize({ width: 320, height: 780 });
+    await page.locator(".skyActor").click();
+    const tip = page.locator(".skyFact a");
+    await tip.waitFor();
+    const who = (await tip.getAttribute("href")).split("/")[1];
+    assert.ok(
+      (await tip.innerText()).includes(
+        facts.find((f) => f.person === who)[locale.slice(0, 2) || "vi"],
+      ),
+    );
+    assert.ok(
+      await tip.evaluate(
+        (e) =>
+          e.getBoundingClientRect().top >=
+          e.closest(".hero").getBoundingClientRect().top,
+      ),
+    );
+    await page.keyboard.press("Escape");
+    await tip.waitFor({ state: "hidden" });
+    for (const [hash, selector] of [
+      ["news", ".news .story"],
+      ["person/lauren-tan", ".profile"],
+      ["person/lauren-tan/8", ".history article"],
+      ["person/lauren-tan/9", ".eventRow"],
+      ["person/matt-deitke/9", ".eventRow"],
+      ["person/lauren-tan/1", ".libraryEntry"],
+      ["person/lauren-tan/4", ".library .youtubeThumb"],
+      ["read/tan-judges", ".chapterPanel"],
+      ["read/karpathy-hackertube", ".studyImage"],
+      ["techniques", ".row"],
+      ["lesson/question-requirements", ".readerBottom"],
+      ["discover", ".persona"],
+    ]) {
+      await page.evaluate((hash) => {
+        location.hash = hash;
+      }, hash);
+      await page.locator(selector).first().waitFor();
+      await page.evaluate(() => document.fonts.ready);
+      assert.equal(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth > innerWidth,
+        ),
+        false,
+        locale + hash,
+      );
+    }
+  }
+  await page.setViewportSize({ width: 1440, height: 860 });
+  const el = (s) => page.locator(s).first();
+  assert.match(
+    await el(".hero").evaluate(
+      (e) => getComputedStyle(e, "::before").backgroundImage,
+    ),
+    /still\/sky\.svg/,
+  );
+  await page.waitForFunction(() =>
+    document
+      .querySelector(".story picture img")
+      ?.currentSrc.includes("/still/stories/"),
+  );
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.waitForFunction(() => {
+    const hero = getComputedStyle(
+      document.querySelector(".hero"),
+      "::before",
+    ).backgroundImage;
+    return !hero.includes("/still/") && hero.includes("/sky.svg");
+  });
+  await el(".persona .portrait").hover();
+  assert.ok(
+    await el(".persona .scan").evaluate((e) => e.getAnimations().length > 0),
+  );
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  assert.equal(await page.locator('nav a[href="#paths"]').count(), 0);
+  await el(".persona .agentCopy").click();
+  await el(".persona .agentCopy.success").waitFor();
+  const clipboard = () => page.evaluate(() => navigator.clipboard.readText());
+  assert.match(await clipboard(), /people\/elon-musk\/context.vi.md/);
+  await el(".search input").fill("grok");
+  assert.match(await el(".identity").innerText(), /Lauren Tan/);
+  await el(".persona .bookmark").click();
+  await el('a[href="#saved"]').click();
+  await el(".saved .persona a").click();
+  await el(".profile").waitFor();
+
+  assert.equal(await page.locator(".tabs a").count(), 3);
+  await el('.tabs a[href$="/9"]').click();
+  await el('.eventRow[href="#read/tan-judges"] .youtubeThumb').waitFor();
+  assert.ok((await page.locator(".eventRow").count()) >= 16);
+  await el('.tabs a[href$="/1"]').click();
+  await el(".profileLinks summary").click();
+  assert.ok((await page.locator(".profileLinks a").count()) >= 3);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator(".profileLinks[open]").count(), 0);
+  assert.equal(await page.locator(".profileCounts,.agent").count(), 0);
+  for (const kind of ["post", "talk", "video"]) {
+    await page.locator(".libraryTools select").selectOption(kind);
+    assert.ok((await page.locator(".libraryEntry").count()) > 0);
+  }
+  await page.waitForSelector('.library img[src*="wyM8cSv85hk/mqdefault.jpg"]');
+  await el('.library .story a[href="#read/tan-judges"]').click();
+  await el(".chapterList a").click();
+  await page.waitForURL("**/#read/tan-judges/442");
+  await page.waitForSelector('iframe[src*="wyM8cSv85hk?start=442&"]');
+  assert.ok(await el(".focusNote").isVisible());
+  await el(".studyTop .agentCopy").click();
+  await el(".studyTop .agentCopy.success").waitFor();
+  assert.match(await clipboard(), /wyM8cSv85hk&t=442s/);
+  await el(".studyTop .bookmark").click();
+  await el('a[href="#saved"]').click();
+  await el(".saved .story .headline").click();
+  await el(".studyTop a").click();
+  await el('.tabs a[href$="/1"]').click();
+  await el(".person .search input").fill("họ mô hình");
+  await page.locator('.bound a[href="#read/tan-judges/1618"]').waitFor();
+  await el('.tabs a[href$="/8"]').click();
+
+  for (const id of [
+    "bill-gates",
+    "alexandr-wang",
+    "matt-deitke",
+    "mark-zuckerberg",
+    "tibo-louis-lucas",
+    "linus-torvalds",
+    "tim-berners-lee",
+    "andrej-karpathy",
+    "elon-musk",
+    "boris-cherny",
+    "ryan-lopopolo",
+    "lauren-tan",
+  ]) {
+    const life = JSON.parse(
+      await readFile("data/lives/" + id + ".json", "utf8"),
+    );
+    await page.goto(base + "#person/" + id + "/8");
+    await page
+      .locator(".journey .sectionTitle")
+      .getByText(life.person.split("-")[0], { exact: false })
+      .first()
+      .waitFor();
+    assert.equal(
+      await page.locator(".history .impact").count(),
+      life.events.length,
+    );
+    assert.equal(
+      await page.locator(".history .phase").count(),
+      life.phases.length,
+    );
+    assert.equal(await page.locator(".plot").count(), 0);
+    await page.locator(".phaseNav button").nth(1).click();
+    await page.waitForFunction(
+      () =>
+        document.querySelectorAll(".phase")[1].getBoundingClientRect().top <
+        150,
+    );
+    assert.equal(
+      await page
+        .locator(".phaseNav button")
+        .nth(1)
+        .getAttribute("aria-current"),
+      "step",
+    );
+    await page.setViewportSize({ width: 320, height: 720 });
+    await page.locator(".phaseSelect").selectOption("2");
+    await page.waitForFunction(
+      () =>
+        document.querySelectorAll(".phase")[2].getBoundingClientRect().top <
+        150,
+    );
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+      320,
+    );
+    await page.setViewportSize({ width: 1440, height: 860 });
+  }
+  await page.route(
+    "https://api.github.com/repos/cursor/plugins/pulls/1422",
+    (r) =>
+      r.fulfill({
+        json: {
+          body: "## Updated\n\nNew source text.\n\n<script>alert(1)</script>\n\n[bad](javascript:alert(2))",
+        },
+      }),
+  );
+
+  await page.evaluate(() =>
+    Object.defineProperty(window, "Translator", {
+      configurable: true,
+      value: {
+        create: async () => ({
+          translate: async (text) => "Translated " + text,
+          destroy: () => {},
+        }),
+      },
+    }),
+  );
+  await page.goto(base + "#read/tan-blind-controls");
+  await page.locator(".sourceBody p").first().waitFor();
+  assert.match(await el(".sourceBody").innerText(), /New source text/);
+  assert.equal(
+    await page
+      .locator(
+        ".sourceBody script,.sourceBody a[href^='javascript:'],.readingBar [aria-pressed]",
+      )
+      .count(),
+    0,
+  );
+  assert.ok(
+    await page.evaluate(
+      () =>
+        document.querySelector(".sourceReader").getBoundingClientRect()
+          .bottom <=
+        document.querySelector(".editorial").getBoundingClientRect().top,
+    ),
+  );
+
+  assert.equal(await page.locator(".studyText tbody tr").count(), 4);
+  await el(".quiz summary").click();
+  assert.ok(await el(".quiz p").isVisible());
+  await page.getByText("Dịch trên máy").click();
+  await page.locator('.sourceBody[lang="vi"]').waitFor();
+  assert.match(
+    await el(".sourceBody").innerText(),
+    /Translated New source text/,
+  );
+  await el('.readingBar button[aria-pressed="false"]').click();
+  assert.doesNotMatch(await el(".sourceBody").innerText(), /Translated/);
+  await page.route(
+    "https://api.github.com/repos/cursor/plugins/pulls/1326",
+    (r) => r.abort(),
+  );
+  await page.goto(base + "#read/tan-reframe");
+  await page.getByText("Không tải được bài tại đây.").waitFor();
+  assert.match(await el(".publication a").getAttribute("href"), /pull\/1326$/);
+  await page.route("https://karpathy.github.io/2019/04/25/recipe/**", (r) =>
+    r.fulfill({
+      contentType: "text/html",
+      body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
+    }),
+  );
+  await page.goto(base + "#lesson/inspect-training-data");
+  await page.getByText("Last paragraph.").waitFor();
+  assert.ok(
+    await page.evaluate(
+      () =>
+        document.querySelector(".sourceBody").getBoundingClientRect().bottom <=
+        document.querySelector(".editorial").getBoundingClientRect().top,
+    ),
+  );
+  await el('a[href="#news"]').click();
+  await el(".news .story .agentCopy").click();
+  await el(".news .story .agentCopy.success").waitFor();
+  assert.ok(
+    (await clipboard()).includes(
+      (await el(".news .story .cover").getAttribute("href")).replace(
+        "#read/",
+        "studies/",
+      ) + ".md",
+    ),
+  );
+  for (const [index, key] of [
+    [0, "points"],
+    [1, "views"],
+    [2, "date"],
+  ]) {
+    await page.locator(".rankFilters .pills button").nth(index).click();
+    await page.locator(".scope select").nth(1).selectOption("0");
+    const meta = await (await page.request.get(base + "activity.json")).json();
+    const value = (entry) =>
+      key === "date" ? entry.date || "" : entry.metrics?.[key] || 0;
+    const expected = meta.items
+      .filter((a) => key === "date" || value(a) > 0)
+      .sort((a, b) => (value(a) < value(b) ? 1 : value(a) > value(b) ? -1 : 0));
+    assert.deepEqual(
+      await page
+        .locator(".news .cover")
+        .evaluateAll((nodes) => nodes.map((n) => n.getAttribute("href"))),
+      expected.map((a) => "#read/" + a.id),
+    );
+  }
+  await el('a[href="#techniques"]').click();
+  await el(".row .agentCopy").click();
+  await el(".row .agentCopy.success").waitFor();
+  assert.match(await clipboard(), /techniques\/question-requirements.vi.md/);
+  await el(".row a").click();
+  await el(".readerBottom button").click();
+  await page.reload();
+  await el(".readerBottom").waitFor();
+  assert.match(await el(".readerBottom").innerText(), /Đã học/);
+  await el('a[href="#techniques"]').click();
+  await el(".secondary").click();
+  await page.locator(".compare select").nth(0).selectOption({ index: 1 });
+  await page.locator(".compare select").nth(1).selectOption({ index: 2 });
+  assert.equal(await page.locator(".compare .content").count(), 2);
+  await el(".actions button").click();
+  await el("dialog input").waitFor();
+  await page.keyboard.press("Escape");
+  await el(".language select").selectOption("en");
+  await page.waitForURL(base + "en/#compare");
+  assert.deepEqual(errors, []);
+  console.log(
+    "Passed 36 responsive combinations, language, search, saved, lessons, compare, agent links and modal.",
+  );
+} finally {
+  await browser.close();
+  server.close();
+}

@@ -1,0 +1,479 @@
+{
+  "lauren-4bca902bbcac": {
+    "title": "Øredev",
+    "date": "2016-03-03",
+    "place": "Malmö",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-9a53f3a70336": {
+    "title": "Øredev",
+    "date": "2016-03-04",
+    "place": "Malmö",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-bd170740233e": {
+    "title": "RubyConf",
+    "date": "2018-03-08",
+    "place": "Sydney",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-d1a5f9f5ba11": {
+    "title": "Reactathon",
+    "date": "2018-09-08",
+    "place": "San Francisco",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-ef47339f3305": {
+    "title": "Netflix UI JS Talks",
+    "date": "2019-11-13",
+    "place": "Los Gatos",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-64e2a382aebb": {
+    "title": "EmberConf",
+    "date": "2015-03-03",
+    "place": "Portland",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-3d4a76de9a87": {
+    "title": "js.la Meetup",
+    "date": "2020-01-30",
+    "place": "Los Angeles",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-d873e547d08a": {
+    "title": "EmberCamp",
+    "date": "2016-07-12",
+    "place": "London",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-5191f05b07fd": {
+    "title": "dotJS",
+    "date": "2018-11-28",
+    "place": "Paris",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-9b2e33dd9f78": {
+    "title": "Code Europe",
+    "date": "2017-05-25",
+    "place": "Warsaw & Wrocław",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-8cefa7d18abc": {
+    "title": "EmberConf",
+    "date": "2016-03-30",
+    "place": "Portland",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-e6ccfa5bb23b": {
+    "title": "EmberConf",
+    "date": "2017-03-29",
+    "place": "Portland",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-4924cce9b3e3": {
+    "title": "TSConf",
+    "date": "2019-10-11",
+    "place": "Seattle",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-641a88d9754f": {
+    "title": "ElixirConf",
+    "date": "2016-09-02",
+    "place": "Orlando",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-fd6e335bd318": {
+    "title": "React Rally",
+    "date": "2018-08-17",
+    "place": "Salt Lake City",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "lauren-678cda3dd5fe": {
+    "title": "Erlang and Elixir Factory",
+    "date": "2017-03-23",
+    "place": "San Francisco",
+    "evidence": "https://www.no.lol/speaking/"
+  },
+  "tan-aie-constraints": {
+    "title": "AI Engineer CODE",
+    "date": "2026-11-11"
+  },
+  "tan-mts-demo": {
+    "title": "Podcast · AI & Software Engineering"
+  },
+  "tan-judges": {
+    "title": "Latent Space"
+  },
+  "tan-webhooks": {
+    "title": "Grok Bot Q&A"
+  },
+  "tan-slack-thread": {
+    "title": "The Rise of AI Coworkers"
+  },
+  "tan-bot-audit": {
+    "title": "Grok Bot · Demo"
+  },
+  "ryan-agent-factory": {
+    "title": "Google Cloud · The Agent Factory"
+  },
+  "ryan-berkeley-panel": {
+    "title": "Berkeley Agentic AI Summit",
+    "date": "2026-08-01"
+  },
+  "ryan-devcon": {
+    "title": "DevCon"
+  },
+  "ryan-aie-quality": {
+    "title": "AI Engineer"
+  },
+  "ryan-quality-loops": {
+    "title": "AI Native Dev"
+  },
+  "ryan-product-growth": {
+    "title": "Product Growth"
+  },
+  "ryan-latent-space": {
+    "title": "Latent Space"
+  },
+  "musk-lex-conflicting-goals": {
+    "title": "Lex Fridman Podcast #438"
+  },
+  "musk-moonshots-chips": {
+    "title": "Moonshots"
+  },
+  "musk-economist-forecast": {
+    "title": "The Economist"
+  },
+  "musk-starfactory-tour": {
+    "title": "Everyday Astronaut · Starfactory"
+  },
+  "musk-starbase-process": {
+    "title": "Everyday Astronaut · Starbase"
+  },
+  "musk-tomorrowx-training": {
+    "title": "TomorrowX"
+  },
+  "musk-dwarkesh-shared-components": {
+    "title": "Dwarkesh Podcast"
+  },
+  "karpathy-sequoia-ascent": {
+    "title": "Sequoia Ascent 2026"
+  },
+  "karpathy-lex-data": {
+    "title": "Lex Fridman Podcast #333"
+  },
+  "karpathy-dwarkesh-reliability": {
+    "title": "Dwarkesh Podcast"
+  },
+  "karpathy-intro": {
+    "title": "Intro to LLMs"
+  },
+  "boris-prompt-rebuild": {
+    "title": "Claude Code · Interview"
+  },
+  "boris-lightcone": {
+    "title": "Y Combinator · Lightcone"
+  },
+  "boris-lenny": {
+    "title": "Lenny’s Podcast"
+  },
+  "boris-pragmatic": {
+    "title": "The Pragmatic Engineer"
+  },
+  "boris-spotify": {
+    "title": "Office Hours · Spotify"
+  },
+  "boris-ramp": {
+    "title": "Office Hours · Ramp"
+  },
+  "gates-impact": {
+    "title": "Harvard Commencement",
+    "date": "2007-06-07"
+  },
+  "linus-list": {
+    "title": "TED2016",
+    "date": "2016-02"
+  },
+  "tibo-distribution": {
+    "title": "The SaaS Podcast",
+    "date": "2026"
+  },
+  "tan-react-conf": {
+    "title": "React Conf 2024",
+    "date": "2024-05",
+    "evidence": "https://www.youtube.com/watch?v=-LAv5EwBUBo"
+  },
+  "musk-ted22": {
+    "title": "TED2022",
+    "date": "2022-04",
+    "place": "Vancouver",
+    "evidence": "https://www.youtube.com/watch?v=cdZZpaB2kDM"
+  },
+  "elon-autonomy": {
+    "title": "Tesla Autonomy Day",
+    "date": "2019-04-22",
+    "evidence": "https://www.youtube.com/watch?v=Ucp0TTmvqOE"
+  },
+  "andrej-autonomy": {
+    "title": "Tesla Autonomy Day",
+    "date": "2019-04-22",
+    "evidence": "https://www.youtube.com/watch?v=Ucp0TTmvqOE"
+  },
+  "karpathy-software": {
+    "title": "AI Engineer World’s Fair",
+    "date": "2025-06",
+    "place": "San Francisco",
+    "evidence": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"
+  },
+  "boris-fireside": {
+    "title": "@Scale",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=Z47vatpsGPI"
+  },
+  "boris-world": {
+    "title": "AI Engineer World’s Fair",
+    "date": "2025-06",
+    "place": "San Francisco",
+    "evidence": "https://www.youtube.com/watch?v=Lue8K2jqfKk"
+  },
+  "gates-ted-2009": {
+    "title": "TED · 2009",
+    "date": "2009",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2010": {
+    "title": "TED · 2010",
+    "date": "2010",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2011": {
+    "title": "TED · 2011",
+    "date": "2011",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2013": {
+    "title": "TED Talks Education",
+    "date": "2013",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2014": {
+    "title": "TED · 2014",
+    "date": "2014",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2015": {
+    "title": "TED · 2015",
+    "date": "2015",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2020": {
+    "title": "TED · 2020",
+    "date": "2020",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2021": {
+    "title": "TED Countdown",
+    "date": "2021",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "gates-ted-2022": {
+    "title": "TED · 2022",
+    "date": "2022",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/bill_gates"
+  },
+  "zuck-harvard": {
+    "title": "Harvard Commencement",
+    "date": "2017-05-25",
+    "place": "Cambridge",
+    "evidence": "https://www.youtube.com/watch?v=BmYv8XGl-YU"
+  },
+  "zuck-connect-24": {
+    "title": "Meta Connect",
+    "date": "2024-09-25",
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=I7JyydkqDeI"
+  },
+  "zuck-connect-23": {
+    "title": "Meta Connect",
+    "date": "2023-09-27",
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=-dJu9VyIw64"
+  },
+  "zuck-siggraph": {
+    "title": "SIGGRAPH",
+    "date": "2024-07-29",
+    "place": "Denver",
+    "evidence": "https://www.youtube.com/watch?v=u7-M8SBI158"
+  },
+  "mark-cheeky": {
+    "title": "Cheeky Pint",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=XfdIhd1g6EI"
+  },
+  "alexandr-cheeky": {
+    "title": "Cheeky Pint",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=XfdIhd1g6EI"
+  },
+  "wang-summit": {
+    "title": "Scale AI Leadership Summit",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=eRYP2arKkk0"
+  },
+  "wang-robbins": {
+    "title": "Scale AI Leadership Summit",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=slkbcSPInZw"
+  },
+  "wang-agents": {
+    "title": "Interview · Scale AI",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=5noIKN8t69U"
+  },
+  "tibo-indie": {
+    "title": "Indie Bites #115",
+    "date": null,
+    "place": null,
+    "evidence": "https://indiebites.com/115"
+  },
+  "tibo-kinner": {
+    "title": "Edbound with Kinner",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=1T078YmfySo"
+  },
+  "tibo-exit": {
+    "title": "Interview · Tweet Hunter",
+    "evidence": "https://www.youtube.com/watch?v=wlFut-SOaOo"
+  },
+  "linus-git": {
+    "title": "GitHub · 20 years of Git",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=sCr_gb8rdEI"
+  },
+  "linus-lf-2024-09-16": {
+    "title": "Linux Foundation",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=OM_8UOPFpqE"
+  },
+  "linus-lf-2024-04-26": {
+    "title": "Linux Foundation",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=cPvRIWXNgaM"
+  },
+  "tim-ted-2009": {
+    "title": "TED · 2009",
+    "date": "2009",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/tim_berners_lee"
+  },
+  "tim-ted-2010": {
+    "title": "TED · 2010",
+    "date": "2010",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/tim_berners_lee"
+  },
+  "tim-ted-2014": {
+    "title": "TED · 2014",
+    "date": "2014",
+    "place": null,
+    "evidence": "https://www.ted.com/speakers/tim_berners_lee"
+  },
+  "matt-iccv": {
+    "title": "ICCV · AI3DCC",
+    "date": "2023-10-02",
+    "place": "Paris",
+    "evidence": "https://ai3dcc.github.io/iccv_2023/index.html"
+  },
+  "matt-rss": {
+    "title": "Robotics Science and Systems",
+    "date": "2023-07-10",
+    "evidence": "https://sites.google.com/usc.edu/egg-rss-2023"
+  },
+  "matt-uw": {
+    "title": "UW Vision Lunch",
+    "date": "2022-06",
+    "evidence": "https://mattdeitke.com/"
+  },
+  "lex-fridman-267": {
+    "title": "Lex Fridman Podcast #267",
+    "evidence": "https://lexfridman.com/mark-zuckerberg/"
+  },
+  "lex-fridman-383": {
+    "title": "Lex Fridman Podcast #383",
+    "evidence": "https://lexfridman.com/mark-zuckerberg-2/"
+  },
+  "lex-fridman-398": {
+    "title": "Lex Fridman Podcast #398",
+    "evidence": "https://lexfridman.com/mark-zuckerberg-3/"
+  },
+  "lex-fridman-18": {
+    "title": "Lex Fridman Podcast #18",
+    "evidence": "https://lexfridman.com/elon-musk/"
+  },
+  "lex-fridman-49": {
+    "title": "Lex Fridman Podcast #49",
+    "evidence": "https://lexfridman.com/elon-musk-2/"
+  },
+  "lex-fridman-252": {
+    "title": "Lex Fridman Podcast #252",
+    "evidence": "https://lexfridman.com/elon-musk-3/"
+  },
+  "lex-fridman-400": {
+    "title": "Lex Fridman Podcast #400",
+    "evidence": "https://lexfridman.com/elon-musk-4/"
+  },
+  "musk-ted13": {
+    "title": "TED2013",
+    "evidence": "https://www.ted.com/speakers/elon_musk",
+    "date": "2013"
+  },
+  "musk-ted17": {
+    "title": "TED2017",
+    "evidence": "https://www.ted.com/speakers/elon_musk",
+    "date": "2017"
+  },
+  "gates-ted-response": {
+    "title": "TED",
+    "evidence": "https://www.ted.com/speakers/bill_gates",
+    "date": "2020"
+  },
+  "gates-interview": {
+    "title": "The TED Interview",
+    "evidence": "https://www.ted.com/speakers/bill_gates",
+    "date": "2021"
+  },
+  "gates-lakeside": {
+    "title": "Lakeside School",
+    "place": "Seattle",
+    "date": "2005-09-23"
+  },
+  "tan-trust-talk": {
+    "title": "Grok Bot · Trusting AI agents",
+    "evidence": "https://poteto.fyi/en/interviews/"
+  },
+  "musk-baron-2026": {
+    "title": "Baron Capital Conference",
+    "date": "2026-11-06",
+    "evidence": "https://ir.spacex.com/events/"
+  }
+}

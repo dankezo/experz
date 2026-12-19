@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "role": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "links": {
+        "type": "array",
+        "minItems": 0,
+        "items": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          },
+          "required": [
+            "label",
+            "url"
+          ]
+        }
+      },
+      "topics": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "bio": {
+        "type": "object",
+        "properties": {
+          "vi": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "en": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "zh": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "ru": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "fr": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "es": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "required": [],
+        "minProperties": 1,
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "role",
+      "links",
+      "topics",
+      "bio"
+    ]
+  }
+}

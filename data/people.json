@@ -1,0 +1,414 @@
+[
+  {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "role": "Tesla · SpaceX",
+    "links": [
+      {
+        "label": "X",
+        "url": "https://x.com/elonmusk"
+      },
+      {
+        "label": "SpaceX",
+        "url": "https://www.spacex.com/"
+      },
+      {
+        "label": "Tesla",
+        "url": "https://www.tesla.com/elon-musk"
+      },
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "topics": [
+      "Engineering",
+      "Manufacturing"
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Zip2, sáng lập SpaceX và điều hành Tesla. Musk từng kể việc đưa người trở lại một số công đoạn đã giúp Tesla tháo gỡ khó khăn khi sản xuất Model 3.",
+      "en": "On a tour of Starbase, Musk explained how engineers can challenge requirements before automating a production line.",
+      "zh": "在参观星舰基地时，马斯克讲解了工程师如何在生产线自动化之前逐项审视需求。",
+      "ru": "Во время экскурсии по Starbase Маск объяснил, как проверять требования до автоматизации производства.",
+      "fr": "Lors d’une visite de Starbase, Musk a expliqué comment réexaminer les exigences avant d’automatiser la production.",
+      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción."
+    }
+  },
+  {
+    "id": "lauren-tan",
+    "name": "Lauren Tan",
+    "role": "Grok Bot",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/poteto"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/poteto"
+      },
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/marketplace/bots/engineering-lead"
+      },
+      {
+        "label": "Latent Space",
+        "url": "https://www.youtube.com/watch?v=wyM8cSv85hk"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Evaluation"
+    ],
+    "bio": {
+      "vi": "Từ thiết kế giao diện đến nhóm React ở Meta, Tan từng tham gia viết lại React Compiler. Ở Grok Bot, cô xây các bot có thể tự kiểm tra công việc trước khi gộp mã.",
+      "en": "An engineer on Grok Bot, Tan describes how she delegates work to agents and tests whether a new skill helps.",
+      "zh": "Grok Bot 工程师。她分享了如何给多个智能体分工，以及如何判断新技能是否有效。",
+      "ru": "Инженер Grok Bot. Тан рассказывает, как распределяет задачи между агентами и проверяет пользу новых навыков.",
+      "fr": "Ingénieure sur Grok Bot, Tan explique comment elle répartit le travail entre agents et évalue l’utilité d’une compétence.",
+      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil."
+    }
+  },
+  {
+    "id": "andrej-karpathy",
+    "name": "Andrej Karpathy",
+    "role": "Neural Networks",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/karpathy"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@AndrejKarpathy"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/karpathy"
+      },
+      {
+        "label": "Blog",
+        "url": "https://karpathy.github.io/"
+      }
+    ],
+    "topics": [
+      "Deep Learning",
+      "Data"
+    ],
+    "bio": {
+      "vi": "Thành viên nhóm sáng lập OpenAI và từng phụ trách thị giác máy tính ở Tesla. Karpathy dạy cách huấn luyện mạng nơ-ron từ đầu qua CS231n và Zero to Hero.",
+      "en": "An AI researcher and educator, Karpathy teaches how to catch training bugs with a few examples and a hand calculation.",
+      "zh": "人工智能研究者和教育者。他教你用少量样本和简单的手算发现训练错误。",
+      "ru": "Исследователь и преподаватель в области ИИ. Карпаты показывает, как найти ошибки обучения на нескольких примерах с помощью простого расчёта.",
+      "fr": "Chercheur et enseignant en IA, Karpathy montre comment repérer les erreurs d’entraînement avec quelques exemples et un calcul à la main.",
+      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano."
+    }
+  },
+  {
+    "id": "ryan-lopopolo",
+    "name": "Ryan Lopopolo",
+    "role": "Google Cloud · AI Agents",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/lopopolo"
+      },
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/harness-engineering/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/_lopopolo"
+      },
+      {
+        "label": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Architecture"
+    ],
+    "bio": {
+      "vi": "Principal Engineer tại Google Cloud, từng dẫn dắt công cụ cho 350 kỹ sư ở Brex. Tại OpenAI, Lopopolo cùng đồng đội thử giao toàn bộ việc viết mã một sản phẩm cho Codex.",
+      "en": "An engineer at Google Cloud. At OpenAI he organized code, docs and tests so Codex could check its own changes.",
+      "zh": "Google Cloud 工程师。他曾在 OpenAI 整理代码、文档与测试，让 Codex 能自行检查改动。",
+      "ru": "Инженер Google Cloud. В OpenAI он организовал код, документацию и тесты так, чтобы Codex сам проверял изменения.",
+      "fr": "Ingénieur chez Google Cloud. Chez OpenAI, il a organisé le code, la documentation et les tests pour que Codex vérifie ses modifications.",
+      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
+    }
+  },
+  {
+    "id": "boris-cherny",
+    "name": "Boris Cherny",
+    "role": "Anthropic · Claude Code",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bcherny"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/bcherny"
+      },
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      }
+    ],
+    "topics": [
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "bio": {
+      "vi": "Tác giả Programming TypeScript và người tạo ra Claude Code. Cherny làm ở Facebook Groups và Instagram trước khi gia nhập Anthropic năm 2024.",
+      "en": "Creator of Claude Code. Cherny shares how he and his team plan changes, run parallel sessions and check results.",
+      "zh": "Claude Code 的创建者。他分享了自己和团队如何规划改动、并行运行会话并验证结果。",
+      "ru": "Создатель Claude Code. Черни рассказывает, как он и его коллеги планируют изменения, ведут параллельные сеансы и проверяют результаты.",
+      "fr": "Créateur de Claude Code, Cherny présente les méthodes de son équipe pour planifier les modifications, mener plusieurs sessions et vérifier les résultats.",
+      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados."
+    }
+  },
+  {
+    "id": "bill-gates",
+    "name": "Bill Gates",
+    "role": "Microsoft · Gates Foundation",
+    "topics": [
+      "Software",
+      "Philanthropy"
+    ],
+    "links": [
+      {
+        "label": "Gates Notes",
+        "url": "https://www.gatesnotes.com/"
+      },
+      {
+        "label": "Gates Foundation",
+        "url": "https://www.gatesfoundation.org/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/bill_gates"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/BillGates"
+      }
+    ],
+    "bio": {
+      "vi": "Cùng Paul Allen viết BASIC cho Altair, sau đó đưa phần mềm vào máy tính cá nhân. Tại Gates Foundation, ông tìm cách đo tác động của từng khoản đầu tư.",
+      "en": "Co-founder of Microsoft. His work spans personal computing and measuring the impact of philanthropy.",
+      "zh": "Microsoft 联合创始人，关注个人计算与公益成效。",
+      "ru": "Сооснователь Microsoft. Работает над оценкой результатов благотворительных программ.",
+      "fr": "Cofondateur de Microsoft, il étudie aussi les effets des programmes philanthropiques.",
+      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos."
+    }
+  },
+  {
+    "id": "mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "role": "Meta",
+    "topics": [
+      "AI Systems",
+      "Social Networks"
+    ],
+    "links": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/zuck/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/zuck/"
+      },
+      {
+        "label": "Threads",
+        "url": "https://www.threads.com/@zuck"
+      },
+      {
+        "label": "Meta",
+        "url": "https://about.meta.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Facebook. Từ mạng xã hội trong trường, ông chuyển sang xây hạ tầng cho hàng tỷ người dùng, thiết bị thực tế hỗn hợp và họ mô hình Llama.",
+      "en": "Facebook co-founder working on social platforms, mixed reality and the Llama ecosystem at Meta.",
+      "zh": "Facebook 联合创始人，在 Meta 推进社交平台、混合现实和 Llama。",
+      "ru": "Сооснователь Facebook. В Meta развивает соцсети, смешанную реальность и Llama.",
+      "fr": "Cofondateur de Facebook, il développe les réseaux sociaux, la réalité mixte et Llama chez Meta.",
+      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta."
+    }
+  },
+  {
+    "id": "alexandr-wang",
+    "name": "Alexandr Wang",
+    "role": "Scale AI · Meta",
+    "topics": [
+      "AI Data",
+      "Evaluation"
+    ],
+    "links": [
+      {
+        "label": "Scale AI",
+        "url": "https://scale.com/blog/author/alexandr-wang"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/alexandr_wang"
+      },
+      {
+        "label": "Meta AI",
+        "url": "https://ai.meta.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Scale AI. Từ ảnh đường phố và đám mây điểm LiDAR đến đánh giá mô hình, Wang theo đuổi cách đưa những tình huống khó vào dữ liệu học.",
+      "en": "Scale AI co-founder working on training data, evaluation and AI systems at Meta.",
+      "zh": "Scale AI 联合创始人，关注训练数据、评估和 Meta 的 AI 系统。",
+      "ru": "Сооснователь Scale AI, занимается обучающими данными, оценкой и системами ИИ в Meta.",
+      "fr": "Cofondateur de Scale AI, il travaille sur les données, les évaluations et les systèmes IA chez Meta.",
+      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta."
+    }
+  },
+  {
+    "id": "matt-deitke",
+    "name": "Matt Deitke",
+    "role": "Meta · Ai2 · Vercept",
+    "topics": [
+      "Computer Vision",
+      "Embodied AI"
+    ],
+    "links": [
+      {
+        "label": "Research",
+        "url": "https://mattdeitke.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mattdeitke"
+      },
+      {
+        "label": "Objaverse",
+        "url": "https://objaverse.allenai.org/"
+      },
+      {
+        "label": "ProcTHOR",
+        "url": "https://procthor.allenai.org/"
+      }
+    ],
+    "bio": {
+      "vi": "Nhà nghiên cứu đứng sau các công trình ProcTHOR, Objaverse và Molmo cùng các cộng sự. Anh nghiên cứu cách máy học từ nhà mô phỏng, vật thể 3D và những điểm người thật chỉ trên ảnh.",
+      "en": "Co-author of ProcTHOR, Objaverse and Molmo. He studies vision, simulated environments and multimodal training data.",
+      "zh": "ProcTHOR、Objaverse 和 Molmo 的共同作者，研究视觉、模拟环境和多模态数据。",
+      "ru": "Соавтор ProcTHOR, Objaverse и Molmo. Изучает зрение и мультимодальные данные.",
+      "fr": "Coauteur de ProcTHOR, Objaverse et Molmo, il étudie la vision et les données multimodales.",
+      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales."
+    }
+  },
+  {
+    "id": "tibo-louis-lucas",
+    "name": "Tibo Louis-Lucas",
+    "role": "TMAKER · Tweet Hunter",
+    "topics": [
+      "SaaS",
+      "Distribution"
+    ],
+    "links": [
+      {
+        "label": "Tibo’s blog",
+        "url": "https://www.tmaker.io/blog/tibo-s-blog"
+      },
+      {
+        "label": "TMAKER",
+        "url": "https://www.tmaker.io/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/tibo_maker"
+      },
+      {
+        "label": "Taplio",
+        "url": "https://taplio.com/"
+      }
+    ],
+    "bio": {
+      "vi": "Đồng sáng lập Tweet Hunter và Taplio. Tibo viết về cách tìm khách hàng trả tiền, hợp tác với người đã có độc giả và thử nhiều sản phẩm với một nhóm nhỏ.",
+      "en": "Tweet Hunter and Taplio co-founder writing about distribution, paying customers and small software teams.",
+      "zh": "Tweet Hunter 和 Taplio 联合创始人，分享小团队获客经验。",
+      "ru": "Сооснователь Tweet Hunter и Taplio. Пишет о привлечении клиентов в небольших командах.",
+      "fr": "Cofondateur de Tweet Hunter et Taplio, il partage ses expériences de distribution en petite équipe.",
+      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños."
+    }
+  },
+  {
+    "id": "linus-torvalds",
+    "name": "Linus Torvalds",
+    "role": "Linux · Git",
+    "topics": [
+      "Systems",
+      "Open Source"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/torvalds"
+      },
+      {
+        "label": "Linux",
+        "url": "https://github.com/torvalds/linux"
+      },
+      {
+        "label": "Git",
+        "url": "https://git-scm.com/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/linus_torvalds"
+      }
+    ],
+    "bio": {
+      "vi": "Tác giả ban đầu của nhân Linux và Git. Các buổi trò chuyện của ông đi từ một con trỏ trong C đến cách phối hợp hàng nghìn thay đổi mà vẫn truy được lịch sử.",
+      "en": "Creator of Linux and Git. His talks cover code design, distributed development and maintaining a kernel.",
+      "zh": "Linux 和 Git 创始人，分享代码设计和内核维护经验。",
+      "ru": "Создатель Linux и Git. Говорит о проектировании кода и сопровождении ядра.",
+      "fr": "Créateur de Linux et de Git, il parle de conception du code et de maintenance du noyau.",
+      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo."
+    }
+  },
+  {
+    "id": "tim-berners-lee",
+    "name": "Tim Berners-Lee",
+    "role": "CERN · W3C",
+    "topics": [
+      "Web",
+      "Open Data"
+    ],
+    "links": [
+      {
+        "label": "W3C",
+        "url": "https://www.w3.org/People/Berners-Lee/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/timbl"
+      },
+      {
+        "label": "Solid",
+        "url": "https://solidproject.org/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/speakers/tim_berners_lee"
+      }
+    ],
+    "bio": {
+      "vi": "Phát minh World Wide Web tại CERN. Ông viết về cách đặt địa chỉ lâu bền, nối dữ liệu giữa các website và trao quyền kiểm soát dữ liệu cho người dùng.",
+      "en": "Inventor of the World Wide Web. His writing covers persistent identifiers, linked data and control of personal data.",
+      "zh": "万维网发明者，关注持久标识符、关联数据与数据控制权。",
+      "ru": "Изобретатель Всемирной паутины. Пишет о постоянных адресах и связанных данных.",
+      "fr": "Inventeur du Web, il étudie les adresses durables et les données liées.",
+      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados."
+    }
+  }
+]

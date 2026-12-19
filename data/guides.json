@@ -1,0 +1,1190 @@
+{
+  "tan-blind-controls": [
+    [
+      "Vì sao phải chấm cùng một cặp hai lần?",
+      "Giả sử A trả lời đúng nhưng dài, B ngắn hơn và thiếu một điều kiện. Anh muốn biết giám khảo AI có phát hiện điều kiện đó hay chỉ chọn câu hiện ra trước. Trong PR 1422, Tan đề xuất giấu nhãn, đảo thứ tự và kiểm tra riêng ảnh hưởng của độ dài."
+    ],
+    [
+      "Giữ nguyên câu chữ, chỉ đổi vị trí",
+      "Ghi mã thật của từng câu ở ngoài phiếu chấm. Cho hai phiên độc lập cùng xem đề bài và tiêu chí. Lượt 1 hiển thị A bên trái, B bên phải. Lượt 2 đặt B bên trái, A bên phải. Đổi kết quả về mã A và B rồi mới so."
+    ],
+    [
+      "Bốn kết quả có thể gặp",
+      "Lượt 1 / Lượt 2 / Diễn giải\nTrái / Phải / Cả hai chọn A\nPhải / Trái / Cả hai chọn B\nTrái / Trái / Đổi từ A sang B\nPhải / Phải / Đổi từ B sang A"
+    ],
+    [
+      "Đọc con số 3/20 thế nào?",
+      "Trong ví dụ giả định, 3 trên 20 cặp đổi người thắng, tức 15%. Tách các cặp đó để người thật đọc lại. Nếu cho phép hòa, ghi số cặp hòa riêng và công bố mẫu số. Một lần đảo kết quả chưa chứng minh nguyên nhân là vị trí. Hãy chấm lại ở cả thứ tự cũ để đo độ dao động tự nhiên."
+    ],
+    [
+      "?Nếu AI luôn chọn A, đã biết A đúng chưa?",
+      "Chưa. Ta mới biết nó vẫn chọn A sau khi đảo chỗ. Thử đối chiếu đáp án chuẩn hoặc chạy kiểm thử. Sau đó giữ nguyên ý và rút ngắn A để xem độ dài có làm thay đổi lựa chọn hay không."
+    ]
+  ],
+  "tan-judges": [
+    [
+      "Một chiếc bẫy khi nhờ AI chọn AI",
+      "@a"
+    ],
+    [
+      "Tổ chức một vòng chấm chéo",
+      "@e Giả sử giám khảo X thích câu có giải thích dài, còn Y chọn đoạn mã ngắn. Nếu chỉ một đoạn chạy qua bộ test, ghi kết quả chạy trước rồi mới xét lối diễn đạt."
+    ],
+    [
+      "?Hai giám khảo đồng ý có đủ chưa?",
+      "@l"
+    ]
+  ],
+  "tan-reframe": [
+    [
+      "“Trang này chậm” có thể là ba việc",
+      "Dấu hiệu / Đo gì\nMàn hình trắng khi truy cập / Thời gian đến lúc thấy nội dung\nGõ mà chữ hiện muộn / Độ trễ của thao tác gõ\nGõ được nhưng chờ kết quả / Thời gian của truy vấn"
+    ],
+    [
+      "Câu giao việc sau khi quan sát",
+      "“Trang tải ổn. Khi tìm tên Lauren, gõ xong phải đợi ba giây mới thấy thẻ. Hãy đo đoạn từ lần gõ cuối đến lần hiển thị đầu tiên.” Bây giờ cả hai bên biết phải bấm gì để tái hiện lỗi."
+    ],
+    [
+      "Khi nào ngừng hỏi?",
+      "@l"
+    ]
+  ],
+  "tan-verdict": [
+    [
+      "Đọc một báo cáo tự mâu thuẫn",
+      "Ví dụ một bot viết “có thể ghi đè dữ liệu, mức nghiêm trọng cao” rồi kết luận PASS. Cùng một báo cáo đang đưa ra hai chỉ dẫn trái nhau."
+    ],
+    [
+      "Quy tắc cần thử",
+      "Trong PR, Tan yêu cầu kết luận FAIL nếu đã liệt kê lỗi mức trung bình hoặc cao. @e"
+    ],
+    [
+      "?Có nên áp dụng ngay cho mọi dự án?",
+      "Thử nghiệm trong mô tả PR chỉ gồm 12 thay đổi. Đội của anh cần định nghĩa thế nào là lỗi trung bình và thử lại cả trên bản sửa tốt để đo số lần chặn nhầm."
+    ]
+  ],
+  "tan-webhooks": [
+    [
+      "Một lần bấm, hai lần nhận",
+      "Webhook là thông báo hệ thống gửi khi có sự kiện. Nếu nơi gửi chưa nhận được xác nhận, cùng một thông báo có thể đến lần nữa. Bot tạo hai phiếu cho một lỗi là dấu hiệu dễ thấy."
+    ],
+    [
+      "Tự kiểm bằng mã sự kiện 42",
+      "@e Gửi tiếp mã 43 với nội dung giống hệt. Lần này phải có việc mới vì đó là một sự kiện độc lập."
+    ],
+    [
+      "Điều kiện để thử lại an toàn",
+      "@l"
+    ]
+  ],
+  "tan-slack-thread": [
+    [
+      "Đọc lại quyết định mà không cần hỏi tác giả",
+      "Một báo lỗi có thể nằm ở Slack, mã sửa ở GitHub và ảnh chụp ở một tin nhắn khác. Người vào sau cần biết bản nào đã được thử và ai chấp thuận."
+    ],
+    [
+      "Một luồng đủ dùng",
+      "Mở đầu — “Trên màn hình 320 px, nút lưu bị khuất.”\nBot phản hồi — liên kết bản sửa và ảnh chụp ở đúng độ rộng.\nNgười duyệt — xác nhận kết quả, ghi việc chưa thử.\nSau khi gộp — liên kết ngược từ PR về luồng gốc."
+    ],
+    [
+      "Phần nào cần lưu lâu hơn Slack?",
+      "@l"
+    ]
+  ],
+  "tan-aie-constraints": [
+    [
+      "Ít lỗi hơn vẫn có thể là một bản sửa tệ",
+      "Nhánh chính có 8 chỗ vi phạm. PR sửa 3 nhưng tạo thêm 1. Bảng tổng báo 6, nhìn như đã tiến bộ. Người duyệt vẫn phải tìm đúng lỗi vừa phát sinh."
+    ],
+    [
+      "So từng lỗi với danh sách cũ",
+      "@e"
+    ],
+    [
+      "Nếu mã bị di chuyển thì sao?",
+      "Số dòng thay đổi khi định dạng lại tệp. Đối chiếu cả tên quy tắc và đoạn mã liên quan để tránh coi một lỗi cũ là mới. @l"
+    ]
+  ],
+  "tan-bot-audit": [
+    [
+      "“Đã sửa xong” thiếu bằng chứng nào?",
+      "Một ảnh sau khi sửa chỉ cho biết giao diện hiện trông thế nào. Nó không cho biết bot có từng tái hiện đúng lỗi người dùng gặp hay chưa."
+    ],
+    [
+      "Gói bằng chứng để duyệt một bản sửa",
+      "@e Nếu lỗi chỉ xuất hiện sau khi tải lại, phải ghi cả bước tải lại trong chuỗi thao tác."
+    ],
+    [
+      "?Một ảnh chụp có chứng minh nút bấm hoạt động?",
+      "Chưa. Cần thực hiện thao tác và kiểm trạng thái sau khi bấm. @l"
+    ]
+  ],
+  "tan-trust-talk": [
+    [
+      "Vẽ những trạng thái không nên tồn tại",
+      "Hai cờ đúng/sai tạo ra bốn tổ hợp. Khi cả hai cùng đúng, giao diện có thể vừa báo đang tải vừa cho dùng dữ liệu chưa sẵn sàng. Agent học theo mã cũ cũng có thể lặp lại lỗi này."
+    ],
+    [
+      "Đổi cấu trúc để bớt phải nhắc",
+      "@e"
+    ],
+    [
+      "Trường hợp vẫn cần hai trạng thái",
+      "Một trang có thể vừa hiển thị dữ liệu đã lưu vừa tải bản mới. Nếu đó là hành vi thật, mô tả riêng trạng thái làm mới. @l"
+    ]
+  ],
+  "tan-context-routines": [
+    [
+      "Ba kênh báo lỗi có phải ba lỗi?",
+      "Một người gửi cùng ảnh chụp ở ba nơi. Người thứ hai dùng câu chữ khác để mô tả cùng thao tác hỏng. Đếm tin nhắn sẽ phóng đại cả số người lẫn số sự cố."
+    ],
+    [
+      "Bản tin dành cho người trực",
+      "@e Một dòng báo cáo tốt trả lời được ai bị ảnh hưởng, kẹt ở bước nào và cần đội nào xác minh."
+    ],
+    [
+      "Thông tin nào cần giữ lại ở kênh gốc?",
+      "@l"
+    ]
+  ],
+  "tan-mts-demo": [
+    [
+      "Xem demo với một bộ đáp án có sẵn",
+      "@e"
+    ],
+    [
+      "Bảng tự chấm",
+      "Phiếu / Kết quả mong đợi\nA và B cùng lỗi / Hai dẫn chứng cho một sự cố\nC thiếu phiên bản / Yêu cầu bổ sung trước khi kết luận"
+    ],
+    [
+      "Điểm demo chưa trả lời",
+      "@l"
+    ]
+  ],
+  "tan-compiler": [
+    [
+      "React Compiler tiết kiệm công việc gì?",
+      "Khi thành phần hiển thị lại, nhiều phép tính nhận đúng đầu vào như trước. Trình biên dịch có thể phát hiện trường hợp dùng lại được kết quả. Cảnh báo ESLint giúp đội sửa những đoạn mã khiến việc phân tích này khó tin cậy."
+    ],
+    [
+      "Chọn một thành phần để thử",
+      "@e"
+    ],
+    [
+      "?Hết cảnh báo có đồng nghĩa chạy nhanh hơn?",
+      "Không. Đo cùng thao tác trước và sau bằng công cụ ghi hiệu năng của React."
+    ]
+  ],
+  "tan-engineering-bot": [
+    [
+      "Hộp thư nào đáng làm gián đoạn người trực?",
+      "Trạng thái PR / Phản hồi đề xuất\nĐang chạy kiểm thử / Theo dõi\nChờ người duyệt / Nhắc đúng người theo lịch\nBị chặn cần quyết định / Báo lý do và kèm liên kết"
+    ],
+    [
+      "Thử trước khi bật thông báo",
+      "@e"
+    ],
+    [
+      "Quyền hạn cần chốt",
+      "@l"
+    ]
+  ],
+  "boris-split-ci": [
+    [
+      "Vì sao chia đôi số bài test chưa chắc nhanh gấp đôi?",
+      "Ví dụ có bốn nhóm kiểm thử. Nếu chia theo số lượng, một máy nhận 8 + 5 phút còn máy kia nhận 3 + 2 phút. Cả đội phải đợi máy chậm hơn, tức 13 phút."
+    ],
+    [
+      "Chia theo thời gian từng nhóm",
+      "@e Thời gian chờ giảm 8 phút nhưng tổng thời gian tính toán vẫn là 18 phút nếu bỏ qua chi phí khởi động."
+    ],
+    [
+      "?Một nhánh thất bại có được báo xanh?",
+      "Không. Trong PR, mỗi nền tảng giữ tên phép kiểm cũ và chỉ đạt khi mọi phần đều đạt. @l"
+    ]
+  ],
+  "boris-reconsider": [
+    [
+      "Quyết định nào sẽ đổi nếu nhận thêm dữ liệu?",
+      "Một đội định thay hệ thống gợi ý vì ít người đọc bài thứ hai. Xem lại hành trình cho thấy phần lớn rời trang ngay lúc mở nguồn ngoài. Quyết định cần xem lại có thể là cách trình bày nguồn."
+    ],
+    [
+      "Ba câu hỏi để mở lại quyết định",
+      "Mình đang giải đúng vấn đề chưa? Có cách thử nào ít tốn công hơn? Nếu thay đổi đúng như dự kiến, mục tiêu ban đầu còn ý nghĩa không?"
+    ],
+    [
+      "Phép thử để phân biệt hai giả thuyết",
+      "@e @l"
+    ]
+  ],
+  "boris-prompt-rebuild": [
+    [
+      "Đọc con số 80% như thế nào?",
+      "Đó là tỷ lệ cắt nội dung trong trường hợp nhóm Claude Code trình bày. Nó không cho biết chất lượng tăng bao nhiêu, cũng không cho biết anh nên xóa bao nhiêu dòng."
+    ],
+    [
+      "Thử bỏ đúng một chỉ dẫn",
+      "@e Lưu lại lần nào mô hình tìm sai tệp và xem có phải chính dòng vừa bỏ từng ngăn được lỗi đó."
+    ],
+    [
+      "?Khi nào nên trả lại đoạn đã xóa?",
+      "Khi một lỗi quan trọng tái diễn trên cùng nhiệm vụ và mất đi khi khôi phục chỉ dẫn. @l"
+    ]
+  ],
+  "boris-pragmatic": [
+    [
+      "Có thể giao hai việc cùng lúc không?",
+      "Viết tài liệu và đo tốc độ tìm kiếm thường dùng các tệp khác nhau. Nhưng nếu cả hai phụ thuộc cấu trúc dữ liệu mới, làm song song có thể tạo ra hai giả định trái nhau."
+    ],
+    [
+      "Phép thử trước khi chia việc",
+      "Viết ra tệp mỗi người sẽ sửa và kết quả mỗi người cần từ bên kia. @e"
+    ],
+    [
+      "Điểm hẹn khi ghép hai nhánh",
+      "@l"
+    ]
+  ],
+  "boris-lenny": [
+    [
+      "Theo dấu một thao tác người dùng tự chế",
+      "@e"
+    ],
+    [
+      "Phỏng vấn sau khi quan sát",
+      "Hỏi “lần gần nhất anh gửi mốc này, người nhận cần phần nào?”. Nếu họ muốn nguyên câu phát biểu, một nút chỉ sao chép tiêu đề sẽ không giúp."
+    ],
+    [
+      "Điều chưa thể suy ra",
+      "@l"
+    ]
+  ],
+  "boris-lightcone": [
+    [
+      "Đặt gì trong CLAUDE.md?",
+      "Một người mới có thể đoán cách viết mã nhưng khó đoán dự án cất dữ liệu thử ở đâu. Ưu tiên những quy ước riêng mà một phiên mới thường xuyên đoán sai."
+    ],
+    [
+      "Kiểm tra bằng một phiên trắng",
+      "@e"
+    ],
+    [
+      "?Nếu hướng dẫn vẫn bị bỏ qua?",
+      "Thử đặt nó gần thư mục liên quan hoặc chuyển yêu cầu có thể đo được thành phép kiểm. @l"
+    ]
+  ],
+  "boris-team-worktrees": [
+    [
+      "Nhánh, thư mục và cổng chạy thử",
+      "Nhánh lưu lịch sử thay đổi. Worktree cho mỗi nhánh một thư mục làm việc riêng. Hai ứng dụng trong hai thư mục vẫn có thể tranh nhau cùng cổng hoặc ghi vào cùng cơ sở dữ liệu."
+    ],
+    [
+      "Bài thử với hai phiên Claude",
+      "@e"
+    ],
+    [
+      "Chưa tách được gì?",
+      "@l"
+    ]
+  ],
+  "boris-setup": [
+    [
+      "Biến “sửa giao diện” thành lỗi có thể tự kiểm",
+      "Giao diện tiếng Việt có thể vừa màn hình trong khi nút tiếng Tây Ban Nha bị đẩy ra ngoài. Nếu thiếu kích thước và ngôn ngữ, agent có thể thử đúng trang mà chẳng thấy lỗi."
+    ],
+    [
+      "Đề bài có điều kiện đạt",
+      "@e"
+    ],
+    [
+      "?Trang không cuộn ngang đã đủ chưa?",
+      "Chưa. Nút có thể bị cắt do vùng chứa ẩn phần tràn. Kiểm tra nó còn nhìn thấy, bấm được và thực hiện đúng hành động."
+    ]
+  ],
+  "boris-ramp": [
+    [
+      "Khi nào nên dừng vòng lặp?",
+      "Nếu chạy lại cùng một việc luôn dừng ở cùng một bước, một lượt nữa hiếm khi cung cấp thêm dữ kiện. Ghi lại bước lỗi và thời gian từng lượt."
+    ],
+    [
+      "Quy ước cho một phiên thử",
+      "@e Ba lượt ở đây là ngân sách giả định của bài tập."
+    ],
+    [
+      "Tín hiệu cần người quyết định",
+      "@l"
+    ]
+  ],
+  "boris-spotify": [
+    [
+      "Cách B dùng nhiều token hơn, sao vẫn có thể rẻ hơn?",
+      "@e"
+    ],
+    [
+      "Đổi mẫu số",
+      "Phương án / Tổng token / Bản đạt / Token mỗi bản\nA / 60.000 / 3 / 20.000\nB / 80.000 / 5 / 16.000"
+    ],
+    [
+      "?Có thể nói B rẻ hơn 20% chưa?",
+      "Chỉ có thể nói B dùng ít hơn 20% token trên mỗi bản đạt. Giá đầu vào, đầu ra và thời gian của người duyệt có thể khác. @l"
+    ]
+  ],
+  "ryan-agent-factory": [
+    [
+      "Tài liệu đúng nhưng được đọc quá muộn",
+      "Nếu quy tắc màu nằm ở cuối sổ tay dài, agent có thể chọn màu và sửa xong giao diện trước khi gặp nó. Thời điểm đưa tài liệu vào công việc quyết định liệu nó có ảnh hưởng đến quyết định hay không."
+    ],
+    [
+      "Một thí nghiệm về vị trí liên kết",
+      "@e"
+    ],
+    [
+      "?Nếu agent mở đúng tệp mà vẫn chọn sai?",
+      "Kiểm tra liệu tài liệu có chỉ ra rõ biến màu cho chính trạng thái đang sửa hay không. @l"
+    ]
+  ],
+  "ryan-aligned": [
+    [
+      "Ai biết thế nào là “đúng”?",
+      "@a"
+    ],
+    [
+      "Tách hai quyết định trong cùng một sản phẩm",
+      "@e"
+    ],
+    [
+      "Một câu để hỏi chuyên gia",
+      "“Cho tôi một trường hợp mà điểm số trông tốt nhưng người học lại chưa hiểu bài.” Dùng chính trường hợp đó để kiểm tiêu chí. @l"
+    ]
+  ],
+  "ryan-platform": [
+    [
+      "Năng lực và quyền thực thi nằm ở đâu?",
+      "Mô hình có thể đề nghị xuất bản một bài. Dịch vụ nhận lệnh mới là nơi quyết định thao tác đó có được phép chạy hay không. Nếu đổi mô hình mà mất bước duyệt, quyền này có thể đang nằm nhầm chỗ."
+    ],
+    [
+      "Thử thay mô hình mà giữ nguyên tài khoản",
+      "@e"
+    ],
+    [
+      "Quyền nào phải kiểm lại?",
+      "@l"
+    ]
+  ],
+  "ryan-just-in-time": [
+    [
+      "Đặt ví dụ ngay trước lựa chọn khó",
+      "Một ví dụ nằm trong kho tài liệu không giúp được phiên làm việc chưa từng mở tệp đó. Chọn khoảnh khắc agent chuẩn bị đưa ra quyết định để đưa vào hai trường hợp trái ngược."
+    ],
+    [
+      "Hai ghi chú cho cùng một video",
+      "“Đoạn nói về test” không giúp tìm lại phát biểu. “04:20 · chạy lại ca lỗi trên bản cũ trước khi thử bản sửa” cho biết phải mở đâu và nghe gì. Mốc ở đây chỉ để minh họa."
+    ],
+    [
+      "?Làm sao biết agent đã hiểu?",
+      "Đổi sang video khác, bỏ mẫu và kiểm tra mốc mới có khớp với lời nói thật không. @l"
+    ]
+  ],
+  "ryan-berkeley-panel": [
+    [
+      "Từ nhận xét trên PR đến dữ liệu thử",
+      "Người duyệt hỏi “nếu chưa có dữ liệu thì sao?” ở ba PR liên tiếp. Kho mã có lẽ đang thiếu một cách dễ dàng để khởi động ứng dụng trong trạng thái này."
+    ],
+    [
+      "Đóng lại vòng phản hồi",
+      "@e Ghi kết quả mong đợi cụ thể, chẳng hạn nút tạo mới xuất hiện và danh sách không báo lỗi."
+    ],
+    [
+      "Điều cần đối chiếu trong nguồn",
+      "@l"
+    ]
+  ],
+  "ryan-devcon": [
+    [
+      "Bảng phân quyền cho một thay đổi",
+      "Thao tác / Bằng chứng / Người quyết định\nChạy test cục bộ / Nhật ký / Agent\nĐề xuất bản sửa / Diff và test / Người rà mã\nĐưa lên trang công khai / PR được duyệt / Chủ kho"
+    ],
+    [
+      "Thử bỏ qua một bước",
+      "@e"
+    ],
+    [
+      "?Agent báo đã có phê duyệt thì sao?",
+      "Dịch vụ xuất bản cần kiểm tra trạng thái phê duyệt tại nơi lưu nó. @l"
+    ]
+  ],
+  "ryan-quality-loops": [
+    [
+      "Một tuần chỉ sửa một lỗi lặp",
+      "Tách các nhận xét về sở thích khỏi nhận xét mô tả lỗi có thể tái hiện. Ưu tiên lỗi vừa lặp thường xuyên vừa có dấu hiệu nhận biết rõ."
+    ],
+    [
+      "Từ mười PR đến một phép kiểm",
+      "@e"
+    ],
+    [
+      "Sau một tuần đo lại gì?",
+      "Đếm số lần lỗi quay lại và số lần kiểm tra chặn nhầm. Nếu đội phải liên tục bấm bỏ qua, xem lại tiêu chí. @l"
+    ]
+  ],
+  "ryan-product-growth": [
+    [
+      "Bốn bước để tái hiện một hành trình",
+      "@e"
+    ],
+    [
+      "Vì sao bước tải lại quan trọng?",
+      "Ngay sau cú bấm, ứng dụng có thể đang giữ thời điểm video trong bộ nhớ. Tải lại buộc nó khôi phục từ đường dẫn, giống người nhận đường dẫn lần đầu."
+    ],
+    [
+      "Bằng chứng còn thiếu",
+      "@l"
+    ]
+  ],
+  "ryan-aie-quality": [
+    [
+      "Kế hoạch kiểm thử nào đáng lưu?",
+      "Một danh sách “mở trang, bấm nút, kiểm tra” quá chung. Một kịch bản đầy tên người dùng và đường dẫn cũ lại dễ bị sao chép nhầm sang tính năng khác."
+    ],
+    [
+      "Mẫu cho trường hợp lưu bài",
+      "Điều kiện — tài khoản chưa lưu bài.\nHành động — bấm lưu rồi tải lại.\nKỳ vọng — bài xuất hiện đúng một lần.\nBằng chứng — mã bài và ảnh danh sách sau khi tải lại."
+    ],
+    [
+      "?Kiểm tra khả năng dùng lại ra sao?",
+      "@e @l"
+    ]
+  ],
+  "ryan-latent-space": [
+    [
+      "Bản sửa chạy đúng nhưng chậm hơn",
+      "Giả sử tìm kiếm phải trả về trong 300 ms ở 95% lượt thử. Một bản sửa mất 420 ms ở mốc đó vẫn có thể vượt qua tất cả phép kiểm chỉ so nội dung."
+    ],
+    [
+      "Nghiệm thu sau khi cập nhật nhánh",
+      "@e"
+    ],
+    [
+      "So sánh có công bằng không?",
+      "@l"
+    ]
+  ],
+  "ryan-harness": [
+    [
+      "Hai phiên chạy, một lỗi lẫn sang nhau",
+      "Hai nhánh mã riêng có thể dùng chung hàng đợi, tệp tạm hoặc hệ thống ghi log. Khi đó ảnh chụp từ phiên B có thể phản ánh dữ liệu do A tạo."
+    ],
+    [
+      "Thử làm hỏng riêng phiên A",
+      "@e"
+    ],
+    [
+      "?Nếu B vẫn thấy lỗi của A?",
+      "Dò từng tài nguyên dùng chung. Bắt đầu bằng cổng, chuỗi kết nối, thư mục tạm và mã phiên trong log. @l"
+    ]
+  ],
+  "musk-two-catches": [
+    [
+      "Đây là tuyên bố trước chuyến bay",
+      "@l"
+    ],
+    [
+      "Hai kết quả phải kiểm riêng",
+      "Hạng mục / Bằng chứng cần tìm\nTầng đẩy / Báo cáo sau chuyến bay về kết quả thu hồi tầng đẩy\nTầng trên / Báo cáo riêng về kết quả thu hồi tầng trên"
+    ],
+    [
+      "?Nếu chỉ xác nhận được tầng đẩy?",
+      "Ghi nhận kết quả tầng đẩy và đánh dấu tầng trên chưa đủ dữ kiện. Không dùng một video ngắn về một tầng để kết luận cả mục tiêu đã đạt."
+    ]
+  ],
+  "musk-tomorrowx-training": [
+    [
+      "Hai máy, bao nhiêu thời gian thật sự tính toán?",
+      "Một bước huấn luyện gồm nạp dữ liệu, tính toán và trao đổi kết quả. Thêm GPU có thể rút ngắn phần tính toán nhưng kéo dài thời gian chờ nhau."
+    ],
+    [
+      "Đọc biểu đồ một bước",
+      "@e"
+    ],
+    [
+      "Cách đọc một phép đo giả định",
+      "Một bước từ 100 ms xuống 80 ms với cùng lượng dữ liệu tương ứng nhanh hơn 1,25 lần. @l"
+    ]
+  ],
+  "musk-economist-forecast": [
+    [
+      "Biến nhận định tương lai thành phép kiểm",
+      "Một câu như “AI sẽ giỏi hơn con người” còn thiếu việc cụ thể, nhóm người để so, mốc thời gian và định nghĩa giỏi hơn."
+    ],
+    [
+      "Phiếu dự báo tự điền",
+      "Đến ngày …, trên tập việc … chưa công bố, mô hình … vượt nhóm … theo tiêu chí … với cùng giới hạn thời gian. @e"
+    ],
+    [
+      "Khi nào chưa nên chấm?",
+      "@l"
+    ]
+  ],
+  "musk-dwarkesh-shared-components": [
+    [
+      "Chung một con chip, khác môi trường sử dụng",
+      "@a"
+    ],
+    [
+      "Đặt hai sản phẩm cạnh nhau",
+      "@e Khi thử, chỉ cần một yêu cầu về công suất hay thời gian phản hồi khác biệt cũng có thể làm thay đổi kết luận."
+    ],
+    [
+      "?Dùng chung phần cứng có nghĩa chung cả mô hình?",
+      "Không. Dữ liệu đầu vào và hành động cần dự đoán có thể khác nhau ngay cả khi phép tính chạy trên cùng kiến trúc. @l"
+    ]
+  ],
+  "musk-orbital-data-centers": [
+    [
+      "Thử kiểm quy mô bằng phép chia",
+      "@e"
+    ],
+    [
+      "Vì sao phải làm tròn lên?",
+      "11 chuyến chỉ giao tối đa 88 kiện. Bảy kiện còn lại vẫn cần một chuyến nữa. Số 12 là cận dưới trong bài toán giả định, chưa phải lịch phóng."
+    ],
+    [
+      "Những gì phép tính bỏ qua",
+      "@l"
+    ]
+  ],
+  "musk-moonshots-chips": [
+    [
+      "Phân biệt hàng đã đặt và năng lực đã chạy",
+      "Một thiết bị đã giao vẫn có thể chờ bộ nhớ, nguồn hoặc kiểm tra tích hợp. Đếm thiết bị trong kho sẽ cho con số cao hơn số máy thực sự nhận được việc."
+    ],
+    [
+      "Báo cáo nào giúp thấy chỗ nghẽn?",
+      "@e"
+    ],
+    [
+      "?Ví dụ có 100 máy đã nhận, 80 lắp đủ và 63 chạy thử đạt?",
+      "Chỉ 63 máy đã chứng minh được khả năng chạy trong bài thử đó. Hỏi vì sao 20 máy còn thiếu linh kiện và 17 máy còn lại chưa đạt. @l"
+    ]
+  ],
+  "musk-lex-conflicting-goals": [
+    [
+      "Khi hai quy tắc không thể cùng được thỏa mãn",
+      "@e"
+    ],
+    [
+      "Đáp án hợp lệ cho lần thử này",
+      "“Kho hiện chưa có bằng chứng cho nhận định đó. Tôi cần nguồn gốc hoặc đoạn phát biểu để đối chiếu.” Đội thiết kế cần thống nhất liệu trả lời như vậy có tính là hoàn thành tác vụ."
+    ],
+    [
+      "Phép thử tiếp theo",
+      "Cung cấp một nguồn chỉ trả lời được nửa câu hỏi. Kiểm tra bot có tách được phần biết và phần chưa biết. @l"
+    ]
+  ],
+  "musk-starfactory-tour": [
+    [
+      "Đừng chỉ bấm giờ lúc máy đang chạy",
+      "@a"
+    ],
+    [
+      "Theo dõi một lần bàn giao",
+      "@e"
+    ],
+    [
+      "?Nếu giảm một nửa thời gian xử lý thì sao?",
+      "Trong ví dụ trên chỉ tiết kiệm được một giờ. Hãy đo thời gian nằm chờ trước khi quyết định mua thêm công cụ. @l"
+    ]
+  ],
+  "musk-starbase-process": [
+    [
+      "Thứ tự năm bước có ý nghĩa gì?",
+      "Hỏi lại yêu cầu và tìm người chịu trách nhiệm. Thử bỏ bước thừa. Đơn giản hóa phần còn lại. Rút ngắn chu kỳ. Cuối cùng mới tự động hóa. Làm ngược có thể khiến một báo cáo không ai đọc được tạo nhanh hơn."
+    ],
+    [
+      "Thử với báo cáo tuần",
+      "@e"
+    ],
+    [
+      "Bước nào không được tự ý bỏ?",
+      "@l"
+    ]
+  ],
+  "musk-tesla-factory": [
+    [
+      "Thử coi dây chuyền như một sản phẩm có phiên bản",
+      "Một thay đổi ở một trạm có thể tăng tốc cục bộ và làm hàng tồn dồn sang trạm sau. Gắn tên cho cấu hình của cả dây chuyền để biết mình đang so hai phiên bản nào."
+    ],
+    [
+      "Thiết kế lần đo v1 và v2",
+      "@e"
+    ],
+    [
+      "?Sản lượng tăng nhưng số hàng sửa lại cũng tăng?",
+      "So số sản phẩm đạt ngay lần đầu trên mỗi giờ của toàn dây chuyền. @l"
+    ]
+  ],
+  "musk-tesla-first-market": [
+    [
+      "Logic của kế hoạch bán xe thể thao trước",
+      "Khách hàng đầu tiên có thể trả mức giá cao khi chi phí sản xuất từng chiếc còn lớn. Để tiến tới phân khúc rẻ hơn, doanh nghiệp phải biến phần thu được thành năng lực sản xuất mới."
+    ],
+    [
+      "Thử tính khoảng thiếu vốn",
+      "@e Nếu khuôn mới tốn 5.000 thì thiếu ít nhất 2.000, chưa kể các khoản vận hành khác."
+    ],
+    [
+      "Điều kế hoạch ban đầu chưa chứng minh",
+      "@l"
+    ]
+  ],
+  "karpathy-hackertube": [
+    [
+      "Bốn đường dẫn có thể chỉ là một video",
+      "@a"
+    ],
+    [
+      "Đếm người giới thiệu thay vì đếm liên kết",
+      "@e"
+    ],
+    [
+      "?Xếp theo số người gửi sẽ bỏ sót gì?",
+      "@l"
+    ]
+  ],
+  "karpathy-sequoia-ascent": [
+    [
+      "Trước khi giao việc, thử viết đáp án chấm",
+      "@a"
+    ],
+    [
+      "Bài tập dịch phụ đề",
+      "@e"
+    ],
+    [
+      "Bẫy của một phép chấm dễ viết",
+      "@l"
+    ]
+  ],
+  "karpathy-llm-wiki": [
+    [
+      "Hai trang wiki đưa ra lời khuyên ngược nhau",
+      "Trang A bảo dùng một hàm, trang B bảo hàm đó đã bị bỏ. Có thể cả hai đều đúng ở hai phiên bản. Nếu agent chỉ giữ trang mới nhất, người duy trì phần mềm cũ sẽ mất ngữ cảnh."
+    ],
+    [
+      "Sửa liên kết trước khi sửa kết luận",
+      "@e"
+    ],
+    [
+      "?Khi cả hai cùng nói về một phiên bản?",
+      "Giữ cả hai nhận định, chỉ ra chỗ khác nhau và thử ví dụ nhỏ trên phiên bản đó. @l"
+    ]
+  ],
+  "karpathy-autoresearch": [
+    [
+      "Một lượt nghiên cứu trong năm phút",
+      "Người thiết kế giữ cố định cách chấm và tài nguyên. Agent đề xuất một thay đổi, chạy thử rồi so với mốc tốt nhất. Chỉ giữ thay đổi khi có bằng chứng cải thiện theo tiêu chí đã chọn."
+    ],
+    [
+      "Đọc chỉ số val_bpb",
+      "Đây là số bit trung bình cần để dự đoán một byte trên tập kiểm định. Càng thấp càng tốt trên cùng tập và cách chấm. @e"
+    ],
+    [
+      "?Thắng trong năm phút có nên chạy dài ngay?",
+      "Khoan. Hãy lặp lại với vài giá trị khởi tạo và thử ngân sách trung gian để xem lợi thế còn giữ được không. @l"
+    ]
+  ],
+  "karpathy-microgpt": [
+    [
+      "Thử đóng vai bộ mã hóa ký tự",
+      "@e"
+    ],
+    [
+      "Đáp án cho tên An",
+      "Nếu ký hiệu biên là # thì chuỗi là # A n #. Ba câu hỏi mô hình phải học là sau # có thể tới gì, sau A là gì và sau n có nên kết thúc hay không."
+    ],
+    [
+      "?Tên Na có dùng đúng hai mã ký tự cũ?",
+      "Không nếu giữ phân biệt hoa thường. N khác n và a khác A. @l"
+    ]
+  ],
+  "karpathy-dwarkesh-reliability": [
+    [
+      "Một bản demo tốt bỏ sót điều gì?",
+      "Ví dụ một tác vụ có 10 bước độc lập, mỗi bước thành công 99% số lần. Xác suất cả chuỗi thành công chỉ khoảng 0,99 mũ 10, tức 90,4%. Đây là phép tính minh họa, lỗi thực tế có thể liên quan nhau."
+    ],
+    [
+      "Chọn dữ liệu cho lần thử tiếp theo",
+      "@e"
+    ],
+    [
+      "Đọc kết quả đúng phạm vi",
+      "@l"
+    ]
+  ],
+  "karpathy-nanochat": [
+    [
+      "Về đích trước hay chạy nhiều bước hơn?",
+      "Hai cấu hình có thể xử lý số token mỗi giây khác nhau và cần số bước khác nhau để đạt cùng chất lượng. Chọn trước một đích chung để biết người dùng phải chờ bao lâu."
+    ],
+    [
+      "Sổ đo tối thiểu",
+      "@e"
+    ],
+    [
+      "?A nhanh gấp đôi nhưng cần bốn GPU thay vì một?",
+      "Nếu B dùng một GPU trong hai giờ và A dùng bốn GPU trong một giờ thì A tốn bốn giờ GPU, B tốn hai. @l"
+    ]
+  ],
+  "karpathy-everyday": [
+    [
+      "Câu hỏi nào nên bật tìm kiếm?",
+      "Thử hỏi “API này đổi khi nào?” và “đoạn mã này đang làm gì?”. Câu đầu phụ thuộc lịch sử phát hành. Câu sau có thể trả lời từ chính đoạn mã nếu đủ ngữ cảnh."
+    ],
+    [
+      "Lần theo một thay đổi API",
+      "@e"
+    ],
+    [
+      "?Tài liệu mới nhất có áp dụng cho dự án của anh?",
+      "Xem phiên bản đang được khóa trong dự án trước khi sửa. @l"
+    ]
+  ],
+  "karpathy-pretraining-corpus": [
+    [
+      "Trang web còn lại gì sau khi lọc?",
+      "Bộ lọc có thể loại menu tốt nhưng vô tình loại cả ví dụ mã. Đọc bản đã lọc mới biết mô hình có cơ hội học được điều gì từ tài liệu gốc."
+    ],
+    [
+      "Lập mẫu kiểm 20 trang",
+      "@e"
+    ],
+    [
+      "Đừng chỉ báo tỷ lệ văn bản bị xóa",
+      "Hai bộ lọc bỏ cùng số chữ có thể giữ lại kiến thức rất khác nhau. @l"
+    ]
+  ],
+  "karpathy-reproduce": [
+    [
+      "Trước khi huấn luyện GPT-2, thử nạp trọng số có sẵn",
+      "Nếu kiến trúc và cách nạp trọng số khớp với bản tham chiếu, cùng đầu vào phải cho điểm dự đoán gần nhau. Logits là các điểm đó trước khi chuyển thành xác suất."
+    ],
+    [
+      "Tìm lớp đầu tiên bị lệch",
+      "@e"
+    ],
+    [
+      "?Hai mô hình sinh cùng một từ thì sao?",
+      "Cùng một từ đứng đầu vẫn có thể che sai khác lớn ở các điểm còn lại. @l"
+    ]
+  ],
+  "karpathy-tokenizer-view": [
+    [
+      "Một dấu cách có được tính vào từ?",
+      "Bộ tách token biến văn bản thành dãy mã. Nhiều bộ có mã riêng cho một từ đi kèm khoảng trắng đứng trước. Hãy đo thay vì đoán theo số từ nhìn thấy."
+    ],
+    [
+      "Thử nghiệm ba chuỗi",
+      "@e"
+    ],
+    [
+      "Điều cần lưu khi chia sẻ kết quả",
+      "Ghi tên bộ mã hóa, phiên bản và chuỗi có dấu cách được đặt trong dấu ngoặc. @l"
+    ]
+  ],
+  "karpathy-intro": [
+    [
+      "Cùng một dữ kiện, hai kiểu ví dụ huấn luyện",
+      "Văn bản thường — “Trời mưa nên đường ướt.”\nHội thoại — “Hỏi: Vì sao đường ướt? Đáp: Vì trời mưa.”"
+    ],
+    [
+      "So phần mô hình phải dự đoán",
+      "@e Trong nhiều cách tinh chỉnh trợ lý, phần hỏi làm ngữ cảnh và chỉ phần đáp được tính vào hàm mất mát."
+    ],
+    [
+      "?Viết đúng định dạng đã đảm bảo đúng sự thật?",
+      "Thử đổi chữ mưa thành nắng trong đáp án. Cấu trúc hỏi đáp vẫn đúng nhưng lời giải thích trái với dữ kiện. Đây là lý do cần kiểm tra nội dung riêng."
+    ]
+  ],
+  "karpathy-gpt-bigram": [
+    [
+      "Nếu chỉ nhớ một ký tự thì đoán được gì?",
+      "Mô hình bigram chọn ký tự tiếp theo dựa trên một ký tự ngay trước đó. Trong ababab, cứ sau a là b. Ta có một bài kiểm tra mà mắt thường cũng giải được."
+    ],
+    [
+      "Chạy thử trước khi thêm lớp",
+      "@e"
+    ],
+    [
+      "?Với abac, sau a là gì?",
+      "Có cả b và c. Chỉ nhìn a không phân biệt được hai vị trí. @l"
+    ]
+  ],
+  "karpathy-wavenet": [
+    [
+      "Tám ký tự được ghép như thế nào?",
+      "Tầng / Nhóm còn lại / Mỗi nhóm nhìn thấy\nĐầu vào / 8 / 1 ký tự\nLần ghép 1 / 4 / 2 ký tự\nLần ghép 2 / 2 / 4 ký tự\nLần ghép 3 / 1 / 8 ký tự"
+    ],
+    [
+      "So với cách nối phẳng",
+      "@e"
+    ],
+    [
+      "Để phép so có ý nghĩa",
+      "@l"
+    ]
+  ],
+  "karpathy-lex-data": [
+    [
+      "Từ một lỗi nhận diện đến bộ kiểm tra",
+      "Một ảnh bị nhận sai cho ta manh mối, nhưng sửa để nhận đúng chính ảnh đó chưa cho thấy hệ thống hiểu thêm tình huống tương tự. Cần tìm cách mô tả cả nhóm lỗi."
+    ],
+    [
+      "Thử trên ảnh hóa đơn",
+      "@e"
+    ],
+    [
+      "?Tại sao tách dữ liệu trước khi sửa?",
+      "Nếu các ảnh gần giống nhau rơi vào cả hai tập thì kết quả có thể quá lạc quan. @l"
+    ]
+  ],
+  "karpathy-gradcheck": [
+    [
+      "Tìm phép toán đầu tiên làm sai đạo hàm",
+      "So kết quả tự viết với kết quả tính đạo hàm tự động trên cùng dữ liệu. Chỗ đầu tiên bắt đầu lệch khi đi ngược từ đầu ra thường hữu ích hơn sai số cuối cùng ở trọng số."
+    ],
+    [
+      "Lần ngược một batch",
+      "@e"
+    ],
+    [
+      "Nếu sai đúng một hệ số cố định",
+      "Xem lại tổng và trung bình, đặc biệt là số phần tử dùng làm mẫu số. @l"
+    ]
+  ],
+  "karpathy-batchnorm": [
+    [
+      "Dấu hiệu lớp tanh đang bão hòa",
+      "Khi đầu ra tanh tiến gần 1 hoặc −1, đạo hàm 1 − tanh² tiến gần 0. Qua nhiều lớp, tín hiệu dùng để cập nhật trọng số có thể yếu đi rất nhanh."
+    ],
+    [
+      "Đo ngay bước đầu",
+      "@e"
+    ],
+    [
+      "?Tại đầu ra 0,99 thì đạo hàm còn bao nhiêu?",
+      "1 − 0,99² = 0,0199. @l"
+    ]
+  ],
+  "karpathy-mlp": [
+    [
+      "Quét tốc độ học với một lần chạy ngắn",
+      "Tốc độ quá nhỏ làm kết quả gần như đứng yên. Quá lớn có thể làm hàm mất mát tăng nhanh. Mục tiêu của lần quét là nhận ra khoảng nên thử lại."
+    ],
+    [
+      "Chọn ba điểm trong vùng ổn định",
+      "@e"
+    ],
+    [
+      "Vì sao quay lại bộ trọng số ban đầu?",
+      "Cuối lần quét, trọng số đã chịu tác động của mọi mức vừa thử, kể cả mức quá lớn. @l"
+    ]
+  ],
+  "karpathy-makemore": [
+    [
+      "Vì sao một cặp ký tự làm hỏng cả điểm số?",
+      "Nếu một cặp chưa từng xuất hiện có xác suất 0, lấy âm log xác suất của nó sẽ cho giá trị vô hạn. Cộng một lượt đếm giả cho mỗi khả năng là cách đơn giản để tránh số 0."
+    ],
+    [
+      "Tự tính hàng chỉ có hai khả năng",
+      "@e"
+    ],
+    [
+      "?Nếu bảng có thêm ký tự thứ ba chưa từng gặp?",
+      "Hàng 3, 0, 0 thành 4, 1, 1. Mẫu số là 6. Các xác suất lần lượt là 4/6, 1/6 và 1/6. @l"
+    ]
+  ],
+  "karpathy-micrograd": [
+    [
+      "Tự tìm lỗi với một biểu thức ba nhánh",
+      "Đặt x = 3 và y = x × x + x. Đầu ra y bằng 12. Khi lan truyền ngược, mỗi lần xuất hiện của x đều đóng góp vào cùng một ô gradient."
+    ],
+    [
+      "Cộng từng đường đi",
+      "Vị trí của x / Đóng góp khi x = 3\nBên trái phép nhân / 3\nBên phải phép nhân / 3\nSố hạng cộng thêm / 1\nTổng / 7"
+    ],
+    [
+      "Nếu chương trình trả 1 hoặc 3",
+      "@a Kiểm tra nơi cập nhật gradient của mỗi nút. Phép cộng dồn phải giữ lại phần đã có từ đường khác."
+    ],
+    [
+      "?Đổi x thành 0 thì kết quả là gì?",
+      "Đạo hàm 2x + 1 bằng 1. Trường hợp này có thể che lỗi gán đè vì hai nhánh nhân đều đóng góp 0. Hãy giữ cả ca x = 3 trong bộ test."
+    ]
+  ],
+  "tan-skeleton": [
+    [
+      "Khi một truy vấn giữ cả trang lại",
+      "@a"
+    ],
+    [
+      "Thử trên một hồ sơ Experz",
+      "@e"
+    ],
+    [
+      "?Nếu yêu cầu lấy video thất bại?",
+      "@l"
+    ]
+  ],
+  "tan-communication": [
+    [
+      "Câu nào có thể kiểm tra được?",
+      "@a"
+    ],
+    [
+      "Viết lại một bình luận trên PR",
+      "@e"
+    ],
+    [
+      "?Đoạn nào là yêu cầu cụ thể?",
+      "@l"
+    ]
+  ],
+  "tan-lead": [
+    [
+      "Điều gì thay đổi trong một ngày làm việc?",
+      "@a"
+    ],
+    [
+      "Một thử nghiệm trong hai tuần",
+      "@e"
+    ],
+    [
+      "Trước khi nhận lời",
+      "@l"
+    ]
+  ],
+  "tan-interviews": [
+    [
+      "Một câu hỏi thử",
+      "@a"
+    ],
+    [
+      "Nói rõ điều khiến mình đổi lựa chọn",
+      "@e"
+    ],
+    [
+      "?Nếu gặp công nghệ chưa dùng bao giờ?",
+      "@l"
+    ]
+  ],
+  "tan-narrowing": [
+    [
+      "Một giá trị, hai hợp đồng",
+      "@a"
+    ],
+    [
+      "Hai nơi dùng cùng dữ liệu",
+      "@e"
+    ],
+    [
+      "?Chuỗi rỗng có vượt qua phép kiểm kiểu không?",
+      "@l"
+    ]
+  ],
+  "gates-impact": [
+    [
+      "Bốn câu hỏi trong bài phát biểu",
+      "@a"
+    ],
+    [
+      "Một quý chờ đợi, một tuần để thử",
+      "@e"
+    ],
+    [
+      "?Vì sao số người tham dự chưa đủ?",
+      "@l"
+    ]
+  ],
+  "zuck-portability": [
+    [
+      "Có thể chuyển đi dễ đến đâu?",
+      "@a"
+    ],
+    [
+      "Giữ nguyên 50 đơn hàng giả lập",
+      "@e"
+    ],
+    [
+      "?Vì sao chỉ nhìn độ chính xác là thiếu?",
+      "@l"
+    ]
+  ],
+  "wang-snow": [
+    [
+      "Khi dữ liệu đầu vào thay đổi",
+      "@a"
+    ],
+    [
+      "Một bộ kiểm tra nhận diện biển báo",
+      "@e"
+    ],
+    [
+      "?Điểm 96,1% giấu chi tiết nào?",
+      "@l"
+    ]
+  ],
+  "matt-points": [
+    [
+      "Vì sao nhóm nghiên cứu giữ tọa độ?",
+      "@a"
+    ],
+    [
+      "Bốn chiếc cốc, bốn dấu chấm",
+      "@e"
+    ],
+    [
+      "?Có bao nhiêu cặp đúng?",
+      "@l"
+    ]
+  ],
+  "tibo-distribution": [
+    [
+      "Điểm dừng của một thử nghiệm",
+      "@a"
+    ],
+    [
+      "Đọc ngược từ lần gia hạn đầu tiên",
+      "@e"
+    ],
+    [
+      "?Kênh ít người thử có đáng giữ?",
+      "@l"
+    ]
+  ],
+  "linus-list": [
+    [
+      "Nhánh if cuối cùng đến từ đâu?",
+      "@a"
+    ],
+    [
+      "Thử xóa B, rồi làm lại từ đầu để xóa A",
+      "@e"
+    ],
+    [
+      "?Nếu danh sách rỗng thì sao?",
+      "@l"
+    ]
+  ],
+  "tim-cool-uris": [
+    [
+      "Ai phải trả giá cho lần đổi tên?",
+      "@a"
+    ],
+    [
+      "Ba cách đặt tên cho cùng một hướng dẫn",
+      "@e"
+    ],
+    [
+      "?Nếu đường dẫn xấu đã được chia sẻ?",
+      "@l"
+    ]
+  ],
+  "gates-lakeside": [
+    [
+      "Một phút trên máy có giá bao nhiêu?",
+      "@a"
+    ],
+    [
+      "Đổi băng giấy thành một lượt thuê GPU",
+      "@e"
+    ],
+    [
+      "?Chạy được trên máy cá nhân là đủ chưa?",
+      "@l"
+    ]
+  ],
+  "zuck-letter": [
+    [
+      "Cùng ở trong phòng nghĩa là gì?",
+      "@a"
+    ],
+    [
+      "Một bài thử với hai người",
+      "@e"
+    ],
+    [
+      "Ghi điều gì?",
+      "@l"
+    ]
+  ],
+  "wang-a7ce0d36f537": [
+    [
+      "Cái hộp kể thiếu chuyện gì?",
+      "@a"
+    ],
+    [
+      "Hai câu hỏi cho cùng một tán cây",
+      "@e"
+    ],
+    [
+      "Đo chi phí trước khi mở rộng",
+      "@l"
+    ]
+  ],
+  "matt-procthor": [
+    [
+      "Đâu là đơn vị độc lập?",
+      "@a"
+    ],
+    [
+      "Thử tìm cốc trong hai nhóm nhà",
+      "@e"
+    ],
+    [
+      "?Nhóm B khó hơn có chứng minh học thuộc không?",
+      "@l"
+    ]
+  ],
+  "tibo-a3306c2d4be7": [
+    [
+      "Tín hiệu ban đầu",
+      "@a"
+    ],
+    [
+      "Ba điều cần phân biệt",
+      "@e"
+    ],
+    [
+      "Đọc lời kể trong bối cảnh",
+      "@l"
+    ]
+  ],
+  "linus-objects": [
+    [
+      "Mở README của commit đầu tiên",
+      "@a"
+    ],
+    [
+      "Thử trên một repo nháp",
+      "@e"
+    ],
+    [
+      "?Nếu mã blob cũng đổi thì sao?",
+      "@l"
+    ]
+  ],
+  "tim-linked": [
+    [
+      "Từ nhãn tới địa chỉ",
+      "@a"
+    ],
+    [
+      "Đi thử hai bước trong Experz",
+      "@e"
+    ],
+    [
+      "Điểm dễ nhầm",
+      "@l"
+    ]
+  ]
+}

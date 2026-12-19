@@ -1,0 +1,25 @@
+[
+  {
+    "title": "The Pragmatic Summit",
+    "date": "2027-02-10",
+    "timeZone": "America/Los_Angeles",
+    "location": "Convene · San Francisco",
+    "url": "https://www.pragmaticsummit.com/",
+    "people": [
+      "lauren-tan",
+      "boris-cherny"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "title": "Davos AI Summit",
+    "date": "2027-01-20",
+    "timeZone": "Europe/Zurich",
+    "location": "The Dome · Davos",
+    "url": "https://imaginationinaction.co/2701davos/speakers/sir-tim-berners-lee",
+    "people": [
+      "tim-berners-lee"
+    ],
+    "checked": "2026-12-19"
+  }
+]

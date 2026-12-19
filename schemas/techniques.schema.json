@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "person": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "level": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 3
+      },
+      "topic": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "tools": {
+        "type": "array",
+        "minItems": 0,
+        "items": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          },
+          "required": [
+            "label",
+            "url"
+          ]
+        }
+      },
+      "source": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "locator": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "lang": {
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "ru",
+              "fr",
+              "es"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "url",
+          "date",
+          "locator",
+          "lang"
+        ]
+      },
+      "text": {
+        "type": "object",
+        "properties": {
+          "vi": {
+            "$ref": "#/$defs/content"
+          },
+          "en": {
+            "$ref": "#/$defs/content"
+          },
+          "zh": {
+            "$ref": "#/$defs/content"
+          },
+          "ru": {
+            "$ref": "#/$defs/content"
+          },
+          "fr": {
+            "$ref": "#/$defs/content"
+          },
+          "es": {
+            "$ref": "#/$defs/content"
+          }
+        },
+        "required": [],
+        "minProperties": 1,
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "id",
+      "person",
+      "level",
+      "topic",
+      "tools",
+      "source",
+      "text"
+    ]
+  },
+  "$defs": {
+    "content": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "summary": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "maxItems": 3
+        },
+        "limit": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "exercise": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "title",
+        "summary",
+        "steps",
+        "limit",
+        "exercise"
+      ]
+    }
+  }
+}

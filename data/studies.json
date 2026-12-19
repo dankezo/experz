@@ -1,0 +1,422 @@
+{
+  "karpathy-hackertube": {
+    "analysis": "Một đường dẫn có thể xuất hiện dưới nhiều dạng, từ link rút gọn đến link kèm thời điểm. Đếm URL thô khiến cùng một video vừa bị chia phiếu vừa dễ được một tài khoản nâng hạng.",
+    "example": "Gom theo ID video. Nếu An gửi ba mốc và Bình gửi một mốc, kết quả là hai người giới thiệu. Giữ cả bốn mốc để đọc ngữ cảnh.",
+    "limit": "Một video chuyên sâu có thể chỉ có một người giới thiệu. Giữ một mục mới riêng để nó vẫn được tìm thấy."
+  },
+  "karpathy-sequoia-ascent": {
+    "analysis": "Tách yêu cầu thành phần máy có thể kiểm tra và quyết định cần người chịu trách nhiệm. Phản hồi nhanh chỉ giúp ích khi phép đo bám sát mục tiêu.",
+    "example": "Với yêu cầu dịch phụ đề, kiểm tra thứ tự mốc thời gian và tên riêng bằng mã. Cho người song ngữ đọc các đoạn hài hoặc thành ngữ.",
+    "limit": "Độ dài câu đúng chuẩn không chứng minh bản dịch truyền đạt đúng ý."
+  },
+  "karpathy-llm-wiki": {
+    "analysis": "Một wiki dễ phình ra vì agent thường thêm trang mỗi lần đọc nguồn mới. Cần kiểm tra cả quan hệ giữa các trang, nhất là khi nguồn mới sửa một phát biểu cũ.",
+    "example": "Lập danh sách bài không có liên kết đến. Tìm hai bài nói khác nhau về cùng phiên bản thư viện. Ghi rõ ngày thay đổi rồi nối cả hai với ghi chú phát hành.",
+    "limit": "Giữ lại hai quan điểm nếu khác nhau về giả định. Gộp nhầm sẽ xóa mất bối cảnh."
+  },
+  "karpathy-autoresearch": {
+    "analysis": "Cố định thời gian khiến một thay đổi kiến trúc phải tự bù cho phần tính toán tăng thêm. Chỉ số bit trên mỗi byte giúp so độ nén trên cùng văn bản kiểm định.",
+    "example": "So hai lần chạy 5 phút trên cùng GPU. Lưu cấu hình, số byte đã xử lý và val_bpb. Nếu chênh lệch nhỏ, chạy lại với các seed khác.",
+    "limit": "Không so trực tiếp khi đổi phần cứng, tập kiểm định hoặc cách tính thời gian khởi động."
+  },
+  "karpathy-microgpt": {
+    "analysis": "Mô hình cần một tín hiệu để phân biệt ký tự mở đầu với ký tự theo sau một ký tự khác. Dành một ID ngoài bảng chữ cái giúp giữ ranh giới từng mẫu.",
+    "example": "Với hai tên An và Na, viết bảng ký tự phân biệt hoa thường. Thêm mã ranh giới hai đầu rồi liệt kê từng cặp đầu vào và ký tự cần dự đoán.",
+    "limit": "Ký tự hiếm và biến thể Unicode làm bảng mã tăng rất nhanh. Kiểm tra dạng chuẩn hóa trước."
+  },
+  "karpathy-dwarkesh-reliability": {
+    "analysis": "Một demo thành công chỉ cho thấy có một đường đi được. Để ước lượng độ tin cậy cần giữ cả các lần thử thất bại và cách người dùng phải can thiệp.",
+    "example": "Chạy cùng việc xuất báo cáo trên 20 tập dữ liệu. Gắn nhãn lỗi dữ liệu trống, múi giờ và ghi trùng. Đưa từng lỗi tái hiện được vào bộ kiểm tra.",
+    "limit": "Hai mươi mẫu là bước tìm lỗi. Muốn dự báo tỷ lệ lỗi thực phải lấy mẫu theo tần suất sử dụng."
+  },
+  "karpathy-nanochat": {
+    "analysis": "So tốc độ theo từng bước dễ ưu ái một mô hình chạy nhanh nhưng học chậm. Đích chung là thời gian đến cùng chất lượng kiểm tra.",
+    "example": "Chọn ngưỡng trước khi chạy. Lưu thời điểm đánh giá đầu tiên vượt ngưỡng và chi phí máy của từng cấu hình. Ghi riêng những lần không đạt.",
+    "limit": "Nếu hai mô hình được kiểm tra với tần suất khác nhau, thời điểm quan sát vượt mốc sẽ bị lệch."
+  },
+  "karpathy-pretraining-corpus": {
+    "analysis": "Sau khử trùng lặp và lọc nội dung, phân bố ngôn ngữ và định dạng có thể khác xa web ban đầu. Xem mẫu sau lọc giúp phát hiện phần kiến thức đang bị loại nhầm.",
+    "example": "Lấy 20 trang hướng dẫn tiếng Việt trước và sau lọc. Đối chiếu đoạn mã, dấu tiếng Việt, tiêu đề và menu. Đếm số trang mất ví dụ chạy được.",
+    "limit": "Đây là phép kiểm định tính. Không suy ra tỷ lệ lỗi toàn kho từ vài trang tự chọn."
+  },
+  "karpathy-tokenizer-view": {
+    "analysis": "Ranh giới từ mà người đọc nhìn thấy có thể khác đơn vị mô hình nhận được. Một khoảng trắng có thể được gộp cùng từ tiếp theo, làm đổi ID dù nghĩa gần như giữ nguyên.",
+    "example": "So ba chuỗi “xin”, “ xin” và “Xin”. Lưu dãy ID rồi giải mã ngược từng dãy. Lặp lại với một câu có dấu và một emoji.",
+    "limit": "Kết quả phụ thuộc bảng từ vựng. Luôn ghi phiên bản tokenizer và giữ nguyên byte đầu vào."
+  },
+  "karpathy-gpt-bigram": {
+    "analysis": "Bigram chỉ biết ký tự ngay trước nó. Nếu ngay cả mô hình này không học được các cặp thường gặp, cần kiểm tra dữ liệu và cách dịch nhãn trước khi thêm attention.",
+    "example": "Huấn luyện thử trên ababab. Sau a, xác suất b nên tăng. So loss kiểm định với lúc khởi tạo và xem chuỗi sinh có duy trì luân phiên không.",
+    "limit": "Dữ liệu đồ chơi không kiểm tra được phụ thuộc xa. Thử thêm hai tiền tố khác nhau nhưng có cùng ký tự cuối."
+  },
+  "karpathy-lex-data": {
+    "analysis": "Một lỗi cụ thể cung cấp manh mối tìm các trường hợp cùng kiểu trong kho dữ liệu. Giá trị nằm ở khả năng sửa được cả nhóm lỗi tương tự.",
+    "example": "Nếu OCR đọc sai hóa đơn bị nghiêng, gom ảnh theo góc nghiêng và độ tương phản. Gắn nhãn một phần rồi giữ lại phần độc lập để đo.",
+    "limit": "Tránh đưa hai khung hình gần như trùng nhau vào cả tập học lẫn tập kiểm tra."
+  },
+  "boris-split-ci": {
+    "analysis": "Thời gian chờ phụ thuộc nhánh chậm nhất cộng chi phí khởi tạo. Chia đều theo số file đôi khi khiến một nhánh vẫn giữ toàn bộ test nặng.",
+    "example": "Với bốn nhóm mất 8, 5, 3 và 2 phút, phân thành 8+2 và 5+3. So với 18 phút chạy nối tiếp, thời gian lý tưởng còn 10 phút.",
+    "limit": "Kiểm tra lại chi phí runner và dữ liệu dùng chung. Test tranh cùng cổng mạng sẽ làm kết quả chập chờn."
+  },
+  "boris-reconsider": {
+    "analysis": "Khi dữ liệu mới phủ định giả định ban đầu, tối ưu tiếp cách giải cũ dễ che mất vấn đề. Tách mục tiêu của người dùng khỏi phương án nhóm đã chọn.",
+    "example": "Nếu người đọc bỏ dở ngay khi mở nguồn ngoài, đo tỷ lệ quay lại. Thử cho đọc ghi chú tại chỗ trước khi đổi thuật toán gợi ý.",
+    "limit": "Dữ liệu quan sát chỉ gợi ý nguyên nhân. Cần thử có đối chứng trước khi bỏ tính năng."
+  },
+  "boris-prompt-rebuild": {
+    "analysis": "Một chỉ dẫn hữu ích với mô hình cũ có thể chặn cách giải hiệu quả của mô hình mới. So sánh từng nhóm chỉ dẫn giúp biết điều gì còn thực sự có tác dụng.",
+    "example": "Giữ nguyên 10 tác vụ và bộ chấm. Bỏ riêng đoạn quy định cách tìm file, chạy lại rồi so số lần gọi công cụ, lỗi và thời gian.",
+    "limit": "Không xóa quy tắc quyền truy cập hoặc phê duyệt chỉ vì một bộ thử nhỏ đều đạt."
+  },
+  "boris-pragmatic": {
+    "analysis": "Hai tác vụ có thể sửa các file khác nhau nhưng vẫn phụ thuộc cùng một giao diện. Kiểm tra đầu vào và đầu ra giúp quyết định có thể tách phiên hay chưa.",
+    "example": "Giao một phiên viết tài liệu và một phiên đo tốc độ tìm kiếm. Nếu cả hai cần đổi schema, chốt schema trước và kiểm tra tích hợp sau.",
+    "limit": "Chi phí gộp và đọc lại kết quả có thể lớn hơn phần thời gian tiết kiệm được."
+  },
+  "boris-lenny": {
+    "analysis": "Khi người dùng liên tục bẻ công cụ sang một việc khác, họ đã trả một chi phí để đạt mục tiêu. Quan sát thao tác đó giúp tìm nhu cầu đủ mạnh để thử sản phẩm.",
+    "example": "Nếu người xem thường sao chép mốc video vào Notes rồi gửi cho agent, thử một nút lấy ghi chú kèm mốc. Đo số bước và tỷ lệ sử dụng lại.",
+    "limit": "Một khách hàng đặc biệt có thể có quy trình rất riêng. Kiểm tra thêm ở nhóm khác."
+  },
+  "boris-lightcone": {
+    "analysis": "Quy ước cần cho mọi phiên nên ở ngay nơi công cụ đọc khi bắt đầu. Những chỉ dẫn theo từng việc có thể dẫn tới tài liệu ngắn ở thư mục liên quan.",
+    "example": "Ghi lệnh chạy test và nơi đặt dữ liệu mẫu. Mở một phiên mới không gợi ý thêm, kiểm tra nó có chạy đúng bộ test và tìm đúng fixture không.",
+    "limit": "Tệp hướng dẫn dài hoặc lỗi thời có thể làm agent chọn sai lệnh. Kiểm lại sau mỗi lần đổi cấu trúc dự án."
+  },
+  "boris-team-worktrees": {
+    "analysis": "Mỗi worktree cho một thư mục làm việc độc lập, tiện khi hai agent cùng sửa một repo. Bản checkout riêng cũng giải quyết nhu cầu này với chi phí lưu trữ khác.",
+    "example": "Tạo hai nhánh từ cùng commit. Giao mỗi phiên một thư mục và một cổng chạy thử. Đọc diff từng nhánh trước khi tích hợp.",
+    "limit": "Worktree vẫn chia sẻ nhiều trạng thái Git. Dữ liệu dịch vụ và cơ sở dữ liệu cần được tách riêng nếu có ghi."
+  },
+  "boris-setup": {
+    "analysis": "Có một ca tái hiện rõ ràng giúp agent tự nhận ra bản sửa chưa đủ. Ca đó phải thất bại được trên phiên bản cũ.",
+    "example": "Gửi kèm kích thước 320 px, ngôn ngữ Tây Ban Nha và thao tác mở bài. Đặt điều kiện chiều rộng tài liệu không vượt màn hình. Thử trước và sau sửa.",
+    "limit": "Một kiểm tra kích thước vẫn có thể bỏ sót chữ bị cắt. Đọc cả ảnh chụp."
+  },
+  "boris-ramp": {
+    "analysis": "Với việc lặp ổn định, có thể quy định trước điều kiện tiếp tục và dừng. Với bài toán chưa biết nguyên nhân, kết quả mỗi lượt quyết định nên đo gì tiếp.",
+    "example": "Kiểm tra CI đến khi đạt hoặc hết ba lượt. Nếu vẫn chậm, đọc thời gian từng bước trước khi thử cache hoặc tăng máy.",
+    "limit": "Không tự động thử vô hạn. Giữ lại lỗi đầu tiên và dừng nếu một lỗi lặp lại."
+  },
+  "boris-spotify": {
+    "analysis": "Tổng token cao có thể chỉ phản ánh lượng việc tăng. So theo đầu ra đã nghiệm thu giúp tách hoạt động khỏi hiệu quả.",
+    "example": "Cách A dùng 60 nghìn token cho 3 bản sửa đạt. Cách B dùng 80 nghìn cho 5 bản. So 20 nghìn với 16 nghìn mỗi bản và cộng cả thời gian duyệt.",
+    "limit": "Chỉ so các việc tương đương về độ khó và tiêu chí chất lượng."
+  },
+  "musk-two-catches": {
+    "analysis": "Mục tiêu gồm hai kết quả phụ thuộc nhau dễ bị báo cáo chung là thành công. Tách từng phần giúp giữ đúng trạng thái khi mới có kế hoạch hoặc chỉ đạt một nửa.",
+    "example": "Tạo hai dòng, mỗi dòng có mục tiêu, ngày thử, kết quả và nguồn xác nhận. Để trống kết quả cho đến khi có báo cáo sau thử nghiệm.",
+    "limit": "Bài đăng trước sự kiện không xác nhận chuyến bay đã diễn ra hay thành công."
+  },
+  "musk-tomorrowx-training": {
+    "analysis": "Huấn luyện phân tán cần trao đổi kết quả trung gian. Khi một máy đến điểm đồng bộ muộn, các máy khác có thể phải đợi thay vì tiếp tục tính.",
+    "example": "Giữ cùng bài toán, đo thời gian một bước với một máy rồi hai máy. Đọc biểu đồ thời gian để phân biệt chờ nạp dữ liệu và chờ đồng bộ.",
+    "limit": "Mức dùng GPU thấp còn có thể do CPU hoặc ổ đĩa. Cần thêm phép đo trước khi mua thiết bị mạng."
+  },
+  "musk-economist-forecast": {
+    "analysis": "Cụm vượt con người có nhiều cách hiểu. Cần chỉ rõ đang so với người trung bình hay chuyên gia, có giới hạn thời gian và được dùng công cụ nào.",
+    "example": "Viết lại một dự báo dưới dạng có thể bác bỏ. Chọn bộ việc chưa công bố, ngày chốt và cách chấm mù giữa người và máy.",
+    "limit": "Đây là dự báo của người trả lời phỏng vấn. Đạt một bài đo hẹp không chứng minh năng lực tổng quát."
+  },
+  "musk-dwarkesh-shared-components": {
+    "analysis": "Hai sản phẩm có thể cần cùng năng lực tính toán nhưng khác môi trường vận hành. Phân tích phần giao giúp tránh thiết kế lại mọi thứ từ đầu.",
+    "example": "Vẽ hai cột đầu vào, độ trễ, năng lượng, quy trình cập nhật. Khoanh phần giống nhau rồi thử một thành phần nhỏ với cả hai bộ dữ liệu.",
+    "limit": "Dùng chung phần cứng không bảo đảm phần mềm, khả năng chịu lỗi hay điều kiện vận hành giống nhau."
+  },
+  "musk-orbital-data-centers": {
+    "analysis": "Một mục tiêu công suất phải đi qua nhiều bước vận chuyển và lắp đặt. Đổi đại lượng tổng thành số lần giao giúp thấy ngay kế hoạch có khớp năng lực hiện có không.",
+    "example": "Ví dụ giả định cần giao 95 kiện, mỗi chuyến chở tối đa 8 kiện. Cần ít nhất 12 chuyến, sau đó mới tính dự phòng chậm lịch.",
+    "limit": "Phép tính là cận dưới. Đề xuất của doanh nghiệp chưa chứng minh tính khả thi của toàn dự án."
+  },
+  "musk-moonshots-chips": {
+    "analysis": "Năng lực triển khai thực tế bị giới hạn bởi linh kiện cuối cùng đến nơi. Đặt mua và sẵn sàng vận hành là hai mốc khác nhau.",
+    "example": "Lập bảng theo tuần gồm số thiết bị đã nhận, số đủ linh kiện và số đã chạy thử. Tìm tuần đầu đáp ứng tải dự kiến.",
+    "limit": "Không lấy dự báo ngành làm cam kết giao hàng của một nhà cung cấp cụ thể."
+  },
+  "musk-lex-conflicting-goals": {
+    "analysis": "Từng yêu cầu đứng riêng có thể hợp lý, nhưng khi đặt cạnh nhau lại tạo động cơ giấu lỗi. Ghi rõ quy tắc ưu tiên giúp hệ thống biết lúc nào phải dừng.",
+    "example": "Một bot vừa phải luôn trả lời vừa phải chỉ dùng tài liệu đã kiểm. Thử câu hỏi ngoài kho và yêu cầu nó báo thiếu nguồn thay vì bịa.",
+    "limit": "Tình huống hư cấu trong cuộc trò chuyện dùng để đặt câu hỏi thiết kế. Nó không phải bằng chứng một hệ thống thực tế đã gây lỗi."
+  },
+  "musk-starfactory-tour": {
+    "analysis": "Thời gian tạo ra một sản phẩm gồm cả chờ và di chuyển. Bám theo một chi tiết xuyên suốt xưởng giúp nhìn thấy chi phí mà báo cáo từng trạm bỏ qua.",
+    "example": "Thử với một bản thiết kế. Ghi giờ gửi, giờ được mở, giờ duyệt. Nếu hai giờ làm việc đi kèm ba ngày chờ, ưu tiên kiểm tra khâu bàn giao.",
+    "limit": "Một chuyến tham quan không đủ số liệu để tính năng suất nhà máy. Cần quan sát nhiều chu kỳ."
+  },
+  "musk-tesla-factory": {
+    "analysis": "Khi coi quy trình sản xuất là một sản phẩm có phiên bản, mỗi thay đổi có thể được kiểm tra bằng cùng một bộ chỉ số.",
+    "example": "Đặt tên v1 cho quy trình hiện tại. Ở v2, chỉ thay đổi thứ tự kiểm. So số sản phẩm đạt ngay lần đầu mỗi giờ, số phải sửa lại và lượng tồn.",
+    "limit": "Đổi cả thiết bị, nhân lực và mẫu sản phẩm cùng lúc khiến kết quả khó quy cho thay đổi cụ thể."
+  },
+  "musk-tesla-first-market": {
+    "analysis": "Một thị trường nhỏ sẵn lòng trả giá cao tạo cơ hội học cách sản xuất khi chi phí còn lớn. Cần chứng minh kinh nghiệm hoặc tiền thu được có ích cho sản phẩm tiếp theo.",
+    "example": "Giả sử bán 100 bộ, lãi gộp 30 mỗi bộ. So 3.000 thu được với chi phí làm lại khuôn để hạ giá. Ghi rõ phần còn thiếu.",
+    "limit": "Nhu cầu của nhóm mua sớm không dự báo chắc chắn nhu cầu thị trường phổ thông."
+  },
+  "tan-blind-controls": {
+    "analysis": "Nếu người chấm thiên về phương án đầu tiên, kết quả có thể đảo khi đổi thứ tự dù nội dung giữ nguyên. Ghi danh tính phương án tách khỏi vị trí hiển thị.",
+    "example": "Chấm A cạnh B rồi B cạnh A. Nếu cả hai lần đều chọn vị trí trái, đưa cặp đó sang kiểm thủ công. Báo riêng tỷ lệ cặp bị đảo.",
+    "limit": "Thứ tự ổn định vẫn có thể đi kèm thiên lệch về độ dài hay văn phong."
+  },
+  "tan-judges": {
+    "analysis": "Một mô hình vừa viết vừa chấm có thể thiên về câu trả lời giống phong cách mình. Thêm một người chấm khác giúp tìm các cặp cần xem kỹ.",
+    "example": "Ẩn tên mô hình, dùng cùng tiêu chí đúng dữ kiện và khả năng chạy. Chấm chéo hai họ mô hình rồi đọc bằng chứng của từng bất đồng.",
+    "limit": "Hai mô hình có thể cùng tin một lỗi phổ biến. Đối chiếu tài liệu gốc hoặc kết quả chạy thật."
+  },
+  "tan-reframe": {
+    "analysis": "Yêu cầu ngắn thường thiếu điều kiện thành công. Diễn đạt lại cho phép phát hiện lúc người giao việc và agent đang hình dung hai sản phẩm khác nhau.",
+    "example": "Với yêu cầu làm trang nhanh hơn, phân biệt tải lần đầu với tìm kiếm khi đã mở. Đo hai thời gian rồi chọn mục tiêu theo triệu chứng người dùng.",
+    "limit": "Đừng biến mọi tác vụ thành một vòng hỏi đáp. Nếu có thể quan sát trực tiếp, kiểm tra trước."
+  },
+  "tan-verdict": {
+    "analysis": "Kết luận của agent đôi khi mâu thuẫn với chính danh sách lỗi nó đưa ra. Một phép kiểm độc lập giữa mức độ lỗi và trạng thái cuối giúp phát hiện trường hợp đó.",
+    "example": "Tạo báo cáo thử có một lỗi mất dữ liệu và trạng thái đạt. Trình kiểm phải đánh dấu mâu thuẫn, dẫn lỗi cụ thể và yêu cầu người duyệt.",
+    "limit": "Mức độ lỗi cũng có thể bị gắn sai. Cần người có thẩm quyền duyệt ngoại lệ."
+  },
+  "tan-webhooks": {
+    "analysis": "Chuyển sang nhận sự kiện giúp giảm những lần bot thức dậy chỉ để thấy không có việc. Đổi lại, một sự kiện có thể được giao lại nhiều lần.",
+    "example": "Cho dịch vụ thử gửi cùng một mã sự kiện hai lần. Kiểm tra chỉ có một tác vụ được tạo và cả hai lần nhận đều có dấu vết.",
+    "limit": "Kiểm tra nguồn gửi, quyền của bot và cách phát hiện sự kiện bị bỏ lỡ trước khi dùng thật."
+  },
+  "tan-slack-thread": {
+    "analysis": "Khi yêu cầu và kết quả nằm ở nhiều kênh, agent có thể đọc một quyết định cũ mà bỏ lỡ bản sửa. Một luồng chung giúp nhóm lần lại lý do thay đổi.",
+    "example": "Mở luồng với mục tiêu và tiêu chí nghiệm thu. Đưa bản xem trước, kết quả test và quyết định cuối vào cùng luồng. Gắn liên kết ngược từ PR.",
+    "limit": "Quyết định dài hạn nên chuyển vào tài liệu có phiên bản. Không chuyển nội dung riêng tư sang kênh rộng hơn."
+  },
+  "tan-aie-constraints": {
+    "analysis": "Một quy tắc mới áp lên cả kho cũ dễ tạo hàng nghìn cảnh báo. So phần phát sinh với danh sách lỗi đã biết cho phép cải thiện dần.",
+    "example": "Lưu đường dẫn và loại vi phạm hiện tại. Một PR bỏ ba lỗi nhưng thêm một lỗi mới vẫn cần xử lý lỗi mới. So theo vị trí và nội dung thay vì tổng số.",
+    "limit": "File đổi tên có thể làm danh sách cũ mất hiệu lực. Cần cách nhận diện ổn định và lịch dọn nợ."
+  },
+  "tan-bot-audit": {
+    "analysis": "Bản tóm tắt tự tin của bot không cho người duyệt biết hành vi có thay đổi thật không. Yêu cầu bằng chứng gắn với phiên bản đang duyệt.",
+    "example": "Cho bot mở màn hình lỗi, lưu ảnh trước và sau, ghi kích thước thiết bị cùng commit đã thử. Người duyệt thử lại một đường đi khác.",
+    "limit": "Ảnh tĩnh chưa kiểm tra được bàn phím, dữ liệu thật và trạng thái sau tải lại."
+  },
+  "tan-trust-talk": {
+    "analysis": "Khi cùng một lỗi lặp lại ở nhiều tác vụ, lời nhắc thêm có thể kém hiệu quả hơn thay đổi cách gọi hàm. Hãy làm cho trạng thái sai khó biểu diễn.",
+    "example": "Thay hai cờ isLoading và isReady bằng một trạng thái duy nhất gồm chờ, sẵn sàng hoặc lỗi. Kiểm tra giao diện xử lý đủ ba trường hợp.",
+    "limit": "Kiểu dữ liệu chỉ kiểm được phần đã mô tả. Dữ liệu ngoài ứng dụng vẫn cần xác thực lúc nhận."
+  },
+  "tan-context-routines": {
+    "analysis": "Một yêu cầu đơn lẻ có thể che mất nhiều báo cáo cùng nguyên nhân. Gom theo triệu chứng và liên kết gốc giúp lựa chọn việc tiếp theo có căn cứ.",
+    "example": "Từ một kênh hỗ trợ đã được phép, nhóm phản hồi theo hành động thất bại. Đếm số người báo độc lập và giữ liên kết truy ngược cho nhóm phụ trách.",
+    "limit": "Không suy ra mức phổ biến từ số tin nhắn. Loại bản chuyển tiếp và giữ đúng phạm vi truy cập."
+  },
+  "tan-mts-demo": {
+    "analysis": "Khi xem demo, hãy tách dữ liệu ban đầu, thao tác của người dùng và phần việc do công cụ thực hiện. Đây là cách tìm phần có thể thử lại trong công việc của mình.",
+    "example": "Dùng ba phiếu hỗ trợ giả lập. Đề nghị bot gom vấn đề, chỉ ra phiếu trùng và ghi việc còn thiếu. Đối chiếu với danh sách tự làm.",
+    "limit": "Một bản trình diễn có thể dùng cấu hình riêng. Không suy ra mọi tài khoản đều có cùng khả năng."
+  },
+  "tan-compiler": {
+    "analysis": "Cảnh báo được đưa về lúc viết mã cho phép sửa từng thành phần trước khi bật tối ưu rộng. Đọc thông báo để phân biệt quy tắc React với giới hạn trình biên dịch.",
+    "example": "Chạy lint trên một component nhỏ, lưu cảnh báo và test tương tác. Sửa một cảnh báo rồi chạy lại cả hai. Kiểm tra giao diện còn đúng với dữ liệu trống.",
+    "limit": "Hết cảnh báo không chứng minh ứng dụng nhanh hơn. Đo lại hiệu năng với cùng kịch bản."
+  },
+  "tan-engineering-bot": {
+    "analysis": "Một cảnh báo có ích khi người nhận có thể ra quyết định ngay. Gom tiến độ bình thường vào bản tin giúp các yêu cầu cần can thiệp dễ nhận ra.",
+    "example": "Cho bot phân loại ba PR đang chạy, chờ duyệt và bị chặn. Chỉ báo ngay trường hợp cần người xử lý, kèm người phụ trách và liên kết.",
+    "limit": "Đặt thời hạn cho trạng thái im lặng để một PR bị kẹt vẫn được phát hiện."
+  },
+  "ryan-agent-factory": {
+    "analysis": "Khi tài liệu quá dài, agent phải dò lại phần giải thích để hiểu liên kết nằm cuối trang áp dụng cho trường hợp nào. Đặt nguồn sát quyết định giúp giảm công dò tìm.",
+    "example": "Trong mục sửa giao diện, đặt liên kết đến bộ màu ngay sau quy tắc tương phản. Cho một phiên mới tìm mã màu và kiểm nó có mở đúng tài liệu không.",
+    "limit": "Nhiều liên kết gần nhau vẫn gây nhiễu. Đặt tên theo câu hỏi mà tài liệu trả lời."
+  },
+  "ryan-aligned": {
+    "analysis": "Một câu trả lời hợp với trực giác có thể chỉ phản ánh những giả định quen thuộc trong dữ liệu học. Xác định phần nào mình không thể tự đánh giá giúp tìm đúng người phản biện.",
+    "example": "Khi thiết kế lịch học, tách việc hiển thị ngày khỏi tiêu chí đánh giá tiến bộ. Nhờ giáo viên kiểm tra tiêu chí bằng các trường hợp biên thực tế.",
+    "limit": "Đồng thuận giữa các agent không thay thế được đánh giá của người am hiểu lĩnh vực."
+  },
+  "ryan-platform": {
+    "analysis": "Một mô hình mới có thể tự hoàn thành nhiều bước hơn trước. Nếu quyền nằm trong mã ứng dụng, người dùng vẫn kiểm soát được điểm phải dừng.",
+    "example": "Tạo ba ca thử đọc bản nháp, sửa bản nháp và xuất bản. Chạy trên hai phiên bản và xác nhận bước xuất bản vẫn chờ chủ kho duyệt.",
+    "limit": "Lời nhắc trong hội thoại không đủ để thực thi giới hạn. Kiểm tra cả quyền tại dịch vụ nhận yêu cầu."
+  },
+  "ryan-just-in-time": {
+    "analysis": "Quy tắc tổng quát ở đầu phiên rất dễ bị bỏ qua khi agent đã đọc nhiều file. Một ví dụ gắn ngay với bước ra quyết định sẽ làm rõ tiêu chí đầu ra.",
+    "example": "Khi agent chuẩn bị viết ghi chú video, đưa một mẫu tốt có mốc và một mẫu mơ hồ. Yêu cầu nêu khác biệt trước khi soạn.",
+    "limit": "Ví dụ có thể vô tình làm mọi bài giống nhau. Chọn ví dụ khác chủ đề với bài đang viết."
+  },
+  "ryan-berkeley-panel": {
+    "analysis": "Một chỉnh sửa lặp lại của người duyệt thường chỉ ra dữ kiện còn thiếu trong môi trường làm việc của agent. Đọc bản cuối và lần ngược đến nguyên nhân.",
+    "example": "Nếu người duyệt liên tục bổ sung trạng thái dữ liệu rỗng, thêm fixture rỗng vào dự án. Giao bài tương tự cho phiên mới và kiểm lại.",
+    "limit": "Ghi chú của bên thứ ba ghi mốc vượt thời lượng bản phát hiện có. Chưa thể xác nhận vị trí phát biểu trong video."
+  },
+  "ryan-devcon": {
+    "analysis": "Quyền tự xử lý phụ thuộc vào tác động và khả năng phục hồi của từng bước. Tách bước tạo thay đổi khỏi bước đưa thay đổi đến người dùng.",
+    "example": "Lập bảng ba cột gồm hành động, bằng chứng cần có và người quyết định. Cho agent chạy test ở máy thử và dừng tại bước công bố.",
+    "limit": "Mức tự chủ tùy quyền truy cập và khả năng hoàn tác của từng dự án. Bảng phân quyền ở đây là ví dụ của Experz."
+  },
+  "ryan-quality-loops": {
+    "analysis": "Mỗi lần người duyệt nhắc lại cùng một lỗi là một cơ hội chuyển kinh nghiệm cá nhân thành phản hồi tự động. Ưu tiên lỗi dễ nhận biết và có cách sửa rõ ràng.",
+    "example": "Lọc nhận xét trong mười PR. Chọn lỗi lặp nhiều nhất, viết ca kiểm tra thất bại với bản cũ và thêm hướng dẫn sửa vào thông báo.",
+    "limit": "Tránh tự động hóa một quy tắc còn tranh cãi. Theo dõi số cảnh báo bị bỏ qua sau khi bật."
+  },
+  "ryan-product-growth": {
+    "analysis": "Một test kỹ thuật có thể đạt trong khi người dùng vẫn không hoàn thành nhiệm vụ. Cần kiểm đầu ra nhìn thấy được sau từng thao tác.",
+    "example": "Tìm chuyên gia, mở video, chọn mốc rồi tải lại trang. Kiểm đúng tiêu đề, mốc và ghi chú vẫn hiện. Lưu ảnh khi bước nào đó lỗi.",
+    "limit": "Đường đi chuẩn chưa bao phủ trường hợp không có mạng hoặc video chặn nhúng. Thử thêm các tình huống đó."
+  },
+  "ryan-aie-quality": {
+    "analysis": "Thay vì mô tả chất lượng bằng tính từ, đưa cho agent một sản phẩm mẫu đủ tốt. Mẫu giúp nó nhìn thấy những phần phải kiểm tra trước khi báo xong.",
+    "example": "Lưu một kế hoạch gồm tiền điều kiện, thao tác, kết quả mong đợi và bằng chứng. Thử giao một tính năng khác và xem agent thay được dữ liệu cụ thể chưa.",
+    "limit": "Mẫu chỉ có ích khi còn đúng với kiến trúc hiện tại. Gắn trách nhiệm cập nhật vào lần đổi quy trình."
+  },
+  "ryan-latent-space": {
+    "analysis": "Một thay đổi đúng chức năng vẫn có thể làm chậm hệ thống sau khi gộp. Viết rõ các ràng buộc ngoài chức năng và cách xử lý khi nhánh chính thay đổi.",
+    "example": "Ghi ngưỡng độ trễ của màn hình tìm kiếm. Sau khi đồng bộ nhánh, chạy lại test và phép đo trên cùng tập truy vấn. Dừng nếu vượt ngưỡng.",
+    "limit": "Tự xử lý xung đột văn bản không đảm bảo đúng ý nghĩa. Khi hai nhánh đổi cùng một quy ước cần người duyệt."
+  },
+  "ryan-harness": {
+    "analysis": "Hai phiên cùng trỏ vào một máy chủ khiến một phiên có thể kiểm nhầm bản sửa của phiên kia. Buộc ứng dụng nhận biết worktree sẽ giữ phản hồi gắn với đúng mã.",
+    "example": "Chạy hai bản trên hai cổng với tên môi trường khác nhau. Đưa một lỗi chỉ vào bản A. Kiểm tra ảnh chụp và log của bản B không có lỗi đó.",
+    "limit": "Cổng riêng chưa đủ nếu hai phiên ghi chung một kho dữ liệu thử. Tách cả thư mục tạm và dữ liệu có thể thay đổi."
+  },
+  "karpathy-everyday": {
+    "analysis": "Bộ nhớ trong mô hình có thời điểm cập nhật hữu hạn. Tìm kiếm hữu ích với thông tin mới nhưng cũng mang về những trang trùng lặp hoặc thiếu ngữ cảnh.",
+    "example": "Hỏi một thư viện đổi API ở phiên bản nào. Đọc ghi chú phát hành của tác giả rồi thử một ví dụ trên hai phiên bản liền nhau.",
+    "limit": "Nguồn được liệt kê có thể không chứa thông tin đang được viện dẫn. Mở đúng mục trước khi kết luận."
+  },
+  "karpathy-micrograd": {
+    "analysis": "Đồ thị tính toán có thể dùng lại cùng một nút. Gán đè gradient ở mỗi nhánh sẽ xóa phần đóng góp vừa tính ở nhánh trước.",
+    "example": "Đặt x bằng 3 và y bằng x nhân x cộng x. Đạo hàm của y bằng 7 tại điểm này. Thử tính thủ công và đối chiếu với micrograd.",
+    "limit": "Phép kiểm này chỉ bắt một lớp lỗi. Thêm ca dùng nhiều biến và ca có nhánh trả về 0."
+  },
+  "karpathy-makemore": {
+    "analysis": "Xác suất bằng 0 làm một cặp chưa gặp phá hỏng toàn bộ điểm log của chuỗi. Làm trơn bảng đếm đổi một phần độ tin cậy lấy khả năng xử lý mẫu lạ.",
+    "example": "Hàng có số đếm 3 và 0 sẽ thành 4 và 1 sau khi cộng một. Chuẩn hóa ra 0,8 và 0,2. Đo lại trên tên chưa dùng khi đếm.",
+    "limit": "Làm trơn quá mạnh xóa mất khác biệt giữa cặp phổ biến và hiếm."
+  },
+  "karpathy-mlp": {
+    "analysis": "Tốc độ quá nhỏ khiến mô hình tiến rất chậm. Khi quá lớn, cập nhật có thể nhảy qua vùng tốt. Quét ngắn giúp khoanh khoảng thử hợp lý.",
+    "example": "Lưu bộ trọng số ban đầu. Tăng dần tốc độ từ 0,0001 lên 1, theo dõi loss rồi khởi động lại từ cùng trọng số với ba mức gần vùng ổn định.",
+    "limit": "Kết quả có thể đổi khi thay kích thước batch, bộ tối ưu hoặc kiểu chuẩn hóa."
+  },
+  "karpathy-batchnorm": {
+    "analysis": "Khi đầu vào tanh có độ lớn quá cao, đầu ra áp sát −1 hoặc 1 và đạo hàm gần bằng 0. Một lớp như vậy khiến tín hiệu cập nhật truyền ngược rất yếu.",
+    "example": "Đếm tỷ lệ đầu ra có trị tuyệt đối lớn hơn 0,99. Giảm độ lớn trọng số khởi tạo rồi so histogram và gradient với cùng một batch.",
+    "limit": "Ngưỡng 0,99 chỉ là phép soi nhanh cho tanh. Hàm kích hoạt khác cần phép đo khác."
+  },
+  "karpathy-gradcheck": {
+    "analysis": "Hai đoạn mã có thể cho cùng loss nhưng sai ở bước cập nhật. So riêng các biến trung gian giúp xác định phép toán đầu tiên gây sai lệch.",
+    "example": "Giữ một batch cố định. Bắt đầu từ đạo hàm loss, lần ngược qua phép lấy trung bình, log và phép chia. Kiểm cả kích thước tensor lẫn sai số lớn nhất.",
+    "limit": "Sai số dấu phẩy động có thể rất nhỏ nhưng khác 0. Chọn dung sai phù hợp với kiểu số."
+  },
+  "karpathy-wavenet": {
+    "analysis": "Cách ghép phân cấp cho phép lớp đầu xử lý mẫu cục bộ trước khi kết hợp chúng ở phạm vi rộng. Mỗi lớp làm thay đổi ý nghĩa của từng chiều tensor.",
+    "example": "Với 8 ký tự, ghi ra hình dạng sau ba lần ghép 8 → 4 → 2 → 1. So với mô hình dùng cùng 8 ký tự nhưng ghép phẳng ngay từ đầu.",
+    "limit": "Giữ cùng dữ liệu kiểm định và báo số tham số. Nếu thay cả hai, khó biết lợi ích đến từ cấu trúc hay kích thước."
+  },
+  "karpathy-reproduce": {
+    "analysis": "Dùng cùng bộ tham số tách lỗi kiến trúc khỏi lỗi quá trình học. Một ma trận chuyển vị sai vẫn có thể đi qua bước nạp nếu hai chiều bằng nhau.",
+    "example": "Chạy hai mô hình ở chế độ đánh giá với cùng dãy ID. So logits tại vị trí cuối. Nếu lệch, đối chiếu đầu ra từng lớp từ embedding trở đi.",
+    "limit": "Văn bản lấy mẫu có yếu tố ngẫu nhiên. So logits với dung sai số trước khi so chuỗi sinh."
+  },
+  "karpathy-intro": {
+    "analysis": "Dự đoán đoạn tiếp theo của một trang web khác với việc trả lời đúng vai trong hội thoại. Dữ liệu hướng dẫn minh họa cách phản hồi mà nhóm huấn luyện muốn thấy.",
+    "example": "Viết một đoạn văn về thời tiết và một cặp hỏi đáp dựa trên cùng dữ kiện. Đánh dấu phần cần dự đoán trong từng ví dụ rồi so mục tiêu hai bài.",
+    "limit": "Trả lời đúng định dạng không chứng minh câu trả lời luôn đúng sự thật."
+  },
+  "musk-starbase-process": {
+    "analysis": "Mỗi giai đoạn có thể làm thay đổi lý do tồn tại của giai đoạn sau. Đầu tư vào việc tăng tốc một bước trước khi xác nhận nó còn cần thiết dễ làm cả nhóm giữ lại công việc thừa.",
+    "example": "Lấy quy trình báo cáo tuần. Tìm người thực sự đọc từng cột, thử ngưng một cột tùy chọn qua hai kỳ, đo thời gian tiết kiệm và xin phản hồi trước khi tự động điền phần còn lại.",
+    "limit": "Không tự ý bỏ yêu cầu pháp lý hay kiểm tra an toàn. Xác nhận phạm vi thay đổi và phương án khôi phục với người phụ trách."
+  },
+  "tan-skeleton": {
+    "analysis": "Trong ví dụ Ember của Tan, chờ một truy vấn ở bước chuyển trang có thể khiến người dùng chỉ thấy màn hình chờ. Tách việc tải từng phần ra giúp họ thấy ngay phần nào đã sẵn sàng, phần nào đang đợi.",
+    "example": "Cho yêu cầu lấy danh sách video chậm thêm ba giây. Trong lúc đó, người đọc vẫn mở được tiểu sử. Chừa chỗ cho ảnh và tiêu đề video ngay từ đầu để nội dung không nhảy khi dữ liệu đến.",
+    "limit": "Thay khung chờ bằng thông báo kèm nút thử lại ngay tại danh sách. Hãy phân biệt danh sách thật sự trống với lỗi tải. Đo riêng thời gian có thể thao tác và thời gian tải xong, vì cảm giác nhanh hơn chưa nói lên tốc độ mạng."
+  },
+  "tan-communication": {
+    "analysis": "“Bạn làm việc cẩu thả” khiến người nghe phải tự đoán vấn đề. “Hai lần chạy gần nhất đều dừng ở bước nhập ngày” cho cả hai người cùng một điểm để bắt đầu. Tan gợi ý lắng nghe và xác nhận mình hiểu đúng trước khi phản hồi.",
+    "example": "“Hai lần chạy gần nhất đều dừng ở bước nhập ngày. Mình lo bản phát hành sẽ bị hoãn vì đội cần kiểm tra đủ luồng đăng ký. Bạn có thể chạy lại với ngày trống và gửi kết quả trước cuộc họp chiều nay không?”",
+    "limit": "Câu cuối nêu rõ thao tác, kết quả cần gửi và thời hạn. Người nhận có thể trả lời hoặc đề xuất một mốc khác. Trong sự cố khẩn cấp, cần nói rõ ngay việc nào phải dừng."
+  },
+  "tan-lead": {
+    "analysis": "Người dẫn dắt kỹ thuật vẫn lập trình nhưng còn phải làm rõ lựa chọn và giúp người khác tiến lên, đôi khi không có quyền quản lý trực tiếp. Tan gợi ý xét khả năng quay lại vai trò cũ khi đứng trước một quyết định nghề nghiệp.",
+    "example": "Xin dẫn dắt một thay đổi nhỏ có hai người cùng làm. Ghi lại lúc phải giải quyết bất đồng, lúc cần gỡ vướng cho đồng đội và phần việc kỹ thuật tự hoàn thành. Cuối kỳ hỏi cả hai người quyết định nào đã giúp họ đỡ phải chờ.",
+    "limit": "Chốt với quản lý quyền quyết định, cách đánh giá và lựa chọn quay lại vị trí cũ. Nếu tổ chức không hỗ trợ quay lại, rủi ro thực tế cao hơn giả định của bài tập."
+  },
+  "tan-interviews": {
+    "analysis": "“Thiết kế ô tìm người.” Trước khi chọn cơ sở dữ liệu, hỏi có bao nhiêu hồ sơ, người dùng tìm theo tên hay nội dung và khi nào dữ liệu phải được cập nhật. Mỗi câu trả lời có thể thay đổi phương án.",
+    "example": "“Với 500 hồ sơ tĩnh, tôi sẽ thử tìm trong trình duyệt. Nếu kho tăng lên hàng triệu mục hoặc phải kiểm tra quyền đọc, tôi chuyển sang dịch vụ tìm kiếm.” Cách trình bày này để người phỏng vấn góp thêm ràng buộc.",
+    "limit": "Nói rõ phần mình biết, phần đang giả định và cách kiểm tra giả định đó. Các con số trong ví dụ chỉ minh họa cách lập luận, không phải ngưỡng hiệu năng áp dụng cho mọi ứng dụng."
+  },
+  "tan-narrowing": {
+    "analysis": "Giả sử tên người dùng có kiểu string hoặc undefined. Khi giao diện vẫn hoạt động nếu thiếu tên, kiểm tra kiểu rồi chọn nhánh hiển thị phù hợp. Khi tác vụ bắt buộc có tên, hàm xác nhận có thể ném lỗi để sau đó TypeScript biết tên đã là chuỗi.",
+    "example": "Thẻ xem trước có thể ghi “Chưa đặt tên”. Khi tạo đường dẫn công khai, hãy dừng và báo thiếu trường. Với hàm xác nhận có chữ ký asserts name is string, kiểm tra ở thời điểm chạy phải thực sự loại được giá trị sai.",
+    "limit": "Có. Kiểu string vẫn cho phép chuỗi rỗng. Nếu cần một tên có nội dung, hãy thêm phép kiểm sau khi bỏ khoảng trắng và một ca thử chỉ gồm dấu cách."
+  },
+  "gates-impact": {
+    "analysis": "Tại Harvard, Gates chia một vấn đề lớn thành bốn câu hỏi. Muốn thay đổi kết quả nào? Tác động vào khâu nào hiệu quả nhất? Công nghệ lý tưởng sẽ làm gì? Trong lúc đợi, có thể dùng thứ gì sẵn có? Câu cuối buộc người lập kế hoạch đưa ra một việc có thể thử ngay.",
+    "example": "Giả sử thư viện muốn giảm số người bỏ dở một khóa học. Nhìn vào nhật ký, nhóm thấy nhiều người dừng ngay khi cài môi trường. Có thể phải mất một quý mới làm xong phòng thực hành trực tuyến. Tuần này, nhóm có thể mở một buổi cài đặt chung và đo số người qua được bài đầu.",
+    "limit": "Đếm người đến buổi hướng dẫn mới chỉ đo hoạt động. Hãy so tỷ lệ hoàn thành bài đầu với nhóm có điều kiện tương đương. Nếu hai nhóm tự chọn tham dự khác nhau, chưa thể kết luận buổi hướng dẫn gây ra chênh lệch."
+  },
+  "zuck-portability": {
+    "analysis": "Trong thư giới thiệu Llama 3.1, Zuckerberg nêu ba nhu cầu của nhà phát triển. Họ muốn tùy chỉnh mô hình, có thể chuyển hạ tầng và kiểm soát dữ liệu. Đây là lập luận của nhà cung cấp. Có thể thử riêng luận điểm thứ hai bằng một lần diễn tập chuyển hệ thống.",
+    "example": "Bài thử của Experz / Hệ A / Hệ B\nTrích đúng mã đơn / 49 trên 50 / 48 trên 50\nTrả đúng cấu trúc / 50 trên 50 / 40 trên 50\nThời gian chuyển đổi / Mốc gốc / 2 ngày",
+    "limit": "Các số trên là giả định. Với hệ B, mười kết quả sai cấu trúc có thể làm phần mềm phía sau dừng dù mã đơn đúng. Chạy lại cả quy trình sau khi sửa bộ đọc và cộng thời gian đó vào chi phí. Có trọng số tải về cũng chưa bảo đảm mọi cách sử dụng đều phù hợp với giấy phép."
+  },
+  "wang-snow": {
+    "analysis": "Wang mô tả hai cách tuyết làm thay đổi dữ liệu đường phố. Nó có thể che dấu phân làn và làm vật thể mất tương phản với nền. Trong bài giới thiệu CADC, dữ liệu ảnh và LiDAR ở điều kiện mùa đông giúp người nghiên cứu kiểm tra những tình huống hiếm gặp trong bộ ảnh trời nắng.",
+    "example": "Ví dụ giả định / Số ảnh / Đúng\nTrời quang / 950 / 931\nCó tuyết / 50 / 30\nGộp lại / 1.000 / 961",
+    "limit": "Điểm chung 96,1% che mất chênh lệch giữa 98% và 60%. Trước khi kết luận do thời tiết, cần xem hai nhóm có khác về đường, camera hoặc quy tắc gán nhãn hay không. Với 50 ảnh, mỗi lỗi làm tỷ lệ thay đổi hai điểm phần trăm."
+  },
+  "matt-points": {
+    "analysis": "Trong công trình Molmo, Deitke và các đồng tác giả dùng tập PixMo-Points để huấn luyện mô hình chỉ vào vật thể theo mô tả. Một câu trả lời dạng tọa độ giữ lại thông tin mà một con số duy nhất đã bỏ đi.",
+    "example": "Ảnh có bốn chiếc cốc A, B, C và D. Mô hình đưa ra bốn điểm, hai điểm trên A, một trên B và một trên D. Nếu chỉ kiểm tra câu “có bốn chiếc”, hệ thống được chấm đúng. Vẽ các điểm lên ảnh sẽ thấy C bị bỏ quên.",
+    "limit": "Cần ghép từng điểm với tối đa một vật và mỗi vật với tối đa một điểm. Trong ví dụ chỉ ghép được ba cặp. Với vật chồng lên nhau, quy định trước vật lộ bao nhiêu thì tính và cách xử lý điểm trên biên. Đây là bài tập của Experz, không phải kết quả thí nghiệm trong bài báo."
+  },
+  "tibo-distribution": {
+    "analysis": "Trong cuộc trò chuyện với SaaS Club, Louis-Lucas kể nhóm đã thử 11 sản phẩm trong bốn tháng. Họ dùng doanh thu để quyết định tiếp tục. Khi Tweet Hunter bắt đầu bán được, một người đã có sẵn độc giả giúp sản phẩm tiếp cận đúng người hơn. Số liệu doanh nghiệp ở đây do người tham gia chia sẻ.",
+    "example": "Ví dụ giả định / Nhóm cộng đồng / Bản tin\nDùng thử / 200 / 40\nTrả tiền / 10 / 8\nGia hạn / 2 / 6",
+    "limit": "Bản tin chỉ mang về một phần năm số lượt thử nhưng có nhiều người gia hạn hơn. Trước khi tăng ngân sách, so chi phí và thời gian theo dõi cùng độ dài. Mẫu nhỏ và khách do người nổi tiếng giới thiệu có thể hành xử khác khách tự tìm đến."
+  },
+  "linus-list": {
+    "analysis": "Torvalds cho Chris Anderson xem hai cách xóa một nút trong danh sách liên kết đơn. Nếu chỉ giữ nút trước, việc xóa nút đầu sẽ khác mọi trường hợp khác vì nó không có nút đứng trước. Hãy đổi thứ mình theo dõi thành ô chứa địa chỉ của nút hiện tại.",
+    "example": "Với head → A → B → C, ô trỏ tới B là A.next. Muốn bỏ B, thay nội dung ô đó bằng C. Nếu muốn bỏ A, ô trỏ tới A chính là head. Ghi B vào head. Hai thao tác có cùng dạng, thay liên kết đang giữ nút bằng liên kết đi tiếp của nó.",
+    "limit": "Nếu không tìm thấy nút thì dừng trước khi đọc liên kết kế tiếp. Việc tách nút khỏi danh sách và giải phóng bộ nhớ là hai trách nhiệm khác nhau. Chỉ giải phóng khi biết ai sở hữu nút."
+  },
+  "tim-cool-uris": {
+    "analysis": "Trong bài viết năm 1998, Berners-Lee đặt vấn đề từ phía người lưu liên kết. Họ chỉ cần địa chỉ vẫn dẫn tới đúng tài liệu sau nhiều năm. Người vận hành lại dễ đưa vào địa chỉ những thứ mình sắp đổi như phần mở rộng tệp, trạng thái bản thảo hay phòng ban phụ trách.",
+    "example": "Địa chỉ minh họa / Điều dễ thay đổi\n/team-a/draft/git.html / Nhóm, trạng thái và kiểu tệp\n/guides/git / Ít phụ thuộc vào cách triển khai\n/guides/git/2026 / Hợp lý nếu chỉ một ấn bản cố định",
+    "limit": "Chuyển địa chỉ cũ đến đúng bản tương ứng và thử mở từ một thư đánh dấu đã lưu. Nếu một bản cũ được dùng làm chứng cứ, cần bảo tồn nội dung của chính phiên bản đó. Chuyển tất cả về trang chủ làm mất ngữ cảnh."
+  },
+  "gates-lakeside": {
+    "analysis": "Ở Lakeside, học sinh phải gõ chương trình ngoại tuyến rồi đưa băng giấy vào máy khi đã kết nối. Gates kể chi phí thời gian máy khiến căn phòng trở nên căng thẳng. Một lỗi gõ nhỏ cũng có thể làm cả lượt chạy trở nên vô ích.",
+    "example": "Trước khi thuê máy, thử đọc mười mẫu trên máy cá nhân. Kiểm tra nhãn, kích thước dữ liệu và nơi ghi kết quả. Khi vào máy thuê, chạy thử một bước, lưu trạng thái rồi nạp lại trước khi bắt đầu lượt dài.",
+    "limit": "Chưa. Lỗi bộ nhớ hay giao tiếp giữa nhiều GPU chỉ xuất hiện trên hạ tầng đích. Bài tập của Experz chỉ chuyển những lỗi rẻ và dễ phát hiện về trước thời điểm tính phí."
+  },
+  "zuck-letter": {
+    "analysis": "Trong thư năm 2021, Zuckerberg hình dung một người có thể cảm thấy mình ở cùng nơi với người khác từ xa. Để đánh giá ý tưởng sản phẩm này, ta cần chọn một hành động trong đó vị trí và sự chú ý của hai người đều quan trọng.",
+    "example": "A nhìn một bản vẽ và chỉ vào một chi tiết cần dời. B phải xác định đúng chi tiết rồi di chuyển nó. Làm thử với cuộc gọi chia sẻ màn hình và với căn phòng ảo. Đổi vai, dùng hai bản vẽ có độ khó ngang nhau.",
+    "limit": "Đếm số lần phải hỏi lại “cái nào?”, số lần chọn nhầm và thời gian chuẩn bị. Nếu người dùng chưa quen thiết bị, tách lượt tập ra. Đây là đề xuất kiểm thử của Experz, chưa có số liệu kết luận cách nào tốt hơn."
+  },
+  "wang-a7ce0d36f537": {
+    "analysis": "Trong bài giới thiệu công cụ gán nhãn LiDAR, Wang đưa ra các ví dụ như cây cối, khói và nước bắn. Hộp bao có thể chứa rất nhiều khoảng trống. Nếu cần biết từng điểm thuộc về vật gì, chỉ biết kích thước ngoài của vật là chưa đủ.",
+    "example": "Câu hỏi / Dữ liệu nên thử trước\nCó cây trong vùng này không? / Hộp bao vùng quan tâm\nĐiểm nào thuộc về cành? / Nhãn từng điểm",
+    "limit": "Lấy cùng một cảnh cho hai người gán nhãn độc lập. Đếm thời gian và số điểm bất đồng ở mép tán cây. Nếu tiêu chí ở mép chưa rõ, sửa hướng dẫn trước khi thuê thêm người."
+  },
+  "matt-procthor": {
+    "analysis": "Trong ProcTHOR, Deitke và các đồng tác giả sinh nhiều căn nhà tương tác được. Một căn nhà cho ra hàng nghìn khung hình. Nếu chia ngẫu nhiên theo ảnh, phòng khách của cùng một nhà có thể xuất hiện ở cả phần học lẫn phần thi.",
+    "example": "Nhóm A giữ nguyên mặt bằng và thay vị trí cốc. Nhóm B dùng mặt bằng chưa xuất hiện khi học. Giữ ngân sách bước đi như nhau. Ghi tỷ lệ tìm thấy và số bước của các lượt thành công cho từng nhóm.",
+    "limit": "Chưa. Nhà ở nhóm B có thể rộng hơn hoặc có nhiều phòng hơn. Đối chiếu quãng đường ngắn nhất từ điểm xuất phát và độ khó nhìn thấy vật. Đây là thiết kế bài tập, không phải kết quả công bố của ProcTHOR."
+  },
+  "tibo-a3306c2d4be7": {
+    "analysis": "Tibo thấy Lilian giới thiệu Typeframes rồi tự dùng nó để tạo video dù không chuyên dựng phim. Khi thấy các cập nhật im dần, anh chủ động liên hệ. Việc ngừng đăng bài chỉ là lý do để hỏi, chưa cho biết tình trạng thật của sản phẩm.",
+    "example": "Điều quan sát / Điều vẫn cần hỏi\nLàm được video đầu tiên / Người khác có hoàn thành được không?\nÍt cập nhật / Tác giả còn hỗ trợ khách không?\nNgười bán nhận một phần doanh thu / Ai chịu trách nhiệm bảo trì?",
+    "limit": "Đây là góc nhìn của bên mua. Tibo kể thỏa thuận có phần chia doanh thu tương lai, nhưng bài viết không cho đủ dữ liệu để suy ra điều khoản tối ưu hay kết quả của bên bán."
+  },
+  "linus-objects": {
+    "analysis": "Torvalds mô tả blob là nội dung nhị phân, còn tên và quyền truy cập nằm trong cấu trúc cây. Tách hai khái niệm này giúp cùng một nội dung có thể xuất hiện dưới nhiều tên.",
+    "example": "Tạo a.txt và commit. Chạy git ls-tree HEAD rồi lưu mã blob. Đổi tên tệp thành b.txt bằng git mv, commit và chạy lại lệnh cũ. So mã blob và tên. Dùng git rev-parse HEAD^{tree} ở mỗi phiên bản để so cả cây.",
+    "limit": "Kiểm tra trình soạn thảo có đổi ký tự xuống dòng hay không. Khi byte được lưu khác đi, đó đã là thay đổi nội dung. Thí nghiệm dùng Git hiện nay, README năm 2005 chỉ là nguồn cho ý tưởng phân tách."
+  },
+  "tim-linked": {
+    "analysis": "Berners-Lee đề xuất đặt tên cho sự vật bằng URI có thể tra qua HTTP. Khi ai đó mở địa chỉ, họ cần nhận được thông tin hữu ích và đường dẫn sang những thực thể liên quan.",
+    "example": "Từ manifest.json, tìm người theo ID. Mở đường dẫn profile của người đó. Chọn một mục trong appearances, so trường source với evidence rồi mở reader. Nếu có study, đọc phần diễn giải bên cạnh nguồn gốc.",
+    "limit": "Một trang nói về tác giả khác với chính tác giả. Hai URL khác nhau cũng có thể mô tả cùng một buổi nói chuyện. Ví dụ JSON này minh họa khả năng đi theo liên kết, chưa phải triển khai đầy đủ Linked Data theo chuẩn RDF."
+  }
+}

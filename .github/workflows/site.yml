@@ -1,0 +1,62 @@
+name: Verify and publish Experz
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '35 23 * * *'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      BASE_PATH: /experz/
+      SITE_URL: https://dankezo.github.io
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python -m pip install -r tools/requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Refresh public counters for reviewed sources only
+        if: github.event_name == 'schedule'
+        run: python tools/metrics.py
+      - run: npm run build
+      - run: npm test
+      - run: python tools/experz.py validate --dist dist
+      - run: python tools/experz.py eval
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/browser.mjs
+      - name: Check Pages size
+        run: |
+          kb=$(du -sk dist | cut -f1)
+          if [ "$kb" -ge 700000 ]; then echo "::warning::Move large assets to separate storage"; fi
+          test "$kb" -lt 1000000
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,15 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "experz-inbox",
+  "main": "index.js",
+  "compatibility_date": "2026-07-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "experz-requests",
+      "database_id": "7120be00-6455-4ea5-8b9b-191452fad785"
+    }
+  ]
+}

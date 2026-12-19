@@ -1,0 +1,38 @@
+[
+  {
+    "person": "alexandr-wang",
+    "id": "wang-snow",
+    "lesson": "test-by-condition",
+    "title": "Open Sourcing the World’s First AV Dataset for Wintry Environments",
+    "url": "https://scale.com/blog/open-source-dataset-for-wintry-conditions",
+    "date": "2020-02-03",
+    "locator": "CADC · A new dataset for wintry conditions",
+    "kind": "post",
+    "notes": {
+      "vi": "Tách kết quả theo điều kiện quan sát để thấy lỗi bị điểm trung bình che mất.",
+      "en": "Split results by observation conditions to reveal errors hidden in averages.",
+      "zh": "按观察条件拆分结果，发现平均值掩盖的错误。",
+      "ru": "Разбейте результаты по условиям наблюдения и найдите скрытые ошибки.",
+      "fr": "Segmentez les résultats par condition pour voir les erreurs cachées.",
+      "es": "Separa los resultados por condición y encuentra errores ocultos."
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "id": "wang-a7ce0d36f537",
+    "title": "Introducing Point Cloud Segmentation",
+    "kind": "post",
+    "url": "https://scale.com/blog/point-cloud-segmentation",
+    "date": "2019-06-24",
+    "locator": "Sensor Fusion Segmentation · examples",
+    "lesson": null,
+    "notes": {
+      "vi": "Chọn cách gán nhãn theo hình dạng cần phân biệt và mục đích của dữ liệu.",
+      "en": "Choose labels to match the geometry and the downstream task.",
+      "zh": "根据几何形状和下游任务选择标注方式。",
+      "ru": "Выбирайте разметку под геометрию и конечную задачу.",
+      "fr": "Adaptez les annotations à la géométrie et à la tâche.",
+      "es": "Adapta las etiquetas a la geometría y a la tarea."
+    }
+  }
+]

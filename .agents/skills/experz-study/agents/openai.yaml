@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experz Study"
+  short_description: "Soạn ghi chú Experz theo bài gốc và mốc video"
+  default_prompt: "Use $experz-study to turn this public source into an evidence-linked Experz lesson."

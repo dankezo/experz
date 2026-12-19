@@ -1,0 +1,65 @@
+name: Daily source discovery
+
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-discovery-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            .experz/state.json
+            .experz/archives.json
+            .experz/health-cache.json
+          key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            watch-v1-${{ github.ref_name }}-
+      - name: Scan feeds and public pages
+        run: python tools/experz.py discover > scan.json
+      - name: Backfill public author archives and conference recordings
+        if: always()
+        run: python tools/archives.py
+      - name: Reconcile video sources and missing transcript work
+        if: always()
+        run: python tools/video_queue.py
+      - name: Check published source health
+        if: always()
+        run: python tools/health.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: discovery-review
+          path: |
+            .experz/candidates.json
+            .experz/archives.json
+            .experz/video-queue.json
+            .experz/health.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.experz/state.json') != ''
+        with:
+          path: |
+            .experz/state.json
+            .experz/archives.json
+            .experz/health-cache.json
+          key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}

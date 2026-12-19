@@ -1,0 +1,140 @@
+{
+  "person": "ryan-lopopolo",
+  "intro": [
+    "Ryan Lopopolo từng chịu trách nhiệm về công cụ làm việc của 350 kỹ sư ở Brex. Tại OpenAI, anh cùng đồng đội thử giao toàn bộ việc viết mã cho agent trong năm tháng. Cả hai công việc đều đòi hỏi anh quyết định việc gì cần con người duyệt và việc gì có thể kiểm tra tự động."
+  ],
+  "events": [
+    {
+      "date": "2007–2012",
+      "track": "study",
+      "title": "Học khoa học và kỹ thuật máy tính tại MIT",
+      "detail": "Lopopolo tốt nghiệp ngành Khoa học và Kỹ thuật máy tính tại Viện Công nghệ Massachusetts (MIT) với bằng Bachelor of Science.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Education",
+      "impact": "Ngay sau thời gian học, anh bắt đầu công việc kỹ sư phần mềm ở Box."
+    },
+    {
+      "date": "2012–2017",
+      "track": "career",
+      "title": "Từ ứng dụng ở Box đến hạ tầng ở Citadel",
+      "detail": "Tại Box, Lopopolo làm việc với Scala, PHP, Objective-C và Go. Năm 2016, anh chuyển sang đội nền tảng ở Citadel, dùng Python, Ansible, Packer và Terraform.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Box và Citadel",
+      "impact": "Phạm vi công việc mở rộng từ viết ứng dụng đến tự động hóa cách dựng và cấu hình máy chạy ứng dụng."
+    },
+    {
+      "date": "2017–2021",
+      "track": "career",
+      "title": "Từ hóa đơn điện toán đến thanh toán tại Stripe",
+      "detail": "Lopopolo tham gia lập đội tối ưu chi phí AWS và xây hệ thống phân bổ chi phí sử dụng. Ở mảng thanh toán, anh phụ trách kỹ thuật cho hai nhóm tại Mỹ Latinh và dẫn dắt việc viết lại hệ thống thu phí ở Brazil.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Stripe",
+      "impact": "Việc phân bổ hóa đơn hạ tầng cho từng đội giúp họ biết thay đổi nào sẽ tác động đến chi phí của mình."
+    },
+    {
+      "date": "2019–2025",
+      "track": "tech",
+      "title": "Phát triển trình thông dịch Ruby bằng Rust",
+      "detail": "Artichoke bắt đầu từ thử nghiệm kết nối Ruby với Rust. Khi bổ sung biểu thức chính quy rồi triển khai chuỗi, anh phải tái hiện cả cách Ruby xử lý byte và ký tự. Tháng 11/2025, anh lưu trữ dự án sau nhiều năm theo đuổi tính tương thích với Ruby.",
+      "url": "https://hyperbo.la/w/winding-down-artichoke-ruby/",
+      "label": "Ryan · Winding Down Artichoke Ruby",
+      "impact": "Trong quá trình đó, anh lần ra lỗi quản lý bộ nhớ trong mruby và đề xuất bản sửa cho dự án gốc.",
+      "support": [
+        {
+          "url": "https://hyperbo.la/w/reflections-on-learning-rust/",
+          "label": "Ryan · Learning Rust"
+        },
+        {
+          "url": "https://hyperbo.la/w/artichoke-pernosco/",
+          "label": "Ryan · Debugging mruby"
+        }
+      ]
+    },
+    {
+      "date": "2021",
+      "track": "career",
+      "title": "Dẫn dắt công cụ cho kỹ sư tại Brex",
+      "detail": "Tại Brex, anh phụ trách kỹ thuật cho năm nhóm phục vụ khoảng 350 kỹ sư. Một quyết định đáng chú ý là dừng việc di chuyển kho mã đang gặp trở ngại để chuyển công sức sang rút ngắn thời gian dựng phần mềm.",
+      "url": "https://hyperbo.la/contact/resume/lopopolo.pdf",
+      "label": "CV của Ryan · Brex",
+      "impact": "Thời gian chờ dựng phần mềm trở thành một tiêu chí để chọn việc ưu tiên chung cho nhiều đội.",
+      "support": [
+        {
+          "url": "https://hyperbo.la/w/scaling-impact-senior-staff/",
+          "label": "Ryan · Scaling Myself"
+        },
+        {
+          "url": "https://hyperbo.la/contact/",
+          "label": "Ryan Lopopolo · Hồ sơ nghề nghiệp"
+        }
+      ]
+    },
+    {
+      "date": "2025–2026",
+      "track": "tech",
+      "title": "Thử giao trọn việc viết mã cho Codex tại OpenAI",
+      "detail": "Trong bài tháng 2 của OpenAI, anh mô tả dự án thử nghiệm kéo dài năm tháng. Nhóm tách môi trường chạy theo từng thay đổi, cho Codex đọc giao diện và log. Một lỗi kiến trúc thường gặp có thể trở thành luật kiểm tra tự động kèm gợi ý sửa.",
+      "url": "https://openai.com/index/harness-engineering/",
+      "label": "OpenAI · Harness engineering",
+      "related": "ryan-harness",
+      "impact": "Khi agent gặp lỗi, công việc của kỹ sư là cải thiện môi trường để agent tự nhận ra và sửa được lỗi đó ở lần tiếp theo.",
+      "support": [
+        {
+          "url": "https://hyperbo.la/contact/",
+          "label": "Ryan Lopopolo · Hồ sơ nghề nghiệp"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "track": "career",
+      "title": "Phụ trách kỹ thuật nền tảng agent ở Google Cloud",
+      "detail": "Lopopolo ghi chức danh Principal Engineer phụ trách Agentic Google Cloud Platform. Trong The Agent Factory tháng 9/2026, anh trình bày cách kiểm tra dữ kiện trước khi chuyển việc cho mô hình.",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding",
+      "label": "Google Cloud · The Agent Factory",
+      "related": "ryan-agent-factory",
+      "impact": "Trong vận hành đám mây, công cụ có thể thu thập trạng thái hệ thống trước, giảm số lần mô hình phải tự tìm và ghép thông tin.",
+      "support": [
+        {
+          "url": "https://hyperbo.la/contact/",
+          "label": "Ryan Lopopolo · Hồ sơ nghề nghiệp"
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "title": "Từ MIT đến hạ tầng phần mềm",
+      "period": "2007–2017",
+      "from": 0,
+      "story": "Sau MIT, Lopopolo có bốn năm làm phần mềm ở Box rồi chuyển sang Citadel. Công việc ở đội nền tảng đòi hỏi anh mô tả bằng mã cả quy trình tạo ra môi trường chạy. Nhờ thế, người khác có thể dựng lại một máy cùng cấu hình mà không cần nhớ từng thao tác."
+    },
+    {
+      "title": "Hạ tầng thanh toán và một dự án Ruby",
+      "period": "2017–2021",
+      "from": 2,
+      "story": "Khi Stripe mở rộng, Lopopolo làm cả việc giảm chi phí điện toán lẫn xây sản phẩm thanh toán tại Mỹ Latinh. Song song với công việc chính, anh học Rust bằng cách viết lại Punchtop, trò chơi âm thanh anh từng viết bằng Ruby. Dự án kế tiếp kéo dài đến năm 2025 và đi sâu hơn vào chính cách Ruby vận hành."
+    },
+    {
+      "title": "Dẫn dắt nhiều đội kỹ thuật",
+      "period": "Từ 2021",
+      "from": 4,
+      "story": "Ở Brex, năm đội cùng cần quyết định kỹ thuật từ Lopopolo. Anh thống nhất trước với quản lý những dự án mà một quyết định sai sẽ khó đảo ngược, rồi dành thời gian cho chúng. Trong giai đoạn xây chợ dữ liệu ở Snowflake, anh gặp một kiểu phụ thuộc khác. Mỗi thay đổi phải ăn khớp với nhiều bộ phận của cùng một sản phẩm."
+    },
+    {
+      "title": "Từ ChatGPT đến vận hành đám mây",
+      "period": "2025–2026",
+      "from": 5,
+      "story": "Ở OpenAI, Lopopolo tham gia phát triển cách người dùng tương tác với Code Interpreter, tính năng ghi âm và các kết nối dữ liệu trong ChatGPT. Trong dự án xây trợ lý khoa học dữ liệu, các agent rà mã liên tục đòi sửa những chi tiết nhỏ. Nhóm phải viết rõ loại lỗi nào đủ nghiêm trọng để chặn một thay đổi."
+    }
+  ],
+  "early": {
+    "text": "Tài liệu học tập năm 2012 tại MIT ghi tên Lopopolo trong nhóm làm Woodrow, nguyên mẫu trang web giúp người dân liên hệ với đại biểu của mình. Nhóm cho người dùng đi qua các bước chọn văn phòng, điền biểu mẫu và hẹn cuộc gọi. Phần máy chủ được mô phỏng, nên người thử có thể đánh giá giao diện mà không đặt cuộc gọi thật.",
+    "sources": [
+      {
+        "label": "MIT · Nguyên mẫu Woodrow, 2012",
+        "url": "https://wikis.mit.edu/confluence/pages/viewpage.action?pageId=83068821"
+      }
+    ]
+  }
+}

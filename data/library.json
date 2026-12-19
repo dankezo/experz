@@ -1,0 +1,2891 @@
+[
+  {
+    "id": "andrej-d960b863bf47",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/",
+    "via": "https://karpathy.github.io/",
+    "title": "Lessons learned from manually classifying CIFAR-10",
+    "date": "2011-04-27"
+  },
+  {
+    "id": "andrej-f8ee8fb6dda8",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2012/10/22/state-of-computer-vision/",
+    "via": "https://karpathy.github.io/",
+    "title": "The state of Computer Vision and AI: we are really, really far away.",
+    "date": "2012-10-22"
+  },
+  {
+    "id": "andrej-7543ee25da9d",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2013/11/23/chrome-extension-programming/",
+    "via": "https://karpathy.github.io/",
+    "title": "Chrome Extension Programming: Illustrating a Basic Survival Skill with a Twitter Case Study",
+    "date": "2013-11-23"
+  },
+  {
+    "id": "andrej-8c98160718c1",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2013/11/27/quantifying-hacker-news/",
+    "via": "https://karpathy.github.io/",
+    "title": "Quantifying Hacker News with 50 days of data",
+    "date": "2013-11-27"
+  },
+  {
+    "id": "andrej-2782eae34e00",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/04/26/datascience-weekly-interview/",
+    "via": "https://karpathy.github.io/",
+    "title": "Interview with Data Science Weekly on Neural Nets and ConvNetJS",
+    "date": "2014-04-26"
+  },
+  {
+    "id": "andrej-0a5c17960d52",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/01/switching-to-jekyll/",
+    "via": "https://karpathy.github.io/",
+    "title": "Switching Blog from Wordpress to Jekyll",
+    "date": "2014-07-01"
+  },
+  {
+    "id": "andrej-34461313afac",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/02/visualizing-top-tweeps-with-t-sne-in-Javascript/",
+    "via": "https://karpathy.github.io/",
+    "title": "Visualizing Top Tweeps with t-SNE, in Javascript",
+    "date": "2014-07-02"
+  },
+  {
+    "id": "andrej-ebf8975e6856",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/07/03/feature-learning-escapades/",
+    "via": "https://karpathy.github.io/",
+    "title": "Feature Learning Escapades",
+    "date": "2014-07-03"
+  },
+  {
+    "id": "andrej-335adb05af04",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/08/03/quantifying-productivity/",
+    "via": "https://karpathy.github.io/",
+    "title": "Quantifying Productivity",
+    "date": "2014-08-03"
+  },
+  {
+    "id": "andrej-4fccd041a35b",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/",
+    "via": "https://karpathy.github.io/",
+    "title": "What I learned from competing against a ConvNet on ImageNet",
+    "date": "2014-09-02"
+  },
+  {
+    "id": "andrej-ccc76d676be4",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/03/30/breaking-convnets/",
+    "via": "https://karpathy.github.io/",
+    "title": "Breaking Linear Classifiers on ImageNet",
+    "date": "2015-03-30"
+  },
+  {
+    "id": "andrej-63d7dedf6dd9",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+    "via": "https://karpathy.github.io/",
+    "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+    "date": "2015-05-21"
+  },
+  {
+    "id": "andrej-81e4a7872bc0",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/10/25/selfie/",
+    "via": "https://karpathy.github.io/",
+    "title": "What a Deep Neural Network thinks about your #selfie",
+    "date": "2015-10-25"
+  },
+  {
+    "id": "andrej-e643ca6b89e7",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2015/11/14/ai/",
+    "via": "https://karpathy.github.io/",
+    "title": "Short Story on AI: A Cognitive Discontinuity.",
+    "date": "2015-11-14"
+  },
+  {
+    "id": "andrej-9580f2bad9dc",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2016/05/31/rl/",
+    "via": "https://karpathy.github.io/",
+    "title": "Deep Reinforcement Learning: Pong from Pixels",
+    "date": "2016-05-31"
+  },
+  {
+    "id": "andrej-1853af579923",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2016/09/07/phd/",
+    "via": "https://karpathy.github.io/",
+    "title": "A Survival Guide to a PhD",
+    "date": "2016-09-07"
+  },
+  {
+    "id": "andrej-6e7f4c86eeab",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2020/06/11/biohacking-lite/",
+    "via": "https://karpathy.github.io/",
+    "title": "Biohacking Lite",
+    "date": "2020-06-11"
+  },
+  {
+    "id": "andrej-ead67a553b59",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2021/03/27/forward-pass/",
+    "via": "https://karpathy.github.io/",
+    "title": "Short Story on AI: Forward Pass",
+    "date": "2021-03-27"
+  },
+  {
+    "id": "andrej-12faa11def50",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2021/06/21/blockchain/",
+    "via": "https://karpathy.github.io/",
+    "title": "A from-scratch tour of Bitcoin in Python",
+    "date": "2021-06-21"
+  },
+  {
+    "id": "andrej-b6df9df05e02",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2022/03/14/lecun1989/",
+    "via": "https://karpathy.github.io/",
+    "title": "Deep Neural Nets: 33 years ago and 33 years from now",
+    "date": "2022-03-14"
+  },
+  {
+    "id": "andrej-af70afbbbbb0",
+    "person": "andrej-karpathy",
+    "kind": "writing",
+    "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+    "via": "https://karpathy.github.io/",
+    "title": "microgpt",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "boris-031cb5c47994",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/2022/09/07/time-and-timing.html",
+    "via": "https://borischerny.com/",
+    "title": "Time and Timing",
+    "date": "2022-09-07"
+  },
+  {
+    "id": "boris-f0730d102410",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/css/sass/ruby/2012/11/11/Automatically-generating-base64-inline-images-with-SASS.html",
+    "via": "https://borischerny.com/",
+    "title": "Automatically Generating Base64 Inline Images With SASS",
+    "date": "2012-11-11"
+  },
+  {
+    "id": "boris-d8c9b4e78b99",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/food/2022/01/17/Dinosaur-food.html",
+    "via": "https://borischerny.com/",
+    "title": "Dinosaur Food: 100 million year old foods we still eat today",
+    "date": "2022-01-17"
+  },
+  {
+    "id": "boris-e821f1011cc5",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript,/typescript/2024/06/19/ES-Modules-Are-A-Mess.html",
+    "via": "https://borischerny.com/",
+    "title": "NPM and NodeJS should do more to make ES Modules easy to use",
+    "date": "2024-06-19"
+  },
+  {
+    "id": "boris-29e1f6263191",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html",
+    "via": "https://borischerny.com/",
+    "title": "The Best Frontend JavaScript Interview Questions (written by a Frontend Engineer)",
+    "date": "2017-06-09"
+  },
+  {
+    "id": "boris-6b2345842138",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/%22functional/programming%22/clojure/scala/haskell/2017/06/09/Lazy-arr.html",
+    "via": "https://borischerny.com/",
+    "title": "Introducing: Lazy Arrays in JavaScript",
+    "date": "2017-06-09"
+  },
+  {
+    "id": "boris-aa36cbcd7d91",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/2017/07/14/The-8-Worst-Things-About-Angular-1.html",
+    "via": "https://borischerny.com/",
+    "title": "Angular 1: 8 Lessons For Designing JavaScript Frameworks",
+    "date": "2017-07-14"
+  },
+  {
+    "id": "boris-8cc32941c477",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/2021/03/13/Data-Fetching.html",
+    "via": "https://borischerny.com/",
+    "title": "Data Management on the Web Still Sucks",
+    "date": "2021-03-13"
+  },
+  {
+    "id": "boris-cf7003f26da9",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/2017/12/26/JavaScript-in-2017.html",
+    "via": "https://borischerny.com/",
+    "title": "JavaScript in 2017: Year in Review, Predictions for 2018",
+    "date": "2017-12-26"
+  },
+  {
+    "id": "boris-6647420dbb38",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/react/2018/08/10/On-Derived-State.html",
+    "via": "https://borischerny.com/",
+    "title": "On Derived State",
+    "date": "2018-08-10"
+  },
+  {
+    "id": "boris-ba7aa73a80fc",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/javascript/typescript/reactjs/2017/10/30/Towards-a-safer-redux.html",
+    "via": "https://borischerny.com/",
+    "title": "Towards a Safer Redux",
+    "date": "2017-10-30"
+  },
+  {
+    "id": "boris-3d2d642278fd",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/philosophy/of/programming/2019/09/08/On-Contagion.html",
+    "via": "https://borischerny.com/",
+    "title": "On Contagion",
+    "date": "2019-09-08"
+  },
+  {
+    "id": "boris-a3070a6f445d",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/tech/2023/12/10/Working-Remotely.html",
+    "via": "https://borischerny.com/",
+    "title": "Learning to work (very) remotely",
+    "date": "2023-12-10"
+  },
+  {
+    "id": "boris-021041bac021",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/typescript/javascript/%22functional/programming%22/scala/haskell/2017/07/14/Options-in-TypeScript.html",
+    "via": "https://borischerny.com/",
+    "title": "Options in TypeScript",
+    "date": "2017-07-14"
+  },
+  {
+    "id": "boris-01c217bb170c",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/typescript/react/2019/12/24/Use-unions-of-objects.html",
+    "via": "https://borischerny.com/",
+    "title": "React+TypeScript: Use unions of objects for props",
+    "date": "2019-12-24"
+  },
+  {
+    "id": "boris-544418c48984",
+    "person": "boris-cherny",
+    "kind": "writing",
+    "url": "https://borischerny.com/writing/2019/05/26/Tips-For-Writing-A-Technical-Book.html",
+    "via": "https://borischerny.com/",
+    "title": "13 Tips for Writing a Technical Book",
+    "date": "2019-05-26"
+  },
+  {
+    "id": "lauren-81d49ccfde2a",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/applying-the-adapter-pattern-for-analytics-in-ember-dot-js-apps",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Applying the Adapter Pattern for Analytics in Ember.js Apps",
+    "date": null
+  },
+  {
+    "id": "lauren-d83d2f22e219",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/black-swans-what-they-can-teach-us-about-the-future",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Black Swans: What They Can Teach Us about the Future",
+    "date": null
+  },
+  {
+    "id": "lauren-895c4b795681",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/boston-ember-dot-js-lazy-loading-videos",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Boston Ember.js - Lazy Loading Videos",
+    "date": null
+  },
+  {
+    "id": "lauren-d18c45e62ec1",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/codeeurope-2017-monoliths-to-services-with-elixir-and-phoenix",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Code Europe 2017 · Monoliths to Services with Elixir and Phoenix",
+    "date": null
+  },
+  {
+    "id": "lauren-a30f77a3f165",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/dotjs-2018-learning-to-love-type-systems",
+    "via": "https://www.no.lol/speaking/",
+    "title": "dotJS 2018 · Learning to Love Type Systems",
+    "date": null
+  },
+  {
+    "id": "lauren-57e67c8784f2",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/elixirconf-2016-from-front-end-to-full-stack-with-elixir-and-phoenix",
+    "via": "https://www.no.lol/speaking/",
+    "title": "ElixirConf 2016 · From Front End to Full Stack",
+    "date": null
+  },
+  {
+    "id": "lauren-419ab8a40c54",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/embercamp-2016-i-can-write-my-app-with-no-handlebars-declarative-templating-in-ember",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberCamp 2016 · Declarative Templating in Ember",
+    "date": null
+  },
+  {
+    "id": "lauren-fecb4466d8cf",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2015-ambitious-ux-for-ambitious-apps",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2015 · Ambitious UX for Ambitious Apps",
+    "date": null
+  },
+  {
+    "id": "lauren-5e4f4a6256d9",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2016-idiomatic-ember-finding-the-sweet-spot-of-performance-and-productivity",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2016 · Idiomatic Ember",
+    "date": null
+  },
+  {
+    "id": "lauren-a4cd7f6f4904",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2016-idiomatic-ember-speaker-notes",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "EmberConf 2016 – Idiomatic Ember (Speaker Notes)",
+    "date": null
+  },
+  {
+    "id": "lauren-4be3ed78559f",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberconf-2017-confessions-of-an-ember-addon-author",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf 2017 · Confessions of an Ember Addon Author",
+    "date": null
+  },
+  {
+    "id": "lauren-157cc6ac6ff7",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/emberfest-2017-ember-at-netflix",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "EmberFest 2017 - Ember @ Netflix",
+    "date": null
+  },
+  {
+    "id": "lauren-a806060f8bbc",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/just-use-any-js-dot-la-edition",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "Just Use Any: js.la Edition",
+    "date": null
+  },
+  {
+    "id": "lauren-3be029977935",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/melbjs-march-2015-the-ember-developer-experience",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "MelbJS March 2015 – The Ember Developer Experience",
+    "date": null
+  },
+  {
+    "id": "lauren-fb496b22f173",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/swipe-left-uncaught-typeerror-learning-to-love-type-systems",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Swipe Left · Learning to Love Type Systems",
+    "date": null
+  },
+  {
+    "id": "lauren-c40f29796249",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/the-science-of-ice-cream",
+    "via": "https://speakerdeck.com/poteto",
+    "title": "The Science of Ice Cream",
+    "date": null
+  },
+  {
+    "id": "lauren-6a2a0ef30a47",
+    "person": "lauren-tan",
+    "kind": "slides",
+    "url": "https://speakerdeck.com/poteto/tsconf-2019-just-use-any-how-to-win-colleagues-and-influence-your-boss",
+    "via": "https://www.no.lol/speaking/",
+    "title": "TSConf 2019 · Just Use Any",
+    "date": null
+  },
+  {
+    "id": "lauren-4bca902bbcac",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://vimeo.com/190951820",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Øredev — Idiomatic Ember: Finding the Sweet Spot of Performance & Productivity",
+    "date": "2016-03-03"
+  },
+  {
+    "id": "lauren-9a53f3a70336",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://vimeo.com/191064998",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Øredev — Declarative Templating in Ember.js",
+    "date": "2016-03-04"
+  },
+  {
+    "id": "lauren-017bf7c5e482",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-09-25-ember-js-and-html5-drag-and-drop/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js and HTML5 Drag and Drop",
+    "date": "2014-09-25"
+  },
+  {
+    "id": "lauren-8c57834a93c6",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-13-using-highcharts-js-in-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Using Highcharts.js in an Ember app",
+    "date": "2014-11-13"
+  },
+  {
+    "id": "lauren-f5413fd1e4fa",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-15-slack-style-loading-messages-in-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Slack-style loading messages in an Ember app",
+    "date": "2014-11-15"
+  },
+  {
+    "id": "lauren-2ee2163315c1",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-19-ember-simple-text-search-computed-property-macro/",
+    "via": "https://www.no.lol/",
+    "title": "Ember – Simple text search computed property macro",
+    "date": "2014-11-19"
+  },
+  {
+    "id": "lauren-ad839261a666",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-21-ember-js-detecting-if-a-dom-element-is-in-the-viewport/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Detecting if a DOM Element is in the Viewport",
+    "date": "2014-11-21"
+  },
+  {
+    "id": "lauren-bca2608fe1de",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-11-30-adding-flash-messages-to-an-ember-app/",
+    "via": "https://www.no.lol/",
+    "title": "Adding Flash Messages to an Ember App",
+    "date": "2014-11-30"
+  },
+  {
+    "id": "lauren-eb392bfc2bea",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-14-lazy-loading-videos-in-ember/",
+    "via": "https://www.no.lol/",
+    "title": "Lazy Loading Videos in Ember",
+    "date": "2014-12-14"
+  },
+  {
+    "id": "lauren-af6514f34e3c",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-22-submit-an-ember-textarea-with-command-or-ctrl-enter/",
+    "via": "https://www.no.lol/",
+    "title": "Submit an Ember TextArea with Command or Ctrl + Enter",
+    "date": "2014-12-22"
+  },
+  {
+    "id": "lauren-f567cde4764a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/",
+    "via": "https://www.no.lol/",
+    "title": "My 2014 in Review — Or How I Beat Impostor Syndrome",
+    "date": "2014-12-28"
+  },
+  {
+    "id": "lauren-b6d9e0b63564",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-01-16-ember-js-reactive-programming-computed-properties-and-observers/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js & Reactive Programming — Computed Properties and Observers",
+    "date": "2015-01-16"
+  },
+  {
+    "id": "lauren-3906d178b15a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-04-10-the-importance-of-being-experience-first/",
+    "via": "https://www.no.lol/",
+    "title": "The Importance of Being Experience First",
+    "date": "2015-04-10"
+  },
+  {
+    "id": "lauren-e2db37ef943a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-04-17-creating-an-ember-cli-addon-detecting-ember-js-components-entering-or-leaving-the-viewport/",
+    "via": "https://www.no.lol/",
+    "title": "Creating an Ember CLI addon — Detecting Ember.js Components Entering or Leaving the Viewport",
+    "date": "2015-04-17"
+  },
+  {
+    "id": "lauren-f787282e7a86",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-06-01-declarative-breadcrumb-navigation-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Declarative Breadcrumb Navigation in Ember.js",
+    "date": "2015-06-01"
+  },
+  {
+    "id": "lauren-1215fa57ee38",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-08-07-applying-the-adapter-pattern-for-analytics-in-ember-js-apps/",
+    "via": "https://www.no.lol/",
+    "title": "Applying the Adapter Pattern for Analytics in Ember.js Apps",
+    "date": "2015-08-07"
+  },
+  {
+    "id": "lauren-108cccf967de",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-11-16-ember-js-functional-programming-and-the-observer-effect/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Functional Programming and the Observer Effect",
+    "date": "2015-11-16"
+  },
+  {
+    "id": "lauren-e7598da91f9f",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2015-12-03-ember-js-goodbye-mvc/",
+    "via": "https://www.no.lol/",
+    "title": "Ember.js — Goodbye MVC",
+    "date": "2015-12-03"
+  },
+  {
+    "id": "lauren-e34595dfdf6f",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-01-13-warning-breaking-changes/",
+    "via": "https://www.no.lol/",
+    "title": "Warning — Breaking Changes",
+    "date": "2016-01-13"
+  },
+  {
+    "id": "lauren-e4a553c00a3b",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-04-21-declarative-templating-in-ember-with-composable-helpers/",
+    "via": "https://www.no.lol/",
+    "title": "Declarative Templating in Ember with Composable Helpers",
+    "date": "2016-04-21"
+  },
+  {
+    "id": "lauren-1c842c268df2",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-04-21-route-closure-actions-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Route Closure Actions in Ember.js",
+    "date": "2016-04-21"
+  },
+  {
+    "id": "lauren-e0c1c42a2d62",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-06-17-bringing-ecto-changesets-into-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Bringing Ecto Changesets into Ember.js",
+    "date": "2016-06-17"
+  },
+  {
+    "id": "lauren-a02660f998a6",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-06-28-component-dependency-injection-in-ember-js/",
+    "via": "https://www.no.lol/",
+    "title": "Component dependency injection in Ember.js",
+    "date": "2016-06-28"
+  },
+  {
+    "id": "lauren-b4e484e9db10",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2016-08-12-rise-from-the-ashes-incremental-apis-with-phoenix/",
+    "via": "https://www.no.lol/",
+    "title": "Rise From the Ashes — Incremental APIs With Phoenix",
+    "date": "2016-08-12"
+  },
+  {
+    "id": "lauren-0595a6b70bb3",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2017-05-30-i-am-still-learning/",
+    "via": "https://www.no.lol/",
+    "title": "I Am Still Learning",
+    "date": "2017-05-30"
+  },
+  {
+    "id": "lauren-9b0227f4d647",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2018-02-28-commit-to-commit/",
+    "via": "https://www.no.lol/",
+    "title": "Commit to Commit",
+    "date": "2018-02-28"
+  },
+  {
+    "id": "lauren-2540e2b67f0e",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2018-10-28-exploring-the-strongly-typed-graph/",
+    "via": "https://www.no.lol/",
+    "title": "Exploring the Strongly Typed Graph",
+    "date": "2018-10-28"
+  },
+  {
+    "id": "lauren-1c7d27b7469e",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2019-03-16-medium-to-gatsby/",
+    "via": "https://www.no.lol/",
+    "title": "Migrating from Medium to Gatsby",
+    "date": "2019-03-17"
+  },
+  {
+    "id": "lauren-503316ca0508",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+    "via": "https://www.no.lol/",
+    "title": "Does It Spark Joy?",
+    "date": "2020-02-17"
+  },
+  {
+    "id": "lauren-796cda70a05a",
+    "person": "lauren-tan",
+    "kind": "writing",
+    "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
+    "via": "https://www.no.lol/",
+    "title": "This Time Is Different",
+    "date": "2020-05-12"
+  },
+  {
+    "id": "lauren-bd170740233e",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5_Xj7okmauc",
+    "via": "https://www.no.lol/speaking/",
+    "title": "RubyConf — Building the World's Largest Studio at Netflix",
+    "date": "2018-03-08"
+  },
+  {
+    "id": "lauren-d1a5f9f5ba11",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=CPECnlUwk-c",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Reactathon — Learning to Love Type Systems",
+    "date": "2018-09-08"
+  },
+  {
+    "id": "lauren-ef47339f3305",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LtrXwX81CPE",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Netflix UI JS Talks — Ambitious UIs for Pitch to Play Workflows",
+    "date": "2019-11-13"
+  },
+  {
+    "id": "lauren-64e2a382aebb",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=TlU0m18Pr-Y",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Ambitious UX for Ambitious Apps",
+    "date": "2015-03-03"
+  },
+  {
+    "id": "lauren-3d4a76de9a87",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ZWhrlOWjbqU",
+    "via": "https://www.no.lol/speaking/",
+    "title": "js.la Meetup — Just Use Any: js.la Edition",
+    "date": "2020-01-30"
+  },
+  {
+    "id": "lauren-d873e547d08a",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ZpM4cV7rfj0",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberCamp — I Can Write My App with no Handlebars",
+    "date": "2016-07-12"
+  },
+  {
+    "id": "lauren-5191f05b07fd",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=cj07Fwzamy0",
+    "via": "https://www.no.lol/speaking/",
+    "title": "dotJS — Learning to Love Type Systems",
+    "date": "2018-11-28"
+  },
+  {
+    "id": "lauren-9b2e33dd9f78",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=g2ATsmnkjbs",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Code Europe — Monoliths to Services with Elixir & Phoenix",
+    "date": "2017-05-25"
+  },
+  {
+    "id": "lauren-8cefa7d18abc",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=lP9ap-AKBAM",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Idiomatic Ember: Finding the Sweet Spot of Performance & Productivity",
+    "date": "2016-03-30"
+  },
+  {
+    "id": "lauren-e6ccfa5bb23b",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ln_DvmQsvis",
+    "via": "https://www.no.lol/speaking/",
+    "title": "EmberConf — Confessions of an Ember Addon Author",
+    "date": "2017-03-29"
+  },
+  {
+    "id": "lauren-4924cce9b3e3",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=p5Hwb1YbNMY",
+    "via": "https://www.no.lol/speaking/",
+    "title": "TSConf — Just Use Any: How to Win Colleagues & Influence Your Boss",
+    "date": "2019-10-11"
+  },
+  {
+    "id": "lauren-641a88d9754f",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=r4ulu8wo_GI",
+    "via": "https://www.no.lol/speaking/",
+    "title": "ElixirConf — From Front End to Full Stack",
+    "date": "2016-09-02"
+  },
+  {
+    "id": "lauren-fd6e335bd318",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=y3uXazpAdwo",
+    "via": "https://www.no.lol/speaking/",
+    "title": "React Rally — Learning to Love Type Systems",
+    "date": "2018-08-17"
+  },
+  {
+    "id": "lauren-678cda3dd5fe",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zlZdOwAWcbo",
+    "via": "https://www.no.lol/speaking/",
+    "title": "Erlang and Elixir Factory — From Front End to Full Stack",
+    "date": "2017-03-23"
+  },
+  {
+    "id": "ryan-2f7a3b7f3e64",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/LaTeX-escapism/",
+    "via": "https://hyperbo.la/w/",
+    "title": "LaTeX Escapism",
+    "date": "2023-08-26"
+  },
+  {
+    "id": "ryan-804937dabbbd",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/agents-agents-agents/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Agent Utilization Is the New Performance Ceiling",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-e0f2a4adbc29",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/artichoke-pernosco/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Debugging an mruby Heap Corruption in Artichoke with Pernosco",
+    "date": "2021-09-19"
+  },
+  {
+    "id": "ryan-f64a1badbef7",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/aws-org-chart/",
+    "via": "https://hyperbo.la/w/",
+    "title": "AWS Is Your Org Chart",
+    "date": "2018-10-27"
+  },
+  {
+    "id": "ryan-da3bd7ccef4f",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/cactus-harvesting/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Cactus Harvesting: Cycle-Aware Reference Counting in Rust",
+    "date": "2019-07-15"
+  },
+  {
+    "id": "ryan-0b25f5f5f4e1",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/chatgpt-4000/",
+    "via": "https://hyperbo.la/w/",
+    "title": "I Wrote 4,000 Lines of Code with ChatGPT in a Weekend",
+    "date": "2023-06-13"
+  },
+  {
+    "id": "ryan-b7b44781598a",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/code-is-not-the-artifact/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Stop Treating Code as the Artifact",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-6138c764925b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/code-reds-need-maintenance-loops/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Code Reds Need Maintenance Loops",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "ryan-bcb4deb22efe",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/codex-copypasta/",
+    "via": "https://hyperbo.la/w/",
+    "title": "It’s Not Codex, It’s Codex/GPT-5-Codex",
+    "date": "2025-12-13"
+  },
+  {
+    "id": "ryan-ef654a74cd7b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/coding-agents-for-technical-non-engineers/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Coding Agents for Technical Non-Engineers",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "ryan-c802ca1ea9cd",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/debazeling/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Debazeling the blog",
+    "date": "2025-08-03"
+  },
+  {
+    "id": "ryan-9e882c22b852",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/do-the-simplest-thing/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Do the Simplest Thing That Could Possibly Work",
+    "date": "2023-08-25"
+  },
+  {
+    "id": "ryan-7c8d9f46d23b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/engineering-finance-partnership/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Productive Engineering–Finance Partnership",
+    "date": "2018-10-27"
+  },
+  {
+    "id": "ryan-e05dc5b75bd0",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/feedback-windows/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Feedback Windows",
+    "date": "2023-06-14"
+  },
+  {
+    "id": "ryan-09f298b07911",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/harness-engineering-the-blog-build/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Harness Engineering the Blog Build (Again)",
+    "date": "2026-02-17"
+  },
+  {
+    "id": "ryan-50d3061c66b2",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/harness-engineering-the-homelab/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Harness Engineering the Homelab",
+    "date": "2026-08-30"
+  },
+  {
+    "id": "ryan-105735e04fa3",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/iterator-destiny/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Ruby Enumerable: Manifest Destiny",
+    "date": "2025-08-10"
+  },
+  {
+    "id": "ryan-22ba4e749c3d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/lazy-prompt-rustsec/",
+    "via": "https://hyperbo.la/w/",
+    "title": "A Lazy Prompt Turned Into a RustSec Advisory",
+    "date": "2026-03-30"
+  },
+  {
+    "id": "ryan-25e2d2f0b032",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/nemawashi/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Senior Engineers Build Consensus",
+    "date": "2019-03-03"
+  },
+  {
+    "id": "ryan-9bdcb24e4fe0",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/production-function-changed/",
+    "via": "https://hyperbo.la/w/",
+    "title": "The Production Function Changed",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-2a5939e48940",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/reflections-on-learning-rust/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Reflections on Learning Rust By Building Punchtop",
+    "date": "2019-01-27"
+  },
+  {
+    "id": "ryan-9bcaba034bed",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/robot-vacuum-canary-tailscale/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Enabling Codex to Upgrade My Robot Vacuum",
+    "date": "2026-04-19"
+  },
+  {
+    "id": "ryan-2e0ad19cc1cc",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/scaling-bespoke-work-with-agents/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Scaling Bespoke Work With Agents",
+    "date": "2026-08-27"
+  },
+  {
+    "id": "ryan-b08db1a87c0d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/scaling-impact-senior-staff/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Scaling Myself by Letting My Team Fail",
+    "date": "2023-07-27"
+  },
+  {
+    "id": "ryan-061cd3141b04",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/secrets-in-parameter-store-postmortem/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Postmortem: 502s During Parameter Store Rollout",
+    "date": "2018-11-16"
+  },
+  {
+    "id": "ryan-d7bec012d531",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/service-mesh/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Service meshes are organization tools, not technical ones",
+    "date": "2025-08-03"
+  },
+  {
+    "id": "ryan-c50f5f197cc5",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/social-coding-2018/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Social Coding 2018 Recap",
+    "date": "2018-12-28"
+  },
+  {
+    "id": "ryan-527f103c8173",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/software-work-not-scheduled/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Software Work Is No Longer Scheduled",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "ryan-5d7ab39d3224",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/source-level-polymorphism/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Source-level Polymorphism in Rust",
+    "date": "2020-12-24"
+  },
+  {
+    "id": "ryan-909dbfcc74f2",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/sprint-log-2019-03-08/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Sprint Log, 2019-03-08",
+    "date": "2019-03-09"
+  },
+  {
+    "id": "ryan-d834f999d537",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/synthesis/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Communicating with the Synthesis Step",
+    "date": "2019-08-20"
+  },
+  {
+    "id": "ryan-6042c0538d8b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/tell-the-model-how-to-work/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Tell the Model How to Work, Not What to Do",
+    "date": "2026-08-31"
+  },
+  {
+    "id": "ryan-ca0cbc9c6933",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/terraform-blue-green/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Blue-Green Deployments With Autoscaling Groups and Terraform",
+    "date": "2018-11-05"
+  },
+  {
+    "id": "ryan-4bc56ec2926d",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/the-conjoined-villages/",
+    "via": "https://hyperbo.la/w/",
+    "title": "The Conjoined Villages: Baarle-Hertog and Baarle-Nassau",
+    "date": "2019-06-29"
+  },
+  {
+    "id": "ryan-5f3115598f74",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/token-mandates/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Please Go Brr, on Token Mandates",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "ryan-476903ea910c",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/tool-discovery/",
+    "via": "https://hyperbo.la/w/",
+    "title": "MCP Solves Tool Discovery for LLMs",
+    "date": "2025-08-10"
+  },
+  {
+    "id": "ryan-34362ce6a93b",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/what-does-it-mean-to-do-a-good-job/",
+    "via": "https://hyperbo.la/w/",
+    "title": "What Does It Mean to Do a Good Job?",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "ryan-6dc1ecc55a87",
+    "person": "ryan-lopopolo",
+    "kind": "writing",
+    "url": "https://hyperbo.la/w/winding-down-artichoke-ruby/",
+    "via": "https://hyperbo.la/w/",
+    "title": "Winding Down Artichoke Ruby",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "tibo-f50b9aba6db3",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-biggest-product-lost-19-of-its-revenue",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "My biggest product lost 19% of its revenue",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "tibo-ed5ddc2f00fb",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-compiled-my-best-stuff-from-2026",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I compiled my best stuff from 2026.",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "tibo-f6df5f66acdb",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/ai-visibility-audit",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to do a complete AI visibility audit for your brand (all 29 prompts included)",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "tibo-e25d88c00af4",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/ai-traffic-13-automations",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "13 AI automations that grew our AI traffic by 473% in 6 months",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "tibo-cb14e44e6e30",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-wins-from-2026",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "my wins from 2026",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "tibo-680d723d7278",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/okay-i-ll-stop",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Okay, I’ll stop.",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "tibo-c4bfa5fead73",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-failed",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I failed.",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "tibo-1c9be6bb0b80",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/this-can-2x-your-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "This can 2x your business",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "tibo-0bb618d7f5ac",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/life-update",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Life update",
+    "date": "2026-11-05"
+  },
+  {
+    "id": "tibo-4ff5a3671f4d",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to use AI in marketing (no slop)",
+    "date": "2026-10-29"
+  },
+  {
+    "id": "tibo-353a166dfbe9",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to get ChatGPT to cite your website",
+    "date": "2026-10-22"
+  },
+  {
+    "id": "tibo-9a21ff4bc129",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x-this-is-how-you-can-too",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I have 200k followers on X. This is how you can too.",
+    "date": "2026-10-15"
+  },
+  {
+    "id": "tibo-7abde5223d86",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "$36,000 of coaching for $0",
+    "date": "2026-10-08"
+  },
+  {
+    "id": "tibo-ddd810319e6e",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Does running ads actually make money?",
+    "date": "2026-10-01"
+  },
+  {
+    "id": "tibo-bb008fbb95fe",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to make the most of AI",
+    "date": "2026-09-24"
+  },
+  {
+    "id": "tibo-98b1b5239cbe",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to generate world class work with AI",
+    "date": "2026-09-17"
+  },
+  {
+    "id": "tibo-ed10c2befde6",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "This will be my first BILLION dollar product",
+    "date": "2026-09-10"
+  },
+  {
+    "id": "tibo-768991bb5530",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How I keep my customers forever",
+    "date": "2026-09-03"
+  },
+  {
+    "id": "tibo-a408750233a0",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I spent $12,000 on a meme",
+    "date": "2026-08-27"
+  },
+  {
+    "id": "tibo-7db5f8214133",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to get strangers to make you money",
+    "date": "2026-08-20"
+  },
+  {
+    "id": "tibo-fa37003dac60",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I burned $500k of VC money",
+    "date": "2026-08-13"
+  },
+  {
+    "id": "tibo-7897df4afb8f",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "AI just saved me $10,000",
+    "date": "2026-08-06"
+  },
+  {
+    "id": "tibo-1b8d86a96e20",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Bad feedback should make you happy.",
+    "date": "2026-07-30"
+  },
+  {
+    "id": "tibo-6747580de9dc",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Strangers made me $30,000 last month",
+    "date": "2026-07-23"
+  },
+  {
+    "id": "tibo-6708f37942e6",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/0-to-15-000-mo-in-36-hours",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "$0 to $15,000/mo in 36 hours",
+    "date": "2026-07-16"
+  },
+  {
+    "id": "tibo-0159256135ce",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You don’t need 10,000 followers to win",
+    "date": "2026-07-09"
+  },
+  {
+    "id": "tibo-87b812955580",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/seo-is-not-dead",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "SEO is NOT dead.",
+    "date": "2026-07-02"
+  },
+  {
+    "id": "tibo-334dbdd14b0d",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to copy your way to $1M",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "tibo-d9e4ef7b74d8",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to find a $1M SaaS idea",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "tibo-e51d657ef7fe",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I’ll never raise VC money again.",
+    "date": "2026-06-11"
+  },
+  {
+    "id": "tibo-54ded4bd7d6e",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-made-10m-from-software-ask-me-anything",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I made $10m+ from software. Ask me Anything.",
+    "date": "2026-06-04"
+  },
+  {
+    "id": "tibo-59243dce4b3a",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You spend more on AI than it makes you",
+    "date": "2026-05-28"
+  },
+  {
+    "id": "tibo-f50582fc959b",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Internet money is lonely (Here’s the fix)",
+    "date": "2026-05-21"
+  },
+  {
+    "id": "tibo-adef4fc3f6a9",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "This pricing advice will make you millions",
+    "date": "2026-05-14"
+  },
+  {
+    "id": "tibo-2317ee49f6df",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Why you can’t scale your software business",
+    "date": "2026-05-07"
+  },
+  {
+    "id": "tibo-d7cf3ec24b9e",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "The only tools I use to run a $1M per month business",
+    "date": "2026-04-30"
+  },
+  {
+    "id": "tibo-69fb3478dbd7",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How we turned $300 into $3 million",
+    "date": "2026-04-23"
+  },
+  {
+    "id": "tibo-32f3efd6dc60",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I’ve killed more products than most people launch",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "tibo-06922e965df8",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "7 free tools to boost your marketing",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "tibo-31e48506b93a",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How to win at social media with 0 followers",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "tibo-5e51faabfb9b",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "If I had to start over…",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "tibo-3a9792f446c1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How I handle legal structure without losing my mind",
+    "date": "2026-03-19"
+  },
+  {
+    "id": "tibo-a16149456ecb",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Why I'm Betting Against VC Money in 2026",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "tibo-000c31e1e4b6",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/seo-isn-t-dead-here-s-the-proof",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "SEO isn’t dead. Here’s the proof.",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "tibo-3e2f068da896",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Escape competition through authenticity",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tibo-2d3232687924",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Google will win the AI race",
+    "date": "2026-01-22"
+  },
+  {
+    "id": "tibo-99ef78a3178d",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-goals-for-2026",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "My Goals For 2026",
+    "date": "2026-01-15"
+  },
+  {
+    "id": "tibo-cb7081018d88",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/5-6x-revenue-growth-in-1-year-my-2025-review",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "5.6x Revenue Growth in 1 year (My 2025 Review)",
+    "date": "2026-01-09"
+  },
+  {
+    "id": "tibo-a5fa49d31790",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Million Dollar Mindset Shift Going Into 2026",
+    "date": "2025-12-18"
+  },
+  {
+    "id": "tibo-63e60115344b",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "5 Biggest Mistakes of 2025",
+    "date": "2025-12-04"
+  },
+  {
+    "id": "tibo-812f00f59336",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "My First Ever Black Friday Deal",
+    "date": "2025-11-27"
+  },
+  {
+    "id": "tibo-e8e7549e8967",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-need-your-help",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I need your help",
+    "date": "2025-11-20"
+  },
+  {
+    "id": "tibo-a6e103c9c667",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "15 Startup Truths You Need To Hear",
+    "date": "2025-11-13"
+  },
+  {
+    "id": "tibo-cdbb44fe9b95",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "ChatGPT recommended your business!",
+    "date": "2025-11-06"
+  },
+  {
+    "id": "tibo-570f24a41f8b",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "This will be my next $200k product",
+    "date": "2025-10-30"
+  },
+  {
+    "id": "tibo-eada66a08a25",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Is 360 degree marketing what you need?",
+    "date": "2025-10-23"
+  },
+  {
+    "id": "tibo-d1862d3e093d",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Are you building the cart before the horse?",
+    "date": "2025-10-16"
+  },
+  {
+    "id": "tibo-5580eb114403",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "We are all about to be jobless",
+    "date": "2025-10-09"
+  },
+  {
+    "id": "tibo-f61ef19dc851",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "The social media game just changed",
+    "date": "2025-10-02"
+  },
+  {
+    "id": "tibo-4f3dc07d64ce",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/the-rules-of-software-success",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "The rules of software success",
+    "date": "2025-09-25"
+  },
+  {
+    "id": "tibo-309f870a891c",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Trolling is the new trend",
+    "date": "2025-09-18"
+  },
+  {
+    "id": "tibo-ac6bcbf339f5",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Why you can’t grow on X (until now)",
+    "date": "2025-09-11"
+  },
+  {
+    "id": "tibo-ab56a7e729e1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I bought a new product and made it free",
+    "date": "2025-09-04"
+  },
+  {
+    "id": "tibo-991ca1280d59",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "App Mafia is Real (they are stealing your money)",
+    "date": "2025-08-28"
+  },
+  {
+    "id": "tibo-4ad9e2d34bdf",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I just raised brains (not money)",
+    "date": "2025-08-21"
+  },
+  {
+    "id": "tibo-af4022f199c3",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "It’s my birthday! (you get a gift)",
+    "date": "2025-08-14"
+  },
+  {
+    "id": "tibo-2200a9040502",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Short video is the new oil",
+    "date": "2025-08-07"
+  },
+  {
+    "id": "tibo-81092c6284fc",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Kill that project this summer",
+    "date": "2025-07-31"
+  },
+  {
+    "id": "tibo-cfd8098ec861",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You are doing marketing wrong",
+    "date": "2025-07-24"
+  },
+  {
+    "id": "tibo-fa7822405272",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Ready for growth on X?",
+    "date": "2025-07-17"
+  },
+  {
+    "id": "tibo-c24c085dee00",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Mark Zuck just spent $100m on this?",
+    "date": "2025-07-10"
+  },
+  {
+    "id": "tibo-66204e21d3ae",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-6-month-recap",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "My 6 month recap…",
+    "date": "2025-07-03"
+  },
+  {
+    "id": "tibo-a8afbbb8dc4b",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Small builders are in danger",
+    "date": "2025-06-26"
+  },
+  {
+    "id": "tibo-bc8224ee04ff",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/outrank-just-hit-60-000-month",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Outrank just hit $60,000/month",
+    "date": "2025-06-18"
+  },
+  {
+    "id": "tibo-8176c627cfab",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I'm Competing in Public (Here's Why)",
+    "date": "2025-06-12"
+  },
+  {
+    "id": "tibo-5eaeee4ed349",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/ai-is-beating-humans-fast",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "AI is beating humans. FAST.",
+    "date": "2025-06-04"
+  },
+  {
+    "id": "tibo-949b84f692f6",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Stop building in vaccum",
+    "date": "2025-05-28"
+  },
+  {
+    "id": "tibo-0bf2a98520ea",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You can’t fail if you do this",
+    "date": "2025-05-22"
+  },
+  {
+    "id": "tibo-4dd0995215e4",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Your business will extinct in 3 years",
+    "date": "2025-05-15"
+  },
+  {
+    "id": "tibo-c5909f61bf46",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/learning-won-t-save-you-this-will",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Learning won’t save you. This will:",
+    "date": "2025-05-08"
+  },
+  {
+    "id": "tibo-148693d22d04",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You don’t need a new prompt",
+    "date": "2025-05-01"
+  },
+  {
+    "id": "tibo-4e8390f2af6a",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-can-just-do-things",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You can just do things",
+    "date": "2025-04-24"
+  },
+  {
+    "id": "tibo-7361ec53d556",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "My app makes $850 per day",
+    "date": "2025-04-17"
+  },
+  {
+    "id": "tibo-54942da4bddd",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-i-reject-1k-mo-clients",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Why I reject $1k/mo clients",
+    "date": "2025-04-10"
+  },
+  {
+    "id": "tibo-1b35ebc71b76",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Is this the end of Revid?",
+    "date": "2025-04-03"
+  },
+  {
+    "id": "tibo-cdb6ff67e8ee",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I put $100k behind this bet",
+    "date": "2025-03-27"
+  },
+  {
+    "id": "tibo-02d8fa68e7bf",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-m-afraid",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I’m afraid",
+    "date": "2025-03-20"
+  },
+  {
+    "id": "tibo-1511e83083e1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "$100,000 in 2 weeks",
+    "date": "2025-03-12"
+  },
+  {
+    "id": "tibo-2efc2dba8c4c",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "7 steps to building a business",
+    "date": "2025-03-05"
+  },
+  {
+    "id": "tibo-fa7cc498cb21",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "How I raised $500k and wasted them",
+    "date": "2025-02-26"
+  },
+  {
+    "id": "tibo-755de4a1102d",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Your SEO strategy just got busted",
+    "date": "2025-02-19"
+  },
+  {
+    "id": "tibo-5dfbe25a3cf1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Can you copy a product and outgrow them?",
+    "date": "2025-02-12"
+  },
+  {
+    "id": "tibo-f027777431d1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/100k-mrr-loading",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "100k MRR loading…",
+    "date": "2025-02-05"
+  },
+  {
+    "id": "tibo-c13c1165a474",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Product Hunt just did an Undertaker",
+    "date": "2025-01-29"
+  },
+  {
+    "id": "tibo-ef4e1f8d1f9a",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Adding dark mode added 10k revenue",
+    "date": "2025-01-15"
+  },
+  {
+    "id": "tibo-e757f9746d35",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "New year, New me (I’m back!)",
+    "date": "2025-01-08"
+  },
+  {
+    "id": "tibo-544eb21440b1",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Can 2 hours change your 2025?",
+    "date": "2024-12-18"
+  },
+  {
+    "id": "tibo-c97be433cd92",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "You’re not late to the party",
+    "date": "2024-12-12"
+  },
+  {
+    "id": "tibo-c0a6b5599f0f",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "People trolling your product is a good thing",
+    "date": "2024-12-04"
+  },
+  {
+    "id": "tibo-bd2aac6d97d5",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/launching-a-new-saas",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Launching a new SaaS!",
+    "date": "2024-11-27"
+  },
+  {
+    "id": "tibo-f3e4a5061f2c",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "What is the ideal pricing for a SaaS",
+    "date": "2024-11-20"
+  },
+  {
+    "id": "tibo-7daaae656d09",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "All SaaS businesses will go to $0",
+    "date": "2024-11-13"
+  },
+  {
+    "id": "tibo-af4f2f7791e4",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/i-just-lost-20-000",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "I just lost $20,000.",
+    "date": "2024-11-07"
+  },
+  {
+    "id": "tibo-dac028f33d89",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Why am I building 5 companies at once?",
+    "date": "2024-10-31"
+  },
+  {
+    "id": "tibo-4e31968e464c",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/a-new-era-begins",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "A New Era Begins!",
+    "date": "2024-10-24"
+  },
+  {
+    "id": "tibo-c2019da75468",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/now-is-the-time",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Now’s the time!",
+    "date": "2024-10-17"
+  },
+  {
+    "id": "tibo-0bbf6f203457",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/we-are-going-all-in",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "We’re going ALL IN!",
+    "date": "2024-10-10"
+  },
+  {
+    "id": "tibo-847503317582",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "A new chapter for Typeframes",
+    "date": "2024-10-03"
+  },
+  {
+    "id": "tibo-aab0cc0574bb",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Does your marketing follow the rules?",
+    "date": "2024-09-26"
+  },
+  {
+    "id": "tibo-6ddecc735976",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "The secret to shipping more",
+    "date": "2024-09-19"
+  },
+  {
+    "id": "tibo-54ba654981e2",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/50-growth-in-3-months",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "50% growth in 3 months!",
+    "date": "2024-09-12"
+  },
+  {
+    "id": "tibo-f4a050edab19",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/are-schools-still-relevant",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Are schools still relevant?",
+    "date": "2024-09-05"
+  },
+  {
+    "id": "tibo-8b2db7f289da",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "This advice can save your business",
+    "date": "2024-08-29"
+  },
+  {
+    "id": "tibo-676bd787cec9",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/should-you-create-content",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Should you create content?",
+    "date": "2024-08-29"
+  },
+  {
+    "id": "tibo-a9c0e3302124",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Social media growth in 2024",
+    "date": "2024-08-24"
+  },
+  {
+    "id": "tibo-ca12037e76a4",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth-this-does",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Smartness doesn’t lead to business growth. This does:",
+    "date": "2024-08-15"
+  },
+  {
+    "id": "tibo-12f27a2ac2c7",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/productivity-as-a-dad",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "Productivity as a Dad",
+    "date": "2024-08-07"
+  },
+  {
+    "id": "tibo-6fd4ba3f95d2",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+    "via": "https://www.tmaker.io/blog/tibo-s-blog",
+    "title": "😻 Sharing my Product Hunt Guide",
+    "date": "2023-10-18"
+  },
+  {
+    "id": "wang-131a1e29c826",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/meritocracy-at-scale",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Meritocracy at Scale",
+    "date": null
+  },
+  {
+    "id": "wang-c31bdc98f8c1",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/scale-ai-series-f",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale’s Series F: Expanding the Data Foundry for AI",
+    "date": null
+  },
+  {
+    "id": "wang-03a9b3699f27",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/scale-ceo-letter-donovan-egp",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "A letter from our CEO",
+    "date": null
+  },
+  {
+    "id": "wang-456695076b19",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/series-e",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale AI’s Series E: Deploying AI Across Every Industry",
+    "date": null
+  },
+  {
+    "id": "wang-f560e2f02b9f",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/series-d",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale AI’s Series D: Expanding our Team to Empower AI Dreamers",
+    "date": null
+  },
+  {
+    "id": "wang-0a0d2d59450b",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/forbes-ai-50",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale AI Selected as One of America's Most Promising AI Companies",
+    "date": null
+  },
+  {
+    "id": "wang-e804637db4fc",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/series-c",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale AI’s Series C: Building the data platform to accelerate machine learning",
+    "date": null
+  },
+  {
+    "id": "wang-8efb33ccf305",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/nuscenes",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "nuScenes by Aptiv ImageNet for ",
+    "date": null
+  },
+  {
+    "id": "wang-c4cdc2241e53",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/scale-ouster-partnership",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Announcing the Scale and Ouster Data Integration Partnership",
+    "date": null
+  },
+  {
+    "id": "wang-5fcb833f7eb5",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/series-b",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Announcing Our Series B with Index Ventures and Accel",
+    "date": null
+  },
+  {
+    "id": "wang-752e6d92751c",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/scale-engineering-team",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Scale Engineering Team++",
+    "date": null
+  },
+  {
+    "id": "wang-ccb8f2d0d33b",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/scale-ai-on-image-compression",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Cloudinary Uses Scale to Focus on Image Compression",
+    "date": null
+  },
+  {
+    "id": "wang-afe5d0816f80",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/announcing-our-series-a-with-accel",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Announcing Our Series A With Accel",
+    "date": null
+  },
+  {
+    "id": "wang-a1227d024e87",
+    "person": "alexandr-wang",
+    "kind": "writing",
+    "url": "https://scale.com/blog/training-data-for-self-driving-cars-with-scale-api",
+    "via": "https://scale.com/blog/author/alexandr-wang",
+    "title": "Training Data For Self Driving Cars With Scale",
+    "date": null
+  },
+  {
+    "id": "tan-react-conf",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-LAv5EwBUBo",
+    "via": "https://www.youtube.com/watch?v=-LAv5EwBUBo",
+    "title": "State of React",
+    "date": "2024-05-28"
+  },
+  {
+    "id": "musk-ted22",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=cdZZpaB2kDM",
+    "via": "https://www.youtube.com/watch?v=cdZZpaB2kDM",
+    "title": "Elon Musk talks Twitter, Tesla and how his brain works",
+    "date": "2022-04-14"
+  },
+  {
+    "id": "elon-autonomy",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
+    "via": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
+    "title": "Autonomy Day · Neural networks and self-driving",
+    "date": "2019-04-22"
+  },
+  {
+    "id": "andrej-autonomy",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
+    "via": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
+    "title": "Autonomy Day · Neural networks and self-driving",
+    "date": "2019-04-22"
+  },
+  {
+    "id": "karpathy-software",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+    "via": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+    "title": "Software Is Changing (Again)",
+    "date": "2025-06-18"
+  },
+  {
+    "id": "boris-fireside",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Z47vatpsGPI",
+    "via": "https://www.youtube.com/watch?v=Z47vatpsGPI",
+    "title": "Fireside chat with Jesse Chen and Boris Cherny",
+    "date": "2026-06-19"
+  },
+  {
+    "id": "boris-world",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Lue8K2jqfKk",
+    "via": "https://www.youtube.com/watch?v=Lue8K2jqfKk",
+    "title": "Claude Code & the evolution of agentic coding",
+    "date": "2025-07-04"
+  },
+  {
+    "id": "gates-ted-2009",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=tsgvhP07BC8",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "Mosquitos, malaria and education",
+    "date": "2009-02-05"
+  },
+  {
+    "id": "gates-ted-2010",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=JaF-fq2Zn7I",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "Innovating to zero!",
+    "date": "2010-02-20"
+  },
+  {
+    "id": "gates-ted-2011",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=jiUKpX09zo4",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "How state budgets are breaking US schools",
+    "date": "2011-03-04"
+  },
+  {
+    "id": "gates-ted-2013",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=81Ub0SMxZQo",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "Teachers need real feedback",
+    "date": "2013-05-08"
+  },
+  {
+    "id": "gates-ted-2014",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=aSL-iIskEFU",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "Giving away our wealth · Bill & Melinda Gates",
+    "date": "2014-04-02"
+  },
+  {
+    "id": "gates-ted-2015",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=6Af6b_wyiwI",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "The next outbreak? We’re not ready",
+    "date": "2015-04-03"
+  },
+  {
+    "id": "gates-ted-2020",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=jmQWOPDqxWA",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "How the pandemic will shape the near future",
+    "date": "2020-07-06"
+  },
+  {
+    "id": "gates-ted-2021",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=rhNxDp8e7p8",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "The innovations we need to avoid a climate disaster",
+    "date": "2021-03-22"
+  },
+  {
+    "id": "gates-ted-2022",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=B5smctuV7-Q",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "We can make COVID-19 the last pandemic",
+    "date": "2022-04-22"
+  },
+  {
+    "id": "zuck-harvard",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=BmYv8XGl-YU",
+    "via": "https://www.youtube.com/watch?v=BmYv8XGl-YU",
+    "title": "Creating a sense of purpose",
+    "date": "2017-05-25"
+  },
+  {
+    "id": "zuck-connect-24",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=I7JyydkqDeI",
+    "via": "https://www.youtube.com/watch?v=I7JyydkqDeI",
+    "title": "Connect Keynote 2024",
+    "date": "2024-09-26"
+  },
+  {
+    "id": "zuck-connect-23",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-dJu9VyIw64",
+    "via": "https://www.youtube.com/watch?v=-dJu9VyIw64",
+    "title": "Full Keynote 2023",
+    "date": "2023-10-03"
+  },
+  {
+    "id": "zuck-siggraph",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=u7-M8SBI158",
+    "via": "https://www.youtube.com/watch?v=u7-M8SBI158",
+    "title": "Generative AI · Jensen Huang & Mark Zuckerberg",
+    "date": "2024-07-29"
+  },
+  {
+    "id": "mark-cheeky",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=XfdIhd1g6EI",
+    "via": "https://www.youtube.com/watch?v=XfdIhd1g6EI",
+    "title": "Zuckerberg’s $100 Billion Bet · Mark Zuckerberg & Alexandr Wang",
+    "date": "2026-10-12"
+  },
+  {
+    "id": "alexandr-cheeky",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=XfdIhd1g6EI",
+    "via": "https://www.youtube.com/watch?v=XfdIhd1g6EI",
+    "title": "Zuckerberg’s $100 Billion Bet · Mark Zuckerberg & Alexandr Wang",
+    "date": "2026-10-12"
+  },
+  {
+    "id": "wang-summit",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=eRYP2arKkk0",
+    "via": "https://www.youtube.com/watch?v=eRYP2arKkk0",
+    "title": "Opening keynote",
+    "date": "2024-11-20"
+  },
+  {
+    "id": "wang-robbins",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=slkbcSPInZw",
+    "via": "https://www.youtube.com/watch?v=slkbcSPInZw",
+    "title": "Fireside chat with Chuck Robbins",
+    "date": "2024-11-20"
+  },
+  {
+    "id": "wang-agents",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5noIKN8t69U",
+    "via": "https://www.youtube.com/watch?v=5noIKN8t69U",
+    "title": "Building Scale AI, Transforming Work With Agents & Competing With China",
+    "date": "2025-06-18"
+  },
+  {
+    "id": "tibo-indie",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=TSW-6je0Nyo",
+    "via": "https://indiebites.com/115",
+    "title": "Indie acquisitions, platform risk and life after selling Tweet Hunter",
+    "date": "2024-06-27"
+  },
+  {
+    "id": "tibo-kinner",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=1T078YmfySo",
+    "via": "https://www.youtube.com/watch?v=1T078YmfySo",
+    "title": "Building SaaS without ads or VC funding",
+    "date": "2026-06-12"
+  },
+  {
+    "id": "tibo-exit",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=wlFut-SOaOo",
+    "via": "https://www.youtube.com/watch?v=wlFut-SOaOo",
+    "title": "How to go from $0 to a 7 figure exit in 18 months",
+    "date": "2023-06-28"
+  },
+  {
+    "id": "linus-git",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=sCr_gb8rdEI",
+    "via": "https://www.youtube.com/watch?v=sCr_gb8rdEI",
+    "title": "Two decades of Git · A conversation with Linus Torvalds",
+    "date": "2025-04-09"
+  },
+  {
+    "id": "linus-lf-2024-09-16",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=OM_8UOPFpqE",
+    "via": "https://www.youtube.com/watch?v=OM_8UOPFpqE",
+    "title": "Linus Torvalds in conversation with Dirk Hohndel",
+    "date": "2024-09-16"
+  },
+  {
+    "id": "linus-lf-2024-04-26",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=cPvRIWXNgaM",
+    "via": "https://www.youtube.com/watch?v=cPvRIWXNgaM",
+    "title": "Linus Torvalds in conversation with Dirk Hohndel",
+    "date": "2024-04-26"
+  },
+  {
+    "id": "tim-ted-2009",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=OM6XIICm_qo",
+    "via": "https://www.ted.com/speakers/tim_berners_lee",
+    "title": "The next Web of open, linked data",
+    "date": "2009-03-13"
+  },
+  {
+    "id": "tim-ted-2010",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=3YcZ3Zqk0a8",
+    "via": "https://www.ted.com/speakers/tim_berners_lee",
+    "title": "The year open data went worldwide",
+    "date": "2010-03-08"
+  },
+  {
+    "id": "tim-ted-2014",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=rCplocVemjo",
+    "via": "https://www.ted.com/speakers/tim_berners_lee",
+    "title": "A Magna Carta for the web",
+    "date": "2014-08-18"
+  },
+  {
+    "id": "matt-iccv",
+    "person": "matt-deitke",
+    "kind": "writing",
+    "url": "https://ai3dcc.github.io/iccv_2023/index.html",
+    "via": "https://mattdeitke.com/",
+    "title": "Building 3D Foundation Models with Objaverse-XL",
+    "date": "2023-10-02"
+  },
+  {
+    "id": "matt-rss",
+    "person": "matt-deitke",
+    "kind": "writing",
+    "url": "https://sites.google.com/usc.edu/egg-rss-2023",
+    "via": "https://mattdeitke.com/",
+    "title": "Environment Generation for Generalization",
+    "date": "2023-07-10"
+  },
+  {
+    "id": "matt-uw",
+    "person": "matt-deitke",
+    "kind": "writing",
+    "url": "https://procthor.allenai.org/",
+    "via": "https://mattdeitke.com/",
+    "title": "Scaling Embodied AI with ProcTHOR",
+    "date": "2022-06"
+  },
+  {
+    "id": "matt-objaverse",
+    "person": "matt-deitke",
+    "kind": "writing",
+    "url": "https://arxiv.org/abs/2212.08051",
+    "via": "https://mattdeitke.com/",
+    "title": "Objaverse · A Universe of Annotated 3D Objects",
+    "date": "2022-12"
+  },
+  {
+    "id": "matt-xl",
+    "person": "matt-deitke",
+    "kind": "writing",
+    "url": "https://arxiv.org/abs/2307.05663",
+    "via": "https://mattdeitke.com/",
+    "title": "Objaverse-XL · A Universe of 10M+ 3D Objects",
+    "date": "2023-07"
+  },
+  {
+    "id": "tibo-workstation",
+    "person": "tibo-louis-lucas",
+    "kind": "writing",
+    "url": "https://reflect.app/blog/tool_sheds_tibo_louis-lucas",
+    "via": "https://reflect.app/blog/",
+    "title": "Toolshed · Workstation interview",
+    "date": "2023"
+  },
+  {
+    "id": "tim-proposal",
+    "person": "tim-berners-lee",
+    "kind": "writing",
+    "url": "https://www.w3.org/History/1989/proposal.html",
+    "via": "https://www.w3.org/People/Berners-Lee/",
+    "title": "Information Management · A Proposal",
+    "date": "1989-03"
+  },
+  {
+    "id": "lex-fridman-267",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5zOHSysMmH0",
+    "via": "https://lexfridman.com/mark-zuckerberg/",
+    "title": "Mark Zuckerberg: Meta, Facebook, Instagram, and the Metaverse",
+    "date": "2022-02-26"
+  },
+  {
+    "id": "lex-fridman-383",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Ff4fRgnuFgQ",
+    "via": "https://lexfridman.com/mark-zuckerberg-2/",
+    "title": "Mark Zuckerberg: Future of AI at Meta, Facebook, Instagram, and WhatsApp",
+    "date": "2023-06-08"
+  },
+  {
+    "id": "lex-fridman-398",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=MVYrJJNdrEg",
+    "via": "https://lexfridman.com/mark-zuckerberg-3/",
+    "title": "Mark Zuckerberg: First Interview in the Metaverse",
+    "date": "2023-09-28"
+  },
+  {
+    "id": "lex-fridman-18",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=dEv99vxKjVI",
+    "via": "https://lexfridman.com/elon-musk/",
+    "title": "Elon Musk: Tesla Autopilot",
+    "date": "2019-04-12"
+  },
+  {
+    "id": "lex-fridman-49",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=smK9dgdTl40",
+    "via": "https://lexfridman.com/elon-musk-2/",
+    "title": "Elon Musk: Neuralink, AI, Autopilot, and the Pale Blue Dot",
+    "date": "2019-11-12"
+  },
+  {
+    "id": "lex-fridman-252",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=DxREm3s1scA",
+    "via": "https://lexfridman.com/elon-musk-3/",
+    "title": "Elon Musk: SpaceX, Mars, Tesla Autopilot, Self-Driving, Robotics, and AI",
+    "date": "2021-12-28"
+  },
+  {
+    "id": "lex-fridman-400",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=JN3KPFbWCy8",
+    "via": "https://lexfridman.com/elon-musk-4/",
+    "title": "Elon Musk: War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
+    "date": "2023-11-09"
+  },
+  {
+    "id": "musk-ted13",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=IgKWPdJWuBQ",
+    "via": "https://www.ted.com/speakers/elon_musk",
+    "title": "The mind behind Tesla, SpaceX, SolarCity",
+    "date": "2013"
+  },
+  {
+    "id": "musk-ted17",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zIwLWfaAg-8",
+    "via": "https://www.ted.com/speakers/elon_musk",
+    "title": "The future we’re building — and boring",
+    "date": "2017"
+  },
+  {
+    "id": "gates-ted-response",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Xe8fIjxicoo",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "How we must respond to the coronavirus pandemic",
+    "date": "2020"
+  },
+  {
+    "id": "gates-interview",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=pNOmNVzCl38",
+    "via": "https://www.ted.com/speakers/bill_gates",
+    "title": "Bill Gates looks to the future",
+    "date": "2021"
+  },
+  {
+    "id": "musk-baron-2026",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=IjWbvz95w08",
+    "via": "https://ir.spacex.com/events/",
+    "title": "Elon Musk & Ron Baron · Interview",
+    "date": null
+  }
+]

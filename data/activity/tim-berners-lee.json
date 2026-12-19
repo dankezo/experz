@@ -1,0 +1,38 @@
+[
+  {
+    "person": "tim-berners-lee",
+    "id": "tim-cool-uris",
+    "lesson": "stable-resource-ids",
+    "title": "Cool URIs don’t change",
+    "url": "https://www.w3.org/Provider/Style/URI",
+    "date": null,
+    "locator": "W3C · What to leave out",
+    "kind": "post",
+    "notes": {
+      "vi": "Chọn địa chỉ dựa vào tài liệu, tránh gắn tên nhóm hay công nghệ đang phục vụ nó.",
+      "en": "Identify the document independently of its current team or software.",
+      "zh": "用稳定的文档标识，避免绑定团队或技术。",
+      "ru": "Идентифицируйте документ независимо от команды и технологии.",
+      "fr": "Identifiez le document sans dépendre de l’équipe ni du logiciel.",
+      "es": "Identifica el documento sin depender del equipo ni del software."
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "id": "tim-linked",
+    "title": "Linked Data",
+    "kind": "post",
+    "url": "https://www.w3.org/DesignIssues/LinkedData.html",
+    "date": null,
+    "locator": "Linked Data · four rules",
+    "lesson": null,
+    "notes": {
+      "vi": "Dùng địa chỉ có thể tra cứu và dẫn tiếp đến những đối tượng liên quan.",
+      "en": "Use resolvable identifiers and link them to related entities.",
+      "zh": "使用可解析的标识符并关联其他实体。",
+      "ru": "Связывайте доступные по адресу идентификаторы с другими объектами.",
+      "fr": "Reliez des identifiants consultables aux entités connexes.",
+      "es": "Vincula los identificadores consultables con otras entidades."
+    }
+  }
+]

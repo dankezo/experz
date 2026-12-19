@@ -1,0 +1,702 @@
+{
+  "karpathy-gpt-bigram": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_kCc8FmEb1nY.html",
+    "chapters": [
+      [
+        "00:07:52",
+        "Đọc thử dữ liệu trước khi huấn luyện",
+        "Karpathy mở vài đoạn kịch Shakespeare và đếm các ký tự khác nhau. Thử làm tương tự với văn bản của bạn để thấy dấu xuống dòng, dấu cách và chữ hoa đều góp phần vào vốn ký tự."
+      ],
+      [
+        "00:09:28",
+        "Đi từ chữ sang số rồi quay lại",
+        "Gán cho mỗi ký tự một số và lập bảng tra theo cả hai chiều. Mã hóa rồi giải mã một câu mẫu, so từng ký tự với bản gốc trước khi chia dữ liệu thành phần học và phần kiểm tra."
+      ],
+      [
+        "00:14:27",
+        "Lấy ký tự kế tiếp làm đáp án",
+        "Với chuỗi ABCD, đầu vào là ABC và đáp án lần lượt là BCD. Chạy thử một lô nhỏ rồi in từng cặp để kiểm tra mô hình có đang học đoán ký tự kế tiếp hay vô tình thấy luôn đáp án."
+      ],
+      [
+        "00:22:11",
+        "Lập điểm chuẩn bằng mô hình hai ký tự",
+        "Mô hình bigram chỉ dùng ký tự hiện tại để dự đoán ký tự tiếp theo. Với 65 ký tự, cách đoán đều có mức mất mát khoảng 4,17 theo log tự nhiên, một mốc hữu ích để đọc kết quả lần chạy đầu."
+      ],
+      [
+        "00:42:13",
+        "Tự tính xem mỗi vị trí biết gì",
+        "Karpathy bắt đầu bằng cách lấy trung bình các vector từ đầu chuỗi đến vị trí đang xét. Viết vòng lặp cho chuỗi ngắn để có đáp án đối chiếu khi chuyển sang phép nhân ma trận."
+      ],
+      [
+        "00:54:42",
+        "Che phần tương lai trước softmax",
+        "Đặt điểm của các vị trí ở tương lai thành âm vô cực rồi chạy softmax. In một hàng trọng số để kiểm tra phần bị che bằng 0 và tổng cả hàng bằng 1."
+      ],
+      [
+        "01:02:00",
+        "Tách câu hỏi, khóa và nội dung",
+        "Trong một đầu attention, mỗi vị trí tạo ra một truy vấn, một khóa và một vector giá trị. Lấy truy vấn so với các khóa được phép nhìn thấy, rồi dùng trọng số thu được để trộn các giá trị."
+      ],
+      [
+        "01:16:56",
+        "Giữ điểm chú ý trong khoảng dễ học",
+        "Khi số chiều tăng, tích vô hướng giữa truy vấn và khóa có thể khiến softmax dồn gần hết trọng số vào một chỗ. Chia điểm cho căn bậc hai số chiều của mỗi đầu rồi xem lại phân bố."
+      ],
+      [
+        "01:26:48",
+        "Cho tín hiệu đi vòng qua từng khối",
+        "Ở nhánh kết nối tắt, đầu ra của phép biến đổi được cộng trở lại với đầu vào. Kiểm tra hai tensor có cùng kích thước rồi theo dõi mức mất mát khi tăng số khối."
+      ],
+      [
+        "01:37:49",
+        "Đọc khoảng cách giữa hai đường mất mát",
+        "Khi mở rộng mô hình, hãy ghi cả mức mất mát trên tập học và trên văn bản đã để riêng. Nếu tập học tiếp tục tốt lên còn tập kia xấu đi, thử dropout khi huấn luyện và nhớ tắt nó lúc đánh giá."
+      ]
+    ]
+  },
+  "karpathy-tokenizer-view": {
+    "transcript": "https://lawwu.github.io/transcripts/transcript_zduSFxRajkE.html",
+    "chapters": [
+      [
+        "00:05:50",
+        "Xem một câu bị cắt ở đâu",
+        "Karpathy dùng màu trong Tiktokenizer để hiện ranh giới từng token. Thử đổi chữ hoa thành chữ thường hoặc thêm một dấu cách ở đầu câu và nhìn xem cả số token lẫn chỗ cắt thay đổi thế nào."
+      ],
+      [
+        "00:14:56",
+        "Đếm mã Unicode trong một chữ",
+        "Dùng ord trong Python để xem mã số của từng phần tử trong chuỗi. Thử hai cách viết cùng một chữ có dấu, một cách dùng ký tự dựng sẵn và một cách ghép dấu, rồi so danh sách mã."
+      ],
+      [
+        "00:18:15",
+        "Bắt đầu với 256 giá trị byte",
+        "Mã hóa văn bản bằng UTF-8 và in ra dãy byte của một chữ cái cùng một emoji. Hai ký tự có thể tốn số byte rất khác nhau, nhưng mỗi byte đều nằm trong khoảng 0 đến 255."
+      ],
+      [
+        "00:28:35",
+        "Đếm các cặp đứng cạnh nhau",
+        "Trượt cửa sổ hai phần tử trên dãy byte và đếm số lần xuất hiện của từng cặp. Thử với ba chữ a liên tiếp để thấy cùng một cặp được đếm hai lần do có một vị trí chung."
+      ],
+      [
+        "00:30:36",
+        "Gộp cặp mà không dùng lại phần tử",
+        "Cấp mã mới 256 cho cặp đầu tiên được chọn rồi quét dãy từ trái qua phải. Nếu vừa gộp hai phần tử, nhảy qua cả hai để mỗi phần tử chỉ tham gia một lần trong lượt đó."
+      ],
+      [
+        "00:39:20",
+        "Tách việc học bộ mã khỏi học mô hình",
+        "Bộ tách token học danh sách phép gộp từ văn bản trước khi mô hình ngôn ngữ học trên dãy ID. Lưu cả bảng gộp và thứ tự của chúng cùng phiên bản mô hình để mã hóa đầu vào nhất quán."
+      ],
+      [
+        "00:42:47",
+        "Ghép byte trước khi đọc thành chữ",
+        "Một token có thể chỉ chứa một phần của ký tự UTF-8. Tra từng ID về dãy byte, nối các dãy rồi mới giải mã cả chuỗi để tránh làm hỏng chữ có dấu hay emoji."
+      ],
+      [
+        "00:48:21",
+        "Mã hóa câu mới theo thứ tự đã học",
+        "Khi nhiều cặp trong câu đều có thể gộp, ưu tiên cặp được học sớm nhất. Dùng một câu có các cặp chồng nhau để phát hiện lỗi chọn theo tần suất của riêng câu mới."
+      ],
+      [
+        "00:57:36",
+        "Chặn phép gộp vượt ranh giới",
+        "Biểu thức chính quy chia văn bản thành các mảnh trước khi BPE chạy trong từng mảnh. So kết quả tách một cụm gồm chữ, số và dấu câu để thấy chính quy tắc chia ban đầu giới hạn những cặp có thể học."
+      ],
+      [
+        "01:43:27",
+        "Cân nhắc chi phí của từ vựng lớn",
+        "Thêm token có thể rút ngắn chuỗi đầu vào nhưng cũng làm bảng biểu diễn và lớp dự đoán đầu ra lớn hơn. So độ dài trung bình trên cùng tập văn bản và số tham số tăng thêm trước khi chọn kích thước từ vựng."
+      ]
+    ]
+  },
+  "boris-prompt-rebuild": {
+    "transcript": "https://www.ycrootaccess.com/p/boris-cherny-building-claude-code",
+    "chapters": [
+      [
+        "00:03:21",
+        "Thử lại hướng dẫn khi đổi mô hình",
+        "Boris kể nhóm đã bỏ hơn 80% lời nhắc hệ thống của Claude Code trong một lần đổi mô hình. Để biết hướng dẫn nào còn cần, chạy cùng một tập việc với bản cũ và bản rút gọn rồi so lỗi thực tế."
+      ],
+      [
+        "00:06:37",
+        "Đo xem phần tùy biến nào còn giúp ích",
+        "Trên bản thử nghiệm, lần lượt tắt từng kỹ năng hay đoạn mã tự chạy tùy chọn rồi lặp lại công việc. Giữ nguyên các bước kiểm soát quyền và an toàn để phép thử chỉ đo tác dụng của phần đang xét."
+      ],
+      [
+        "00:07:20",
+        "Thêm lại từng quy tắc có lý do",
+        "Mỗi dòng trong lời nhắc chung đều tốn chỗ ở mọi phiên làm việc. Khi một lỗi lặp lại, viết chỉ dẫn ngắn nhất có thể ngăn lỗi đó rồi chạy lại chính tình huống đã hỏng."
+      ],
+      [
+        "00:10:30",
+        "Tìm giới hạn do giao diện đặt ra",
+        "Một ô gợi ý hoàn thành dòng lệnh khó cho thấy mô hình có thể sửa cả tệp đến đâu. Thử cho nó hoàn thành một thay đổi trọn vẹn trong bản sao dự án rồi xem phần nào người dùng vẫn phải tự nối."
+      ],
+      [
+        "00:14:26",
+        "Giao bài khó có sẵn cách chấm",
+        "Trong ví dụ chuyển mã từ Zig sang Rust, bộ kiểm thử cũ giúp kiểm tra phiên bản mới có giữ được hành vi hay không. Trước khi giao cả dự án, thử chuyển một mô-đun và ghi lại những trường hợp bộ kiểm thử chưa bao phủ."
+      ],
+      [
+        "00:19:32",
+        "Hỏi xem agent tự kiểm tra được gì",
+        "Khi thử chuyển ứng dụng Electron sang Swift, Boris kiểm tra trước xem agent có thể đọc kho mã và chạy máy macOS hay chưa. Sau đó anh yêu cầu chạy hai bản và so ảnh chụp từng màn hình đến từng điểm ảnh."
+      ],
+      [
+        "00:21:57",
+        "Để lại bằng chứng khi chạy dài ngày",
+        "Trong thử nghiệm kéo dài khoảng hai tuần, Boris theo dõi tiến độ qua ảnh chụp gửi lên Slack. Với việc tương tự, yêu cầu ghi rõ màn hình đã khớp và chỗ còn sai sau mỗi lượt sửa để dễ can thiệp khi cần."
+      ],
+      [
+        "00:24:42",
+        "Chọn cách chia việc theo loại nhiệm vụ",
+        "Khi chưa biết trước số phần việc, có thể cho một agent khảo sát rồi chia nhiệm vụ cho các agent khác và tổng hợp kết quả. Với việc định kỳ như tìm mã thừa, đặt lịch chạy lại cùng một quy trình sẽ dễ theo dõi hơn."
+      ],
+      [
+        "00:32:20",
+        "Học từ một việc cụ thể",
+        "Boris kể mình bắt đầu với BASIC trên máy tính cầm tay TI-83, rồi viết hướng dẫn cho người khác. Chọn một phép tính bạn hay làm bằng tay, lập trình nó và thử viết cách dùng đủ rõ để người khác chạy được."
+      ]
+    ]
+  },
+  "boris-lightcone": {
+    "transcript": "https://ulisten.ai/channels/y-combinator/inside-claude-code-with-its-creator-boris-cherny_PQU9o_5rHC4/transcript",
+    "chapters": [
+      [
+        "00:02:38",
+        "Thử ý tưởng trong cửa sổ dòng lệnh",
+        "Bản thử của Boris khởi đầu bằng một vòng trò chuyện đơn giản gọi API. Nếu muốn biết mô hình làm được gì với một công cụ mới, dựng bản nhỏ chỉ đủ gửi yêu cầu và xem kết quả trả về."
+      ],
+      [
+        "00:05:38",
+        "Xem ai tự quay lại dùng bản thử",
+        "Boris kể chỉ ít ngày sau khi chia sẻ bản thử trong nhóm, anh đã thấy đồng nghiệp dùng nó để viết mã. Đưa công cụ cho vài người có việc thật rồi quan sát họ có tự mở lại và giới thiệu cho nhau hay không."
+      ],
+      [
+        "00:09:00",
+        "Tách thói quen riêng khỏi quy ước nhóm",
+        "Tệp CLAUDE.md cá nhân của Boris chỉ giữ hai thao tác khi mở đề nghị gộp mã, còn hướng dẫn dùng chung nằm trong kho dự án. Đọc lại từng quy tắc và hỏi liệu đồng đội mới cũng cần làm theo hay chỉ riêng bạn."
+      ],
+      [
+        "00:11:29",
+        "Cho người dùng thấy đủ để can thiệp",
+        "Nhóm rút gọn thông báo đọc và tìm tệp thành số thao tác đã thực hiện. Khi thiết kế nhật ký, thử quan sát một lượt chạy sai hướng để biết tín hiệu nào cần giữ trên màn hình và chi tiết nào có thể thu gọn."
+      ],
+      [
+        "00:23:48",
+        "Tách các giả thuyết để điều tra song song",
+        "Boris điều chỉnh số agent phụ theo độ khó của nhiệm vụ nghiên cứu. Với lỗi chưa rõ nguyên nhân, giao mỗi nhánh một giả thuyết rồi yêu cầu chỉ ra bằng chứng nào xác nhận hoặc bác bỏ nó."
+      ],
+      [
+        "00:25:12",
+        "Nhìn thao tác lặp để tìm tính năng mới",
+        "Chế độ lập kế hoạch ra đời sau khi nhóm thấy nhiều người thường dặn Claude trình bày cách làm và chờ trước khi sửa mã. Thử đọc lại những câu bạn phải gõ ở nhiều phiên để tìm bước nên đưa vào giao diện."
+      ]
+    ]
+  },
+  "tan-slack-thread": {
+    "transcript": "https://ulisten.ai/channels/y-combinator/the-rise-of-ai-coworkers_y1-9yeYLJUo/transcript",
+    "chapters": [
+      [
+        "00:06:49",
+        "Khi nào nên tách thành nhiều bot",
+        "Theo Lauren, cách chia bot tùy vào việc bạn thường gom hay tách các nhóm công việc. Liệt kê ba việc lặp lại và xem chúng cần chung lịch sử trao đổi đến đâu trước khi tạo một bot cho từng việc."
+      ],
+      [
+        "00:14:46",
+        "Phân biệt người sở hữu và người cộng tác",
+        "Lauren mô tả các vai trò chủ bot, người quản lý và người được mời cộng tác, đồng thời lưu ý nhiều vấn đề về quyền vẫn đang được giải quyết. Trước khi mời cả nhóm, kiểm tra từng vai trò có thể xem dữ liệu gì và yêu cầu bot làm gì."
+      ],
+      [
+        "00:18:37",
+        "Để cuộc bàn giao giữa các bot có thể đọc lại",
+        "Mỗi bot của Lauren có danh tính riêng trên Slack nên người trong nhóm có thể theo dõi chúng trao đổi. Khi một việc đi chệch hướng, lần theo tin nhắn để tìm bước mà yêu cầu ban đầu bị hiểu sai."
+      ],
+      [
+        "00:22:35",
+        "Giữ yêu cầu và bản sửa trong cùng cuộc thảo luận",
+        "Lauren kể về một tính năng được triển khai qua chuỗi tin nhắn Slack mà đồng đội có thể mở ra đọc. Đính kèm đề nghị gộp mã vào đúng cuộc thảo luận để người duyệt tìm lại được quyết định đã dẫn tới bản sửa."
+      ],
+      [
+        "00:26:00",
+        "Đưa kỹ năng dùng chung vào dự án",
+        "Lauren dùng bộ kỹ năng PStack để các bot chạy trên đám mây cũng có thể làm theo cách làm của nhóm. Chọn một quy trình đã dùng nhiều lần, lưu trong kho mã rồi thử từ môi trường mới để phát hiện bước còn phụ thuộc vào máy cá nhân."
+      ],
+      [
+        "00:40:13",
+        "Để agent kiểm tra phần mình vừa xây",
+        "Lauren mô tả bước chuyển từ viết được mã sang chạy và kiểm tra ứng dụng, rồi mới điều phối nhiều phần việc. Khi giao một tính năng giao diện, ghi cả thao tác người dùng cần thực hiện và dấu hiệu quan sát được khi thao tác thành công."
+      ],
+      [
+        "00:43:56",
+        "Nhận ra khi việc duyệt mã đã quá tay",
+        "Lauren lưu ý nhiều vòng nhận xét từ các mô hình khác nhau có thể khiến bản sửa chỉ chăm đáp ứng người duyệt. Nếu một góp ý cứ lặp lại, thử đưa nó vào kiểu dữ liệu, thiết kế API hoặc kiểm tra tĩnh của dự án."
+      ],
+      [
+        "00:47:33",
+        "Chặn nhập mã sai tầng trong Electron",
+        "Ứng dụng Grok Bot đặt giới hạn rõ giữa mã ở tiến trình chính và mã hiển thị giao diện. Viết quy tắc lint chặn đường nhập tệp bị cấm rồi thêm một ví dụ vi phạm để chắc chắn quy tắc thực sự chạy."
+      ],
+      [
+        "00:56:29",
+        "Dùng bài viết để kiểm tra điều vừa học",
+        "Khi chuyển từ tài chính sang lập trình, Lauren viết về những gì mình học được và sau đó nhận lời mời nói chuyện ở hội nghị Ember. Thử viết lại một lỗi vừa giải được thành ví dụ nhỏ mà người khác có thể chạy lại."
+      ]
+    ]
+  },
+  "ryan-aie-quality": {
+    "transcript": "https://ai.engineer/api/data/transcript?format=json&slug=harness-engineering",
+    "chapters": [
+      [
+        "00:01:54",
+        "Tìm chỗ cần sự chú ý của con người",
+        "Ryan nhận thấy thời gian con người dành để định hướng và kiểm tra có thể trở thành điểm nghẽn khi agent viết mã nhanh. Đánh dấu những lần một việc phải chờ người quyết định rồi tìm xem có câu hỏi nào lặp lại."
+      ],
+      [
+        "00:04:30",
+        "Gỡ một vướng mắc cho cả nhóm",
+        "Ryan so sánh việc hỗ trợ nhiều agent với cách kỹ sư giàu kinh nghiệm giúp đồng đội tiếp tục làm việc. Nếu nhiều phiên cùng dừng ở bước khởi động dự án, hãy chuẩn hóa lệnh chạy và thử lại trong môi trường trống."
+      ],
+      [
+        "00:06:56",
+        "Lưu lý do đằng sau quyết định kỹ thuật",
+        "Tài liệu kiến trúc và lịch sử yêu cầu giúp phiên làm việc sau hiểu vì sao nhóm chọn một cách triển khai. Ghi lại ràng buộc quan trọng, phương án đã chọn và đường dẫn đến ví dụ trong mã để agent chỉ cần đọc phần liên quan."
+      ],
+      [
+        "00:09:16",
+        "Viết ra tiêu chí để một bản sửa được gộp",
+        "Các yêu cầu như khả năng bảo trì hay độ tin cậy dễ bị bỏ sót nếu chỉ mô tả tính năng. Chọn một điều người duyệt thường phải nhắc và viết thành tiêu chí có thể kiểm tra ngay trên bản sửa."
+      ],
+      [
+        "00:12:26",
+        "Thiết kế hàm gọi mạng khó dùng sai",
+        "Ryan lấy ví dụ một sự cố có thể tránh được nếu lời gọi mạng có giới hạn chờ và cơ chế thử lại. Tạo hàm dùng chung có thời hạn mặc định, rồi kiểm tra thao tác nào có thể lặp lại an toàn khi mất phản hồi."
+      ],
+      [
+        "00:13:23",
+        "Kiểm thử cả cấu trúc mã nguồn",
+        "Ryan nêu ví dụ kiểm tra tệp dài quá 350 dòng để hạn chế lượng mã agent phải đọc trong một lượt. Trước khi đặt ngưỡng cho dự án của mình, hãy xem loại tệp nào thường khiến agent phải đọc quá nhiều mã."
+      ],
+      [
+        "00:14:45",
+        "Biến thông báo lỗi thành hướng dẫn sửa",
+        "Một quy tắc lint hữu ích cho cả người và agent cần giải thích bước tiếp theo khi bị vi phạm. Nếu dữ liệu chưa có kiểu cụ thể lọt vào sâu trong ứng dụng, chỉ rõ nơi phải đọc và chuyển dữ liệu về kiểu hợp lệ."
+      ],
+      [
+        "00:17:03",
+        "Bắt đầu kế hoạch kiểm thử từ hành trình người dùng",
+        "Ryan đề nghị mô tả tính năng và những đường đi quan trọng của người dùng để agent có thể lập kế hoạch kiểm thử. Với mỗi đường đi, ghi trạng thái ban đầu, hành động và kết quả phải nhìn thấy để người duyệt kiểm tra độ bao phủ."
+      ]
+    ]
+  },
+  "tan-bot-audit": {
+    "transcript": "https://prepublish.ai/youtube-transcript/xZ5TEaleUdg",
+    "chapters": [
+      [
+        "00:01:23",
+        "Nối mua sắm với quản lý kho",
+        "Peng Zheng kể đã nhờ bot mua vật liệu in 3D và cập nhật danh sách tồn kho trên Notion. Nếu thử cách này, ghi rõ thời điểm nào được tính là đã nhập kho để phân biệt hàng vừa đặt với hàng đã nhận."
+      ],
+      [
+        "00:06:31",
+        "Đưa ba góc nhìn vào cùng một cuộc họp",
+        "Peng đưa một ý tưởng ứng dụng vào nhóm trò chuyện với ba bot phụ trách sản phẩm, thiết kế và kỹ thuật. Thử yêu cầu mỗi bot nêu một trở ngại thuộc chuyên môn của mình rồi chọn giả định cần kiểm tra trước."
+      ],
+      [
+        "00:14:16",
+        "Thử cài ứng dụng trên đúng hệ điều hành",
+        "Lauren Tan cho bot thao tác cài đặt trên máy chạy bản Linux cô muốn hỗ trợ. Khi sửa trình cài đặt, hãy yêu cầu ghi lại màn hình từ lúc mở gói đến lúc khởi chạy ứng dụng để phát hiện chỗ người dùng dễ mắc kẹt."
+      ],
+      [
+        "00:17:59",
+        "Rà lỗi lặp lại trong lịch sử làm việc",
+        "Dr. Eggbot của Lauren đọc lại các cuộc trao đổi được cấp quyền và đề xuất cách sửa hành vi hay gây phiền. Trước khi áp dụng một thay đổi, lấy một yêu cầu từng bị xử lý sai để kiểm tra xem bot đã làm đúng chưa."
+      ],
+      [
+        "00:21:27",
+        "Đặt một bước duyệt trước khi chi tiền",
+        "Lauren đưa đường dẫn tới thông tin hội nghị và nhờ trợ lý tìm các chặng bay cùng khách sạn gần nơi tổ chức. Cô yêu cầu xem phương án trước và chỉ cho đặt sau khi đã đồng ý."
+      ],
+      [
+        "00:25:22",
+        "Tách người nhận yêu cầu và người chia việc",
+        "Lauren trao đổi với bot trợ lý chính, còn bot phụ trách kỹ thuật điều phối các việc lập trình. Với dự án lớn, yêu cầu gửi lại kế hoạch và chỉ ra phần nào có thể chạy độc lập trước khi khởi động các phiên làm việc."
+      ],
+      [
+        "00:38:59",
+        "Tạo kỹ năng từ một lần làm thành công",
+        "Lauren gợi ý cùng bot hoàn thành một việc như lập báo cáo chi phí rồi lưu cách làm thành kỹ năng. Thử trên đợt hóa đơn khác và kiểm tra những chỗ vẫn phải nhắc tay trước khi tăng mức tự động hóa."
+      ]
+    ]
+  },
+  "tan-webhooks": {
+    "transcript": "https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026/",
+    "chapters": [
+      [
+        "00:00:39",
+        "Hỏi lại ngay khi đang họp",
+        "Lauren giới thiệu bot tham dự cuộc họp, còn người dẫn Matt Palmer nêu ví dụ hỏi trợ lý ngay trong buổi họp. Khi mọi người đồng ý cho bot tham gia, thử hỏi nhóm vừa chốt việc gì rồi đối chiếu câu trả lời với người phụ trách."
+      ],
+      [
+        "00:03:54",
+        "Để sự kiện đánh thức bot",
+        "Matt dùng ví dụ webhook của Linear để giải thích cách gọi bot khi có thay đổi. Lauren gợi ý rà lại các lịch chạy đang tốn token dù dữ liệu đứng yên, chẳng hạn một tác vụ cứ mỗi giờ lại mở lịch để kiểm tra."
+      ],
+      [
+        "00:06:04",
+        "Chia sẻ cấu hình qua mẫu",
+        "Matt mô tả cách tạo bản mẫu công khai để người khác có thể dùng thử, còn Lauren nói về việc học từ cách làm của nhau. Kiểm tra mẫu trong một tài khoản trống để biết người nhận cần tự nối dịch vụ nào và tránh để lộ dữ liệu riêng."
+      ],
+      [
+        "00:11:34",
+        "Đo cả khối lượng mỗi lần chạy",
+        "Matt lưu ý một tác vụ chỉ chạy mỗi ngày một lần vẫn có thể tiêu tốn nhiều nếu xử lý quá nhiều nội dung. Mở thống kê theo bot, tìm lần chạy đắt nhất rồi thử thu nhỏ khoảng dữ liệu phải đọc."
+      ],
+      [
+        "00:17:49",
+        "Lưu kỹ năng bên ngoài cuộc trò chuyện",
+        "Lauren gợi ý viết quy trình định kỳ thành tệp kỹ năng và lưu lịch sử thay đổi trên GitHub hoặc Origin. Khi kết quả bắt đầu lệch, đối chiếu phiên bản tệp với lần chạy tốt gần nhất rồi thử lại cùng đầu vào."
+      ],
+      [
+        "00:19:38",
+        "Chọn bot cần giữ theo tần suất công việc",
+        "Lauren giữ riêng một trợ lý viết vì thường xuyên cần hỗ trợ việc này, trong khi vài bot khác chỉ phục vụ một dịp. Trước khi tạo thêm bot, thử liệt kê những thông tin mà lần làm tiếp theo thực sự cần giữ lại."
+      ],
+      [
+        "00:23:05",
+        "Giao phần lập trình cho một phiên riêng",
+        "Lauren mô tả Cursor Cloud Agent như một trợ lý có máy riêng để hoàn thành một việc rồi kết thúc. Matt nhấn mạnh lợi ích của việc tách ngữ cảnh, nên thử giao một đầu việc kèm tiêu chí hoàn thành và chỉ đưa kết quả cần thiết về cuộc trò chuyện chính."
+      ]
+    ]
+  },
+  "ryan-devcon": {
+    "transcript": "https://tessl.io/registry/ainativedev/latest-aidevcon-speakers-london-2026/files/talk-lopopolo-harness-engineering-humans-steer-agents-execute/transcript.md",
+    "chapters": [
+      [
+        "00:01:26",
+        "Dùng một ca trực làm phép thử",
+        "Ryan kể phiên bản Codex ban đầu chưa tự đọc được kênh cảnh báo Slack và phân loại sự cố như anh mong đợi. Để đo khả năng hiện tại, lấy một cảnh báo cũ đã loại bỏ dữ liệu nhạy cảm và so đề xuất của agent với cách nhóm từng xử lý."
+      ],
+      [
+        "00:03:29",
+        "Thử lại cách làm sau mỗi lần nâng cấp",
+        "Ryan khuyên xem lại công cụ và quy trình khi đổi phiên bản mô hình. Giữ vài nhiệm vụ khó của đợt trước làm mẫu rồi đo xem bước nào còn cần người can thiệp."
+      ],
+      [
+        "00:05:57",
+        "Gỡ những lần chờ phản hồi đồng bộ",
+        "Ryan nhận thấy số việc có thể chạy song song bị giới hạn khi mỗi bước đều phải chờ anh trả lời. Ghi lại các câu hỏi bị lặp giữa nhiều tác vụ để tách hướng dẫn có thể viết sẵn khỏi quyết định vẫn cần người duyệt."
+      ],
+      [
+        "00:09:36",
+        "Giữ lại lý do dùng React Suspense",
+        "Ryan lấy ví dụ về một nhóm thành phần giao diện cần Suspense để đạt hiệu năng mong muốn. Gắn quy ước đó với ví dụ đúng ngay cạnh nhóm thành phần để phiên sau biết cả nơi áp dụng lẫn lý do."
+      ],
+      [
+        "00:12:09",
+        "Biến lần sửa lời nhắc thành kiến thức chung",
+        "Bỏ bản sửa hỏng và thử câu lệnh khác có thể giải quyết việc trước mắt, nhưng đồng đội sẽ gặp lại lỗi cũ. Lưu điều kiện đã giúp lần thử sau thành công vào tài liệu của dự án rồi kiểm tra từ một phiên trống."
+      ],
+      [
+        "00:13:20",
+        "Chọn mức kiểm tra theo hậu quả",
+        "Ryan đặt việc thử mô hình trong Jupyter cạnh việc thêm một loại chỉ mục cho cơ sở dữ liệu. Với chỉ mục mới, hãy yêu cầu thêm kiểm tra tính đúng đắn của truy vấn và chi phí cập nhật trước khi duyệt."
+      ],
+      [
+        "00:14:33",
+        "Cho agent một ví dụ chuẩn để noi theo",
+        "Nếu kho mã chứa nhiều cách ghi nhận cùng một chỉ số, agent phải đoán cách nào vẫn đang được dùng. Đánh dấu cách được khuyến nghị và chuyển dần các ví dụ cũ để mã hiện có hướng dẫn đúng cho lần sửa sau."
+      ],
+      [
+        "00:19:39",
+        "Biến thảo luận hiệu năng thành tiêu chí duyệt",
+        "Ryan mô tả các vai trò duyệt mã bằng danh sách ngắn những điều cần kiểm tra. Sau khi nhóm thống nhất cách xử lý một lần giảm hiệu năng trên Slack, thêm tình huống ấy vào danh sách để người duyệt sau biết cần đo gì."
+      ]
+    ]
+  },
+  "musk-tomorrowx-training": {
+    "transcript": "https://www.elonmuskarchive.org/video/tomorrowx-summit-2026-11",
+    "chapters": [
+      [
+        "00:02:12",
+        "Đo cả thời gian để bay lại",
+        "Khi nói về lần thu hồi Starship, Musk gắn mức giảm chi phí ông kỳ vọng với khả năng tái sử dụng toàn bộ phương tiện trong thời gian ngắn. Để kiểm tra dự báo ấy, theo dõi số lần từng bộ phận được dùng lại, thời gian bảo dưỡng và chi phí mỗi lần bay."
+      ],
+      [
+        "00:04:59",
+        "Lần ngược chuỗi cung ứng từ một đồ vật",
+        "Musk dùng ví dụ chiếc bút chì để giải thích lượng công nghiệp cần có nếu muốn xây một thành phố xa Trái Đất. Thử chọn một vật dụng thiết yếu rồi lần từ thành phẩm về vật liệu, máy móc và năng lượng cần cho từng công đoạn."
+      ],
+      [
+        "00:11:24",
+        "Tìm phần mềm che khuất chi phí xử lý",
+        "Musk kể nhóm xAI viết lại phần mềm huấn luyện vì khó thấy chuyện gì xảy ra bên dưới nhiều lớp thư viện. Trước khi thay cả hệ thống, đo một bước huấn luyện và tách thời gian tính toán, đọc dữ liệu, truyền dữ liệu."
+      ],
+      [
+        "00:16:22",
+        "Xem cụm GPU như một bài toán mạng",
+        "Musk liên hệ việc phối hợp nhiều GPU với kinh nghiệm viết phần mềm mạng của đội Starlink. Thử tăng số GPU trên một bài huấn luyện cố định rồi đo phần thời gian mỗi GPU phải chờ dữ liệu từ máy khác."
+      ],
+      [
+        "00:19:54",
+        "Đo xem người dùng đã giải quyết xong việc chưa",
+        "Musk nói nhóm muốn biết Grok có thực sự giúp người dùng hoàn thành việc họ cần. Chọn một tình huống cụ thể như sửa lỗi cài đặt và chỉ ghi nhận thành công khi người dùng chạy được ứng dụng."
+      ],
+      [
+        "00:21:59",
+        "Đổi vị trí đồ vật để kiểm tra robot",
+        "Musk đề xuất thay đổi vị trí quả táo và cái bàn để xem robot còn thực hiện được yêu cầu hay không. Khi đánh giá một màn trình diễn, hỏi điều gì được thay đổi giữa các lượt và liệu robot đã từng gặp bố trí đó chưa."
+      ],
+      [
+        "00:25:24",
+        "Tách việc nhà thành chuỗi thao tác",
+        "Gavin Baker hỏi khi nào robot có thể cất bát đĩa, còn Musk phân tích các bước xử lý một đĩa bẩn. Ghi riêng kết quả gạt thức ăn, rửa, làm khô và cất lên kệ để thấy bước nào khiến cả việc thất bại."
+      ],
+      [
+        "00:35:48",
+        "Tự thử một công đoạn lắp đặt",
+        "Musk kể ông trực tiếp tham gia những việc như cắm cáp quang khi xây trung tâm dữ liệu. Khi muốn rút ngắn thời gian triển khai, cùng kỹ thuật viên quan sát một ca lắp ráp và ghi lại chỗ phải chờ, tìm dụng cụ hay làm lại."
+      ]
+    ]
+  },
+  "musk-economist-forecast": {
+    "transcript": "https://www.elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
+    "chapters": [
+      [
+        "00:00:00",
+        "Đặt tiêu chí trước khi nghe dự báo",
+        "Musk đoán AI có thể vượt tổng trí tuệ con người trong khoảng năm năm kể từ cuộc phỏng vấn năm 2026. Muốn kiểm tra dự báo này, trước hết cần định nghĩa năng lực nào sẽ được đo và cách so kết quả của AI với một tập thể người."
+      ],
+      [
+        "00:12:10",
+        "Ai được thử mô hình trước khi phát hành",
+        "Musk đề xuất các phòng nghiên cứu cho đối thủ đánh giá sớm mô hình mới, còn Zanny Minton Beddoes hỏi liệu họ có đủ tin nhau. Khi xem xét đề xuất này, cần hỏi bên nào được xem kết quả và ai có quyền hoãn phát hành nếu phát hiện rủi ro."
+      ],
+      [
+        "00:15:20",
+        "Đặt dự báo về AI cạnh năng lực hạ tầng",
+        "Khi Beddoes hỏi về khả năng Trung Quốc dẫn đầu AI, Musk nêu hai yếu tố giới hạn là chip và điện. Muốn so sánh hai khu vực, hãy tìm số chip thực sự có thể chạy cùng lúc và công suất điện sẵn có tại nơi lắp đặt."
+      ],
+      [
+        "00:25:43",
+        "Thử cơ chế hợp tác khi hai bên bất đồng",
+        "Beddoes chất vấn khả năng những người đứng đầu các hãng AI cùng giám sát lẫn nhau khi có xung đột. Musk viện dẫn bất đồng quanh OpenAI, một lý do để yêu cầu quy trình xử lý tranh chấp rõ ràng nếu các bên cùng tham gia đánh giá."
+      ],
+      [
+        "00:31:20",
+        "Phân biệt một thao tác với cả nghề",
+        "Beddoes hỏi về tốc độ thay thế việc làm và Musk dự đoán các nhiệm vụ thực hiện hoàn toàn trên máy tính sẽ thay đổi sớm. Thử tách một ngày làm việc thành các thao tác số, thao tác thực địa và quyết định cần người chịu trách nhiệm rồi đánh giá từng phần."
+      ],
+      [
+        "00:41:07",
+        "Kiểm tra tổ chức có phụ thuộc một người",
+        "Beddoes đặt câu hỏi về rủi ro nếu người lãnh đạo đột ngột vắng mặt, còn Musk viện dẫn lộ trình sẵn có của Tesla và SpaceX. Thử chọn một dự án quan trọng rồi xác định ai đủ thẩm quyền quyết định bước tiếp theo khi kế hoạch cũ gặp trở ngại."
+      ]
+    ]
+  },
+  "musk-moonshots-chips": {
+    "transcript": "https://www.elonmuskarchive.org/video/moonshots-220-musk-2026",
+    "chapters": [
+      [
+        "00:10:02",
+        "Đo lượng công việc tạo ra từ điện",
+        "Musk hình dung công suất điện sẽ trở thành cách đo giá trị và nhấn mạnh phần điện thực sự biến thành công việc. Để so hai hệ thống tính toán, thử đo số nhiệm vụ đạt yêu cầu trên mỗi kWh ở cùng mức tải."
+      ],
+      [
+        "00:15:00",
+        "Thử khả năng dạy theo từng người học",
+        "Peter Diamandis hỏi nên thay đổi giáo dục ra sao và Musk hình dung AI như một gia sư có thể kiên nhẫn trả lời từng người. Để thử ý tưởng đó, cho hai người mắc hai lỗi khác nhau làm cùng một bài rồi xem lời giải thích có đúng với chỗ vướng của từng người hay không."
+      ],
+      [
+        "00:51:14",
+        "Tách bước xử lý thông tin khỏi thao tác vật lý",
+        "Musk dự đoán công việc chỉ liên quan đến dữ liệu số sẽ dễ tự động hóa trước việc phải cầm nắm đồ vật. Trong quy trình kho hàng, hãy đánh giá riêng khả năng đối chiếu đơn hàng và khả năng nhặt đúng món trên kệ."
+      ],
+      [
+        "01:02:55",
+        "Theo dõi ba yếu tố quyết định khả năng robot",
+        "Musk cho rằng phần mềm AI, chip và độ khéo léo của cơ cấu cơ điện có thể cùng thúc đẩy tiến bộ của robot. Khi xem một bản nâng cấp, kiểm tra riêng độ chính xác khi nhận biết vật, thời gian phản hồi và tỉ lệ cầm được vật mà không làm rơi."
+      ],
+      [
+        "01:14:43",
+        "Đánh giá khả năng tái sử dụng qua từng chuyến",
+        "Musk giải thích rằng nhiều thay đổi khó thấy từ bên ngoài xuất phát từ việc tìm bộ phận hỏng giữa các lần bay. Với thiết bị dùng nhiều lần, lập bảng theo dõi chi tiết phải thay và thời gian phục hồi sau từng chu kỳ."
+      ],
+      [
+        "01:35:01",
+        "Kiểm tra lúc nguồn điện trở thành giới hạn",
+        "Trong phần bàn về thiếu chip, Musk dự báo có giai đoạn lượng chip cung ứng sẽ vượt khả năng cấp điện. Vẽ hai đường theo tháng cho số máy có thể giao và số máy có thể cấp điện để thấy thời điểm yếu tố giới hạn thay đổi."
+      ]
+    ]
+  },
+  "tan-aie-constraints": {
+    "transcript": "https://ai.engineer/code/2026/talks/lauren-tan",
+    "chapters": [
+      [
+        "01:03:27",
+        "Chọn nơi sửa lỗi để lần sau khỏi nhắc",
+        "Lauren xếp các cách hướng dẫn agent theo mức độ có thể ngăn lỗi ngay trong dự án. Với một lỗi vừa gặp, hỏi trước xem có thể đổi giao diện lập trình để cách dùng sai không còn hợp lệ hay không."
+      ],
+      [
+        "01:06:17",
+        "Đưa quy ước React vào thư viện dùng chung",
+        "Trong ví dụ về Dune, nhóm của Lauren giới hạn việc dùng useEffect ở một số phần bên trong thư viện. Cung cấp sẵn cách thực hiện tác vụ thông dụng rồi dùng lint phát hiện những nơi đi vòng qua cách đó."
+      ],
+      [
+        "01:08:23",
+        "Kiểm tra lời giải thích cho một bản vá tạm",
+        "Lauren cho thấy một đoạn chú thích nghe hợp lý có thể khiến agent tiếp theo lặp lại cách chữa cháy bằng bộ hẹn giờ. Thử tái hiện lỗi khi đổi tốc độ xử lý để xác định sự kiện thật sự cần chờ."
+      ],
+      [
+        "01:11:18",
+        "Yêu cầu bằng chứng cho từng thay đổi",
+        "Lauren kể nhóm dùng video, ảnh chụp và sơ đồ để duyệt hành vi phần mềm. Với thao tác kéo thả, một đoạn quay từ lúc nhấn đến khi thả sẽ cho thấy những lỗi mà ảnh màn hình cuối dễ bỏ sót."
+      ],
+      [
+        "01:11:43",
+        "Vẽ bản đồ tính năng bằng tên người dùng biết",
+        "Bản đồ của nhóm Lauren mô tả những phần người dùng có thể thấy trong ứng dụng. Với mỗi tên như thanh bên, thêm đường mở đến đó và thao tác kiểm tra để agent tìm được đúng màn hình."
+      ],
+      [
+        "01:16:41",
+        "Viết phép kiểm tra cho lỗi vừa sửa",
+        "Lauren kết thúc bằng gợi ý sửa cách dự án hướng dẫn agent khi phải chỉnh lại kết quả của nó. Thử một quy tắc lint trên bản mã cũ để chắc chắn nó bắt được lỗi rồi chạy lại sau khi sửa."
+      ]
+    ]
+  },
+  "ryan-quality-loops": {
+    "transcript": "https://www.buzzsprout.com/2375985/episodes/19292663-ryan-lopopolo-openai-s-framework-for-shipping-code-at-70-prs-week",
+    "chapters": [
+      [
+        "00:01:46",
+        "Để agent tự chứng minh việc đã xong",
+        "Theo Ryan, môi trường làm việc cần đưa ra tiêu chí đúng lúc và cho agent cách kiểm tra kết quả. Với yêu cầu sửa lỗi, hãy thử xem từ mô tả ban đầu agent có tìm được phép thử tái hiện lỗi và chạy lại nó sau khi sửa hay không."
+      ],
+      [
+        "00:04:25",
+        "Đọc thông báo lỗi như đầu vào cho lượt sau",
+        "Ryan giải thích kết quả công cụ trả về cũng là ngữ cảnh mà mô hình sẽ dùng để quyết định bước tiếp theo. Rút gọn phần nhật ký lặp lại và giữ lại vị trí lỗi, quy tắc bị vi phạm cùng cách khắc phục."
+      ],
+      [
+        "00:07:47",
+        "Ghi lại việc người đang làm hộ agent",
+        "Trong những lần thử Codex đầu tiên, Ryan còn tự chạy lệnh để chuẩn bị các thư viện phụ thuộc. Ghi lại lần agent phải dừng nhờ người và biến một thao tác an toàn thường lặp lại thành lệnh có thể kiểm tra."
+      ],
+      [
+        "00:13:00",
+        "Duyệt kỹ kế hoạch có ảnh hưởng dài hạn",
+        "Ryan cho biết nhóm vẫn yêu cầu người khác xem trước những kế hoạch phức tạp vì chúng sẽ chỉ dẫn cả tuần làm việc của agent. Kiểm tra các giả định và mốc nghiệm thu ngay khi lập kế hoạch để tránh kéo một quyết định sai qua nhiều bản sửa."
+      ],
+      [
+        "00:22:35",
+        "Phân biệt gộp mã với phát hành",
+        "Ryan nói ứng dụng của nhóm còn có bước tạo bản phát hành thủ công, nhờ đó họ có khoảng thời gian kiểm tra sau khi gộp mã. Trước khi học theo cách này, xác định lỗi nào có thể tới người dùng ngay và phải chặn từ trước."
+      ],
+      [
+        "00:27:06",
+        "Rút đặc tả từ một bản mẫu đã được duyệt",
+        "Với một số quy tắc và luồng giao diện, Ryan thấy làm bản mẫu trước giúp cả nhóm phát hiện lựa chọn còn mơ hồ. Khi mọi người đã thống nhất, ghi lại hành vi cần giữ để phiên bản tiếp theo có tiêu chuẩn đối chiếu."
+      ]
+    ]
+  },
+  "ryan-product-growth": {
+    "transcript": "https://www.aakashg.com/how-pms-ship-100k-lines-of-code/",
+    "chapters": [
+      [
+        "00:03:18",
+        "Tính cả chi phí giữ lại một tính năng",
+        "Khi Aakash Gupta hỏi vì sao mã có thể trở thành gánh nặng, Ryan giải thích việc sinh nhiều bản triển khai đã trở nên dễ hơn. Trước khi giữ một bản, liệt kê những gì nhóm phải vận hành, kiểm thử và cập nhật về sau."
+      ],
+      [
+        "00:13:10",
+        "Học từ lần đầu tiên agent mắc kẹt",
+        "Khi xây công cụ nội bộ từ kho mã trống, nhóm Ryan dừng lại tìm nguyên nhân mỗi khi Codex không làm tiếp được. Tái hiện một lần thất bại rồi xem agent đang thiếu thông tin, quyền sử dụng công cụ hay cách quan sát kết quả."
+      ],
+      [
+        "00:20:04",
+        "Tìm năng lực còn thiếu qua nhiều việc nhỏ",
+        "Ryan mô tả cách thử nhiều loại việc để lần lượt phát hiện công cụ và bước kiểm tra còn thiếu. Thử ba yêu cầu ở ba phần khác nhau của sản phẩm rồi ưu tiên tháo gỡ trở ngại xuất hiện nhiều lần."
+      ],
+      [
+        "00:20:43",
+        "Cho người làm sản phẩm một cách thử thực tế",
+        "Trong ví dụ của Ryan, các thành phần nghiệp vụ có bản mô phỏng đủ sát để những phép thử do quản lý sản phẩm tạo ra dùng được. Thử cùng một tình huống trên bản mô phỏng và môi trường thử nghiệm để kiểm tra khác biệt."
+      ],
+      [
+        "00:27:54",
+        "Thử nhu cầu trước khi làm phần xử lý",
+        "Nhóm Ryan dựng giao diện có thể tương tác trong khi phần xử lý phía sau chưa thực hiện hành động. Trong thử nghiệm có thông báo rõ, đo người dùng tìm thấy và chọn tính năng đến đâu trước khi đầu tư hoàn thiện."
+      ],
+      [
+        "00:31:36",
+        "Đưa tài liệu vào đúng giai đoạn công việc",
+        "Ryan tách việc lập kế hoạch, thực hiện và đánh giá vì mỗi giai đoạn cần thông tin khác nhau. Giữ mục lục ngắn trong AGENTS.md rồi chỉ dẫn nơi tìm nhật ký, hướng dẫn thử giao diện và tiêu chí duyệt khi cần."
+      ]
+    ]
+  },
+  "boris-pragmatic": {
+    "transcript": "https://copyyoutubetranscript.com/transcript/julbw1JuAz0/",
+    "chapters": [
+      [
+        "00:23:08",
+        "Thử ý tưởng qua một lệnh nhỏ",
+        "Boris bắt đầu bằng công cụ gọi API Anthropic để trò chuyện trong cửa sổ dòng lệnh. Muốn thử một công cụ mới cho lập trình viên, hãy xem họ có thể giải quyết việc đầu tiên ngay trong môi trường đang dùng hay không."
+      ],
+      [
+        "00:32:55",
+        "Điều chỉnh quy trình theo cách làm của nhóm",
+        "Khi được hỏi về cách dùng Claude Code, Boris lưu ý mỗi kỹ sư có thói quen khác nhau. Thử thay một bước trong quy trình hiện tại rồi xem số lần phải dừng lại để sửa hướng có giảm không."
+      ],
+      [
+        "00:36:27",
+        "Khởi động nhiều kế hoạch trước khi sửa mã",
+        "Boris cho từng phiên Claude lập kế hoạch ở một thẻ riêng rồi quay lại khi nhận thông báo. Đọc các kế hoạch cạnh nhau để phát hiện hai phiên định sửa cùng một tệp trước khi cho chạy tiếp."
+      ],
+      [
+        "00:40:25",
+        "Đếm những góp ý lặp lại khi duyệt mã",
+        "Boris kể trước đây anh lưu từng loại nhận xét vào bảng tính và cân nhắc viết quy tắc lint khi một lỗi xuất hiện ba hoặc bốn lần. Thử gom các nhận xét tuần vừa qua theo nguyên nhân để chọn quy tắc đầu tiên."
+      ],
+      [
+        "00:47:18",
+        "Giữ vòng xử lý chính dễ thử nghiệm",
+        "Boris mô tả phần lõi gồm vòng gửi yêu cầu cho mô hình và một số công cụ mà nhóm thường thêm bớt. Chạy cùng một tập nhiệm vụ khi có và khi thiếu một công cụ để đo đóng góp của nó."
+      ],
+      [
+        "00:52:38",
+        "Xét quyền theo hành vi của lệnh",
+        "Boris giải thích một tiện ích quen thuộc có thể làm nhiều việc khác nhau tùy tham số. Khi lập danh sách lệnh được phép chạy tự động, kiểm tra cả phạm vi tệp và tác dụng phụ của từng cách gọi."
+      ]
+    ]
+  },
+  "karpathy-lex-data": {
+    "transcript": "https://thirdbrain.blogspot.com/2023/06/andrej-karpathy-tesla-ai-self-driving.html",
+    "chapters": [
+      [
+        "01:05:44",
+        "Xem dữ liệu như một phần của chương trình",
+        "Karpathy mô tả cách người xây mô hình quyết định tập ví dụ, mục tiêu và kiến trúc trước khi huấn luyện. Khi kết quả thay đổi, đối chiếu phiên bản của cả ba để tìm phần đã làm hành vi khác đi."
+      ],
+      [
+        "01:16:44",
+        "Giao người gắn nhãn phần họ quan sát rõ",
+        "Karpathy kể việc theo dõi xe trong không gian ba chiều qua nhiều khung hình rất khó với người gắn nhãn. Thử tách ra một yêu cầu đơn giản như đánh dấu vùng ảnh có người rồi đo mức đồng thuận giữa hai người làm độc lập."
+      ],
+      [
+        "01:23:46",
+        "Biến tình huống hiếm thành dữ liệu mới",
+        "Trong quy trình của Tesla mà Karpathy mô tả, mỗi lần triển khai giúp phát hiện tình huống hiếm mà tập học còn thiếu. Gom thêm ví dụ cùng loại và để riêng một phần để kiểm tra xem mô hình mới có tiến bộ trên trường hợp chưa từng thấy."
+      ],
+      [
+        "01:27:56",
+        "Tính cả chi phí đưa cảm biến vào hệ thống",
+        "Khi Lex hỏi về cảm biến bổ sung, Karpathy lưu ý việc hiệu chuẩn và xử lý nhiều phiên bản phần cứng trong dữ liệu. Khi so hai cấu hình, ghi thêm chi phí thu thập, đồng bộ và bảo trì bên cạnh mức tăng độ chính xác."
+      ],
+      [
+        "01:59:01",
+        "Nhận ra lúc bộ đánh giá đã quá dễ",
+        "Karpathy ghi nhận ImageNet từng giúp nhiều nhóm so sánh tiến bộ trên cùng bài toán, nhưng về sau các mô hình mạnh đã giải rất tốt bài này. Xem lại các lỗi còn quan trọng trong ứng dụng thực tế và kiểm tra bộ đánh giá có phân biệt được chúng không."
+      ]
+    ]
+  }
+}

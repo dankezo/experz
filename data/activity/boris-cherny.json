@@ -1,0 +1,182 @@
+[
+  {
+    "id": "boris-split-ci",
+    "person": "boris-cherny",
+    "kind": "post",
+    "url": "https://github.com/anthropics/sandbox-runtime/pull/902",
+    "title": "ci: run the Windows and Linux tests in parts, side by side",
+    "date": "2026-12-15",
+    "locator": "PR description · first two bullets",
+    "lesson": "parallel-worktrees",
+    "notes": {
+      "vi": "Chia bộ test chậm thành các phần chạy song song. Chỉ báo đạt khi mọi phần đều qua.",
+      "en": "Split slow test suites into parallel jobs. Require every job to pass.",
+      "zh": "将慢测试拆成并行任务，全部通过后才算成功。",
+      "ru": "Разделите медленные тесты на параллельные задания и дождитесь успеха каждого.",
+      "fr": "Répartissez les tests lents entre plusieurs tâches parallèles et exigez leur réussite à toutes.",
+      "es": "Divide las pruebas lentas en tareas paralelas y exige que todas pasen."
+    }
+  },
+  {
+    "id": "boris-reconsider",
+    "person": "boris-cherny",
+    "kind": "post",
+    "url": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
+    "title": "I am often wrong",
+    "date": "2026-09-19",
+    "locator": "Opening list · steps 3–5",
+    "lesson": "plan-first",
+    "notes": {
+      "vi": "Khi có dữ liệu mới, xem lại cả bài toán, cách giải và mục tiêu.",
+      "en": "When new evidence arrives, revisit the problem, approach and goal.",
+      "zh": "有新证据时，重新审视问题、方法和目标。",
+      "ru": "При новых данных пересмотрите задачу, подход и цель.",
+      "fr": "Avec de nouvelles données, réexaminez le problème, la méthode et le but.",
+      "es": "Al llegar datos nuevos, revisa el problema, el enfoque y el objetivo."
+    }
+  },
+  {
+    "id": "boris-prompt-rebuild",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=qyPCVqFUyDo&t=441s",
+    "title": "Boris Cherny: We Cut 80% of Claude Code’s Prompt",
+    "date": "2026-07-27",
+    "locator": "07:20 · How to Rebuild Your System Prompt",
+    "lesson": "shared-claude-md",
+    "notes": {
+      "vi": "Khi đổi mô hình, thử lại các tác vụ cũ với prompt ngắn hơn để xem quy tắc nào còn cần.",
+      "en": "After changing models, rerun familiar tasks with a shorter prompt to find rules still needed.",
+      "zh": "更换模型后，用更短的提示重跑旧任务，看哪些规则仍有必要。",
+      "ru": "Сменив модель, повторите задачи с короткой инструкцией и найдите нужные правила.",
+      "fr": "Après un changement de modèle, retestez les tâches avec un prompt réduit pour identifier les règles utiles.",
+      "es": "Tras cambiar de modelo, repite tareas con un prompt más corto para identificar reglas necesarias."
+    }
+  },
+  {
+    "id": "boris-pragmatic",
+    "person": "boris-cherny",
+    "kind": "talk",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny",
+    "title": "Building Claude Code with Boris Cherny",
+    "date": "2026-03-04",
+    "locator": "36:27 · Parallel agents",
+    "lesson": "parallel-worktrees",
+    "notes": {
+      "vi": "Chọn hai việc độc lập trước khi mở thêm phiên, rồi xem hai thay đổi có đụng nhau không.",
+      "en": "Pick two independent tasks before opening another session, then check the changes for overlap.",
+      "zh": "先选两项独立任务再开新会话，最后检查改动是否重叠。",
+      "ru": "Перед запуском ещё одного сеанса выберите независимые задачи и проверьте пересечение правок.",
+      "fr": "Choisissez deux tâches indépendantes puis vérifiez si les modifications se chevauchent.",
+      "es": "Elige dos tareas independientes y comprueba si los cambios se solapan."
+    }
+  },
+  {
+    "id": "boris-lenny",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=We7BZVKbCVw&t=2792s",
+    "title": "Head of Claude Code: What happens after coding is solved | Boris Cherny",
+    "date": "2026-02-19",
+    "locator": "46:32 · Latent demand",
+    "lesson": "prototype-in-parallel",
+    "notes": {
+      "vi": "Tìm việc người dùng đang phải làm vòng vèo rồi dựng bản mẫu rút ngắn đường đi đó.",
+      "en": "Find a workaround users already rely on and prototype a shorter path.",
+      "zh": "找出用户常用的变通办法，做一个步骤更少的原型。",
+      "ru": "Найдите обходной путь пользователей и создайте прототип более короткого решения.",
+      "fr": "Repérez un détour courant chez les utilisateurs et prototypez un parcours plus court.",
+      "es": "Busca un rodeo habitual de los usuarios y crea un prototipo con menos pasos."
+    }
+  },
+  {
+    "id": "boris-lightcone",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=PQU9o_5rHC4&t=540s",
+    "title": "Inside Claude Code With Its Creator Boris Cherny",
+    "date": "2026-02-17",
+    "locator": "09:00 · What’s in Boris’ CLAUDE.md?",
+    "lesson": "shared-claude-md",
+    "notes": {
+      "vi": "Ghi vào CLAUDE.md những chỉ dẫn bạn thường phải lặp lại khi bắt đầu phiên mới.",
+      "en": "Put instructions you repeatedly give new sessions in CLAUDE.md.",
+      "zh": "将每次新会话都要重复的指令写进 CLAUDE.md。",
+      "ru": "Запишите в CLAUDE.md инструкции, которые повторяете в начале каждого сеанса.",
+      "fr": "Mettez dans CLAUDE.md les consignes répétées à chaque nouvelle session.",
+      "es": "Guarda en CLAUDE.md las instrucciones que repites al abrir cada sesión."
+    }
+  },
+  {
+    "id": "boris-team-worktrees",
+    "person": "boris-cherny",
+    "kind": "post",
+    "url": "https://x.com/bcherny/status/2017742741636321619",
+    "title": "I wanted to quickly share a few tips for using Claude Code, sourced directly from the Claude Code team.",
+    "date": "2026-01-31",
+    "locator": "Team tips · 1/10 · parallel sessions",
+    "lesson": "parallel-worktrees",
+    "notes": {
+      "vi": "Đa số đồng đội của Cherny tách phiên bằng worktree. Anh dùng các bản checkout riêng.",
+      "en": "Most teammates use worktrees for isolation. Cherny uses separate checkouts.",
+      "zh": "多数队友用工作树隔离会话，Cherny 自己用独立检出目录。",
+      "ru": "Большинство коллег используют рабочие деревья, а Черни предпочитает отдельные копии.",
+      "fr": "La plupart de ses collègues utilisent des worktrees. Cherny préfère des copies distinctes.",
+      "es": "La mayoría del equipo usa worktrees. Cherny prefiere copias independientes."
+    }
+  },
+  {
+    "id": "boris-setup",
+    "person": "boris-cherny",
+    "kind": "post",
+    "url": "https://x.com/bcherny/status/2007179832300581177",
+    "title": "Lots of people have asked how I use Claude Code",
+    "date": "2026-01-02",
+    "locator": "Personal setup · 13/13 · verification",
+    "lesson": "verify-code",
+    "notes": {
+      "vi": "Giao cho Claude cách tái hiện lỗi ngay trong yêu cầu để nó tự thử lại sau khi sửa.",
+      "en": "Include reproduction steps in the request so Claude can repeat them after a fix.",
+      "zh": "在请求中附上复现步骤，让 Claude 修复后再次验证。",
+      "ru": "Добавьте шаги воспроизведения, чтобы Claude повторил их после исправления.",
+      "fr": "Ajoutez les étapes de reproduction pour que Claude les rejoue après correction.",
+      "es": "Incluye pasos de reproducción para que Claude los repita tras corregir el fallo."
+    }
+  },
+  {
+    "id": "boris-spotify",
+    "person": "boris-cherny",
+    "kind": "talk",
+    "url": "https://claude.com/customers/spotify-boris-office-hours",
+    "title": "Office Hours: Asynchronous coding and the end of the IDE with Spotify",
+    "date": null,
+    "locator": "Boris · ROI · “how many tokens did it take”",
+    "lesson": "measure-agent-cost",
+    "notes": {
+      "vi": "Ghi số giờ và token đi kèm từng kết quả hữu ích để so hiệu suất giữa các cách làm.",
+      "en": "Track hours and tokens per useful result to compare workflows.",
+      "zh": "按有效成果记录工时和词元，比较不同流程。",
+      "ru": "Сравните процессы по затратам времени и токенов на полезный результат.",
+      "fr": "Comparez les méthodes en mesurant les heures et les tokens par résultat utile.",
+      "es": "Compara métodos registrando horas y tokens por resultado útil."
+    }
+  },
+  {
+    "id": "boris-ramp",
+    "person": "boris-cherny",
+    "kind": "talk",
+    "url": "https://claude.com/customers/ramp-boris-office-hours",
+    "title": "Office Hours: Building for the model that doesn’t exist yet",
+    "date": null,
+    "locator": "Boris · “loops are repetitive work”",
+    "lesson": "plan-first",
+    "notes": {
+      "vi": "Dùng vòng lặp cho việc theo dõi CI. Với tối ưu hệ thống, chọn bước tiếp theo sau mỗi kết quả đo.",
+      "en": "Use a loop to monitor CI. For optimization, choose each next step after measuring.",
+      "zh": "用循环监控 CI。优化系统时，根据每次测量决定下一步。",
+      "ru": "Следите за CI в цикле. При оптимизации выбирайте следующий шаг по результатам замеров.",
+      "fr": "Surveillez la CI en boucle. Pour optimiser, choisissez la suite selon chaque mesure.",
+      "es": "Supervisa la CI en bucle. Para optimizar, decide el siguiente paso tras cada medición."
+    }
+  }
+]

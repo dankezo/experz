@@ -1,0 +1,133 @@
+{
+  "person": "lauren-tan",
+  "intro": [
+    "Lauren Tan từng làm thiết kế giao diện, rồi tự học phát triển web sau khi dự án khởi nghiệp đầu tiên cạn vốn. Ở Netflix, cô xây công cụ cho những người làm phim. Tại Meta, cô tham gia viết lại trình biên dịch React. Đến nhóm Grok Bot, bài toán của cô là làm sao để phần mềm tự kiểm tra được việc nó vừa làm."
+  ],
+  "events": [
+    {
+      "date": "2014–2015",
+      "track": "study",
+      "title": "Từ người học Ember đến nhóm viết tài liệu",
+      "detail": "Năm 2014, các bài viết về Ember của Tan thu hút hàng nghìn độc giả. Cô tham gia nhóm chuyên trách tài liệu Ember.js và được chọn trình bày tại EmberConf 2015, khi chưa từng dự một hội nghị kỹ thuật nào.",
+      "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/",
+      "label": "Lauren Tan · My 2014 in Review",
+      "impact": "Từ đây, việc giải thích cách dùng framework trở thành một phần công việc công khai của cô. Tan tiếp tục trình bày ở EmberConf năm 2016 và 2017.",
+      "support": [
+        {
+          "url": "https://www.no.lol/2017-05-30-i-am-still-learning/",
+          "label": "Lauren Tan · I Am Still Learning"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "track": "tech",
+      "title": "Xây công cụ cho các đội sản xuất phim ở Netflix",
+      "detail": "Tại EmberFest, Tan và Offir Golan trình bày cách họ nhìn vào hơn 20 ứng dụng lớn. Công cụ cho từng khâu sản xuất phim có mục đích khác nhau nhưng thường cùng cần bảng dữ liệu, biểu mẫu và cách tải dữ liệu. Đặt chúng cạnh nhau giúp đội thấy phần nào đáng dùng chung.",
+      "url": "https://speakerdeck.com/poteto/emberfest-2017-ember-at-netflix",
+      "label": "EmberFest · Ember @ Netflix",
+      "impact": "Khi nhiều đội cùng cần một kiểu bảng hay biểu mẫu, họ có thể cùng cải tiến một thành phần thay vì sửa từng ứng dụng riêng."
+    },
+    {
+      "date": "2020",
+      "track": "career",
+      "title": "Rời vị trí quản lý ở Netflix để quay lại lập trình",
+      "detail": "Ở nhóm Talent Innovation Engineering, Tan từng tuyển và dẫn dắt đội 11 người làm công cụ tìm kiếm và quản lý nhân tài cho ngành giải trí. Năm 2020, sau bốn năm ở Netflix và hai năm làm quản lý, cô thông báo nghỉ việc.",
+      "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+      "label": "Lauren Tan · Does It Spark Joy?",
+      "impact": "Tan chọn tiếp tục dẫn dắt bằng các quyết định kỹ thuật và dành phần lớn thời gian trực tiếp xây sản phẩm.",
+      "support": [
+        {
+          "url": "https://www.no.lol/2017-05-30-i-am-still-learning/",
+          "label": "Lauren Tan · I Am Still Learning"
+        }
+      ]
+    },
+    {
+      "date": "2021",
+      "track": "career",
+      "title": "Thử nghiệm React Server Components tại Meta",
+      "detail": "Tại React Conf, Tan giới thiệu mình là quản lý kỹ thuật mới của nhóm React. Trước đó tại Meta, cô dẫn dắt việc thử nghiệm Server Components và bổ sung khả năng hỗ trợ chúng cho cả trình biên dịch lẫn phần chạy của Relay.",
+      "url": "https://conf.reactjs.org/speakers/lauren",
+      "label": "React Conf · Hồ sơ diễn giả",
+      "impact": "Công việc trải từ khâu biên dịch đến lúc ứng dụng chạy, giúp nhóm thử cách đưa thành phần chạy trên máy chủ vào ứng dụng dùng Relay."
+    },
+    {
+      "date": "2024–2025",
+      "track": "tech",
+      "title": "Đưa React Compiler từ bản thử nghiệm đến 1.0",
+      "detail": "Tan cùng Joe Savona, Sathya Gunasekaran và Mofei Zhang tham gia lần viết lại đầu tiên, dùng đồ thị để biểu diễn các nhánh thực thi trong mã. Sau bản beta tháng 10/2024, Tan, Savona và Zhang công bố bản ổn định vào tháng 10/2025.",
+      "url": "https://react.dev/blog/2025/10/07/react-compiler-1",
+      "label": "React · Compiler v1.0",
+      "related": "tan-compiler",
+      "impact": "Trình biên dịch có thể tự nhận ra phép tính nào nên dùng lại giữa các lần hiển thị. Lập trình viên bớt phải đánh dấu từng chỗ cần tối ưu bằng tay.",
+      "support": [
+        {
+          "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
+          "label": "React · Compiler Beta"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "track": "tech",
+      "title": "Đóng gói quy trình làm việc với agent ở Cursor",
+      "detail": "Tháng 5, Tan đưa pstack vào kho plugin của Cursor. Điểm vào poteto-mode chọn quy trình phù hợp với việc cần làm, chẳng hạn điều tra lỗi hay cải thiện hiệu năng, rồi mới gọi từng kỹ năng hỗ trợ cần thiết.",
+      "url": "https://github.com/cursor/plugins/pull/73",
+      "label": "Cursor · PR 73",
+      "related": "decompose-and-track",
+      "impact": "Đồng nghiệp có thể dùng lại một quy trình điều tra lỗi có sẵn và sửa nó qua từng lần rà soát mã."
+    },
+    {
+      "date": "2026-09",
+      "track": "career",
+      "title": "Xây các bot biết tự kiểm tra ở Grok Bot",
+      "detail": "Tháng 9, trong cuộc trò chuyện cùng Peng Zheng và Peter Yang, Tan giới thiệu cách các bot kỹ thuật tự thử thay đổi trước khi gộp mã. Cô còn trình bày Dr. Eggbot, một bot chuyên hỗ trợ thiết kế và rà soát cấu hình của những bot khác.",
+      "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg&t=856s",
+      "label": "Behind the Craft · 14:16",
+      "related": "tan-bot-audit",
+      "impact": "Đội kỹ thuật phải thiết kế cả bước xác minh và tiêu chí dừng cho từng bot trước khi giao việc dài hơn.",
+      "support": [
+        {
+          "label": "AI Engineer · All Code Is Slop (Except Mine)",
+          "url": "https://ai.engineer/code/2026/talks/lauren-tan"
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "title": "Từ thiết kế và tài chính đến Ember",
+      "period": "Đến 2015",
+      "from": 0,
+      "story": "Tan học thiết kế ba năm ở trường nghề rồi sang Úc học tài chính. Cô phải học lại toán và tốt nghiệp trong danh sách sinh viên xuất sắc của khoa. Môn mô hình tài chính dạy cô dùng VBA trong Excel. Cô có thể viết một vòng lặp, nhưng vẫn chưa biết cách ghép mã thành một ứng dụng có người dùng.\n\nTan và một người bạn bắt tay làm ThePriceGeek ngay sau đại học. Cả hai dùng tiền tiết kiệm thuê người lập trình. Khi tiền hết mà sản phẩm vẫn chưa đủ để nuôi doanh nghiệp, Tan dành thời gian học Ruby on Rails và JavaScript. Cô bắt đầu công việc lập trình giao diện đầu tiên với vốn HTML, CSS và một ít JavaScript.\n\nViết về những chỗ mình vướng khi học Ember giúp Tan tìm được độc giả và cả lời mời lên sân khấu. Cô thử một lựa chọn khác tại Homely, nơi cô đặt nền móng cho việc dùng React. Sau đó cô chuyển đến Boston làm ở DockYard, trước khi gia nhập Netflix."
+    },
+    {
+      "title": "Xây đội kỹ thuật ở Netflix",
+      "period": "2016–2020",
+      "from": 1,
+      "story": "Ở Netflix, Tan lần lượt thử hai cách dẫn dắt một nhóm. Khi phụ trách kỹ thuật, cô cùng đồng nghiệp tìm phần có thể dùng chung giữa các ứng dụng. Khi làm quản lý, cô tuyển người và xây đội. Quyết định quay lại viết mã năm 2020 đưa cô đến một bài toán có tầm ảnh hưởng rộng hơn ở Meta, nơi một thay đổi trong React có thể tác động tới nhiều đội làm sản phẩm."
+    },
+    {
+      "title": "Từ Relay đến React Compiler",
+      "period": "2021–2025",
+      "from": 3,
+      "story": "Relay quản lý cách ứng dụng lấy dữ liệu. Tan bắt đầu ở Meta với bài toán làm sao để các thành phần chạy trên máy chủ cũng dùng được hệ thống này. Sau đó, cô trở thành quản lý kỹ thuật của nhóm React. Một hướng nghiên cứu của nhóm là tìm ra phần tính toán có thể bỏ qua khi giao diện cập nhật."
+    },
+    {
+      "title": "Từ Cursor đến Grok Bot",
+      "period": "2026",
+      "from": 5,
+      "story": "Ở Cursor, Tan bắt đầu ghi lại cách cô phân tích và xử lý từng loại nhiệm vụ để agent có thể làm theo. Trong các buổi giới thiệu Grok Bot, cô cho thấy một bước xa hơn. Một bot có thể rà cấu hình của bot khác và chỉ ra chỗ thiếu điều kiện kiểm tra."
+    }
+  ],
+  "early": {
+    "text": "Khi còn học phổ thông ở Singapore, Tan mải thử HTML, CSS, cách đưa tệp lên máy chủ bằng FTP và thiết kế đồ họa đến mức điểm số sa sút. Cô thích vẽ nhưng ít thấy cơ hội làm nghề vẽ ý tưởng ở Singapore. Vào lúc ấy, ngay cả sau khi học thiết kế, cô vẫn chưa hình dung xây trang web có thể trở thành một nghề lâu dài.",
+    "sources": [
+      {
+        "label": "Lauren Tan · My 2014 in Review",
+        "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/"
+      }
+    ]
+  }
+}

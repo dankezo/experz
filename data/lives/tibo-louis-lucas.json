@@ -1,0 +1,100 @@
+{
+  "person": "tibo-louis-lucas",
+  "intro": [
+    "Đồng sáng lập Tweet Hunter và Taplio. Tibo viết về cách tìm khách hàng trả tiền, hợp tác với người đã có độc giả và thử nhiều sản phẩm với một nhóm nhỏ."
+  ],
+  "early": {
+    "text": "Trước Tweet Hunter, Louis-Lucas từng thử xây doanh nghiệp có vốn đầu tư. Trong cuộc phỏng vấn với SaaS Club, anh kể hai lần khởi nghiệp thất bại đã thay đổi cách anh nhìn vào chi phí mỗi tháng. Anh chuyển sang thử các công cụ nhỏ có thể bán trực tiếp cho người dùng.",
+    "sources": [
+      {
+        "label": "SaaS Club",
+        "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/"
+      },
+      {
+        "label": "Indie Bites",
+        "url": "https://indiebites.com/115"
+      },
+      {
+        "label": "Reflect",
+        "url": "https://reflect.app/blog/tool_sheds_tibo_louis-lucas"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Thử nhiều công cụ với cùng một người cộng tác",
+      "period": "Đến 2021",
+      "story": "Khi làm việc cùng Tom, Tibo phụ trách sản phẩm còn người cộng tác tập trung vào tiếp cận người dùng. Thay vì dành nhiều tháng xây tính năng trước khi nói chuyện về giá, họ dùng giao dịch đầu tiên để chọn dự án tiếp tục.",
+      "from": 0
+    },
+    {
+      "title": "Từ người dùng đầu tiên tới đối tác phân phối",
+      "period": "2021–2022",
+      "story": "Một người viết có sẵn độc giả có thể làm rõ cách dùng sản phẩm ngay trong quy trình hằng ngày của họ. Nhóm áp dụng cách tiếp cận này với Tweet Hunter rồi phát triển một sản phẩm khác cho LinkedIn.",
+      "from": 2
+    },
+    {
+      "title": "Chia sẻ cách bán hàng giữa nhiều sản phẩm",
+      "period": "2023–nay",
+      "story": "Trong loạt bài của TMAKER, anh ghi lại cả những thương vụ mua sản phẩm nhỏ và thử nghiệm tiếp thị. Mỗi nhóm có thể tự quyết định phần mềm của mình nhưng dùng chung một số cách tiếp cận khách hàng.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "Trước 2021",
+      "track": "career",
+      "title": "Rời cách làm dựa vào vốn đầu tư",
+      "detail": "Tibo kể việc duy trì chi phí sau hai lần khởi nghiệp thất bại khiến anh muốn tự tài trợ dự án mới.",
+      "impact": "Anh có lý do để cần tín hiệu doanh thu sớm hơn.",
+      "label": "SaaS Club",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/"
+    },
+    {
+      "date": "2021",
+      "track": "tech",
+      "title": "Thử 11 sản phẩm trong bốn tháng",
+      "detail": "Theo lời anh trong cuộc phỏng vấn, Tweet Hunter là sản phẩm giữ được sự quan tâm của khách trả tiền.",
+      "impact": "Nhóm tập trung vào công việc viết và lên lịch bài cho Twitter.",
+      "label": "SaaS Club",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/",
+      "related": "tibo-distribution"
+    },
+    {
+      "date": "2021",
+      "track": "career",
+      "title": "Hợp tác với JK Molina",
+      "detail": "Nhóm đưa một người có ảnh hưởng trong cộng đồng Twitter vào thử nghiệm phân phối.",
+      "impact": "Thử nghiệm giúp sản phẩm tiếp cận tập người dùng đã có nhu cầu viết thường xuyên.",
+      "label": "SaaS Club",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/"
+    },
+    {
+      "date": "2022",
+      "track": "career",
+      "title": "Bán Tweet Hunter và Taplio",
+      "detail": "Trong Indie Bites, anh kể về việc bán công ty và khoảng thời gian tiếp tục tham gia sau giao dịch.",
+      "impact": "Câu hỏi nghề nghiệp kế tiếp là nên tiếp tục tự xây sản phẩm hay tập trung vào phân phối.",
+      "label": "Indie Bites",
+      "url": "https://indiebites.com/115"
+    },
+    {
+      "date": "10/2023",
+      "track": "tech",
+      "title": "Ghi lại việc mua Typeframes",
+      "detail": "Anh viết về quá trình tiếp quản một sản phẩm đã có sẵn.",
+      "impact": "Đặt lựa chọn mua một công cụ cạnh lựa chọn tự xây từ đầu.",
+      "label": "TMAKER",
+      "url": "https://www.tmaker.io/blog/how-i-acquired-typeframes"
+    },
+    {
+      "date": "2026",
+      "track": "career",
+      "title": "TMAKER vận hành theo nhóm sản phẩm",
+      "detail": "Anh mô tả cách phân chia công việc giữa người xây từng sản phẩm và nhóm lo tiếp cận thị trường.",
+      "impact": "Hiệu quả của mỗi kênh cần được đo lại với từng nhóm khách hàng.",
+      "label": "SaaS Club",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/"
+    }
+  ]
+}

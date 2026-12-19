@@ -1,0 +1,2949 @@
+[
+  {
+    "id": "question-requirements",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "source": {
+      "title": "Starbase Tour with Elon Musk · Part 1",
+      "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=956s",
+      "date": "2021-08-03",
+      "locator": "15:56 · Requirement owner",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Ai chịu trách nhiệm nếu bỏ yêu cầu này?",
+        "summary": "Khi ai đó bảo “quy định của phòng mình”, hãy tìm người giải thích được rủi ro cụ thể.",
+        "steps": [
+          "Chọn một yêu cầu có chữ “phải”.",
+          "Hỏi người đề xuất xem thiếu nó thì điều gì sẽ hỏng.",
+          "Viết lại thành điều kiện có thể kiểm tra."
+        ],
+        "limit": "Chưa tìm được người phụ trách thì giữ nguyên ràng buộc.",
+        "exercise": "Đổi “phải xuất PDF” thành một tiêu chí nghiệm thu."
+      },
+      "en": {
+        "title": "Who needs this step?",
+        "summary": "When someone cites a department rule, find the person who can explain the specific risk.",
+        "steps": [
+          "Pick a requirement containing “must”.",
+          "Ask its author what would break without it.",
+          "Rewrite it as a testable condition."
+        ],
+        "limit": "Keep the constraint if its owner is unknown.",
+        "exercise": "Turn “must export PDF” into an acceptance test."
+      },
+      "zh": {
+        "title": "谁需要这一步？",
+        "summary": "遇到“部门规定”时，找到能解释具体风险的人。",
+        "steps": [
+          "选一条带“必须”的要求。",
+          "问提出者，去掉它会出什么问题。",
+          "改写成可验证的条件。"
+        ],
+        "limit": "找不到负责人时先保留约束。",
+        "exercise": "把“必须导出 PDF”改成一项验收测试。"
+      },
+      "ru": {
+        "title": "Кому нужен этот шаг?",
+        "summary": "Когда ссылаются на правила отдела, найдите того, кто может объяснить конкретный риск.",
+        "steps": [
+          "Выберите требование со словом «обязательно».",
+          "Спросите автора, что сломается без него.",
+          "Сформулируйте проверяемое условие."
+        ],
+        "limit": "Пока автор неизвестен, сохраните ограничение.",
+        "exercise": "Превратите «обязателен экспорт PDF» в приёмочный тест."
+      },
+      "fr": {
+        "title": "Qui a besoin de cette étape ?",
+        "summary": "Quand on invoque une règle du service, identifiez qui peut expliquer le risque précis.",
+        "steps": [
+          "Repérez une obligation.",
+          "Demandez à son auteur ce qui échouerait sans elle.",
+          "Formulez une condition vérifiable."
+        ],
+        "limit": "Conservez la contrainte si son responsable est inconnu.",
+        "exercise": "Transformez « export PDF obligatoire » en test de recette."
+      },
+      "es": {
+        "title": "¿Quién necesita este paso?",
+        "summary": "Si alguien cita una norma del departamento, busca a quien pueda explicar el riesgo concreto.",
+        "steps": [
+          "Elige un requisito obligatorio.",
+          "Pregunta a su autor qué fallaría sin él.",
+          "Redáctalo como una condición verificable."
+        ],
+        "limit": "Conserva la restricción si desconoces al responsable.",
+        "exercise": "Convierte «exportar a PDF es obligatorio» en una prueba de aceptación."
+      }
+    }
+  },
+  {
+    "id": "delete-before-optimizing",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "source": {
+      "title": "Starbase Tour with Elon Musk · Part 1",
+      "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=1016s",
+      "date": "2021-08-03",
+      "locator": "16:56 · Steps 2–3",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Hai báo cáo trùng nhau, nên bỏ bản nào?",
+        "summary": "Có khi cách xử lý báo cáo trùng nhanh nhất là ngừng tạo bản thứ hai.",
+        "steps": [
+          "Tìm hai bước cho cùng đầu ra.",
+          "Bỏ thử một bước trên bản sao.",
+          "So kết quả và khôi phục nếu có sai lệch."
+        ],
+        "limit": "Không thử bỏ chốt an toàn hoặc kiểm soát bắt buộc.",
+        "exercise": "Tìm một lượt nhập liệu lặp trong quy trình đăng bài."
+      },
+      "en": {
+        "title": "Delete before optimizing",
+        "summary": "The fastest way to process a duplicate report may be to stop generating it.",
+        "steps": [
+          "Find two steps with the same output.",
+          "Skip one on a copy.",
+          "Compare results and restore it if they diverge."
+        ],
+        "limit": "Keep safety checks and mandatory controls.",
+        "exercise": "Find duplicate data entry in a publishing workflow."
+      },
+      "zh": {
+        "title": "先试删，再优化",
+        "summary": "处理重复报表最快的方法可能是停止生成它。",
+        "steps": [
+          "找出结果相同的两个步骤。",
+          "在副本上跳过其中一步。",
+          "比对结果，有差异就恢复。"
+        ],
+        "limit": "保留安全检查和强制控制措施。",
+        "exercise": "找出发文流程中重复录入的数据。"
+      },
+      "ru": {
+        "title": "Сначала попробуйте убрать",
+        "summary": "Возможно, проще всего перестать создавать дублирующий отчёт.",
+        "steps": [
+          "Найдите два шага с одинаковым результатом.",
+          "Пропустите один на копии.",
+          "Сравните результаты и при расхождении верните шаг."
+        ],
+        "limit": "Сохраняйте обязательные меры контроля и защиты.",
+        "exercise": "Найдите повторный ввод данных при публикации статьи."
+      },
+      "fr": {
+        "title": "Supprimer avant d’optimiser",
+        "summary": "Le moyen le plus rapide de traiter un rapport en double peut être de cesser de le produire.",
+        "steps": [
+          "Repérez deux étapes au résultat identique.",
+          "Sautez-en une sur une copie.",
+          "Comparez et rétablissez-la en cas d’écart."
+        ],
+        "limit": "Gardez les contrôles obligatoires et de sécurité.",
+        "exercise": "Trouvez une double saisie dans un circuit de publication."
+      },
+      "es": {
+        "title": "Quita antes de optimizar",
+        "summary": "Quizá lo más rápido sea dejar de generar el informe duplicado.",
+        "steps": [
+          "Busca dos pasos con el mismo resultado.",
+          "Omite uno en una copia.",
+          "Compara y recupéralo si hay diferencias."
+        ],
+        "limit": "Mantén los controles obligatorios y de seguridad.",
+        "exercise": "Detecta una entrada de datos duplicada al publicar un artículo."
+      }
+    }
+  },
+  {
+    "id": "shorten-cycle-time",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "source": {
+      "title": "Starbase Tour with Elon Musk · Part 1",
+      "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=1282s",
+      "date": "2021-08-03",
+      "locator": "21:22 · Step 4",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Đo thời gian chờ để tìm chỗ làm chậm cả đội",
+        "summary": "Sau khi tinh gọn, đo từ lúc nhận việc đến lúc có kết quả. Thời gian chờ cũng tính.",
+        "steps": [
+          "Ghi giờ bắt đầu và kết thúc.",
+          "Tách lúc làm khỏi lúc chờ.",
+          "Rút ngắn khoảng chờ dài nhất rồi đo lại cả vòng."
+        ],
+        "limit": "Nhanh ở một khâu có thể gây ùn ở khâu sau.",
+        "exercise": "Đo thời gian từ lúc gửi bản nháp đến khi nhận góp ý."
+      },
+      "en": {
+        "title": "Shorten cycle time",
+        "summary": "After simplifying, time the entire process. Waiting counts too.",
+        "steps": [
+          "Record start and finish.",
+          "Separate work from waiting.",
+          "Cut the longest wait and time the whole cycle again."
+        ],
+        "limit": "A faster stage can create a queue downstream.",
+        "exercise": "Time a draft from submission to feedback."
+      },
+      "zh": {
+        "title": "缩短周转周期",
+        "summary": "简化后测量全程，等待也算在内。",
+        "steps": [
+          "记录起止时间。",
+          "区分工作和等待。",
+          "缩短最长的等待，再测全程。"
+        ],
+        "limit": "局部提速可能让下游排队。",
+        "exercise": "测量提交草稿到收到反馈的时间。"
+      },
+      "ru": {
+        "title": "Сократите цикл",
+        "summary": "После упрощения измерьте весь процесс с учётом ожидания.",
+        "steps": [
+          "Отметьте начало и конец.",
+          "Отделите работу от ожидания.",
+          "Сократите самую долгую паузу и снова замерьте цикл."
+        ],
+        "limit": "Ускорение одного этапа может вызвать очередь на следующем.",
+        "exercise": "Замерьте время от отправки черновика до отзыва."
+      },
+      "fr": {
+        "title": "Raccourcir le cycle",
+        "summary": "Après simplification, chronométrez tout le processus, attente comprise.",
+        "steps": [
+          "Notez le début et la fin.",
+          "Séparez travail et attente.",
+          "Réduisez la plus longue attente et remesurez le cycle."
+        ],
+        "limit": "Une étape accélérée peut créer une file en aval.",
+        "exercise": "Mesurez le délai entre l’envoi d’un brouillon et le premier retour."
+      },
+      "es": {
+        "title": "Acorta el ciclo",
+        "summary": "Tras simplificar, mide el proceso completo, incluidas las esperas.",
+        "steps": [
+          "Anota inicio y fin.",
+          "Separa trabajo y espera.",
+          "Reduce la espera más larga y vuelve a medir el ciclo."
+        ],
+        "limit": "Acelerar una etapa puede generar colas en la siguiente.",
+        "exercise": "Mide el tiempo entre enviar un borrador y recibir comentarios."
+      }
+    }
+  },
+  {
+    "id": "automate-last",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Starbase",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+      }
+    ],
+    "source": {
+      "title": "Starbase Tour with Elon Musk · Part 1",
+      "url": "https://www.youtube.com/watch?v=t705r8ICkRw&t=1314s",
+      "date": "2021-08-03",
+      "locator": "21:54 · Step 5",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Khi nào nên viết script tự động hóa?",
+        "summary": "Viết script cho một bước thừa còn khiến bạn phải bảo trì nó về sau.",
+        "steps": [
+          "Rà lại yêu cầu và bỏ phần thừa.",
+          "Đơn giản hóa thao tác còn lại rồi đo tốc độ.",
+          "Tự động hóa phần ổn định và so với kết quả làm tay."
+        ],
+        "limit": "Giữ cách xử lý thủ công cho ngoại lệ.",
+        "exercise": "Thử tạo mục lục tự động cho ba bài cũ."
+      },
+      "en": {
+        "title": "Automate last",
+        "summary": "A script can turn wasted work into permanent maintenance.",
+        "steps": [
+          "Question requirements and remove waste.",
+          "Simplify the remaining task and time it.",
+          "Automate the stable part and compare with manual output."
+        ],
+        "limit": "Keep a manual route for exceptions.",
+        "exercise": "Generate tables of contents for three old articles."
+      },
+      "zh": {
+        "title": "最后才自动化",
+        "summary": "脚本可能让多余的工作变成长期维护负担。",
+        "steps": [
+          "复核需求，去掉冗余。",
+          "简化剩余操作并计时。",
+          "自动化稳定部分，与手工结果比较。"
+        ],
+        "limit": "为例外保留手工处理方式。",
+        "exercise": "给三篇旧文章自动生成目录。"
+      },
+      "ru": {
+        "title": "Автоматизируйте в конце",
+        "summary": "Скрипт может превратить лишнюю работу в постоянные расходы на поддержку.",
+        "steps": [
+          "Пересмотрите требования и уберите лишнее.",
+          "Упростите оставшееся и замерьте время.",
+          "Автоматизируйте стабильную часть и сравните с ручным результатом."
+        ],
+        "limit": "Оставьте ручной путь для исключений.",
+        "exercise": "Сгенерируйте оглавления для трёх старых статей."
+      },
+      "fr": {
+        "title": "Automatiser en dernier",
+        "summary": "Un script peut pérenniser une tâche inutile en imposant sa maintenance.",
+        "steps": [
+          "Réexaminez les exigences et éliminez le superflu.",
+          "Simplifiez le reste et chronométrez-le.",
+          "Automatisez la partie stable et comparez au résultat manuel."
+        ],
+        "limit": "Gardez une procédure manuelle pour les exceptions.",
+        "exercise": "Générez le sommaire de trois anciens articles."
+      },
+      "es": {
+        "title": "Automatiza al final",
+        "summary": "Un script puede convertir trabajo inútil en mantenimiento permanente.",
+        "steps": [
+          "Revisa requisitos y elimina lo superfluo.",
+          "Simplifica lo que queda y mide el tiempo.",
+          "Automatiza la parte estable y compara con el resultado manual."
+        ],
+        "limit": "Conserva una vía manual para excepciones.",
+        "exercise": "Genera índices para tres artículos antiguos."
+      }
+    }
+  },
+  {
+    "id": "decompose-and-track",
+    "person": "lauren-tan",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/guides/bot/grok-bot-for-engineering"
+      }
+    ],
+    "source": {
+      "title": "Engineering Lead · Lauren Tan",
+      "url": "https://grok.com/marketplace/bots/engineering-lead",
+      "date": null,
+      "locator": "Playbooks · engineering-lead-decompose + engineering-lead-chase",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Chia việc cho bot và theo dõi từng PR đến lúc gộp",
+        "summary": "Bot Engineering Lead của Tan theo từng phần việc đến khi có kết quả, kể cả lúc CI lỗi.",
+        "steps": [
+          "Tách yêu cầu thành các thay đổi có thể phát hành riêng.",
+          "Gắn mỗi phần với một agent và một PR.",
+          "Theo dõi CI. Chỉ báo ngay khi có vướng mắc, PR sẵn sàng gộp hoặc việc đã xong."
+        ],
+        "limit": "Đừng giao song song các phần phụ thuộc nhau.",
+        "exercise": "Tách tính năng tìm kiếm thành hai PR có thể triển khai riêng."
+      },
+      "en": {
+        "title": "Track work through merge",
+        "summary": "Tan’s Engineering Lead bot follows each task through CI failures and review.",
+        "steps": [
+          "Split the request into independently shippable changes.",
+          "Pair each with an agent and a PR.",
+          "Monitor CI and alert only on blockers, readiness to merge or completion."
+        ],
+        "limit": "Sequence dependent changes.",
+        "exercise": "Split search into two independently deployable PRs."
+      },
+      "zh": {
+        "title": "跟进任务直到合并",
+        "summary": "Tan 的 Engineering Lead 机器人会跟进 CI 失败和评审。",
+        "steps": [
+          "拆成可独立发布的改动。",
+          "每项分配一个智能体和一个 PR。",
+          "监控 CI，仅在受阻、可合并或完成时提醒。"
+        ],
+        "limit": "有依赖的变更按顺序处理。",
+        "exercise": "把搜索功能拆成两个可独立部署的 PR。"
+      },
+      "ru": {
+        "title": "Следите за задачей до слияния",
+        "summary": "Бот Engineering Lead отслеживает сбои CI и ревью каждой задачи.",
+        "steps": [
+          "Разбейте запрос на независимые поставки.",
+          "Назначьте каждой агента и PR.",
+          "Следите за CI и уведомляйте о блокировке, готовности к слиянию или завершении."
+        ],
+        "limit": "Зависимые изменения вносите по порядку.",
+        "exercise": "Разделите поиск на два независимо выпускаемых PR."
+      },
+      "fr": {
+        "title": "Suivre chaque PR jusqu’à la fusion",
+        "summary": "Le bot Engineering Lead de Tan suit les échecs de CI et les revues.",
+        "steps": [
+          "Découpez la demande en changements livrables séparément.",
+          "Associez chacun à un agent et une PR.",
+          "Surveillez la CI et signalez les blocages, la possibilité de fusionner et la fin."
+        ],
+        "limit": "Traitez les dépendances dans l’ordre.",
+        "exercise": "Découpez la recherche en deux PR déployables séparément."
+      },
+      "es": {
+        "title": "Sigue cada PR hasta integrarla",
+        "summary": "El bot Engineering Lead de Tan sigue los fallos de CI y las revisiones.",
+        "steps": [
+          "Divide la petición en cambios publicables por separado.",
+          "Asigna un agente y una PR a cada uno.",
+          "Vigila la CI y avisa de bloqueos, fusiones listas o trabajo terminado."
+        ],
+        "limit": "Ordena los cambios dependientes.",
+        "exercise": "Divide la búsqueda en dos PR desplegables por separado."
+      }
+    }
+  },
+  {
+    "id": "context-connectors",
+    "person": "lauren-tan",
+    "topic": "AI Agents",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/guides/bot/grok-bot-for-engineering"
+      },
+      {
+        "label": "Transcript",
+        "url": "https://ulisten.ai/channels/latent-space/why-ai-agents-are-turning-into-bots-lauren-tan-matt-palmer_wyM8cSv85hk/transcript"
+      }
+    ],
+    "source": {
+      "title": "Why AI Agents Are Turning Into Bots · Latent Space",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk&t=386s",
+      "date": "2026-12-04",
+      "locator": "06:26 · Lauren Tan on connectors",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Cho bot đọc bảng dữ liệu thay vì dán lại mỗi lần",
+        "summary": "Nếu ngày nào cũng dán cùng một bảng, cho bot đọc thẳng phần dữ liệu cần dùng.",
+        "steps": [
+          "Chọn một câu hỏi lặp lại.",
+          "Kết nối bảng mẫu ở chế độ chỉ đọc.",
+          "Đối chiếu câu trả lời với hàng gốc."
+        ],
+        "limit": "Chỉ cấp quyền với dữ liệu được phép chia sẻ.",
+        "exercise": "Dùng lịch giả để tìm hai cuộc họp trùng giờ."
+      },
+      "en": {
+        "title": "Stop pasting context",
+        "summary": "If you keep pasting a spreadsheet, let the bot read the relevant rows directly.",
+        "steps": [
+          "Pick a recurring question.",
+          "Connect a sample sheet read-only.",
+          "Check the answer against the source row."
+        ],
+        "limit": "Grant access only to data cleared for sharing.",
+        "exercise": "Find overlapping meetings in a mock calendar."
+      },
+      "zh": {
+        "title": "少复制一次上下文",
+        "summary": "如果总要粘贴同一张表，让机器人直接读取所需行。",
+        "steps": [
+          "选一个常问的问题。",
+          "以只读方式连接示例表。",
+          "对照原始行核实答案。"
+        ],
+        "limit": "只授权可共享的数据。",
+        "exercise": "在模拟日历中找出时间重叠的会议。"
+      },
+      "ru": {
+        "title": "Контекст без копирования",
+        "summary": "Если постоянно вставляете таблицу, дайте боту читать нужные строки напрямую.",
+        "steps": [
+          "Выберите частый вопрос.",
+          "Подключите учебную таблицу только для чтения.",
+          "Сверьте ответ с исходной строкой."
+        ],
+        "limit": "Открывайте лишь разрешённые для передачи данные.",
+        "exercise": "Найдите пересекающиеся встречи в учебном календаре."
+      },
+      "fr": {
+        "title": "Éviter les copier-coller",
+        "summary": "Si vous collez toujours le même tableau, laissez le bot lire les lignes utiles.",
+        "steps": [
+          "Choisissez une question fréquente.",
+          "Connectez une feuille de test en lecture seule.",
+          "Vérifiez la réponse dans la ligne source."
+        ],
+        "limit": "Limitez l’accès aux données partageables.",
+        "exercise": "Repérez deux réunions simultanées dans un calendrier fictif."
+      },
+      "es": {
+        "title": "Evita copiar contexto",
+        "summary": "Si siempre pegas la misma hoja, deja que el bot lea las filas relevantes.",
+        "steps": [
+          "Elige una pregunta frecuente.",
+          "Conecta una hoja de prueba en modo lectura.",
+          "Contrasta la respuesta con la fila original."
+        ],
+        "limit": "Limita el acceso a datos autorizados.",
+        "exercise": "Busca reuniones solapadas en un calendario ficticio."
+      }
+    }
+  },
+  {
+    "id": "blind-skill-eval",
+    "person": "lauren-tan",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/guides/bot/grok-bot-for-engineering"
+      },
+      {
+        "label": "Transcript",
+        "url": "https://ulisten.ai/channels/latent-space/why-ai-agents-are-turning-into-bots-lauren-tan-matt-palmer_wyM8cSv85hk/transcript"
+      }
+    ],
+    "source": {
+      "title": "Why AI Agents Are Turning Into Bots · Latent Space",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk&t=1553s",
+      "date": "2026-12-04",
+      "locator": "25:53 · Lauren Tan on ablation studies",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Skill mới có giúp agent làm tốt hơn? Thử chấm ẩn tên",
+        "summary": "Tan gợi ý so kết quả khi bật và tắt skill. Lúc chấm, bạn có thể giấu tên hai phiên bản để giảm thiên kiến.",
+        "steps": [
+          "Chốt một bộ đề và tiêu chí đạt.",
+          "Chạy cùng mô hình khi bật và tắt skill.",
+          "Trộn kết quả, chấm rồi mới mở nhãn."
+        ],
+        "limit": "Một lần thắng chưa chứng minh hiệu quả ổn định.",
+        "exercise": "So độ đúng của trích dẫn trên năm câu hỏi."
+      },
+      "en": {
+        "title": "Blind-test a skill",
+        "summary": "Tan suggests ablation tests. Hide version labels during scoring to compare results.",
+        "steps": [
+          "Fix tasks and pass criteria.",
+          "Run the same model with and without the skill.",
+          "Shuffle outputs, score and reveal labels."
+        ],
+        "limit": "One win cannot establish consistency.",
+        "exercise": "Compare citation accuracy on five questions."
+      },
+      "zh": {
+        "title": "盲测一项技能",
+        "summary": "Tan 建议做消融实验。评分时可以隐藏版本标签。",
+        "steps": [
+          "固定任务和通过标准。",
+          "用同一模型分别启用和关闭技能。",
+          "打乱结果，评分后揭晓标签。"
+        ],
+        "limit": "一次胜出无法证明稳定性。",
+        "exercise": "用五道题比较引用准确率。"
+      },
+      "ru": {
+        "title": "Проверьте навык вслепую",
+        "summary": "Тан предлагает тест с отключением навыка. При оценке можно скрыть названия версий.",
+        "steps": [
+          "Задайте задачи и критерии.",
+          "Запустите одну модель с навыком и без него.",
+          "Перемешайте ответы и оцените до раскрытия меток."
+        ],
+        "limit": "Одна победа не доказывает стабильность.",
+        "exercise": "Сравните точность ссылок на пяти вопросах."
+      },
+      "fr": {
+        "title": "Tester une compétence à l’aveugle",
+        "summary": "Tan propose un test par ablation. Masquez les versions lors de la notation.",
+        "steps": [
+          "Fixez tâches et critères de réussite.",
+          "Essayez le même modèle avec et sans compétence.",
+          "Mélangez, notez puis révélez les versions."
+        ],
+        "limit": "Une victoire isolée ne prouve pas la régularité.",
+        "exercise": "Comparez les citations sur cinq questions."
+      },
+      "es": {
+        "title": "Prueba una habilidad a ciegas",
+        "summary": "Tan propone una prueba de ablación. Puedes ocultar las versiones al puntuar.",
+        "steps": [
+          "Fija tareas y criterios de éxito.",
+          "Usa el mismo modelo con y sin habilidad.",
+          "Mezcla, puntúa y revela las versiones."
+        ],
+        "limit": "Una victoria aislada no demuestra constancia.",
+        "exercise": "Compara la precisión de las citas en cinco preguntas."
+      }
+    }
+  },
+  {
+    "id": "cross-model-judge",
+    "person": "lauren-tan",
+    "topic": "AI Agents",
+    "level": 3,
+    "tools": [
+      {
+        "label": "Grok Bot",
+        "url": "https://grok.com/guides/bot/grok-bot-for-engineering"
+      },
+      {
+        "label": "Transcript",
+        "url": "https://ulisten.ai/channels/latent-space/why-ai-agents-are-turning-into-bots-lauren-tan-matt-palmer_wyM8cSv85hk/transcript"
+      }
+    ],
+    "source": {
+      "title": "Why AI Agents Are Turning Into Bots · Latent Space",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk&t=1618s",
+      "date": "2026-12-04",
+      "locator": "26:58 · Lauren Tan on model families",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Dùng mô hình khác để phát hiện thiên vị khi chấm AI",
+        "summary": "Tan nhận thấy mô hình có thể thiên vị câu trả lời cùng họ. Dùng thêm giám khảo khác họ để tìm điểm bất đồng.",
+        "steps": [
+          "Viết tiêu chí kèm ví dụ đạt và trượt.",
+          "Cho hai họ mô hình chấm độc lập.",
+          "Kiểm tra thủ công những mục lệch điểm."
+        ],
+        "limit": "Hai bên vẫn có thể cùng sai.",
+        "exercise": "Cho hai giám khảo chấm một câu trả lời có nguồn sai."
+      },
+      "en": {
+        "title": "Use a second model family",
+        "summary": "Tan observed possible bias toward answers from the same model family. A second judge can expose disagreements.",
+        "steps": [
+          "Define a rubric with pass and fail examples.",
+          "Have two model families score independently.",
+          "Review discrepancies manually."
+        ],
+        "limit": "Both judges can be wrong.",
+        "exercise": "Give both judges an answer with a bad citation."
+      },
+      "zh": {
+        "title": "换一个模型家族来评分",
+        "summary": "Tan 观察到模型可能偏爱同系列的回答。另一位评委能揭示分歧。",
+        "steps": [
+          "给出评分标准和正反例。",
+          "让两个系列的模型独立评分。",
+          "人工复核分歧。"
+        ],
+        "limit": "两者也可能同时出错。",
+        "exercise": "让双方评审一条引错来源的回答。"
+      },
+      "ru": {
+        "title": "Смените семейство модели-судьи",
+        "summary": "Тан заметила, что модель может предпочитать ответы своего семейства. Второй судья выявляет разногласия.",
+        "steps": [
+          "Опишите критерии с удачным и неудачным примером.",
+          "Попросите разные семейства моделей оценить ответы независимо.",
+          "Проверьте расхождения вручную."
+        ],
+        "limit": "Оба судьи могут ошибаться.",
+        "exercise": "Дайте обоим ответ с неверной ссылкой."
+      },
+      "fr": {
+        "title": "Changer de famille de modèles",
+        "summary": "Tan a observé un possible biais en faveur des réponses de la même famille. Un second juge révèle les désaccords.",
+        "steps": [
+          "Fixez un barème avec exemples et contre-exemples.",
+          "Faites noter séparément par deux familles de modèles.",
+          "Vérifiez les écarts à la main."
+        ],
+        "limit": "Les deux peuvent se tromper.",
+        "exercise": "Soumettez une réponse avec une citation erronée."
+      },
+      "es": {
+        "title": "Cambia de familia de modelos",
+        "summary": "Tan observó un posible sesgo a favor de respuestas de la misma familia. Otro juez revela discrepancias.",
+        "steps": [
+          "Define criterios con ejemplos buenos y malos.",
+          "Pide a dos familias de modelos que puntúen por separado.",
+          "Revisa los desacuerdos a mano."
+        ],
+        "limit": "Ambos pueden equivocarse.",
+        "exercise": "Dales una respuesta con una cita incorrecta."
+      }
+    }
+  },
+  {
+    "id": "inspect-training-data",
+    "person": "andrej-karpathy",
+    "topic": "Deep Learning",
+    "level": 1,
+    "tools": [
+      {
+        "label": "PyTorch",
+        "url": "https://pytorch.org/"
+      },
+      {
+        "label": "Matplotlib",
+        "url": "https://matplotlib.org/"
+      }
+    ],
+    "source": {
+      "title": "A Recipe for Training Neural Networks",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/#1-become-one-with-the-data",
+      "date": "2019-04-25",
+      "locator": "§1 · Become one with the data",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Mô hình hay đoán sai? Kiểm tra nhãn dữ liệu trước",
+        "summary": "Một loạt ảnh gắn nhãn sai có thể giải thích vì sao mô hình cứ nhầm hai lớp.",
+        "steps": [
+          "Đếm số ảnh mỗi lớp trên toàn tập rồi lấy mẫu ngẫu nhiên.",
+          "Tự đoán nhãn trước khi xem đáp án.",
+          "Gom các ca bất đồng theo lỗi nhãn, ảnh mờ hay thiếu ngữ cảnh."
+        ],
+        "limit": "Mẫu nhỏ dễ bỏ sót lớp hiếm. Xem riêng từng lớp đó.",
+        "exercise": "Lập bảng 20 ảnh và đánh dấu ba ca khó nhất."
+      },
+      "en": {
+        "title": "Inspect data before training",
+        "summary": "A batch of bad labels can explain why a model confuses two classes.",
+        "steps": [
+          "Count examples per class across the dataset and draw a random sample.",
+          "Predict labels before revealing them.",
+          "Group disagreements by labelling errors, blur or missing context."
+        ],
+        "limit": "Small samples miss rare classes. Inspect those separately.",
+        "exercise": "Make a 20-image grid and mark the three hardest cases."
+      },
+      "zh": {
+        "title": "训练前先看数据",
+        "summary": "一批错误标签可能解释模型为何总混淆两个类别。",
+        "steps": [
+          "随机抽样，并统计全数据集的类别数量分布。",
+          "先自行判断，再查看标签。",
+          "按错标、模糊或缺少上下文整理分歧。"
+        ],
+        "limit": "小样本易漏掉稀有类别，需单独检查。",
+        "exercise": "用二十张图做网格，标出最难的三张。"
+      },
+      "ru": {
+        "title": "Изучите данные до обучения",
+        "summary": "Ошибки разметки могут объяснить, почему модель путает два класса.",
+        "steps": [
+          "Возьмите случайную выборку и подсчитайте частоты классов во всём наборе.",
+          "Угадайте метки до просмотра разметки.",
+          "Разделите расхождения на ошибки, нечёткие снимки и нехватку контекста."
+        ],
+        "limit": "Редкие классы проверяйте отдельно.",
+        "exercise": "Отметьте три самых сложных примера на сетке из 20 фото."
+      },
+      "fr": {
+        "title": "Examiner les données avant l’entraînement",
+        "summary": "Des images mal étiquetées peuvent expliquer la confusion entre deux classes.",
+        "steps": [
+          "Tirez un échantillon et comptez les occurrences de chaque classe dans le jeu complet.",
+          "Prédisez les étiquettes avant de les afficher.",
+          "Classez les écarts par erreur, flou ou manque de contexte."
+        ],
+        "limit": "Examinez séparément les classes rares, souvent absentes des petits échantillons.",
+        "exercise": "Sur une grille de 20 images, marquez les trois plus difficiles."
+      },
+      "es": {
+        "title": "Inspecciona los datos antes de entrenar",
+        "summary": "Un lote mal etiquetado puede explicar la confusión entre dos clases.",
+        "steps": [
+          "Extrae una muestra aleatoria y cuenta las clases en todo el conjunto.",
+          "Predice las etiquetas antes de verlas.",
+          "Clasifica las discrepancias por error, desenfoque o falta de contexto."
+        ],
+        "limit": "Revisa aparte las clases raras que una muestra pequeña puede omitir.",
+        "exercise": "Marca los tres casos más difíciles en una cuadrícula de 20 imágenes."
+      }
+    }
+  },
+  {
+    "id": "check-initial-loss",
+    "person": "andrej-karpathy",
+    "topic": "Deep Learning",
+    "level": 2,
+    "tools": [
+      {
+        "label": "CrossEntropyLoss",
+        "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html"
+      }
+    ],
+    "source": {
+      "title": "A Recipe for Training Neural Networks",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/#2-set-up-the-end-to-end-trainingevaluation-skeleton--get-dumb-baselines:~:text=verify%20loss%20%40%20init",
+      "date": "2019-04-25",
+      "locator": "§2 · verify loss @ init",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Kiểm tra loss ban đầu để phát hiện lỗi huấn luyện",
+        "summary": "Với K lớp đồng xác suất, cross-entropy trung bình bằng ln(K). Mười lớp cho khoảng 2,303.",
+        "steps": [
+          "Tạo K logit bằng nhau cho mỗi mẫu.",
+          "Đo loss trung bình trước khi cập nhật trọng số.",
+          "Nếu khác ln(K), kiểm tra trục lớp và cách lấy trung bình."
+        ],
+        "limit": "Công thức này giả định nhãn đơn, không trọng số và log tự nhiên.",
+        "exercise": "Đặt ba logit bằng 0 và kiểm tra kết quả gần 1,099."
+      },
+      "en": {
+        "title": "Check loss before step one",
+        "summary": "With K equally likely classes, mean cross-entropy equals ln(K). Ten classes give about 2.303.",
+        "steps": [
+          "Set K identical logits per sample.",
+          "Measure mean loss before updating weights.",
+          "If it differs from ln(K), inspect the class axis and reduction."
+        ],
+        "limit": "This check assumes unweighted single labels and natural logs.",
+        "exercise": "Set three logits to zero and check for about 1.099."
+      },
+      "zh": {
+        "title": "检查初始损失",
+        "summary": "K 个等概率类别的平均交叉熵是 ln(K)。十类约为 2.303。",
+        "steps": [
+          "给每个样本设置 K 个相同的 logit。",
+          "更新权重前测量平均损失。",
+          "若偏离 ln(K)，检查类别轴和归约方式。"
+        ],
+        "limit": "这里假设单标签、无权重且用自然对数。",
+        "exercise": "将三个 logit 设为零，检查结果是否约为 1.099。"
+      },
+      "ru": {
+        "title": "Проверьте начальную потерю",
+        "summary": "Для K равновероятных классов средняя перекрёстная энтропия равна ln(K). Для десяти это около 2,303.",
+        "steps": [
+          "Задайте K одинаковых логитов на пример.",
+          "Измерьте среднюю потерю до обновления весов.",
+          "При отклонении от ln(K) проверьте ось классов и усреднение."
+        ],
+        "limit": "Расчёт предполагает одну метку, отсутствие весов и натуральный логарифм.",
+        "exercise": "Для трёх нулевых логитов проверьте значение около 1,099."
+      },
+      "fr": {
+        "title": "Vérifier la perte initiale",
+        "summary": "Pour K classes équiprobables, l’entropie croisée moyenne vaut ln(K), soit environ 2,303 pour dix classes.",
+        "steps": [
+          "Fixez K logits identiques par exemple.",
+          "Mesurez la perte moyenne avant la mise à jour des poids.",
+          "Si elle diffère de ln(K), vérifiez l’axe des classes et la réduction."
+        ],
+        "limit": "Le calcul suppose une étiquette unique, sans pondération, et le logarithme naturel.",
+        "exercise": "Vérifiez que trois logits nuls donnent environ 1,099."
+      },
+      "es": {
+        "title": "Comprueba la pérdida inicial",
+        "summary": "Con K clases equiprobables, la entropía cruzada media vale ln(K). Para diez clases da unos 2,303.",
+        "steps": [
+          "Fija K logits iguales por ejemplo.",
+          "Mide la pérdida media antes de actualizar los pesos.",
+          "Si difiere de ln(K), revisa el eje de clases y la reducción."
+        ],
+        "limit": "Se supone una sola etiqueta sin ponderar y logaritmo natural.",
+        "exercise": "Comprueba que tres logits nulos dan unos 1,099."
+      }
+    }
+  },
+  {
+    "id": "overfit-one-batch",
+    "person": "andrej-karpathy",
+    "topic": "Deep Learning",
+    "level": 2,
+    "tools": [
+      {
+        "label": "PyTorch",
+        "url": "https://pytorch.org/"
+      }
+    ],
+    "source": {
+      "title": "A Recipe for Training Neural Networks",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/#2-set-up-the-end-to-end-trainingevaluation-skeleton--get-dumb-baselines:~:text=overfit%20one%20batch",
+      "date": "2019-04-25",
+      "locator": "§2 · overfit one batch",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Thử cho mạng học thuộc vài mẫu trước khi chạy cả tập",
+        "summary": "Nếu mạng đủ lớn còn không nhớ nổi vài mẫu, hãy kiểm tra luồng huấn luyện trước khi chạy cả tập.",
+        "steps": [
+          "Cố định vài mẫu có nhãn nhất quán, tắt bước biến đổi dữ liệu ngẫu nhiên.",
+          "Huấn luyện lặp trên đúng batch đó.",
+          "So từng dự đoán với nhãn. Nếu kẹt, kiểm tra gradient và bước cập nhật."
+        ],
+        "limit": "Học thuộc không đo khả năng xử lý dữ liệu mới.",
+        "exercise": "Dùng hai ảnh khác lớp và theo dõi xác suất nhãn đúng."
+      },
+      "en": {
+        "title": "Overfit one batch",
+        "summary": "If a capable network cannot memorize a few examples, debug training before running the full dataset.",
+        "steps": [
+          "Freeze a few consistently labelled samples and disable augmentation.",
+          "Train repeatedly on that batch.",
+          "Compare each prediction with its label. If stuck, inspect gradients and updates."
+        ],
+        "limit": "Memorization cannot measure generalization.",
+        "exercise": "Track the correct-class probability for two images from different classes."
+      },
+      "zh": {
+        "title": "让网络记住一个批次",
+        "summary": "容量足够的网络若记不住几个样本，应先排查训练流程。",
+        "steps": [
+          "固定几个标签一致的样本，关闭数据增强。",
+          "反复训练这一批。",
+          "逐个核对预测和标签。若停滞，检查梯度和参数更新。"
+        ],
+        "limit": "记住样本不能衡量泛化能力。",
+        "exercise": "跟踪两张不同类别图片的正确类别概率。"
+      },
+      "ru": {
+        "title": "Переобучите сеть на одном батче",
+        "summary": "Если достаточно мощная сеть не запоминает несколько примеров, проверьте обучение до полного запуска.",
+        "steps": [
+          "Зафиксируйте несколько непротиворечивых примеров и отключите аугментацию.",
+          "Повторяйте обучение на этом батче.",
+          "Сверяйте прогнозы с метками. При застое проверьте градиенты и обновления."
+        ],
+        "limit": "Запоминание не измеряет обобщение.",
+        "exercise": "Отследите вероятность верной метки для двух изображений разных классов."
+      },
+      "fr": {
+        "title": "Surapprendre un seul lot",
+        "summary": "Si un réseau assez grand ne mémorise pas quelques exemples, vérifiez l’entraînement avant de tout lancer.",
+        "steps": [
+          "Fixez quelques exemples aux étiquettes cohérentes et désactivez l’augmentation.",
+          "Répétez l’entraînement sur ce lot.",
+          "Comparez chaque prédiction à son étiquette. En cas de blocage, vérifiez gradients et mises à jour."
+        ],
+        "limit": "La mémorisation ne mesure pas la généralisation.",
+        "exercise": "Suivez la probabilité de la bonne classe sur deux images de classes différentes."
+      },
+      "es": {
+        "title": "Sobreajusta un solo lote",
+        "summary": "Si una red con capacidad suficiente no memoriza unos pocos ejemplos, depura el entrenamiento antes de usar todos los datos.",
+        "steps": [
+          "Fija unas muestras con etiquetas coherentes y desactiva el aumento de datos.",
+          "Entrena repetidamente con ese lote.",
+          "Compara cada predicción con su etiqueta. Si se estanca, revisa gradientes y actualizaciones."
+        ],
+        "limit": "Memorizar no mide la generalización.",
+        "exercise": "Sigue la probabilidad de acierto en dos imágenes de clases distintas."
+      }
+    }
+  },
+  {
+    "id": "visualize-predictions",
+    "person": "andrej-karpathy",
+    "topic": "Deep Learning",
+    "level": 2,
+    "tools": [
+      {
+        "label": "PyTorch",
+        "url": "https://pytorch.org/"
+      },
+      {
+        "label": "Matplotlib",
+        "url": "https://matplotlib.org/"
+      }
+    ],
+    "source": {
+      "title": "A Recipe for Training Neural Networks",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/#2-set-up-the-end-to-end-trainingevaluation-skeleton--get-dumb-baselines:~:text=visualize%20prediction%20dynamics",
+      "date": "2019-04-25",
+      "locator": "§2 · visualize prediction dynamics",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Loss giảm nhưng mô hình vẫn đoán sai ở đâu?",
+        "summary": "Ngay cả khi loss trung bình giảm, mô hình vẫn có thể liên tục đổi ý giữa hai lớp trên cùng một ảnh.",
+        "steps": [
+          "Chọn một batch kiểm định cố định.",
+          "Lưu xác suất dự đoán ở mỗi epoch với cùng chế độ đánh giá.",
+          "Vẽ từng đường và xem lại mẫu dao động mạnh."
+        ],
+        "limit": "Đừng tinh chỉnh trên tập kiểm tra cuối cùng.",
+        "exercise": "Tìm một ảnh mà nhãn dự đoán đổi ít nhất hai lần."
+      },
+      "en": {
+        "title": "Watch the same examples",
+        "summary": "An improving mean loss can hide a prediction that keeps flipping between classes.",
+        "steps": [
+          "Freeze a validation batch.",
+          "Save probabilities each epoch in the same evaluation mode.",
+          "Plot each trajectory and inspect unstable examples."
+        ],
+        "limit": "Keep final test data out of tuning.",
+        "exercise": "Find an image whose predicted class changes twice."
+      },
+      "zh": {
+        "title": "持续观察同一组样本",
+        "summary": "平均损失下降时，个别预测仍可能在两个类别间反复跳动。",
+        "steps": [
+          "固定一个验证批次。",
+          "每轮用相同评估模式记录概率。",
+          "逐条画曲线，查看波动大的样本。"
+        ],
+        "limit": "不要用最终测试集调参。",
+        "exercise": "找一张预测类别至少改变两次的图片。"
+      },
+      "ru": {
+        "title": "Следите за одними примерами",
+        "summary": "Средняя потеря снижается, а отдельный прогноз может метаться между классами.",
+        "steps": [
+          "Зафиксируйте батч для валидации.",
+          "Сохраняйте вероятности каждую эпоху в одном режиме оценки.",
+          "Постройте графики и изучите нестабильные примеры."
+        ],
+        "limit": "Не настраивайте модель на финальном тесте.",
+        "exercise": "Найдите изображение, у которого прогноз менялся дважды."
+      },
+      "fr": {
+        "title": "Suivre les mêmes exemples",
+        "summary": "La baisse de la perte moyenne peut masquer une prédiction qui oscille entre deux classes.",
+        "steps": [
+          "Fixez un lot de validation.",
+          "À chaque époque, enregistrez les probabilités dans le même mode d’évaluation.",
+          "Tracez chaque courbe et examinez les cas instables."
+        ],
+        "limit": "Réservez le test final à l’évaluation.",
+        "exercise": "Trouvez une image dont la classe prédite change deux fois."
+      },
+      "es": {
+        "title": "Sigue los mismos ejemplos",
+        "summary": "Una pérdida media decreciente puede ocultar predicciones que oscilan entre dos clases.",
+        "steps": [
+          "Fija un lote de validación.",
+          "En cada época guarda probabilidades en el mismo modo de evaluación.",
+          "Traza cada curva y revisa los casos inestables."
+        ],
+        "limit": "No ajustes con el conjunto de prueba final.",
+        "exercise": "Busca una imagen cuya predicción cambie dos veces."
+      }
+    }
+  },
+  {
+    "id": "repo-map",
+    "person": "ryan-lopopolo",
+    "topic": "AI Agents",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Codex",
+        "url": "https://github.com/openai/codex"
+      },
+      {
+        "label": "AGENTS.md",
+        "url": "https://agents.md/"
+      }
+    ],
+    "source": {
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering/#we-made-repository-knowledge-the-system-of-record",
+      "date": "2026-02-11",
+      "locator": "We made repository knowledge the system of record · AGENTS.md",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Dẫn agent đến đúng tài liệu bằng AGENTS.md",
+        "summary": "Agent mới vào repo cần biết đọc gì trước. Giữ quy tắc chung trong AGENTS.md và dẫn đến tài liệu chuyên sâu.",
+        "steps": [
+          "Ghi lệnh chạy và kiểm thử ở đầu AGENTS.md.",
+          "Tách quyết định kiến trúc và hướng dẫn theo thư mục.",
+          "Gắn link kèm một dòng nói khi nào cần đọc."
+        ],
+        "limit": "Để quy tắc bắt buộc ở nơi agent luôn thấy.",
+        "exercise": "Nhờ một phiên mới tìm cách chạy test mà không hỏi lại."
+      },
+      "en": {
+        "title": "Make AGENTS.md a map",
+        "summary": "A new agent needs a starting point. Keep global rules at the entrance and link to deeper guides.",
+        "steps": [
+          "Lead AGENTS.md with run and test commands.",
+          "Separate architecture decisions from directory guides.",
+          "Label each link with when to read it."
+        ],
+        "limit": "Keep mandatory rules visible on every run.",
+        "exercise": "Ask a fresh session to locate the test command unaided."
+      },
+      "zh": {
+        "title": "把 AGENTS.md 写成目录",
+        "summary": "新智能体需要入口。首页列全局规则，细节用链接展开。",
+        "steps": [
+          "开头给出运行和测试命令。",
+          "将架构决策与目录指南分开。",
+          "注明每个链接的阅读时机。"
+        ],
+        "limit": "确保每次都能看到强制规则。",
+        "exercise": "开个新会话，试试能否独立找到测试命令。"
+      },
+      "ru": {
+        "title": "Сделайте AGENTS.md картой",
+        "summary": "Новому агенту нужна точка входа. Оставьте общие правила в начале и дайте ссылки на детали.",
+        "steps": [
+          "Начните AGENTS.md с команд запуска и тестов.",
+          "Отделите архитектурные решения от инструкций по каталогам.",
+          "Укажите, когда читать каждый документ."
+        ],
+        "limit": "Обязательные правила должны быть видны при каждом запуске.",
+        "exercise": "Попросите новую сессию найти команду тестов без подсказок."
+      },
+      "fr": {
+        "title": "Faire d’AGENTS.md un sommaire",
+        "summary": "Un agent qui découvre un dépôt a besoin de repères. Gardez les règles communes en tête et liez les guides détaillés.",
+        "steps": [
+          "Ouvrez AGENTS.md avec les commandes de lancement et de test.",
+          "Séparez décisions d’architecture et guides par dossier.",
+          "Précisez quand suivre chaque lien."
+        ],
+        "limit": "Gardez les règles obligatoires visibles à chaque lancement.",
+        "exercise": "Demandez à une nouvelle session de trouver seule la commande de test."
+      },
+      "es": {
+        "title": "Usa AGENTS.md como mapa",
+        "summary": "Un agente nuevo necesita una entrada. Deja las reglas generales al principio y enlaza las guías detalladas.",
+        "steps": [
+          "Abre AGENTS.md con comandos de ejecución y pruebas.",
+          "Separa decisiones de arquitectura y guías por carpeta.",
+          "Explica cuándo abrir cada enlace."
+        ],
+        "limit": "Mantén las reglas obligatorias visibles en cada sesión.",
+        "exercise": "Pide a una sesión nueva que encuentre sola el comando de pruebas."
+      }
+    }
+  },
+  {
+    "id": "browser-feedback",
+    "person": "ryan-lopopolo",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Codex",
+        "url": "https://github.com/openai/codex"
+      },
+      {
+        "label": "Chrome DevTools Protocol",
+        "url": "https://chromedevtools.github.io/devtools-protocol/"
+      },
+      {
+        "label": "Git worktree",
+        "url": "https://git-scm.com/docs/git-worktree"
+      }
+    ],
+    "source": {
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering/#increasing-application-legibility",
+      "date": "2026-02-11",
+      "locator": "Increasing application legibility · Chrome DevTools Protocol",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Cho Codex mở trình duyệt và tái hiện lỗi giao diện",
+        "summary": "Để Codex tự tái hiện lỗi, cho nó mở bản chạy riêng và đọc cả ảnh màn hình lẫn cấu trúc DOM.",
+        "steps": [
+          "Khởi chạy ứng dụng riêng cho từng worktree.",
+          "Ghi thao tác gây lỗi, ảnh và trạng thái DOM.",
+          "Sửa rồi chạy lại đúng thao tác để so sánh."
+        ],
+        "limit": "Dùng tài khoản thử và dữ liệu giả.",
+        "exercise": "Tái hiện nút bị che ở màn hình rộng 360 px."
+      },
+      "en": {
+        "title": "Let the agent see the UI bug",
+        "summary": "Give Codex an isolated app instance, screenshots and DOM access so it can reproduce a bug.",
+        "steps": [
+          "Boot one instance per worktree.",
+          "Capture the failing interaction, screenshot and DOM state.",
+          "Apply the fix and replay the same interaction."
+        ],
+        "limit": "Use test accounts and synthetic data.",
+        "exercise": "Reproduce a hidden button at 360 px width."
+      },
+      "zh": {
+        "title": "让智能体看到界面缺陷",
+        "summary": "让 Codex 访问独立应用实例、截图和 DOM 来复现问题。",
+        "steps": [
+          "每个工作树启动一个实例。",
+          "记录出错操作、截图及 DOM 状态。",
+          "修复后重复相同操作并比较。"
+        ],
+        "limit": "使用测试账号和模拟数据。",
+        "exercise": "在 360 像素宽的视口复现按钮遮挡。"
+      },
+      "ru": {
+        "title": "Покажите агенту сбой интерфейса",
+        "summary": "Дайте Codex отдельную копию приложения, снимки экрана и доступ к DOM для воспроизведения ошибки.",
+        "steps": [
+          "Запустите экземпляр на каждое рабочее дерево.",
+          "Запишите действие, снимок и состояние DOM при сбое.",
+          "Исправьте и повторите действие."
+        ],
+        "limit": "Используйте тестовые аккаунты и вымышленные данные.",
+        "exercise": "Воспроизведите перекрытие кнопки при ширине 360 пикселей."
+      },
+      "fr": {
+        "title": "Montrer le bug visuel à l’agent",
+        "summary": "Donnez à Codex une instance isolée, des captures et accès au DOM pour reproduire le bug.",
+        "steps": [
+          "Lancez une instance par worktree.",
+          "Enregistrez le geste, la capture et l’état du DOM au moment du problème.",
+          "Corrigez puis rejouez le même geste."
+        ],
+        "limit": "Utilisez des comptes de test et des données fictives.",
+        "exercise": "Reproduisez un bouton masqué à 360 px de largeur."
+      },
+      "es": {
+        "title": "Muestra el fallo visual al agente",
+        "summary": "Dale a Codex una instancia aislada, capturas y acceso al DOM para reproducir el fallo.",
+        "steps": [
+          "Inicia una instancia por worktree.",
+          "Registra la acción fallida, una captura y el estado del DOM.",
+          "Corrige y repite la misma acción."
+        ],
+        "limit": "Usa cuentas de prueba y datos ficticios.",
+        "exercise": "Reproduce un botón oculto a 360 px de ancho."
+      }
+    }
+  },
+  {
+    "id": "architecture-lints",
+    "person": "ryan-lopopolo",
+    "topic": "AI Agents",
+    "level": 3,
+    "tools": [
+      {
+        "label": "ESLint",
+        "url": "https://eslint.org/docs/latest/rules/no-restricted-imports"
+      },
+      {
+        "label": "Codex",
+        "url": "https://github.com/openai/codex"
+      }
+    ],
+    "source": {
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering/#enforcing-architecture-and-taste",
+      "date": "2026-02-11",
+      "locator": "Enforcing architecture and taste · custom linters",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Chặn UI gọi thẳng vào cơ sở dữ liệu bằng lint",
+        "summary": "Nếu UI thường xuyên gọi thẳng cơ sở dữ liệu, hãy biến quy tắc phụ thuộc thành một phép kiểm tự động.",
+        "steps": [
+          "Vẽ hướng phụ thuộc được phép giữa các tầng.",
+          "Viết luật lint bắt một import bị cấm.",
+          "Trong thông báo lỗi, chỉ rõ API nên dùng thay thế."
+        ],
+        "limit": "Luật phụ thuộc không kiểm tra được logic nghiệp vụ.",
+        "exercise": "Tạo hai ví dụ import đúng và sai, chạy cả hai trong CI."
+      },
+      "en": {
+        "title": "Lint architectural boundaries",
+        "summary": "If UI code keeps calling the database directly, automate the dependency check.",
+        "steps": [
+          "Draw allowed dependency directions between layers.",
+          "Write a lint rule for one forbidden import.",
+          "Point to the permitted API in the error message."
+        ],
+        "limit": "Dependency rules cannot validate business logic.",
+        "exercise": "Run one allowed and one forbidden import in CI."
+      },
+      "zh": {
+        "title": "用静态检查守住分层",
+        "summary": "如果界面代码总是直连数据库，就自动检查依赖方向。",
+        "steps": [
+          "画出各层允许的依赖方向。",
+          "写一条规则捕获违规导入。",
+          "在报错中指出应使用的 API。"
+        ],
+        "limit": "依赖规则无法验证业务逻辑。",
+        "exercise": "在 CI 中测试一个合规和一个违规的导入。"
+      },
+      "ru": {
+        "title": "Проверяйте границы слоёв линтером",
+        "summary": "Если интерфейс обращается прямо к базе, автоматизируйте проверку зависимостей.",
+        "steps": [
+          "Нарисуйте разрешённые направления зависимостей.",
+          "Напишите правило для одного запрещённого импорта.",
+          "Укажите разрешённый API в сообщении об ошибке."
+        ],
+        "limit": "Зависимости не отражают корректность бизнес-логики.",
+        "exercise": "Проверьте в CI разрешённый и запрещённый импорт."
+      },
+      "fr": {
+        "title": "Vérifier les dépendances avec un linter",
+        "summary": "Si l’interface appelle souvent la base en direct, automatisez le contrôle des dépendances.",
+        "steps": [
+          "Dessinez les directions autorisées entre couches.",
+          "Créez une règle détectant un import interdit.",
+          "Indiquez l’API permise dans le message d’erreur."
+        ],
+        "limit": "Ces règles ne valident pas la logique métier.",
+        "exercise": "Testez en CI un import permis et un interdit."
+      },
+      "es": {
+        "title": "Valida las capas con un linter",
+        "summary": "Si la interfaz accede directamente a la base de datos, automatiza la comprobación de dependencias.",
+        "steps": [
+          "Dibuja las direcciones permitidas entre capas.",
+          "Crea una regla para detectar una importación prohibida.",
+          "Indica la API permitida en el mensaje de error."
+        ],
+        "limit": "Estas reglas no validan la lógica de negocio.",
+        "exercise": "Prueba en CI una importación válida y otra prohibida."
+      }
+    }
+  },
+  {
+    "id": "doc-gardening",
+    "person": "ryan-lopopolo",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Codex",
+        "url": "https://github.com/openai/codex"
+      },
+      {
+        "label": "AGENTS.md",
+        "url": "https://agents.md/"
+      }
+    ],
+    "source": {
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering/#we-made-repository-knowledge-the-system-of-record:~:text=doc-gardening",
+      "date": "2026-02-11",
+      "locator": "We made repository knowledge the system of record · doc-gardening",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Phát hiện hướng dẫn đã lỗi thời dù link vẫn mở được",
+        "summary": "Một link vẫn mở được dù lệnh bên trong đã đổi tên. Định kỳ so hướng dẫn với mã hiện tại.",
+        "steps": [
+          "Kiểm tra link tự động trong CI.",
+          "Theo lịch, đối chiếu ví dụ với lệnh và API thật.",
+          "Mở PR nhỏ kèm bằng chứng cho từng chỗ lệch."
+        ],
+        "limit": "Cần người duyệt nếu tài liệu mô tả tính năng chưa phát hành.",
+        "exercise": "Tìm một cờ CLI cũ và xác minh bằng --help."
+      },
+      "en": {
+        "title": "Catch stale docs",
+        "summary": "A link can work while the command it describes has changed. Compare docs with current code periodically.",
+        "steps": [
+          "Check links in CI.",
+          "Schedule checks of examples against actual commands and APIs.",
+          "Open small correction PRs with evidence."
+        ],
+        "limit": "Ask for review when docs describe unreleased features.",
+        "exercise": "Check an old CLI flag against --help."
+      },
+      "zh": {
+        "title": "发现过时文档",
+        "summary": "链接能打开，命令却可能已经改名。定期对照现有代码。",
+        "steps": [
+          "在 CI 中检查链接。",
+          "定期核对示例与真实命令和 API。",
+          "提交小型修订 PR，附上证据。"
+        ],
+        "limit": "涉及未发布功能时请人复核。",
+        "exercise": "用 --help 核对一个旧命令行选项。"
+      },
+      "ru": {
+        "title": "Находите устаревшие инструкции",
+        "summary": "Ссылка может работать, хотя команда уже переименована. Периодически сверяйте документацию с кодом.",
+        "steps": [
+          "Проверяйте ссылки в CI.",
+          "По расписанию сравнивайте примеры с командами и API.",
+          "Открывайте небольшие PR с доказательствами."
+        ],
+        "limit": "Описание будущих функций требует проверки человеком.",
+        "exercise": "Сверьте старый флаг CLI с --help."
+      },
+      "fr": {
+        "title": "Repérer les guides périmés",
+        "summary": "Un lien reste valide même quand la commande change de nom. Comparez régulièrement la documentation au code.",
+        "steps": [
+          "Vérifiez les liens en CI.",
+          "Planifiez la comparaison des exemples avec les commandes et API réelles.",
+          "Ouvrez de petites PR avec preuves à l’appui."
+        ],
+        "limit": "Faites relire les passages sur les fonctions à venir.",
+        "exercise": "Vérifiez une ancienne option CLI avec --help."
+      },
+      "es": {
+        "title": "Detecta documentación obsoleta",
+        "summary": "Un enlace puede funcionar aunque el comando haya cambiado de nombre. Contrasta la documentación con el código.",
+        "steps": [
+          "Verifica enlaces en CI.",
+          "Programa comparaciones de ejemplos con comandos y API reales.",
+          "Abre PR pequeñas con pruebas de cada discrepancia."
+        ],
+        "limit": "Pide revisión para funciones aún sin publicar.",
+        "exercise": "Contrasta una opción antigua de CLI con --help."
+      }
+    }
+  },
+  {
+    "id": "plan-first",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Thread Reader",
+        "url": "https://threadreaderapp.com/thread/2007179832300581177.html#tweet_7"
+      }
+    ],
+    "source": {
+      "title": "How I use Claude Code · @bcherny",
+      "url": "https://x.com/bcherny/status/2007179845336527000",
+      "date": "2026-01-02",
+      "locator": "@bcherny · 6/13 · Plan mode",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Chốt cách kiểm tra với Claude trước khi sửa mã",
+        "summary": "Cherny thường trao đổi trong Plan mode cho đến khi cách làm đủ rõ để bắt đầu một PR.",
+        "steps": [
+          "Mô tả kết quả mong đợi và phần cần giữ nguyên.",
+          "Yêu cầu Claude liệt kê thay đổi và cách kiểm tra.",
+          "Sửa giả định sai trong kế hoạch rồi mới cho sửa mã."
+        ],
+        "limit": "Khi phát hiện ràng buộc mới, xem lại kế hoạch.",
+        "exercise": "Lập kế hoạch thêm chế độ tối mà vẫn giữ giao diện in."
+      },
+      "en": {
+        "title": "Plan before editing",
+        "summary": "Cherny iterates in Plan mode until the approach is clear enough for a PR.",
+        "steps": [
+          "Define the result and what must stay unchanged.",
+          "Ask Claude to list changes and checks.",
+          "Correct assumptions before allowing edits."
+        ],
+        "limit": "Revisit the plan when new constraints emerge.",
+        "exercise": "Plan dark mode while preserving print styles."
+      },
+      "zh": {
+        "title": "改代码前先定计划",
+        "summary": "Cherny 会在计划模式中反复讨论，直到 PR 的方案清晰。",
+        "steps": [
+          "说明目标和必须保持不变的部分。",
+          "让 Claude 列出改动和检查方法。",
+          "纠正错误假设后再开始编辑。"
+        ],
+        "limit": "出现新约束时重新审视计划。",
+        "exercise": "规划深色模式，同时保留打印样式。"
+      },
+      "ru": {
+        "title": "Сначала согласуйте план",
+        "summary": "Черни обсуждает подход в режиме планирования, пока не станет понятно, как подготовить PR.",
+        "steps": [
+          "Опишите результат и то, что должно остаться прежним.",
+          "Попросите Claude перечислить изменения и проверки.",
+          "Исправьте неверные предположения до редактирования."
+        ],
+        "limit": "При новых ограничениях пересмотрите план.",
+        "exercise": "Спланируйте тёмную тему с сохранением стилей печати."
+      },
+      "fr": {
+        "title": "Planifier avant de modifier",
+        "summary": "Cherny affine son approche en mode Plan avant de lancer une PR.",
+        "steps": [
+          "Décrivez le résultat et les éléments à préserver.",
+          "Demandez à Claude de lister modifications et vérifications.",
+          "Corrigez les hypothèses avant d’autoriser les modifications."
+        ],
+        "limit": "Réexaminez le plan si de nouvelles contraintes apparaissent.",
+        "exercise": "Prévoyez un mode sombre en préservant les styles d’impression."
+      },
+      "es": {
+        "title": "Planifica antes de editar",
+        "summary": "Cherny afina la propuesta en modo Plan hasta tener claro cómo preparar la PR.",
+        "steps": [
+          "Define el resultado y lo que debe quedar intacto.",
+          "Pide a Claude una lista de cambios y pruebas.",
+          "Corrige supuestos antes de autorizar la edición."
+        ],
+        "limit": "Revisa el plan ante nuevas restricciones.",
+        "exercise": "Planifica un modo oscuro conservando los estilos de impresión."
+      }
+    }
+  },
+  {
+    "id": "parallel-worktrees",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Git worktree",
+        "url": "https://git-scm.com/docs/git-worktree"
+      },
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Thread Reader",
+        "url": "https://threadreaderapp.com/thread/2017742741636321619#tweet_2"
+      }
+    ],
+    "source": {
+      "title": "Claude Code team tips · @bcherny",
+      "url": "https://x.com/bcherny/status/2017742743125299476",
+      "date": "2026-01-31",
+      "locator": "@bcherny · Team tips · 1/10 · Parallel work",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Chạy nhiều phiên Claude mà không ghi đè mã của nhau",
+        "summary": "Đội Claude Code dùng Git worktree để các phiên không ghi đè lên nhau. Cherny cho biết anh dùng nhiều bản checkout riêng.",
+        "steps": [
+          "Chọn hai việc độc lập.",
+          "Tạo một nhánh và thư mục làm việc cho từng phiên.",
+          "Chạy test riêng, sau đó kiểm tra lại khi tích hợp."
+        ],
+        "limit": "Các phiên vẫn có thể đụng cổng mạng hoặc cơ sở dữ liệu.",
+        "exercise": "Tách việc sửa CSS và viết tài liệu, kiểm tra bằng git worktree list."
+      },
+      "en": {
+        "title": "Isolate parallel Claude sessions",
+        "summary": "The Claude Code team uses Git worktrees to avoid overwrites. Cherny says he personally uses separate checkouts.",
+        "steps": [
+          "Pick two independent tasks.",
+          "Give each session a branch and working directory.",
+          "Test each change and retest after integration."
+        ],
+        "limit": "Sessions may still share ports or databases.",
+        "exercise": "Separate CSS fixes and documentation, then run git worktree list."
+      },
+      "zh": {
+        "title": "隔离并行的 Claude 会话",
+        "summary": "Claude Code 团队使用 Git 工作树避免相互覆盖。Cherny 本人使用多个独立检出目录。",
+        "steps": [
+          "选择两项独立工作。",
+          "每个会话分配单独的分支和工作目录。",
+          "分别测试，合并后再测。"
+        ],
+        "limit": "仍可能共用端口或数据库。",
+        "exercise": "分开处理 CSS 和文档，用 git worktree list 检查。"
+      },
+      "ru": {
+        "title": "Изолируйте параллельные сеансы Claude",
+        "summary": "Команда Claude Code использует рабочие деревья Git, а сам Черни предпочитает отдельные копии репозитория.",
+        "steps": [
+          "Выберите две независимые задачи.",
+          "Выделите сеансу ветку и каталог.",
+          "Тестируйте по отдельности и после интеграции."
+        ],
+        "limit": "Порты и базы данных могут остаться общими.",
+        "exercise": "Разделите правку CSS и документацию, запустите git worktree list."
+      },
+      "fr": {
+        "title": "Isoler les sessions Claude parallèles",
+        "summary": "L’équipe Claude Code utilise des worktrees Git pour éviter les écrasements. Cherny préfère des copies de travail distinctes.",
+        "steps": [
+          "Choisissez deux tâches indépendantes.",
+          "Donnez à chaque session une branche et un dossier.",
+          "Testez séparément puis après intégration."
+        ],
+        "limit": "Les ports et bases peuvent rester partagés.",
+        "exercise": "Séparez CSS et documentation puis lancez git worktree list."
+      },
+      "es": {
+        "title": "Aísla sesiones paralelas de Claude",
+        "summary": "El equipo de Claude Code usa worktrees de Git para evitar sobrescrituras. Cherny prefiere copias de trabajo independientes.",
+        "steps": [
+          "Elige dos tareas independientes.",
+          "Asigna rama y directorio a cada sesión.",
+          "Prueba cada cambio y repite tras integrarlos."
+        ],
+        "limit": "Pueden compartir puertos o bases de datos.",
+        "exercise": "Separa CSS y documentación y ejecuta git worktree list."
+      }
+    }
+  },
+  {
+    "id": "shared-claude-md",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Thread Reader",
+        "url": "https://threadreaderapp.com/thread/2007179832300581177.html#tweet_5"
+      }
+    ],
+    "source": {
+      "title": "How I use Claude Code · @bcherny",
+      "url": "https://x.com/bcherny/status/2007179840848597422",
+      "date": "2026-01-02",
+      "locator": "@bcherny · 4–5/13 · Shared CLAUDE.md",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Ghi lỗi vào CLAUDE.md để phiên sau tránh lặp lại",
+        "summary": "Đội của Cherny cập nhật một tệp chung trong Git để phiên sau biết cách tránh lỗi đã gặp.",
+        "steps": [
+          "Chọn một lỗi thường gặp khi duyệt mã.",
+          "Thêm quy tắc ngắn kèm ví dụ đúng vào CLAUDE.md.",
+          "Duyệt cùng PR và thử lại trong phiên mới."
+        ],
+        "limit": "Bỏ quy tắc cũ khi quy ước của dự án thay đổi.",
+        "exercise": "Ghi rõ lệnh test nên chạy trước khi mở PR."
+      },
+      "en": {
+        "title": "Record recurring mistakes in CLAUDE.md",
+        "summary": "Cherny’s team maintains one shared file in Git so future sessions can avoid known mistakes.",
+        "steps": [
+          "Pick a repeated review finding.",
+          "Add a short rule and a correct example to CLAUDE.md.",
+          "Review it in the PR and retry in a fresh session."
+        ],
+        "limit": "Remove stale rules when conventions change.",
+        "exercise": "Document the test command to run before opening a PR."
+      },
+      "zh": {
+        "title": "把常犯错误写进 CLAUDE.md",
+        "summary": "Cherny 的团队在 Git 中维护共享文件，帮助后续会话避开已知错误。",
+        "steps": [
+          "选一条反复出现的评审意见。",
+          "在 CLAUDE.md 中加入简短规则和正确示例。",
+          "随 PR 一起评审，再开新会话验证。"
+        ],
+        "limit": "项目约定改变后移除旧规则。",
+        "exercise": "记录发起 PR 前要运行的测试命令。"
+      },
+      "ru": {
+        "title": "Заносите частые ошибки в CLAUDE.md",
+        "summary": "Команда Черни ведёт общий файл в Git, чтобы новые сеансы избегали знакомых ошибок.",
+        "steps": [
+          "Выберите повторяющееся замечание на ревью.",
+          "Добавьте в CLAUDE.md правило с верным примером.",
+          "Проверьте в PR и повторите в новом сеансе."
+        ],
+        "limit": "Удаляйте устаревшие правила при смене соглашений.",
+        "exercise": "Запишите команду тестов перед открытием PR."
+      },
+      "fr": {
+        "title": "Consigner les erreurs dans CLAUDE.md",
+        "summary": "L’équipe de Cherny tient un fichier commun dans Git pour éviter de répéter les erreurs.",
+        "steps": [
+          "Relevez une remarque récurrente en revue.",
+          "Ajoutez une règle et un exemple correct dans CLAUDE.md.",
+          "Relisez dans la PR et testez en session neuve."
+        ],
+        "limit": "Retirez les règles périmées quand les conventions évoluent.",
+        "exercise": "Indiquez la commande de test à lancer avant une PR."
+      },
+      "es": {
+        "title": "Anota errores frecuentes en CLAUDE.md",
+        "summary": "El equipo de Cherny mantiene un archivo en Git para evitar repetir errores.",
+        "steps": [
+          "Elige una observación recurrente en revisiones.",
+          "Añade una regla breve y un ejemplo correcto en CLAUDE.md.",
+          "Revísala en la PR y prueba en una sesión nueva."
+        ],
+        "limit": "Retira reglas obsoletas cuando cambien las convenciones.",
+        "exercise": "Documenta el comando de pruebas previo a la PR."
+      }
+    }
+  },
+  {
+    "id": "verify-code",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Thread Reader",
+        "url": "https://threadreaderapp.com/thread/2007179832300581177.html#tweet_14"
+      }
+    ],
+    "source": {
+      "title": "How I use Claude Code · @bcherny",
+      "url": "https://x.com/bcherny/status/2007179861115511237",
+      "date": "2026-01-02",
+      "locator": "@bcherny · 13/13 · Verification",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Cho Claude tự mở trình duyệt để kiểm tra bản sửa",
+        "summary": "Giao cho agent một cách kiểm tra cụ thể. Cherny dùng trình duyệt để kiểm tra thay đổi giao diện.",
+        "steps": [
+          "Mô tả đầu vào và kết quả phải thấy.",
+          "Cho Claude chạy lệnh kiểm thử hoặc thao tác trên trình duyệt.",
+          "Đọc kết quả, sửa lỗi và chạy lại cùng phép thử."
+        ],
+        "limit": "Chưa chạy được phép thử thì ghi rõ chưa xác minh.",
+        "exercise": "Kiểm tra ô tìm kiếm rỗng có xóa kết quả cũ không."
+      },
+      "en": {
+        "title": "Give Claude a verification loop",
+        "summary": "Define a way for the agent to detect failure. Cherny uses a browser for UI changes.",
+        "steps": [
+          "Describe the input and expected result.",
+          "Have Claude run a test command or browser interaction.",
+          "Read the result, fix and repeat the same check."
+        ],
+        "limit": "Mark checks that could not run as unverified.",
+        "exercise": "Test whether clearing search removes old results."
+      },
+      "zh": {
+        "title": "让 Claude 自行验证修复",
+        "summary": "让智能体知道怎样判断失败。Cherny 用浏览器检查界面改动。",
+        "steps": [
+          "说明输入和预期结果。",
+          "让 Claude 运行测试命令或操作浏览器。",
+          "读取结果，修复后重复相同检查。"
+        ],
+        "limit": "未能执行的检查应标为未验证。",
+        "exercise": "测试清空搜索框后旧结果是否消失。"
+      },
+      "ru": {
+        "title": "Дайте Claude способ проверить правку",
+        "summary": "Задайте агенту критерий сбоя. Черни проверяет изменения интерфейса в браузере.",
+        "steps": [
+          "Опишите ввод и ожидаемый результат.",
+          "Поручите Claude запустить тест или выполнить действие в браузере.",
+          "Изучите результат, исправьте и повторите проверку."
+        ],
+        "limit": "Отметьте невыполненные проверки явно.",
+        "exercise": "Проверьте, исчезают ли результаты при очистке поиска."
+      },
+      "fr": {
+        "title": "Permettre à Claude de vérifier la correction",
+        "summary": "Donnez à l’agent un moyen de détecter un échec. Cherny vérifie l’interface dans un navigateur.",
+        "steps": [
+          "Précisez l’entrée et le résultat attendu.",
+          "Faites exécuter un test ou une action dans le navigateur.",
+          "Lisez le résultat, corrigez et répétez le contrôle."
+        ],
+        "limit": "Indiquez les vérifications impossibles à exécuter.",
+        "exercise": "Vérifiez si vider la recherche efface les anciens résultats."
+      },
+      "es": {
+        "title": "Deja que Claude verifique la corrección",
+        "summary": "Define cómo detectar fallos. Cherny usa un navegador para cambios de interfaz.",
+        "steps": [
+          "Describe la entrada y el resultado esperado.",
+          "Pide a Claude una prueba o acción en el navegador.",
+          "Lee el resultado, corrige y repite la comprobación."
+        ],
+        "limit": "Marca como pendientes las pruebas que no se pudieron ejecutar.",
+        "exercise": "Comprueba si vaciar la búsqueda elimina resultados anteriores."
+      }
+    }
+  },
+  {
+    "id": "premium-first",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Tesla Master Plans",
+        "url": "https://www.tesla.com/master-plans"
+      }
+    ],
+    "source": {
+      "title": "The Secret Tesla Motors Master Plan",
+      "url": "https://www.tesla.com/secret-master-plan#:~:text=The%20strategy%20of%20Tesla",
+      "date": "2006-08-02",
+      "locator": "2006 · Paragraph beginning “Well, the answers are no”",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Vì sao Tesla làm xe thể thao trước xe phổ thông?",
+        "summary": "Khi chi phí sản xuất ban đầu còn cao, Tesla chọn xe thể thao cho nhóm khách sẵn sàng trả thêm rồi mới hướng tới xe phổ thông.",
+        "steps": [
+          "Ước tính giá thành khi chỉ sản xuất một lô nhỏ.",
+          "Tìm nhóm khách coi một lợi ích cụ thể là đáng trả thêm.",
+          "Xác định chi phí nào cần giảm để đời sau có giá dễ tiếp cận hơn."
+        ],
+        "limit": "Khách mua bản đắt tiền chưa chứng minh nhu cầu đại chúng.",
+        "exercise": "Chọn một sản phẩm và ghi mức giá mục tiêu cho hai thế hệ."
+      },
+      "en": {
+        "title": "Start with a premium market",
+        "summary": "Facing high initial costs, Tesla chose a sports car for buyers willing to pay more, then aimed for broader markets.",
+        "steps": [
+          "Estimate unit cost for a small batch.",
+          "Identify buyers who value a specific benefit enough to pay extra.",
+          "Find costs to reduce for a more affordable next model."
+        ],
+        "limit": "Premium sales alone cannot prove mass demand.",
+        "exercise": "Set target prices for two generations of one product."
+      },
+      "zh": {
+        "title": "先服务高端市场",
+        "summary": "初期成本较高时，特斯拉先为愿意多付钱的客户生产跑车，再面向大众市场。",
+        "steps": [
+          "估算小批量生产的单位成本。",
+          "找到愿为某项具体优势付费的客户。",
+          "确定下一代产品降价需要削减哪些成本。"
+        ],
+        "limit": "高端销量不能证明大众需求。",
+        "exercise": "给同一产品的两代版本设定目标价。"
+      },
+      "ru": {
+        "title": "Начните с премиального сегмента",
+        "summary": "Из-за высокой себестоимости Tesla начала со спорткара для готовых платить больше покупателей, затем нацелилась на массовый рынок.",
+        "steps": [
+          "Оцените себестоимость единицы в малой партии.",
+          "Найдите тех, кто доплатит за конкретное преимущество.",
+          "Определите, какие расходы сократить для следующей модели."
+        ],
+        "limit": "Продажи дорогой версии не доказывают массовый спрос.",
+        "exercise": "Назначьте целевые цены для двух поколений продукта."
+      },
+      "fr": {
+        "title": "Commencer par le haut de gamme",
+        "summary": "Face aux coûts initiaux élevés, Tesla a choisi une sportive destinée aux acheteurs prêts à payer davantage, avant de viser un public plus large.",
+        "steps": [
+          "Estimez le coût unitaire en petite série.",
+          "Identifiez qui paierait plus pour un avantage précis.",
+          "Repérez les coûts à réduire pour rendre le modèle suivant plus accessible."
+        ],
+        "limit": "Les ventes haut de gamme ne prouvent pas la demande du grand public.",
+        "exercise": "Fixez un prix cible pour deux générations du même produit."
+      },
+      "es": {
+        "title": "Empieza por la gama alta",
+        "summary": "Ante costes iniciales elevados, Tesla eligió un deportivo para compradores dispuestos a pagar más y luego apuntó al gran público.",
+        "steps": [
+          "Estima el coste unitario de un lote pequeño.",
+          "Busca quién pagaría más por una ventaja concreta.",
+          "Identifica costes que reducir para ofrecer un modelo más asequible."
+        ],
+        "limit": "Las ventas de gama alta no demuestran demanda masiva.",
+        "exercise": "Fija precios objetivo para dos generaciones de un producto."
+      }
+    }
+  },
+  {
+    "id": "factory-as-product",
+    "person": "elon-musk",
+    "topic": "Engineering",
+    "level": 3,
+    "tools": [
+      {
+        "label": "Tesla Master Plans",
+        "url": "https://www.tesla.com/master-plans"
+      }
+    ],
+    "source": {
+      "title": "Master Plan, Part Deux",
+      "url": "https://www.tesla.com/master-plan-part-deux#:~:text=turning%20the%20factory%20itself%20into%20a%20product",
+      "date": "2016-07-20",
+      "locator": "2016 · Expand to Cover the Major Forms of Terrestrial Transport",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Cải tiến dây chuyền như phát hành phiên bản phần mềm",
+        "summary": "Trong kế hoạch năm 2016, Musk xem mỗi lần cải tiến dây chuyền là một phiên bản mới của chính nhà máy.",
+        "steps": [
+          "Ghi số sản phẩm đạt chuẩn mỗi giờ của phiên bản hiện tại.",
+          "Chọn công đoạn giới hạn sản lượng và thay đổi một yếu tố.",
+          "Đo lại cùng điều kiện trước khi nhân rộng thiết kế."
+        ],
+        "limit": "Sản lượng tăng có thể che mất tỷ lệ lỗi cao hơn. Theo dõi cả hai.",
+        "exercise": "Phác thảo phiên bản thứ hai của một trạm đóng gói."
+      },
+      "en": {
+        "title": "Treat the factory as a product",
+        "summary": "Musk’s 2016 plan describes the factory itself as a design that advances through versions.",
+        "steps": [
+          "Record acceptable units per hour for the current version.",
+          "Change one variable at the stage limiting output.",
+          "Measure under the same conditions before replicating the design."
+        ],
+        "limit": "Higher throughput can hide rising defect rates. Track both.",
+        "exercise": "Sketch a second version of a packing station."
+      },
+      "zh": {
+        "title": "把工厂当产品设计",
+        "summary": "马斯克在 2016 年的计划中提出，工厂本身也要按版本迭代。",
+        "steps": [
+          "记录当前版本每小时的合格品数量。",
+          "在限制产量的环节改变一个变量。",
+          "在相同条件下复测，再复制设计。"
+        ],
+        "limit": "产量提升可能掩盖缺陷率上升，要同时跟踪。",
+        "exercise": "画出包装工位的第二版设计。"
+      },
+      "ru": {
+        "title": "Проектируйте завод как продукт",
+        "summary": "В плане 2016 года Маск предложил выпускать новые версии самого завода.",
+        "steps": [
+          "Запишите количество годных изделий в час для текущей версии.",
+          "Измените один параметр на этапе, ограничивающем выпуск.",
+          "Повторите замер в тех же условиях перед тиражированием."
+        ],
+        "limit": "Рост выпуска может скрыть рост доли брака. Следите за обоими показателями.",
+        "exercise": "Набросайте вторую версию упаковочной станции."
+      },
+      "fr": {
+        "title": "Concevoir l’usine comme un produit",
+        "summary": "Dans son plan de 2016, Musk propose de faire évoluer la conception de l’usine par versions.",
+        "steps": [
+          "Notez les unités conformes produites par heure.",
+          "Modifiez une variable au poste qui limite le débit.",
+          "Mesurez dans les mêmes conditions avant de reproduire la conception."
+        ],
+        "limit": "Un débit supérieur peut masquer une hausse du taux de défauts. Suivez les deux.",
+        "exercise": "Dessinez une deuxième version du poste d’emballage."
+      },
+      "es": {
+        "title": "Diseña la fábrica como producto",
+        "summary": "El plan de Musk de 2016 plantea mejorar el diseño de la propia fábrica en sucesivas versiones.",
+        "steps": [
+          "Anota las unidades válidas por hora de la versión actual.",
+          "Cambia una variable en la etapa que limita la producción.",
+          "Mide en condiciones iguales antes de replicar el diseño."
+        ],
+        "limit": "Un mayor ritmo puede ocultar una subida de defectos. Mide ambos.",
+        "exercise": "Dibuja una segunda versión de un puesto de embalaje."
+      }
+    }
+  },
+  {
+    "id": "lint-repeat-mistakes",
+    "person": "lauren-tan",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "AI Engineer",
+        "url": "https://ai.engineer/code/2026/talks/lauren-tan"
+      },
+      {
+        "label": "ESLint",
+        "url": "https://eslint.org/docs/latest/extend/custom-rules"
+      }
+    ],
+    "source": {
+      "title": "All Code Is Slop (Except Mine) · AI Engineer CODE",
+      "url": "https://www.youtube.com/watch?v=ZZ19zhYnDKY&t=4601s",
+      "date": "2026-11-11",
+      "locator": "01:16:41 · Lauren Tan · Day 1 livestream",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Agent lặp lại cùng một lỗi? Biến lời nhắc thành luật lint",
+        "summary": "Nếu agent liên tục viết lại một mẫu mã sai, Tan khuyên chặn các trường hợp mới trước rồi dọn dần ví dụ cũ.",
+        "steps": [
+          "Lấy một đoạn sai và một đoạn hợp lệ từ các PR đã duyệt.",
+          "Viết luật lint chỉ bắt mẫu sai, kèm gợi ý cách sửa.",
+          "Chạy luật trên thay đổi mới rồi thay dần mẫu cũ trong repo."
+        ],
+        "limit": "Với quyết định tùy ngữ cảnh, giữ bước duyệt của con người.",
+        "exercise": "Thử chặn một API cũ mà vẫn cho phép API thay thế."
+      },
+      "en": {
+        "title": "Turn repeat mistakes into lint rules",
+        "summary": "When agents keep copying a bad pattern, Tan suggests blocking new instances before cleaning up old examples.",
+        "steps": [
+          "Collect a bad snippet and a valid one from reviewed PRs.",
+          "Write a rule that flags only the bad case and suggests a fix.",
+          "Check new changes and gradually replace old examples."
+        ],
+        "limit": "Keep human review for context-dependent decisions.",
+        "exercise": "Flag a deprecated API while allowing its replacement."
+      },
+      "zh": {
+        "title": "把重复错误变成检查规则",
+        "summary": "当智能体反复照搬错误写法时，Tan 建议先阻止新增，再清理旧例。",
+        "steps": [
+          "从已评审的 PR 中找出正确和错误示例。",
+          "写一条只标记错误写法的 lint 规则，并提示修复方法。",
+          "检查新改动，再逐步替换旧示例。"
+        ],
+        "limit": "依赖上下文的判断保留人工评审。",
+        "exercise": "拦截废弃 API，同时放行替代接口。"
+      },
+      "ru": {
+        "title": "Закрепите частые ошибки в линтере",
+        "summary": "Если агенты копируют плохой пример, Тан советует сначала остановить новые случаи, затем исправить старые.",
+        "steps": [
+          "Возьмите верный и неверный фрагменты из проверенных PR.",
+          "Напишите правило, отмечающее только ошибку, и подскажите исправление.",
+          "Проверяйте новые изменения и постепенно заменяйте старые примеры."
+        ],
+        "limit": "Контекстные решения оставьте людям.",
+        "exercise": "Запретите устаревший API, разрешив замену."
+      },
+      "fr": {
+        "title": "Détecter les erreurs récurrentes",
+        "summary": "Quand les agents répètent un mauvais exemple, Tan conseille de bloquer les nouveaux cas avant de corriger les anciens.",
+        "steps": [
+          "Prenez un extrait fautif et un extrait correct dans des PR relues.",
+          "Écrivez une règle de lint qui cible seulement l’erreur et suggère une correction.",
+          "Contrôlez les changements puis remplacez les anciens exemples progressivement."
+        ],
+        "limit": "Gardez une revue humaine pour les choix liés au contexte.",
+        "exercise": "Signalez une API obsolète en autorisant sa remplaçante."
+      },
+      "es": {
+        "title": "Detecta errores repetidos con lint",
+        "summary": "Si los agentes copian un patrón erróneo, Tan propone bloquear los casos nuevos antes de limpiar los viejos.",
+        "steps": [
+          "Recoge un ejemplo erróneo y otro válido de PR revisadas.",
+          "Escribe una regla que marque solo el error y sugiera la corrección.",
+          "Comprueba los cambios nuevos y sustituye poco a poco los ejemplos antiguos."
+        ],
+        "limit": "Reserva la revisión humana para decisiones que dependan del contexto.",
+        "exercise": "Detecta una API obsoleta y permite su sustituta."
+      }
+    }
+  },
+  {
+    "id": "inspect-tokenization",
+    "person": "andrej-karpathy",
+    "topic": "Deep Learning",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Tiktokenizer",
+        "url": "https://tiktokenizer.vercel.app/"
+      },
+      {
+        "label": "tiktoken",
+        "url": "https://github.com/openai/tiktoken"
+      }
+    ],
+    "source": {
+      "title": "Deep Dive into LLMs like ChatGPT",
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI&t=467s",
+      "date": "2025-02-05",
+      "locator": "07:47 · Tokenization · 12:19–13:47 Tiktokenizer demo",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Vì sao thêm một dấu cách có thể đổi token?",
+        "summary": "Mô hình đọc một dãy mã số. Một dấu cách có thể khiến cùng hai từ được chia thành các token khác nhau.",
+        "steps": [
+          "Mở Tiktokenizer và chọn cl100k_base như trong bài giảng.",
+          "Nhập “hello world” rồi ghi số token và mã của chúng.",
+          "Thêm một dấu cách giữa hai từ và so từng mã."
+        ],
+        "limit": "Kết quả phụ thuộc bộ mã hóa. Chỉ thử với văn bản công khai.",
+        "exercise": "Đổi chữ h thành H và tìm mã đầu tiên thay đổi."
+      },
+      "en": {
+        "title": "See how a space changes tokens",
+        "summary": "The model reads a sequence of IDs. One extra space can change how the same two words split into tokens.",
+        "steps": [
+          "Select cl100k_base in Tiktokenizer as in the lecture.",
+          "Enter “hello world” and record token count and IDs.",
+          "Add a second space between the words and compare IDs."
+        ],
+        "limit": "Results depend on the encoding. Use public text only.",
+        "exercise": "Capitalize the h and locate the first changed ID."
+      },
+      "zh": {
+        "title": "多一个空格，词元怎么变？",
+        "summary": "模型读取的是编号序列。多一个空格就可能改变两个词的切分方式。",
+        "steps": [
+          "打开 Tiktokenizer，按课程选择 cl100k_base。",
+          "输入“hello world”，记下词元数量和编号。",
+          "在两个词之间再加一个空格，对比编号。"
+        ],
+        "limit": "结果取决于编码方式。仅使用公开文本。",
+        "exercise": "把 h 改成 H，找出首个变化的编号。"
+      },
+      "ru": {
+        "title": "Как пробел меняет токены",
+        "summary": "Модель читает последовательность кодов. Лишний пробел может изменить разбиение двух слов на токены.",
+        "steps": [
+          "Выберите cl100k_base в Tiktokenizer, как в лекции.",
+          "Введите «hello world», запишите число токенов и их коды.",
+          "Добавьте второй пробел между словами и сравните коды."
+        ],
+        "limit": "Результат зависит от кодировки. Используйте только открытый текст.",
+        "exercise": "Замените h на H и найдите первый изменившийся код."
+      },
+      "fr": {
+        "title": "Observer l’effet d’une espace sur les tokens",
+        "summary": "Le modèle lit une suite d’identifiants. Une espace de plus peut changer la découpe de deux mots.",
+        "steps": [
+          "Choisissez cl100k_base dans Tiktokenizer comme dans le cours.",
+          "Saisissez « hello world » et notez le nombre de tokens et leurs identifiants.",
+          "Ajoutez une seconde espace entre les mots et comparez les identifiants."
+        ],
+        "limit": "Le résultat dépend de l’encodage. Utilisez uniquement du texte public.",
+        "exercise": "Remplacez h par H et repérez le premier identifiant modifié."
+      },
+      "es": {
+        "title": "Cómo cambia los tokens un espacio",
+        "summary": "El modelo lee una secuencia de identificadores. Un espacio extra puede cambiar la división de dos palabras.",
+        "steps": [
+          "Elige cl100k_base en Tiktokenizer como en la clase.",
+          "Escribe «hello world» y anota el número de tokens y sus identificadores.",
+          "Añade otro espacio entre las palabras y compara los identificadores."
+        ],
+        "limit": "El resultado depende de la codificación. Usa solo texto público.",
+        "exercise": "Cambia la h por H y localiza el primer identificador distinto."
+      }
+    }
+  },
+  {
+    "id": "measure-agent-cost",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Office Hours",
+        "url": "https://www.youtube.com/watch?v=9DHZLw5653E"
+      }
+    ],
+    "source": {
+      "title": "Office Hours · Boris Cherny × Spotify",
+      "url": "https://claude.com/customers/spotify-boris-office-hours#:~:text=how%20many%20tokens%20did%20it%20take",
+      "date": null,
+      "locator": "Boris · ROI discussion · “how many tokens did it take”",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Một PR được duyệt tốn bao nhiêu giờ và token?",
+        "summary": "Cherny đặt ba câu hỏi khi đo năng suất với AI. Đã làm xong gì, tốn bao nhiêu token và bao nhiêu giờ?",
+        "steps": [
+          "Chốt một đầu ra có tiêu chí đạt rõ ràng.",
+          "Ghi token đã dùng và giờ làm của người, kể cả lúc sửa lại.",
+          "So chi phí cho mỗi kết quả đạt chuẩn giữa hai cách làm."
+        ],
+        "limit": "Các việc khác độ khó dễ khiến phép so sánh sai lệch.",
+        "exercise": "So hai cách viết test cho cùng một hàm, giữ nguyên tiêu chí đạt."
+      },
+      "en": {
+        "title": "Track tokens and hours per outcome",
+        "summary": "Cherny asks what useful work got done, how many tokens it took and how much time it required.",
+        "steps": [
+          "Define one deliverable and its acceptance criteria.",
+          "Log tokens and human hours, including rework.",
+          "Compare the cost per accepted outcome across two workflows."
+        ],
+        "limit": "Differences in task difficulty can skew the comparison.",
+        "exercise": "Compare two ways to test the same function against identical criteria."
+      },
+      "zh": {
+        "title": "按成果记录词元和工时",
+        "summary": "Cherny 关注实际完成的工作、消耗的词元和投入的时间。",
+        "steps": [
+          "确定一项交付物及验收条件。",
+          "记录词元消耗和人工工时，包括返工。",
+          "比较两种流程每项合格成果的成本。"
+        ],
+        "limit": "任务难度不同会影响比较。",
+        "exercise": "按相同标准比较为同一函数写测试的两种方法。"
+      },
+      "ru": {
+        "title": "Считайте токены и часы на результат",
+        "summary": "Черни предлагает выяснить, что полезного сделано, сколько токенов и времени ушло.",
+        "steps": [
+          "Определите результат и критерии приёмки.",
+          "Запишите токены и часы работы людей с учётом переделок.",
+          "Сравните затраты на принятый результат для двух процессов."
+        ],
+        "limit": "Разная сложность задач искажает сравнение.",
+        "exercise": "Сравните два способа протестировать одну функцию по одинаковым критериям."
+      },
+      "fr": {
+        "title": "Compter tokens et heures par résultat",
+        "summary": "Cherny propose de mesurer le travail utile réalisé, les tokens consommés et le temps passé.",
+        "steps": [
+          "Définissez un livrable et ses critères d’acceptation.",
+          "Relevez les tokens et les heures de travail humain, corrections comprises.",
+          "Comparez le coût par résultat accepté entre deux méthodes."
+        ],
+        "limit": "La difficulté des tâches peut fausser la comparaison.",
+        "exercise": "Comparez deux façons de tester la même fonction à critères constants."
+      },
+      "es": {
+        "title": "Mide tokens y horas por resultado",
+        "summary": "Cherny propone medir el trabajo útil realizado, los tokens consumidos y el tiempo invertido.",
+        "steps": [
+          "Define un entregable y sus criterios de aceptación.",
+          "Registra tokens y horas de trabajo humano, incluidas correcciones.",
+          "Compara el coste por resultado aceptado entre dos métodos."
+        ],
+        "limit": "Las diferencias de dificultad pueden sesgar la comparación.",
+        "exercise": "Compara dos formas de probar la misma función con idénticos criterios."
+      }
+    }
+  },
+  {
+    "id": "prototype-in-parallel",
+    "person": "boris-cherny",
+    "topic": "AI Agents",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      {
+        "label": "Office Hours",
+        "url": "https://www.youtube.com/watch?v=9DHZLw5653E"
+      }
+    ],
+    "source": {
+      "title": "Office Hours · Boris Cherny × Spotify",
+      "url": "https://claude.com/customers/spotify-boris-office-hours#:~:text=much%20more%20prototyping%20than%20I%20expected",
+      "date": null,
+      "locator": "Boris · “much more prototyping than I expected”",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Dựng bản mẫu mới trong lúc Claude chạy nền",
+        "summary": "Khi Claude Code chạy nền, Cherny dành thời gian trao đổi với khách hàng và dựng bản mẫu cho ý tưởng tiếp theo.",
+        "steps": [
+          "Giao cho agent một việc độc lập kèm điều kiện dừng.",
+          "Chọn một câu hỏi về nhu cầu người dùng rồi dựng bản mẫu nhỏ để thử.",
+          "Ghi lại điều học được trước khi quay lại kiểm tra việc của agent."
+        ],
+        "limit": "Đừng để bản mẫu và agent cùng sửa một tệp.",
+        "exercise": "Trong lúc chạy test, phác hai cách hiển thị kết quả tìm kiếm."
+      },
+      "en": {
+        "title": "Prototype while the agent works",
+        "summary": "While Claude Code runs in the background, Cherny talks to customers and prototypes ideas for what comes next.",
+        "steps": [
+          "Delegate an independent task with a stopping condition.",
+          "Pick one user question and build a small prototype to test it.",
+          "Record what you learned before reviewing the agent’s work."
+        ],
+        "limit": "Keep the prototype and agent from editing the same files.",
+        "exercise": "Sketch two layouts for search results while tests run."
+      },
+      "zh": {
+        "title": "智能体运行时做原型",
+        "summary": "Claude Code 在后台工作时，Cherny 会与客户交流并为下一个想法做原型。",
+        "steps": [
+          "委派一项独立任务并设定停止条件。",
+          "选择一个用户需求问题，用小原型验证。",
+          "记录发现，再检查智能体的工作。"
+        ],
+        "limit": "避免原型与智能体同时修改同一文件。",
+        "exercise": "运行测试时画出两种搜索结果布局。"
+      },
+      "ru": {
+        "title": "Делайте прототип, пока агент работает",
+        "summary": "Пока Claude Code работает в фоне, Черни общается с клиентами и создаёт прототипы новых идей.",
+        "steps": [
+          "Поручите независимую задачу с условием остановки.",
+          "Выберите один вопрос о потребностях пользователей и сделайте небольшой прототип.",
+          "Запишите выводы и проверьте работу агента."
+        ],
+        "limit": "Не меняйте те же файлы, что и агент.",
+        "exercise": "Пока идут тесты, набросайте два варианта поисковой выдачи."
+      },
+      "fr": {
+        "title": "Prototyper pendant que l’agent travaille",
+        "summary": "Pendant que Claude Code travaille en arrière-plan, Cherny échange avec des clients et prototype ses prochaines idées.",
+        "steps": [
+          "Déléguez une tâche indépendante avec une condition d’arrêt.",
+          "Choisissez une question sur les besoins des utilisateurs et créez un petit prototype.",
+          "Notez vos observations avant de vérifier le travail de l’agent."
+        ],
+        "limit": "Évitez de modifier les mêmes fichiers que l’agent.",
+        "exercise": "Pendant les tests, dessinez deux présentations des résultats de recherche."
+      },
+      "es": {
+        "title": "Crea prototipos mientras trabaja el agente",
+        "summary": "Mientras Claude Code trabaja en segundo plano, Cherny habla con clientes y prueba ideas para el próximo paso.",
+        "steps": [
+          "Delega una tarea independiente con una condición de parada.",
+          "Elige una pregunta sobre las necesidades del usuario y crea un prototipo pequeño.",
+          "Anota lo aprendido antes de revisar el trabajo del agente."
+        ],
+        "limit": "Evita modificar los mismos archivos que el agente.",
+        "exercise": "Mientras corren las pruebas, dibuja dos diseños para los resultados de búsqueda."
+      }
+    }
+  },
+  {
+    "id": "bridge-the-gap",
+    "person": "bill-gates",
+    "topic": "Software",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Gates Foundation",
+        "url": "https://www.gatesfoundation.org/"
+      }
+    ],
+    "source": {
+      "title": "Remarks of Bill Gates, Harvard Commencement 2007",
+      "url": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+      "date": "2007-06-07",
+      "locator": "Cutting through complexity · four stages",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Làm gì trong lúc chờ công nghệ lý tưởng?",
+        "summary": "Tách đích dài hạn khỏi việc có thể làm ngay bằng công cụ đang có.",
+        "steps": [
+          "Chọn một kết quả đo được.",
+          "Tìm nút thắt và mô tả giải pháp lý tưởng.",
+          "Thử một thay đổi nhỏ với công cụ hiện có."
+        ],
+        "limit": "Việc tạm thời cần có hạn đánh giá lại.",
+        "exercise": "Thiết kế thử nghiệm giúp người mới hoàn thành bài đầu."
+      },
+      "en": {
+        "title": "What can you do before the ideal tool exists?",
+        "summary": "Separate a long-term goal from what current tools can do today.",
+        "steps": [
+          "Choose a measurable outcome.",
+          "Identify a bottleneck and an ideal fix.",
+          "Test an interim change with existing tools."
+        ],
+        "limit": "Set a review date for workarounds.",
+        "exercise": "Test a way to help learners finish lesson one."
+      },
+      "zh": {
+        "title": "等工具成熟前能做什么？",
+        "summary": "区分长期目标和现有工具能做的事。",
+        "steps": [
+          "选一个可衡量的目标。",
+          "找出瓶颈和理想方案。",
+          "用现有工具测试小改动。"
+        ],
+        "limit": "给临时方案设复查日期。",
+        "exercise": "帮新学员完成第一课。"
+      },
+      "ru": {
+        "title": "Что можно сделать до появления нужного инструмента?",
+        "summary": "Отделите долгосрочную цель от того, что доступно уже сейчас.",
+        "steps": [
+          "Выберите измеримый результат.",
+          "Определите препятствие и идеальное решение.",
+          "Испытайте небольшое изменение с тем, что есть."
+        ],
+        "limit": "Назначьте дату пересмотра временного решения.",
+        "exercise": "Помогите новичку завершить первый урок."
+      },
+      "fr": {
+        "title": "Que faire en attendant le bon outil ?",
+        "summary": "Distinguez le but à long terme des actions possibles dès maintenant.",
+        "steps": [
+          "Choisissez un résultat mesurable.",
+          "Identifiez le blocage et la solution idéale.",
+          "Essayez une petite modification avec les outils disponibles."
+        ],
+        "limit": "Prévoyez une date de révision.",
+        "exercise": "Aidez un débutant à finir la première leçon."
+      },
+      "es": {
+        "title": "¿Qué hacer mientras llega la herramienta ideal?",
+        "summary": "Distingue la meta a largo plazo de lo que puedes hacer hoy.",
+        "steps": [
+          "Elige un resultado medible.",
+          "Identifica el obstáculo y la solución ideal.",
+          "Prueba un cambio pequeño con lo que ya tienes."
+        ],
+        "limit": "Fija una fecha para revisar la solución temporal.",
+        "exercise": "Ayuda a un alumno a terminar la primera lección."
+      }
+    }
+  },
+  {
+    "id": "model-switch-drill",
+    "person": "mark-zuckerberg",
+    "topic": "AI Systems",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Meta",
+        "url": "https://about.meta.com/"
+      }
+    ],
+    "source": {
+      "title": "Open Source AI Is the Path Forward",
+      "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+      "date": "2024-07-23",
+      "locator": "Why Open Source AI Is Good for Developers",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Nếu ngày mai nhà cung cấp đổi mô hình thì sao?",
+        "summary": "Chạy cùng một tác vụ trên hai hệ thống để đo chi phí chuyển đổi thực tế.",
+        "steps": [
+          "Đóng băng một bộ đầu vào.",
+          "Gọi hai hệ thống qua cùng giao diện.",
+          "Ghi lỗi định dạng và giờ sửa."
+        ],
+        "limit": "Kiểm tra lại quyền sử dụng từng mô hình.",
+        "exercise": "Thử chuyển tác vụ trích mã đơn."
+      },
+      "en": {
+        "title": "Can your application switch models?",
+        "summary": "Run one task on two systems to measure the cost of switching.",
+        "steps": [
+          "Freeze a set of inputs.",
+          "Call both systems through one interface.",
+          "Log format errors and hours spent adapting."
+        ],
+        "limit": "Check each model’s terms.",
+        "exercise": "Migrate an order ID extractor."
+      },
+      "zh": {
+        "title": "应用能切换模型吗？",
+        "summary": "在两个系统上运行同一任务，衡量切换成本。",
+        "steps": [
+          "固定一组输入。",
+          "用同一接口调用两个系统。",
+          "记录格式错误和适配工时。"
+        ],
+        "limit": "核对各模型的使用条款。",
+        "exercise": "迁移订单号提取任务。"
+      },
+      "ru": {
+        "title": "Сможет ли приложение сменить модель?",
+        "summary": "Выполните одну задачу в двух системах и оцените затраты перехода.",
+        "steps": [
+          "Зафиксируйте набор входных данных.",
+          "Вызовите обе системы через один интерфейс.",
+          "Запишите ошибки формата и затраты времени."
+        ],
+        "limit": "Проверьте условия использования моделей.",
+        "exercise": "Перенесите задачу извлечения номера заказа."
+      },
+      "fr": {
+        "title": "Peut-on changer de modèle ?",
+        "summary": "Testez une même tâche sur deux systèmes pour mesurer le coût de migration.",
+        "steps": [
+          "Figez un jeu de données.",
+          "Appelez les deux systèmes via la même interface.",
+          "Notez les erreurs de format et le temps passé."
+        ],
+        "limit": "Vérifiez les conditions de chaque modèle.",
+        "exercise": "Migrez un extracteur de numéros de commande."
+      },
+      "es": {
+        "title": "¿Puedes cambiar el modelo de tu aplicación?",
+        "summary": "Prueba la misma tarea en dos sistemas para medir el coste del cambio.",
+        "steps": [
+          "Fija un conjunto de entradas.",
+          "Usa la misma interfaz con ambos sistemas.",
+          "Anota los errores de formato y las horas de adaptación."
+        ],
+        "limit": "Revisa las condiciones de cada modelo.",
+        "exercise": "Migra un extractor de números de pedido."
+      }
+    }
+  },
+  {
+    "id": "test-by-condition",
+    "person": "alexandr-wang",
+    "topic": "AI Data",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Scale AI",
+        "url": "https://scale.com/blog/author/alexandr-wang"
+      }
+    ],
+    "source": {
+      "title": "Open Sourcing the World’s First AV Dataset for Wintry Environments",
+      "url": "https://scale.com/blog/open-source-dataset-for-wintry-conditions",
+      "date": "2020-02-03",
+      "locator": "CADC · A new dataset for wintry conditions",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Bộ kiểm thử có bỏ quên ngày tuyết rơi?",
+        "summary": "Tách kết quả theo điều kiện quan sát để thấy lỗi bị điểm trung bình che mất.",
+        "steps": [
+          "Liệt kê các điều kiện quan sát.",
+          "Đếm mẫu và lỗi của từng nhóm.",
+          "Đọc lại ảnh lỗi trước khi bổ sung dữ liệu."
+        ],
+        "limit": "Nhóm ít mẫu có tỷ lệ dễ dao động.",
+        "exercise": "Tách ảnh đủ sáng và ngược sáng."
+      },
+      "en": {
+        "title": "Which conditions are missing from your benchmark?",
+        "summary": "Split results by observation conditions to reveal errors hidden in averages.",
+        "steps": [
+          "List observation conditions.",
+          "Count examples and errors per group.",
+          "Inspect failures before collecting more data."
+        ],
+        "limit": "Small groups give unstable estimates.",
+        "exercise": "Compare front-lit and backlit photos."
+      },
+      "zh": {
+        "title": "测试集漏了哪些条件？",
+        "summary": "按观察条件拆分结果，发现平均值掩盖的错误。",
+        "steps": [
+          "列出观察条件。",
+          "按组统计样本和错误。",
+          "收集新数据前检查失败案例。"
+        ],
+        "limit": "小组的比例波动较大。",
+        "exercise": "比较顺光与逆光照片。"
+      },
+      "ru": {
+        "title": "Каких условий не хватает в тесте?",
+        "summary": "Разбейте результаты по условиям наблюдения и найдите скрытые ошибки.",
+        "steps": [
+          "Перечислите условия наблюдения.",
+          "Подсчитайте примеры и ошибки в каждой группе.",
+          "Изучите ошибки до сбора новых данных."
+        ],
+        "limit": "Оценки на малых группах нестабильны.",
+        "exercise": "Сравните кадры с прямым и встречным светом."
+      },
+      "fr": {
+        "title": "Quelles conditions manque-t-il au test ?",
+        "summary": "Segmentez les résultats par condition pour voir les erreurs cachées.",
+        "steps": [
+          "Listez les conditions d’observation.",
+          "Comptez les exemples et erreurs par groupe.",
+          "Examinez les échecs avant toute nouvelle collecte."
+        ],
+        "limit": "Les petits groupes donnent des estimations instables.",
+        "exercise": "Comparez les photos éclairées de face et à contre-jour."
+      },
+      "es": {
+        "title": "¿Qué condiciones faltan en la prueba?",
+        "summary": "Separa los resultados por condición y encuentra errores ocultos.",
+        "steps": [
+          "Enumera las condiciones de observación.",
+          "Cuenta los ejemplos y errores por grupo.",
+          "Revisa los fallos antes de recoger más datos."
+        ],
+        "limit": "Las muestras pequeñas dan estimaciones inestables.",
+        "exercise": "Compara fotos con iluminación frontal y a contraluz."
+      }
+    }
+  },
+  {
+    "id": "point-before-count",
+    "person": "matt-deitke",
+    "topic": "Computer Vision",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Research",
+        "url": "https://mattdeitke.com/"
+      }
+    ],
+    "source": {
+      "title": "Molmo and PixMo · Open Weights and Open Data for State-of-the-Art Multimodal Models",
+      "url": "https://arxiv.org/html/2409.17146v1",
+      "date": "2024-09-25",
+      "locator": "PixMo-Points · counting by pointing",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Kiểm tra AI đếm vật thể bằng cách yêu cầu chỉ từng vật",
+        "summary": "Đòi một điểm cho mỗi vật được đếm để thấy cả lỗi đếm trùng lẫn bỏ sót.",
+        "steps": [
+          "Chốt đối tượng cần đếm.",
+          "Vẽ các điểm dự đoán lên ảnh.",
+          "Ghép một đối một rồi đếm phần dư."
+        ],
+        "limit": "Đặt quy tắc cho vật bị che khuất.",
+        "exercise": "Tạo một ví dụ đếm đúng nhưng chỉ sai."
+      },
+      "en": {
+        "title": "Audit a count with point annotations",
+        "summary": "Ask for one point per object to reveal duplicates and omissions.",
+        "steps": [
+          "Define the objects to count.",
+          "Overlay predicted points on the image.",
+          "Match one to one and count leftovers."
+        ],
+        "limit": "Specify how to treat occlusion.",
+        "exercise": "Construct a correct count with incorrect points."
+      },
+      "zh": {
+        "title": "用标点核对计数",
+        "summary": "每个物体标一个点，检查重复和遗漏。",
+        "steps": [
+          "确定要数的物体。",
+          "把预测点叠在图上。",
+          "一一匹配并数出多余项。"
+        ],
+        "limit": "规定如何处理遮挡。",
+        "exercise": "设计一个数量正确但点错的例子。"
+      },
+      "ru": {
+        "title": "Как проверить подсчёт по точкам?",
+        "summary": "Запросите точку для каждого объекта, чтобы выявить повторы и пропуски.",
+        "steps": [
+          "Уточните, что считать.",
+          "Нанесите предсказанные точки на снимок.",
+          "Сопоставьте по одной точке на объект и подсчитайте остаток."
+        ],
+        "limit": "Уточните правила для перекрытий.",
+        "exercise": "Придумайте верный итог с неверными точками."
+      },
+      "fr": {
+        "title": "Vérifier un comptage par pointage",
+        "summary": "Demandez un point par objet pour repérer doublons et oublis.",
+        "steps": [
+          "Définissez les objets à compter.",
+          "Superposez les points prédits à l’image.",
+          "Associez un point par objet et comptez les restes."
+        ],
+        "limit": "Définissez le traitement des objets masqués.",
+        "exercise": "Créez un décompte juste avec des points mal placés."
+      },
+      "es": {
+        "title": "Verifica el recuento con puntos",
+        "summary": "Pide un punto por objeto para detectar duplicados y omisiones.",
+        "steps": [
+          "Define qué objetos contar.",
+          "Superpón los puntos a la imagen.",
+          "Empareja un punto por objeto y cuenta lo que sobra."
+        ],
+        "limit": "Define cómo tratar objetos ocultos.",
+        "exercise": "Crea un total correcto con puntos equivocados."
+      }
+    }
+  },
+  {
+    "id": "validate-paying-interest",
+    "person": "tibo-louis-lucas",
+    "topic": "SaaS",
+    "level": 1,
+    "tools": [
+      {
+        "label": "Tibo’s blog",
+        "url": "https://www.tmaker.io/blog/tibo-s-blog"
+      }
+    ],
+    "source": {
+      "title": "The SaaS Distribution Channel Bet Behind a $12M Portfolio",
+      "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/",
+      "date": null,
+      "locator": "SaaS Club · Episode summary, validation & co-makers",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Bao nhiêu người khen sản phẩm sẽ thực sự mua?",
+        "summary": "Tách lời khen khỏi giao dịch và kiểm tra kênh nào đưa khách quay lại.",
+        "steps": [
+          "Đề nghị một gói có giá cụ thể.",
+          "Ghi nguồn của người trả tiền.",
+          "So số người gia hạn theo từng kênh."
+        ],
+        "limit": "So các nhóm có cùng thời gian theo dõi.",
+        "exercise": "Chọn giữa hai kênh có lượng dùng thử khác nhau."
+      },
+      "en": {
+        "title": "Test willingness to pay before expanding",
+        "summary": "Separate praise from payments and check which channel brings people back.",
+        "steps": [
+          "Offer a specific price.",
+          "Record the channel behind each payment.",
+          "Compare renewals by channel."
+        ],
+        "limit": "Use equal follow-up windows.",
+        "exercise": "Compare two channels with different trial volumes."
+      },
+      "zh": {
+        "title": "先验证付费意愿",
+        "summary": "区分好评与付费，检查哪个渠道带来回头客。",
+        "steps": [
+          "给出明确价格。",
+          "记录每笔交易的来源。",
+          "按渠道比较续费情况。"
+        ],
+        "limit": "使用等长的观察期。",
+        "exercise": "比较试用量不同的两个渠道。"
+      },
+      "ru": {
+        "title": "Как проверить готовность платить?",
+        "summary": "Отделите похвалу от оплаты и выясните, какой канал возвращает клиентов.",
+        "steps": [
+          "Назовите конкретную цену.",
+          "Запишите источник каждого платежа.",
+          "Сравните продления по каналам."
+        ],
+        "limit": "Используйте одинаковые сроки наблюдения.",
+        "exercise": "Сравните два канала с разным числом пробных подписок."
+      },
+      "fr": {
+        "title": "Tester la volonté de payer",
+        "summary": "Distinguez les compliments des paiements et mesurez les retours par canal.",
+        "steps": [
+          "Proposez un prix précis.",
+          "Notez le canal de chaque paiement.",
+          "Comparez les renouvellements par canal."
+        ],
+        "limit": "Gardez des durées de suivi identiques.",
+        "exercise": "Comparez deux canaux avec des volumes d’essais différents."
+      },
+      "es": {
+        "title": "Comprueba la intención de pago",
+        "summary": "Distingue elogios de pagos y mide el retorno por canal.",
+        "steps": [
+          "Ofrece un precio concreto.",
+          "Registra el canal de cada pago.",
+          "Compara renovaciones por canal."
+        ],
+        "limit": "Usa periodos de seguimiento iguales.",
+        "exercise": "Compara dos canales con distinto número de pruebas."
+      }
+    }
+  },
+  {
+    "id": "remove-special-case",
+    "person": "linus-torvalds",
+    "topic": "Systems",
+    "level": 3,
+    "tools": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/torvalds"
+      }
+    ],
+    "source": {
+      "title": "The Mind Behind Linux · Linus Torvalds at TED",
+      "url": "https://www.youtube.com/watch?v=o8NPllzkFhE&t=902s",
+      "date": "2016-05-03",
+      "locator": "15:02–15:55 · Deleting an entry",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Xóa phần tử đầu danh sách mà không viết nhánh riêng",
+        "summary": "Theo dõi chỗ đang giữ liên kết tới nút cần xóa, kể cả khi đó là đầu danh sách.",
+        "steps": [
+          "Bắt đầu từ ô head.",
+          "Đi tới ô next đến khi gặp đích hoặc rỗng.",
+          "Nếu tìm thấy, thay liên kết bằng nút kế tiếp."
+        ],
+        "limit": "Xử lý riêng quyền sở hữu bộ nhớ.",
+        "exercise": "Thử xóa nút duy nhất trong danh sách."
+      },
+      "en": {
+        "title": "Delete the first node without a special branch",
+        "summary": "Track the link that points to the node, including the head link.",
+        "steps": [
+          "Start at the head link.",
+          "Follow next links until a match or null.",
+          "On a match, replace the link with its successor."
+        ],
+        "limit": "Handle memory ownership separately.",
+        "exercise": "Delete the only node in a list."
+      },
+      "zh": {
+        "title": "删除首节点不必另设分支",
+        "summary": "跟踪指向目标节点的链接，包括头指针。",
+        "steps": [
+          "从头指针开始。",
+          "沿 next 查找到目标或空值。",
+          "找到时改指向后继。"
+        ],
+        "limit": "单独处理内存所有权。",
+        "exercise": "尝试删除唯一节点。"
+      },
+      "ru": {
+        "title": "Удалите первый узел без особой ветки",
+        "summary": "Отслеживайте ссылку на удаляемый узел, включая указатель головы.",
+        "steps": [
+          "Начните со ссылки на голову.",
+          "Следуйте по next до совпадения или null.",
+          "При совпадении перенаправьте ссылку на следующий узел."
+        ],
+        "limit": "Отдельно решите вопрос владения памятью.",
+        "exercise": "Удалите единственный узел списка."
+      },
+      "fr": {
+        "title": "Supprimer la tête sans cas particulier",
+        "summary": "Suivez le lien vers le nœud à retirer, y compris en tête.",
+        "steps": [
+          "Partez du lien de tête.",
+          "Suivez les liens next jusqu’à la cible ou null.",
+          "Si la cible existe, pointez vers le suivant."
+        ],
+        "limit": "Traitez séparément la propriété de la mémoire.",
+        "exercise": "Supprimez le seul nœud de la liste."
+      },
+      "es": {
+        "title": "Elimina el primer nodo sin una rama especial",
+        "summary": "Sigue el enlace al nodo que se eliminará, incluida la cabecera.",
+        "steps": [
+          "Empieza por el enlace de cabecera.",
+          "Sigue los enlaces next hasta el objetivo o null.",
+          "Si lo encuentras, enlaza al sucesor."
+        ],
+        "limit": "Trata la propiedad de la memoria por separado.",
+        "exercise": "Elimina el único nodo de la lista."
+      }
+    }
+  },
+  {
+    "id": "stable-resource-ids",
+    "person": "tim-berners-lee",
+    "topic": "Web",
+    "level": 1,
+    "tools": [
+      {
+        "label": "W3C",
+        "url": "https://www.w3.org/People/Berners-Lee/"
+      }
+    ],
+    "source": {
+      "title": "Cool URIs don’t change",
+      "url": "https://www.w3.org/Provider/Style/URI",
+      "date": null,
+      "locator": "W3C · What to leave out",
+      "lang": "en"
+    },
+    "text": {
+      "vi": {
+        "title": "Đổi công nghệ mà không làm gãy đường dẫn cũ",
+        "summary": "Chọn địa chỉ dựa vào tài liệu, tránh gắn tên nhóm hay công nghệ đang phục vụ nó.",
+        "steps": [
+          "Xác định tài liệu cần trỏ đến.",
+          "Loại tên đội, công nghệ và trạng thái tạm thời.",
+          "Thử liên kết cũ sau lần triển khai."
+        ],
+        "limit": "Tách liên kết phiên bản cố định khỏi bản mới nhất.",
+        "exercise": "Đổi máy chủ mà vẫn mở được bài cũ."
+      },
+      "en": {
+        "title": "Keep links working through a platform change",
+        "summary": "Identify the document independently of its current team or software.",
+        "steps": [
+          "Identify the resource.",
+          "Remove team names, implementation and temporary status.",
+          "Test old bookmarks after deployment."
+        ],
+        "limit": "Distinguish editions from the latest version.",
+        "exercise": "Move a guide without breaking bookmarks."
+      },
+      "zh": {
+        "title": "换平台后保留原有链接",
+        "summary": "用稳定的文档标识，避免绑定团队或技术。",
+        "steps": [
+          "确定要标识的资源。",
+          "移除团队、技术和临时状态。",
+          "部署后测试旧书签。"
+        ],
+        "limit": "区分固定版本和最新版。",
+        "exercise": "迁移指南而不破坏书签。"
+      },
+      "ru": {
+        "title": "Как сохранить ссылки при смене платформы?",
+        "summary": "Идентифицируйте документ независимо от команды и технологии.",
+        "steps": [
+          "Определите ресурс.",
+          "Уберите имена команд, технологии и временные статусы.",
+          "Проверьте старые закладки после запуска."
+        ],
+        "limit": "Различайте фиксированную и последнюю версии.",
+        "exercise": "Перенесите руководство, сохранив закладки."
+      },
+      "fr": {
+        "title": "Préserver les liens en changeant de plateforme",
+        "summary": "Identifiez le document sans dépendre de l’équipe ni du logiciel.",
+        "steps": [
+          "Identifiez la ressource.",
+          "Retirez équipes, technologies et états temporaires.",
+          "Testez les anciens favoris après déploiement."
+        ],
+        "limit": "Distinguez une édition précise de la version courante.",
+        "exercise": "Déplacez un guide sans casser les favoris."
+      },
+      "es": {
+        "title": "Conserva los enlaces al cambiar de plataforma",
+        "summary": "Identifica el documento sin depender del equipo ni del software.",
+        "steps": [
+          "Identifica el recurso.",
+          "Quita nombres de equipos, tecnologías y estados temporales.",
+          "Prueba los marcadores antiguos tras el despliegue."
+        ],
+        "limit": "Distingue las ediciones fijas de la última versión.",
+        "exercise": "Traslada una guía conservando sus marcadores."
+      }
+    }
+  }
+]

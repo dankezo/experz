@@ -1,0 +1,110 @@
+[
+  {
+    "person": "lauren-tan",
+    "vi": "Lauren Tan học vòng lặp từ Excel khi học tài chính.",
+    "en": "Lauren Tan learned loops in Excel while studying finance.",
+    "zh": "Lauren Tan 学金融时用 Excel 学会了循环。",
+    "ru": "Лорен Тан изучала циклы в Excel на занятиях по финансам.",
+    "fr": "Lauren Tan a appris les boucles sur Excel en étudiant la finance.",
+    "es": "Lauren Tan aprendió bucles en Excel al estudiar finanzas."
+  },
+  {
+    "person": "linus-torvalds",
+    "vi": "Linus học lập trình trên chiếc VIC-20 của ông ngoại.",
+    "en": "Linus learned to code on his grandfather’s VIC-20.",
+    "zh": "Linus 在外公的 VIC-20 上学编程。",
+    "ru": "Линус учился писать код на дедушкином VIC-20.",
+    "fr": "Linus a appris à coder sur le VIC-20 de son grand-père.",
+    "es": "Linus aprendió a programar en el VIC-20 de su abuelo."
+  },
+  {
+    "person": "bill-gates",
+    "vi": "Bill Gates từng viết phần mềm xếp thời khóa biểu cho trường.",
+    "en": "Bill Gates wrote scheduling software for his school.",
+    "zh": "比尔·盖茨曾为学校写排课软件。",
+    "ru": "Билл Гейтс писал программу для школьного расписания.",
+    "fr": "Bill Gates a codé les emplois du temps de son école.",
+    "es": "Bill Gates creó software para organizar el horario escolar."
+  },
+  {
+    "person": "andrej-karpathy",
+    "vi": "Karpathy thích viết bot chơi game hơn tự chơi.",
+    "en": "Karpathy preferred coding game bots to playing games.",
+    "zh": "Karpathy 比起玩游戏更喜欢写游戏机器人。",
+    "ru": "Карпати больше любил писать игровых ботов, чем играть.",
+    "fr": "Karpathy préférait coder des bots plutôt que jouer.",
+    "es": "Karpathy prefería programar bots a jugar."
+  },
+  {
+    "person": "tim-berners-lee",
+    "vi": "Trình duyệt đầu tiên của Tim cũng sửa được trang web.",
+    "en": "Tim’s first browser could edit web pages too.",
+    "zh": "Tim 的第一个浏览器也能编辑网页。",
+    "ru": "Первый браузер Тима умел редактировать страницы.",
+    "fr": "Le premier navigateur de Tim servait aussi à éditer les pages.",
+    "es": "El primer navegador de Tim también editaba páginas."
+  },
+  {
+    "person": "boris-cherny",
+    "vi": "Boris Cherny tự học BASIC trên máy tính bỏ túi TI-83.",
+    "en": "Boris Cherny taught himself BASIC on a TI-83 calculator.",
+    "zh": "Boris Cherny 在 TI-83 计算器上自学 BASIC。",
+    "ru": "Борис Черни освоил BASIC на калькуляторе TI-83.",
+    "fr": "Boris Cherny a appris le BASIC sur une calculatrice TI-83.",
+    "es": "Boris Cherny aprendió BASIC en una calculadora TI-83."
+  },
+  {
+    "person": "mark-zuckerberg",
+    "vi": "Mark từng nối máy ở nhà với phòng nha của bố bằng ZuckNet.",
+    "en": "Mark’s ZuckNet linked home to his dad’s dental office.",
+    "zh": "Mark 用 ZuckNet 将家与父亲的牙医诊所连接。",
+    "ru": "ZuckNet связал дом Марка с кабинетом его отца-стоматолога.",
+    "fr": "ZuckNet reliait la maison de Mark au cabinet dentaire de son père.",
+    "es": "ZuckNet conectó la casa de Mark con la clínica dental de su padre."
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "vi": "Tibo và cộng sự thử 11 sản phẩm trong 4 tháng.",
+    "en": "Tibo and his co-founder tried 11 products in 4 months.",
+    "zh": "Tibo 和搭档在 4 个月内试了 11 款产品。",
+    "ru": "Тибо с партнёром испытали 11 продуктов за 4 месяца.",
+    "fr": "Tibo et son associé ont testé 11 produits en 4 mois.",
+    "es": "Tibo y su socio probaron 11 productos en 4 meses."
+  },
+  {
+    "person": "matt-deitke",
+    "vi": "Nhóm của Matt dạy AI đếm bằng cách chỉ từng vật.",
+    "en": "Matt’s team taught AI to count by pointing at objects.",
+    "zh": "Matt 的团队教 AI 逐个指物计数。",
+    "ru": "Команда Мэтта научила ИИ считать, указывая на предметы.",
+    "fr": "L’équipe de Matt a appris à l’IA à compter en pointant les objets.",
+    "es": "El equipo de Matt enseñó a la IA a contar señalando objetos."
+  },
+  {
+    "person": "alexandr-wang",
+    "vi": "Wang giải thích vì sao tuyết làm AI khó nhận ra xe đỗ bên đường.",
+    "en": "Wang explained why snow can hide parked cars from AI.",
+    "zh": "Wang 解释了积雪为何让 AI 难以识别停放的车。",
+    "ru": "Ван объяснил, как снег мешает ИИ распознать стоящие авто.",
+    "fr": "Wang explique pourquoi la neige masque les voitures pour l’IA.",
+    "es": "Wang explica cómo la nieve oculta coches aparcados a la IA."
+  },
+  {
+    "person": "elon-musk",
+    "vi": "Elon từng bán mã trò chơi vũ trụ Blastar cho một tạp chí.",
+    "en": "Elon sold the code for his space game Blastar to a magazine.",
+    "zh": "Elon 曾把太空游戏 Blastar 的代码卖给杂志。",
+    "ru": "Илон продал журналу код своей игры Blastar.",
+    "fr": "Elon a vendu le code de son jeu Blastar à un magazine.",
+    "es": "Elon vendió el código del juego Blastar a una revista."
+  },
+  {
+    "person": "ryan-lopopolo",
+    "vi": "Ryan từng làm web giúp người dân liên hệ với đại biểu.",
+    "en": "Ryan prototyped a site to help people reach their representatives.",
+    "zh": "Ryan 曾做过一个方便民众联系议员的网站原型。",
+    "ru": "Райан создал прототип сайта для связи с депутатами.",
+    "fr": "Ryan a prototypé un site pour contacter les élus.",
+    "es": "Ryan hizo un prototipo web para contactar con representantes."
+  }
+]

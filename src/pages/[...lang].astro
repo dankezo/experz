@@ -1,0 +1,41 @@
+---
+import App from '../App'
+import {locales, type Lang} from '../ui'
+import people from '../../data/people.json'
+import techniques from '../../data/techniques.json'
+import {revision} from '../../scripts/version.mjs'
+import {loadActivity,loadLives} from '../../scripts/activity.mjs'
+import '@fontsource-variable/inter'
+import '@fontsource-variable/space-grotesk'
+import '@fontsource/pixelify-sans/latin-700.css'
+import '@fontsource/space-mono/latin-400.css'
+import '../style.css'
+import '../news.css'
+import '../depth.css'
+export function getStaticPaths(){
+ return Object.keys(locales).map(lang=>({params:{lang:lang==='vi'?undefined:lang}}))
+}
+const lang=(Astro.params.lang||'vi') as Lang
+const items=loadActivity().map(({notes,...entry})=>({...entry,note:notes[lang]}))
+const base=import.meta.env.BASE_URL.replace(/\/?$/, '/')
+const lives=loadLives(items)
+const experts=people.map(p=>({...p,life:lives[p.id],bio:p.bio[lang]||p.bio.en}))
+const cards=techniques.map(({text,...t})=>{
+ const {version,updated,translations}=revision({text,...t})
+ const locale=translations[lang]?.current ? lang : t.source.lang as Lang
+ return {...t,...text[locale],locale,version,updated}
+})
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#101014"/>
+<link rel="icon" href={base+'icon.svg'}/>
+<link rel="alternate" type="application/rss+xml" href={base+'rss.xml'}/>
+<link rel="alternate" type="application/rss+xml" title="Experz News" href={base+'activity.xml'}/>
+<title>EXPERZ — {lang==='vi'?'Khám phá chuyên gia':'Expert knowledge archive'}</title>
+<meta name="description" content={lang==='vi'?'Học kỹ thuật qua bài viết, video và dự án của từng chuyên gia.':'A searchable, source-linked field guide to expert techniques.'}/>
+</head>
+<body><App client:load lang={lang} base={base} experts={experts} cards={cards} items={items}/></body></html>

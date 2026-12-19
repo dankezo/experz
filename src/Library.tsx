@@ -1,0 +1,706 @@
+import { useEffect, useState, useRef, type ReactNode } from "react";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  CalendarDays,
+  ChevronDown,
+  ChevronRight,
+  FileText,
+  Presentation,
+  Play,
+  BookOpen,
+} from "lucide-react";
+import type { Lang, Person, Lesson, Link } from "./ui";
+import { strings } from "./ui";
+import { words, Story, type Activity } from "./News";
+import { clock, videoFrom, Player } from "./Depth";
+import { SourceReader } from "./SourceReader";
+import appearances from "../data/appearances.json";
+import upcoming from "../data/upcoming.json";
+import library from "../data/library.json";
+import { Thumbnail } from "./Sprite";
+export const archive = library;
+const labels = {
+  vi: [
+    "Tất cả",
+    "Sắp tới",
+    "Tài liệu gốc",
+    "Có ghi chú",
+    "Chưa có ghi chú",
+    "Slide",
+    "Chương trình",
+    "Xem thêm",
+    "Các bài học từ nguồn này",
+  ],
+  en: [
+    "All",
+    "Upcoming",
+    "Original material",
+    "With notes",
+    "No notes yet",
+    "Slides",
+    "Schedule",
+    "Load more",
+    "Lessons from this source",
+  ],
+  zh: [
+    "全部",
+    "近期活动",
+    "原始资料",
+    "有笔记",
+    "暂无笔记",
+    "幻灯片",
+    "日程",
+    "更多",
+    "相关课程",
+  ],
+  es: [
+    "Todo",
+    "Próximos eventos",
+    "Fuente original",
+    "Con notas",
+    "Sin notas",
+    "Diapositivas",
+    "Programa",
+    "Ver más",
+    "Lecciones de esta fuente",
+  ],
+  fr: [
+    "Tout",
+    "À venir",
+    "Document original",
+    "Avec notes",
+    "Sans notes",
+    "Diapositives",
+    "Programme",
+    "Voir plus",
+    "Leçons associées",
+  ],
+  ru: [
+    "Все",
+    "Ближайшие события",
+    "Первоисточник",
+    "С заметками",
+    "Пока без заметок",
+    "Слайды",
+    "Программа",
+    "Ещё",
+    "Уроки по этой теме",
+  ],
+};
+export function ProfileLinks({ list, lang }: { list: Link[]; lang: Lang }) {
+  const ref = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const close = (e: Event) => {
+      if (ref.current && !ref.current.contains(e.target as Node))
+        ref.current.open = false;
+    };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("focusin", close);
+    return () => {
+      document.removeEventListener("pointerdown", close);
+      document.removeEventListener("focusin", close);
+    };
+  }, []);
+  return (
+    <details
+      ref={ref}
+      className="profileLinks"
+      onKeyDown={(e) => {
+        if (e.key === "Escape") {
+          e.currentTarget.open = false;
+          e.currentTarget.querySelector("summary")?.focus();
+        }
+      }}
+    >
+      <summary>
+        {strings(lang).links}
+        <ChevronDown size={16} />
+      </summary>
+      <div>
+        {[...new Map(list.map((l) => [l.url, l])).values()].map((l) => (
+          <a href={l.url} key={l.url} target="_blank" rel="noreferrer">
+            {l.label}
+            <ArrowUpRight size={15} />
+          </a>
+        ))}
+      </div>
+    </details>
+  );
+}
+function Calendar({ p, lang }: { p: Person; lang: Lang }) {
+  const [at, now] = useState(() => new Date());
+  useEffect(() => {
+    const timer = setInterval(() => now(new Date()), 60000);
+    return () => clearInterval(timer);
+  }, []);
+  return (
+    <>
+      {upcoming
+        .filter(
+          (e) =>
+            e.people.includes(p.id) &&
+            e.date >=
+              new Intl.DateTimeFormat("sv-SE", { timeZone: e.timeZone }).format(
+                at,
+              ),
+        )
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .map((e) => (
+          <a
+            key={e.url}
+            className="upcoming"
+            href={e.url}
+            rel="noreferrer"
+            target="_blank"
+          >
+            <CalendarDays size={22} />
+            <div>
+              <small>
+                {labels[lang][1]} ·{" "}
+                {new Date(e.date + "T12:00:00Z").toLocaleDateString(lang, {
+                  dateStyle: "long",
+                  timeZone: "UTC",
+                })}
+              </small>
+              <strong>{e.title}</strong>
+              <span>{e.location}</span>
+            </div>
+            <b>
+              {labels[lang][6]}
+              <ArrowUpRight size={15} />
+            </b>
+          </a>
+        ))}
+    </>
+  );
+}
+export function ArchiveReader({
+  entry,
+  p,
+  lang,
+}: {
+  entry: (typeof library)[number];
+  p: Person;
+  lang: Lang;
+}) {
+  const video = videoFrom(entry.url);
+  return (
+    <article className="studyPage">
+      <div className="studyTop">
+        <a href={"#person/" + p.id + "/1"}>
+          <ArrowLeft size={17} />
+          {p.name}
+        </a>
+      </div>
+      <div className="studyGrid">
+        <section>
+          <div className="studyLabel">
+            {labels[lang][2]} {entry.date && " · " + entry.date}
+          </div>
+          <h1 lang="en">{entry.title}</h1>
+          {video ? (
+            <>
+              <Player id={video.id} time={0} title={entry.title} lang={lang} />
+              <div className="citeRow">
+                <a href={entry.url} target="_blank" rel="noreferrer">
+                  YouTube <ArrowUpRight size={15} />
+                </a>
+              </div>
+            </>
+          ) : entry.url.startsWith("https://vimeo.com/") ? (
+            <>
+              <iframe
+                className="video"
+                title={entry.title}
+                src={
+                  "https://player.vimeo.com/video/" +
+                  entry.url.split("/").pop() +
+                  "?dnt=1"
+                }
+                allowFullScreen
+              />
+              <div className="citeRow">
+                <a href={entry.url} target="_blank" rel="noreferrer">
+                  Vimeo <ArrowUpRight size={15} />
+                </a>
+              </div>
+            </>
+          ) : (
+            <SourceReader
+              key={entry.url}
+              title={entry.title}
+              lang={lang}
+              hasNotes={false}
+              url={entry.url}
+            />
+          )}
+          <div className="citeRow">
+            <a href={entry.via} target="_blank" rel="noreferrer">
+              {p.name} · {new URL(entry.via).hostname}
+              <ArrowUpRight size={14} />
+            </a>
+            <small>{labels[lang][4]}</small>
+          </div>
+        </section>
+      </div>
+    </article>
+  );
+}
+const key = (url: string) =>
+  videoFrom(url)?.id || url.split("#")[0].replace(/\/$/, "");
+export function libraryCount(
+  person: string,
+  items: Activity[],
+  cards: Lesson[],
+) {
+  const feed = items.filter((a) => a.person === person);
+  const grouped = new Set(feed.map((a) => a.study.video || key(a.url)));
+  return (
+    feed.length +
+    library.filter((a) => a.person === person).length +
+    cards.filter((c) => c.person === person && !grouped.has(key(c.source.url)))
+      .length
+  );
+}
+export function Library({
+  p,
+  lang,
+  cards,
+  feed,
+  base,
+  query,
+  search,
+  match,
+  rows,
+  tab,
+  empty,
+}: {
+  p: Person;
+  lang: Lang;
+  cards: Lesson[];
+  feed: Activity[];
+  base: string;
+  query: string;
+  search: ReactNode;
+  match: (q: string, fields: string[]) => boolean;
+  rows: (c: Lesson[]) => ReactNode;
+  tab: string;
+  empty: ReactNode;
+}) {
+  const [filter, set] = useState(
+    (
+      { 2: "post", 3: "talk", 4: "video", 7: "source" } as Record<
+        string,
+        string
+      >
+    )[tab] || "all",
+  );
+  const [limit, show] = useState(12);
+  useEffect(() => show(12), [query, filter]);
+  const w = words(lang),
+    t = strings(lang),
+    l = labels[lang];
+  const collection = library.filter((a) => a.person === p.id);
+  const types: Record<string, string> = {
+    all: l[0],
+    video: w.video,
+    post: w.post,
+    talk: w.talk,
+    slides: l[5],
+    tech: t.techniques,
+    notes: l[3],
+    source: l[2],
+  };
+  const attached = new Set<string>();
+  const results: {
+    id: string;
+    date: string;
+    types: string[];
+    entry: ReactNode;
+  }[] = [];
+  function related(source: string) {
+    const hits = cards.filter((c) => key(source) === key(c.source.url));
+    hits.forEach((c) => attached.add(c.id));
+    return hits;
+  }
+  const lessonTerms = (c: Lesson) => [
+    c.title,
+    c.summary,
+    c.topic,
+    ...c.steps,
+    ...c.tools.map((d) => d.label),
+  ];
+  for (const item of feed) {
+    const bound = related(
+      item.study.video
+        ? "https://www.youtube.com/watch?v=" + item.study.video
+        : item.url,
+    );
+    const hits = query.trim()
+      ? item.study.chapters.filter((c) => match(query, [c.title, c.note]))
+      : [];
+    if (
+      !hits.length &&
+      !match(query, [
+        item.headline,
+        item.title,
+        item.note,
+        item.study.analysis,
+        item.study.example,
+        item.study.limit,
+        ...(item.study.guide || []).flat(),
+        ...bound.flatMap(lessonTerms),
+      ])
+    )
+      continue;
+    results.push({
+      id: item.id,
+      date: item.date || "",
+      types: [
+        item.kind,
+        "notes",
+        ...(item.study.video ? ["video"] : []),
+        ...(bound.length ? ["tech"] : []),
+      ],
+      entry: (
+        <>
+          <Story item={item} base={base} expert={p} lang={lang} />
+          {!!bound.length && (
+            <div className="bound">
+              {bound.map((c) => (
+                <a href={"#lesson/" + c.id} key={c.id}>
+                  <BookOpen size={15} />
+                  {c.title}
+                  <ChevronRight size={14} />
+                </a>
+              ))}
+            </div>
+          )}
+          {!!hits.length && (
+            <div className="bound">
+              {hits.map((c) => (
+                <a key={c.time} href={"#read/" + item.id + "/" + c.time}>
+                  <b>{clock(c.time)}</b>
+                  {c.title}
+                </a>
+              ))}
+            </div>
+          )}
+        </>
+      ),
+    });
+  }
+  for (const c of cards) {
+    if (attached.has(c.id) || !match(query, lessonTerms(c))) continue;
+    results.push({
+      id: c.id,
+      date: c.source.date || "",
+      types: ["tech", "notes", videoFrom(c.source.url) ? "video" : "post"],
+      entry: rows([c]),
+    });
+  }
+  for (const a of collection) {
+    if (!match(query, [a.title, a.url])) continue;
+    const vid = videoFrom(a.url),
+      kind =
+        a.kind === "writing"
+          ? Object.hasOwn(appearances, a.id)
+            ? "talk"
+            : "post"
+          : a.kind,
+      Icon =
+        kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
+    const inline =
+      vid ||
+      kind === "talk" ||
+      a.kind === "video" ||
+      ["karpathy.github.io", "hyperbo.la", "borischerny.com"].includes(
+        new URL(a.url).hostname,
+      );
+    results.push({
+      id: a.id,
+      date: a.date || "",
+      types: ["source", kind, ...(a.kind === "video" ? ["talk"] : [])],
+      entry: (
+        <a
+          className="archiveRow"
+          href={inline ? "#original/" + a.id : a.url}
+          {...(inline ? {} : { target: "_blank", rel: "noreferrer" })}
+        >
+          {vid ? (
+            <Thumbnail
+              video={vid.id}
+              width={120}
+              height={68}
+              alt=""
+              loading="lazy"
+            />
+          ) : (
+            <div>
+              <Icon size={22} />
+            </div>
+          )}
+          <span>
+            <small>
+              {types[kind]} · {a.date || new URL(a.url).hostname}
+            </small>
+            <strong lang="en">{a.title}</strong>
+          </span>
+          {inline ? <ChevronRight size={17} /> : <ArrowUpRight size={17} />}
+        </a>
+      ),
+    });
+  }
+  const selected = results
+    .filter((r) => filter === "all" || r.types.includes(filter))
+    .sort(
+      (a, b) =>
+        Number(a.types.includes("source")) -
+          Number(b.types.includes("source")) || b.date.localeCompare(a.date),
+    );
+  return (
+    <div className="library">
+      <div className="libraryTools">
+        {search}
+        <select
+          aria-label={t.lessons}
+          value={filter}
+          onChange={(e) => set(e.target.value)}
+        >
+          {Object.entries(types).map(([id, label]) => {
+            const size = results.filter(
+              (r) => id === "all" || r.types.includes(id),
+            ).length;
+            return size || filter === id || id === "all" ? (
+              <option key={id} value={id}>
+                {label} ({size})
+              </option>
+            ) : null;
+          })}
+        </select>
+      </div>
+      {!selected.length &&
+        (query ? (
+          empty
+        ) : (
+          <div className="empty">
+            <h3>{t.noResults}</h3>
+            <button onClick={() => set("all")}>{l[0]}</button>
+          </div>
+        ))}
+      {selected.slice(0, limit).map((r, i) => (
+        <div className="libraryEntry" key={r.id}>
+          {r.types.includes("source") &&
+            !selected[i - 1]?.types.includes("source") && (
+              <h2 className="sourceDivider">
+                {l[2]} <small>{l[4]}</small>
+              </h2>
+            )}
+          {r.entry}
+        </div>
+      ))}
+      {selected.length > limit && (
+        <button className="loadMore" onClick={() => show(limit + 20)}>
+          {l[7]} · {selected.length - limit}
+          <ChevronDown size={16} />
+        </button>
+      )}
+    </div>
+  );
+}
+
+export const eventLabels = {
+  vi: ["Sự kiện", "Đã diễn ra", "Đăng", "Chưa rõ ngày", "Có video", "Tất cả"],
+  en: [
+    "Events",
+    "Past appearances",
+    "Published",
+    "Date unknown",
+    "With video",
+    "All",
+  ],
+  zh: ["活动", "往期活动", "发布", "日期未知", "有视频", "全部"],
+  fr: [
+    "Événements",
+    "Interventions passées",
+    "Publié",
+    "Date inconnue",
+    "Avec vidéo",
+    "Tout",
+  ],
+  ru: [
+    "События",
+    "Прошедшие события",
+    "Опубликовано",
+    "Дата неизвестна",
+    "С видео",
+    "Все",
+  ],
+  es: [
+    "Eventos",
+    "Eventos anteriores",
+    "Publicado",
+    "Sin fecha",
+    "Con vídeo",
+    "Todos",
+  ],
+};
+type Appearance = {
+  title: string;
+  date?: string | null;
+  place?: string | null;
+  evidence?: string;
+};
+export function Events({
+  p,
+  feed,
+  lang,
+  base,
+}: {
+  p: Person;
+  feed: Activity[];
+  lang: Lang;
+  base: string;
+}) {
+  const [videoOnly, filter] = useState(false),
+    [year, setYear] = useState("");
+  const l = eventLabels[lang];
+  const events = [...feed, ...library.filter((a) => a.person === p.id)]
+    .flatMap((item) => {
+      const event = (appearances as Record<string, Appearance>)[item.id];
+      if (!event) return [];
+      const curated = "study" in item;
+      const video = curated ? item.study.video : videoFrom(item.url)?.id;
+      const playable = !!video || item.kind === "video";
+      const when = event.date || item.date || "";
+      return [
+        {
+          id: item.id,
+          href: (curated ? "#read/" : "#original/") + item.id,
+          detail: curated ? item.headline : item.title.replace(/^.+? — /, ""),
+          title: event.title,
+          when,
+          year: when.slice(0, 4),
+          posted: !event.date,
+          place: event.place,
+          video,
+          playable,
+          curated,
+          url: event.evidence || item.url,
+        },
+      ];
+    })
+    .sort((a, b) => b.when.localeCompare(a.when));
+  const years = [...new Set(events.map((e) => e.year).filter(Boolean))];
+  const shown = events.filter(
+    (e) => (!videoOnly || e.playable) && (!year || year === e.year),
+  );
+  const format = (date: string) =>
+    date.length === 10
+      ? new Date(date + "T12:00Z").toLocaleDateString(lang, {
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+          timeZone: "UTC",
+        })
+      : date.length === 7
+        ? new Date(date + "-01T12:00Z").toLocaleDateString(lang, {
+            month: "short",
+            year: "numeric",
+            timeZone: "UTC",
+          })
+        : date || l[3];
+  return (
+    <section className="events">
+      <Calendar p={p} lang={lang} />
+      <div className="eventTools">
+        <h2>
+          {l[1]} <small>{shown.length}</small>
+        </h2>
+        <div>
+          {years.length > 1 && (
+            <select
+              aria-label={l[1]}
+              value={year}
+              onChange={(e) => setYear(e.target.value)}
+            >
+              <option value="">{l[5]}</option>
+              {years.map((y) => (
+                <option key={y}>{y}</option>
+              ))}
+            </select>
+          )}
+          {events.some((e) => e.playable) && (
+            <button aria-pressed={videoOnly} onClick={() => filter(!videoOnly)}>
+              <Play size={13} />
+              {l[4]}
+            </button>
+          )}
+        </div>
+      </div>
+      {!shown.length && (
+        <button
+          className="loadMore"
+          onClick={() => {
+            setYear("");
+            filter(false);
+          }}
+        >
+          {l[5]}
+        </button>
+      )}
+      {shown.map((e) => (
+        <article key={e.id}>
+          <a className="eventRow" href={e.href}>
+            <div className="eventCover">
+              {e.video ? (
+                <Thumbnail
+                  video={e.video}
+                  base={base}
+                  path={e.curated ? "stories/" + e.id + ".svg" : undefined}
+                  width={160}
+                  height={90}
+                  loading="lazy"
+                  alt=""
+                />
+              ) : e.curated ? (
+                <Thumbnail
+                  base={base}
+                  path={"stories/" + e.id + ".svg"}
+                  alt=""
+                />
+              ) : (
+                <CalendarDays size={28} />
+              )}
+              {e.playable && (
+                <i>
+                  <Play size={12} fill="currentColor" />
+                </i>
+              )}
+            </div>
+            <div>
+              <small>
+                {e.posted && e.when ? l[2] + " · " : ""}
+                {format(e.when)}
+                {e.place && " · " + e.place}
+              </small>
+              <strong>{e.title}</strong>
+              <span>{e.detail}</span>
+            </div>
+            <ChevronRight size={18} />
+          </a>
+          <a
+            className="eventCredit"
+            href={e.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {new URL(e.url).hostname.replace(/^www\./, "")}{" "}
+            <ArrowUpRight size={12} />
+          </a>
+        </article>
+      ))}
+    </section>
+  );
+}

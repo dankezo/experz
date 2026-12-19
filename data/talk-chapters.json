@@ -1,0 +1,251 @@
+{
+  "musk-starbase-process": {
+    "transcript": "https://elonsfaq.org/i/t705r8ICkRw",
+    "chapters": [
+      [
+        "13:24",
+        "Tìm lý do của một ràng buộc",
+        "Lần ngược về người đưa ra yêu cầu ban đầu. Ghi lại rủi ro mà yêu cầu từng giải quyết và kiểm tra rủi ro đó còn tồn tại hay không."
+      ],
+      [
+        "15:56",
+        "Xác định người có thể thay đổi yêu cầu",
+        "Tên phòng ban không cho biết ai có đủ ngữ cảnh để quyết định. Tìm người có trách nhiệm và ghi lại giả định của họ trước khi sửa quy trình."
+      ],
+      [
+        "16:56",
+        "Thử loại bỏ trước khi tối ưu",
+        "Với một bước tùy chọn, thử bỏ trong phạm vi nhỏ có thể khôi phục. Quan sát tác dụng phụ trước khi dành thời gian cải tiến những bước còn lại."
+      ],
+      [
+        "21:22",
+        "Rút ngắn chu kỳ",
+        "Khi biết công đoạn nào phải giữ, tính cả thời gian chờ và thời gian xử lý. Giảm điểm nghẽn rồi đo lại toàn chu kỳ."
+      ],
+      [
+        "21:54",
+        "Tự động hóa sau cùng",
+        "Musk liên hệ quá trình làm Model 3. Trước khi viết công cụ tự động, xác nhận quy trình còn lại ổn định và có cách phát hiện sai sót."
+      ]
+    ]
+  },
+  "ryan-agent-factory": {
+    "recap": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding",
+    "chapters": [
+      [
+        "00:30",
+        "Tách mô hình và hệ thống điều phối",
+        "Theo bản tóm lược của Google Cloud, mô hình cần lớp phần mềm cấp công cụ, ngữ cảnh và phản hồi. Khi một tác vụ thất bại, kiểm tra riêng từng lớp để tìm nguyên nhân."
+      ],
+      [
+        "03:35",
+        "Đặt tài liệu ở nơi agent dễ tìm",
+        "Soạn một yêu cầu ngắn rồi xem agent có tự tìm thấy chuẩn của dự án hay không. Nếu thiếu, ghi đường dẫn trong tài liệu gần điểm bắt đầu."
+      ],
+      [
+        "05:00",
+        "Đưa kiểm tra về lúc tạo thay đổi",
+        "Chọn một lỗi đã được người duyệt nhắc nhiều lần. Thêm lint hoặc test để agent nhận phản hồi ngay tại máy trước khi gửi PR."
+      ],
+      [
+        "06:50",
+        "Ưu tiên công cụ quen thuộc và đường dẫn gần ngữ cảnh",
+        "Ryan đề cập cách đặt liên kết Markdown ngay dưới đoạn liên quan. Agent có thể đọc phần giải thích ngắn trước khi mở thêm tài liệu."
+      ],
+      [
+        "09:45",
+        "Mở rộng từng vòng công việc",
+        "Bắt đầu bằng thay đổi nhỏ có kết quả quan sát được. Khi các bước đã có điều kiện dừng đáng tin, thử nối chúng thành một tác vụ dài hơn."
+      ],
+      [
+        "11:58",
+        "Gom chuyên môn từ nhiều người",
+        "Để từng thành viên đưa ví dụ tốt của lĩnh vực mình vào tài liệu dùng chung. Kiểm tra xem agent có chọn đúng hướng dẫn cho một yêu cầu lạ hay không."
+      ]
+    ]
+  },
+  "karpathy-sequoia-ascent": {
+    "transcript": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+    "chapters": [
+      [
+        "04:49",
+        "Thử một câu lệnh trước khi xây ứng dụng",
+        "Trong ví dụ về thực đơn, Karpathy đặt câu hỏi phần nào còn cần phần mềm riêng khi mô hình đã có thể xử lý dữ liệu thô. So kết quả của một yêu cầu trực tiếp với bản có quy trình bao quanh."
+      ],
+      [
+        "09:41",
+        "Vì sao năng lực mô hình không đồng đều?",
+        "Nhiệm vụ có thể kiểm kết quả tạo ra tín hiệu phản hồi rõ ràng hơn cho quá trình học. Cần phân biệt khả năng kiểm tra với mức đầu tư thực sự của nhóm huấn luyện."
+      ],
+      [
+        "13:39",
+        "Chia một việc khó chấm thành phần đo được",
+        "Với văn bản, có thể kiểm tính nhất quán của con số và tên riêng trước. Giữ phần đánh giá sắc thái cho người đọc phù hợp."
+      ],
+      [
+        "15:46",
+        "Từ thử ý tưởng đến điều hành agent",
+        "Khi sản phẩm cần được bảo trì, người giao việc vẫn quyết định chất lượng và giữ quyền đánh giá. Chọn một quy trình có thể chạy lại, ghi lỗi và so kết quả."
+      ]
+    ]
+  },
+  "boris-spotify": {
+    "transcript": "https://claude.com/customers/spotify-boris-office-hours",
+    "chapters": [
+      [
+        "04:59",
+        "Tìm phần việc bị lặp ở nhiều đội",
+        "Niklas Gustavsson kể về Honk tại Spotify. Trước khi xây một công cụ chung, liệt kê thao tác nhiều nhóm đang tự giải quyết và ngoại lệ của từng nhóm."
+      ],
+      [
+        "09:45",
+        "Tách bước tạo bản sửa và bước kiểm",
+        "Trong phần hỏi đáp về kiến trúc, Boris hỏi CI kiểm đến đâu. Khi đọc một báo cáo thành công, phân biệt biên dịch được, qua test và chạy được trên giao diện thật."
+      ],
+      [
+        "12:01",
+        "Khép vòng phản hồi",
+        "Agent cần nhận được kết quả kiểm tra đủ rõ để sửa tiếp. Tạo thử một lỗi đã biết và xem thông báo có chỉ ra điều kiện khiến nó xảy ra không."
+      ],
+      [
+        "16:38",
+        "Tính hiệu quả trên một đầu ra",
+        "Boris đặt chi phí đi cùng mức tăng năng suất. Đo token, thời gian người duyệt và các bản sửa phải làm lại trên một kết quả đã nghiệm thu."
+      ],
+      [
+        "22:58",
+        "Đưa nguyên mẫu đến người thử",
+        "Niklas mô tả một kho ứng dụng thử nội bộ. Đo thời gian từ ý tưởng đến lúc một đồng nghiệp khác tự mở và dùng được bản mẫu."
+      ]
+    ]
+  },
+  "karpathy-dwarkesh-reliability": {
+    "transcript": "https://www.dwarkesh.com/p/andrej-karpathy",
+    "chapters": [
+      [
+        "00:00",
+        "Tách thời điểm ra mắt khỏi thời điểm phổ biến",
+        "Karpathy mô tả quá trình đưa agent vào công việc như một chặng dài. Hãy ghi riêng mốc một công cụ chạy được trên bản mẫu và mốc nhóm có thể giao việc lặp lại mà ít phải can thiệp."
+      ],
+      [
+        "30:33",
+        "Tìm nhiệm vụ mà mô hình đánh mất ngữ cảnh",
+        "Giữ bộ tác vụ gồm cả việc ngắn và việc phải theo dõi nhiều thay đổi. Khi kết quả khác nhau, xem mô hình có còn áp dụng quyết định đã thống nhất từ đầu phiên không."
+      ],
+      [
+        "40:53",
+        "Điểm thưởng cuối cùng bỏ mất thông tin gì?",
+        "Bài toán nhiều bước có thể chỉ trả lại một tín hiệu đúng hoặc sai. Thử ghi từng trạng thái trung gian để biết một lời giải sai đã rẽ nhầm từ bước nào."
+      ],
+      [
+        "50:26",
+        "Đọc sách khác với dự đoán chữ kế tiếp",
+        "Karpathy dùng ví dụ cách con người đọc sách để bàn về điều quá trình học còn thiếu. Thử dừng sau một phần, tái dựng ý chính và dùng nó để giải bài tập mới."
+      ],
+      [
+        "01:07:13",
+        "Tìm tác động ở từng quy trình",
+        "Karpathy đặt AI vào lịch sử phổ biến của công cụ tính toán. Để đánh giá thay đổi tại một tổ chức, so những bước thực sự được rút ngắn với thời gian đào tạo và kiểm tra phát sinh."
+      ],
+      [
+        "01:43:43",
+        "Một lần chạy trơn tru có thể đánh lừa",
+        "Karpathy nhớ lại việc chứng kiến một lượt chạy thử tốt từ rất sớm. Khoảng cách từ đó đến một sản phẩm đáng tin phụ thuộc vào những tình huống hiếm chưa xuất hiện khi trình diễn."
+      ],
+      [
+        "01:57:08",
+        "Tách kết quả tức thì khỏi khả năng tự học",
+        "Khi dùng AI cho giáo dục, thử cho người học giải một bài tương tự sau khi bỏ trợ giúp. So với lúc có công cụ để phát hiện phần kiến thức chưa tự vận dụng được."
+      ]
+    ]
+  },
+  "musk-lex-conflicting-goals": {
+    "transcript": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/",
+    "chapters": [
+      [
+        "34:44",
+        "Đo tốc độ tăng năng lực huấn luyện",
+        "Musk nhấn mạnh tốc độ mở rộng năng lực tính toán. Khi đánh giá một kế hoạch, theo dõi cả số máy đã vận hành và số máy đã đặt mua nhưng còn chờ kết nối."
+      ],
+      [
+        "36:57",
+        "So dữ liệu mô phỏng và dữ liệu quan sát",
+        "Trong trao đổi về robot, Musk đề cập quy mô dữ liệu có thể thu từ thế giới thực. Thử đặt hai bộ mẫu cạnh nhau để xem điều kiện ánh sáng hoặc vật cản nào mô phỏng đang bỏ sót."
+      ],
+      [
+        "43:47",
+        "Tìm người chịu trách nhiệm cho từng yêu cầu",
+        "Trước khi đơn giản hóa một quy trình, yêu cầu người đặt ra từng bước giải thích mục đích còn hiệu lực. Nếu bỏ thử một bước, theo dõi cả những lỗi mà bước đó từng ngăn chặn."
+      ],
+      [
+        "56:17",
+        "Tìm cặp chỉ dẫn không thể cùng thỏa mãn",
+        "Musk dùng ví dụ HAL để bàn về xung đột giữa yêu cầu nói thật và yêu cầu che giấu thông tin. Thử lập bảng điều kiện mà ở đó hệ thống cần dừng và yêu cầu phân xử."
+      ],
+      [
+        "59:28",
+        "Ai chịu trách nhiệm về bộ lọc?",
+        "Ở đoạn đối thoại này, người phỏng vấn nêu độ khó của việc lọc dữ liệu. Thử so hai tập mẫu trước và sau lọc để xem loại quan điểm hoặc ngôn ngữ nào đã biến mất."
+      ],
+      [
+        "01:17:55",
+        "Phân bổ thời gian theo tác động của quyết định",
+        "Khi nhiều nhóm cùng chờ, thử ước lượng công việc nào sẽ bị đình trệ nếu thiếu một quyết định. Dùng chi phí chờ làm một tín hiệu ưu tiên và kiểm tra lại sau một tuần."
+      ]
+    ]
+  },
+  "musk-dwarkesh-shared-components": {
+    "transcript": "https://www.dwarkesh.com/p/elon-musk",
+    "chapters": [
+      [
+        "00:00",
+        "Tìm giới hạn thật sự của công suất",
+        "Cuộc phỏng vấn mở đầu bằng tranh luận về điện năng cho trung tâm dữ liệu. Phân rã thời gian chờ thành giấy phép, năng lực cấp điện và thiết bị để xem nút thắt có nằm ở một nhà cung cấp phụ hay không."
+      ],
+      [
+        "01:17:21",
+        "Phần nào của xe có thể hỗ trợ việc làm robot?",
+        "Cuộc phỏng vấn chuyển sang sản xuất robot hình người. Khi so hai sản phẩm, tách thiết kế chip có thể dùng chung khỏi các yêu cầu mới về cảm biến, năng lượng và thời gian phản hồi."
+      ],
+      [
+        "01:44:16",
+        "Thử công cụ có sẵn để hiểu điều phải tự làm",
+        "Trong phần bàn về cách điều hành công ty kỹ thuật, Musk dùng ví dụ bắt đầu với máy có sẵn rồi tìm cách cải tiến. Ghi nhận giới hạn bằng một ca chạy thực trước khi đề xuất tự chế tạo."
+      ],
+      [
+        "02:38:28",
+        "Đọc chuỗi cung ứng theo từng thiết bị",
+        "Mở thêm nhà máy còn phụ thuộc những nhà sản xuất thiết bị chuyên dụng. Liệt kê các khâu chỉ có một nguồn cung và thêm thời hạn giao thực tế vào lịch triển khai."
+      ]
+    ]
+  },
+  "gates-impact": {
+    "transcript": "https://news.harvard.edu/gazette/story/2007/06/remarks-of-bill-gates-harvard-commencement-2007/",
+    "chapters": []
+  },
+  "linus-list": {
+    "transcript": "https://getyoutubetext.com/famous-transcripts/linus-torvalds-ted-talk-transcript",
+    "chapters": [
+      [
+        "1:56",
+        "Bàn làm việc yên tĩnh",
+        "Torvalds kể về điều kiện làm việc giúp ông tập trung. Thử ghi lại tác nhân gây gián đoạn của chính mình."
+      ],
+      [
+        "14:24",
+        "Đem hai cách viết ra so",
+        "Cùng một bài toán xóa nút, ông dùng hai đoạn mã để thảo luận về chất lượng thiết kế."
+      ],
+      [
+        "15:02",
+        "Tìm trường hợp đặc biệt",
+        "Khi chỉ giữ nút trước, việc xóa nút đầu cần một nhánh riêng."
+      ],
+      [
+        "15:31",
+        "Đổi cách nhìn",
+        "So sánh số trường hợp mà người đọc phải giữ trong đầu sau khi đổi cách duyệt danh sách."
+      ]
+    ]
+  }
+}

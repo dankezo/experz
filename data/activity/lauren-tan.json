@@ -1,0 +1,326 @@
+[
+  {
+    "id": "tan-blind-controls",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://github.com/cursor/plugins/pull/1422",
+    "title": "feat(pstack): add /no-prose skill, eval playbook controls, and /reframe recipe",
+    "date": "2026-12-04",
+    "locator": "What changed · Eval playbook",
+    "lesson": "blind-skill-eval",
+    "notes": {
+      "vi": "Chấm lại cặp kết quả theo thứ tự đảo ngược để phát hiện thiên lệch vị trí.",
+      "en": "Score the same pair in reverse order to spot position bias.",
+      "zh": "交换两个答案的顺序再评分，检查位置偏差。",
+      "ru": "Поменяйте ответы местами и проверьте, влияет ли порядок на оценку.",
+      "fr": "Inversez les réponses et notez à nouveau pour détecter un biais de position.",
+      "es": "Invierte las respuestas y vuelve a puntuar para detectar sesgos de posición."
+    }
+  },
+  {
+    "id": "tan-judges",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=wyM8cSv85hk&t=1618s",
+    "title": "Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer",
+    "date": "2026-12-03",
+    "locator": "26:58 · Lauren Tan",
+    "lesson": "cross-model-judge",
+    "notes": {
+      "vi": "Cho một họ mô hình khác chấm theo cùng tiêu chí rồi xem từng điểm bất đồng.",
+      "en": "Ask a second model family to use the same rubric and inspect disagreements.",
+      "zh": "用同一评分标准让另一系列模型打分，逐项检查分歧。",
+      "ru": "Дайте второй модели другого семейства те же критерии и сравните расхождения.",
+      "fr": "Faites noter par une autre famille de modèles avec le même barème et examinez les écarts.",
+      "es": "Aplica la misma rúbrica con otra familia de modelos y revisa los desacuerdos."
+    }
+  },
+  {
+    "id": "tan-reframe",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://github.com/cursor/plugins/pull/1326",
+    "title": "feat(pstack): have /reframe list the problems a vague description could be",
+    "date": "2026-11-24",
+    "locator": "What changed · step 1",
+    "lesson": "decompose-and-track",
+    "notes": {
+      "vi": "Với mô tả mơ hồ, nêu hai cách hiểu và dấu hiệu phân biệt trước khi chia việc.",
+      "en": "For a vague request, list two interpretations and a sign that distinguishes them.",
+      "zh": "需求模糊时，先列出两种解释及区分它们的信号。",
+      "ru": "Для неясного запроса предложите две трактовки и признак, который их различает.",
+      "fr": "Face à une demande floue, donnez deux lectures et un indice pour les départager.",
+      "es": "Ante una petición ambigua, plantea dos interpretaciones y una señal que las distinga."
+    }
+  },
+  {
+    "id": "tan-verdict",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://github.com/cursor/plugins/pull/1308",
+    "title": "chore(pstack): fail a verifier verdict that names a medium or high defect",
+    "date": "2026-11-21",
+    "locator": "What changed · verifier brief",
+    "lesson": "cross-model-judge",
+    "notes": {
+      "vi": "Nếu báo cáo nêu lỗi vừa hoặc nặng mà vẫn chấm đạt, yêu cầu kiểm tra lại kết luận.",
+      "en": "Flag a passing verdict when the report itself lists a medium or high severity defect.",
+      "zh": "报告列出中高严重度缺陷却判通过时，要求复核。",
+      "ru": "Перепроверьте положительный вердикт, если отчёт описывает средний или серьёзный дефект.",
+      "fr": "Revoyez tout verdict favorable si le rapport cite un défaut moyen ou grave.",
+      "es": "Revisa un veredicto favorable si el informe señala un defecto medio o grave."
+    }
+  },
+  {
+    "id": "tan-webhooks",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=doLKqG8TefU&t=276s",
+    "title": "Grok Bot Q&A with Lauren Tan",
+    "date": "2026-11-20",
+    "locator": "04:36 · Webhooks",
+    "lesson": "context-connectors",
+    "notes": {
+      "vi": "Dùng webhook để bot chỉ chạy khi có sự kiện, tránh kiểm tra liên tục lúc không có gì mới.",
+      "en": "Use a webhook to wake the bot on change and avoid empty polling runs.",
+      "zh": "用 webhook 在发生变化时唤醒机器人，减少无效轮询。",
+      "ru": "Запускайте бота по вебхуку при изменениях, чтобы не тратить ресурсы на пустые опросы.",
+      "fr": "Déclenchez le bot par webhook lors d’un changement pour éviter les vérifications à vide.",
+      "es": "Activa el bot por webhook cuando haya cambios y evita consultas vacías."
+    }
+  },
+  {
+    "id": "tan-slack-thread",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=1355s",
+    "title": "The Rise Of AI Coworkers",
+    "date": "2026-11-14",
+    "locator": "22:35 · The workflow behind PRs",
+    "lesson": "decompose-and-track",
+    "notes": {
+      "vi": "Giữ yêu cầu, phản hồi và kết quả của một tính năng trong cùng luồng Slack.",
+      "en": "Keep one feature’s request, feedback and result in a single Slack thread.",
+      "zh": "把同一功能的需求、反馈和结果放在同一个 Slack 讨论串中。",
+      "ru": "Соберите задачу, отзывы и результат по одной функции в одной ветке Slack.",
+      "fr": "Regroupez demande, retours et résultat d’une fonctionnalité dans un fil Slack.",
+      "es": "Agrupa la petición, los comentarios y el resultado de una función en un solo hilo de Slack."
+    }
+  },
+  {
+    "id": "tan-aie-constraints",
+    "person": "lauren-tan",
+    "kind": "talk",
+    "url": "https://ai.engineer/code/2026/talks/lauren-tan",
+    "title": "All Code Is Slop (Except Mine)",
+    "date": "2026-11-11",
+    "locator": "01:16:41 · Day 1 livestream",
+    "lesson": "lint-repeat-mistakes",
+    "notes": {
+      "vi": "Dùng lint chặn lỗi mới trước khi sửa hết những chỗ cũ.",
+      "en": "Block new instances with a lint rule before cleaning up existing ones.",
+      "zh": "先用 lint 规则阻止新增问题，再清理旧代码。",
+      "ru": "Сначала запретите новые случаи линтером, потом исправьте старые.",
+      "fr": "Bloquez les nouveaux cas avec une règle de lint avant de corriger les anciens.",
+      "es": "Impide casos nuevos con una regla de lint antes de corregir los antiguos."
+    }
+  },
+  {
+    "id": "tan-bot-audit",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg&t=856s",
+    "title": "We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
+    "date": "2026-09-27",
+    "locator": "14:16 · Lauren’s verification workflow",
+    "lesson": "decompose-and-track",
+    "notes": {
+      "vi": "Trước khi gộp PR, yêu cầu bot tự chạy thử và đính kèm kết quả.",
+      "en": "Have the bot test its change and attach the result before merging.",
+      "zh": "合并前让机器人自行测试改动并附上结果。",
+      "ru": "До слияния попросите бота протестировать правку и приложить результат.",
+      "fr": "Avant la fusion, demandez au bot de tester sa modification et de joindre le résultat.",
+      "es": "Antes de integrar, pide al bot que pruebe el cambio y adjunte el resultado."
+    }
+  },
+  {
+    "id": "tan-trust-talk",
+    "person": "lauren-tan",
+    "kind": "talk",
+    "url": "https://x.com/poteto/status/2102050467505430555",
+    "title": "here's how i shipped 2,500 PRs last month to production",
+    "date": "2026-09-21",
+    "locator": "16:27 · Static analysis",
+    "lesson": "lint-repeat-mistakes",
+    "notes": {
+      "vi": "Nếu cấu trúc hiện tại dễ gây lỗi, đổi API để loại hẳn cách gọi sai.",
+      "en": "If an API invites repeated mistakes, redesign it so invalid calls are impossible.",
+      "zh": "如果接口容易误用，就重新设计，让错误调用无法表达。",
+      "ru": "Если API провоцирует ошибки, измените его так, чтобы неверный вызов стал невозможен.",
+      "fr": "Si une API favorise les erreurs, modifiez-la pour rendre les appels invalides impossibles.",
+      "es": "Si una API induce a errores, rediseñala para impedir llamadas inválidas."
+    }
+  },
+  {
+    "id": "tan-context-routines",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://x.com/poteto/status/2090141955695198633",
+    "title": "this is a huge release! i shipped 1000 PRs last month",
+    "date": "2026-08-19",
+    "locator": "@poteto · Grok Bot routines",
+    "lesson": "context-connectors",
+    "notes": {
+      "vi": "Gom phản hồi và báo lỗi từ kênh được phép đọc trước khi chọn việc tiếp theo.",
+      "en": "Collect feedback and bug reports from approved channels before picking the next task.",
+      "zh": "先汇总获准访问的渠道中的反馈与缺陷，再选下一项任务。",
+      "ru": "Соберите отзывы и ошибки из разрешённых каналов перед выбором следующей задачи.",
+      "fr": "Rassemblez retours et bugs des canaux autorisés avant de choisir la prochaine tâche.",
+      "es": "Reúne comentarios y errores de canales autorizados antes de elegir la siguiente tarea."
+    }
+  },
+  {
+    "id": "tan-mts-demo",
+    "person": "lauren-tan",
+    "kind": "talk",
+    "url": "https://podcasts.apple.com/sg/podcast/are-agents-about-to-replace-software-engineering-lauren/id1891088763?i=1000783207982",
+    "title": "Are Agents About to Replace Software Engineering? | Lauren Tan and Roshan Sadanani",
+    "date": "2026-08-13",
+    "locator": "Live Grokbot Demo",
+    "lesson": "context-connectors",
+    "notes": {
+      "vi": "Xem bản demo của Tan và Sadanani rồi thử một tác vụ quen thuộc với dữ liệu mẫu.",
+      "en": "After Tan and Sadanani’s demo, test one familiar task on sample data.",
+      "zh": "观看 Tan 和 Sadanani 的演示后，用示例数据测试一项熟悉的任务。",
+      "ru": "После демонстрации Тан и Саданани проверьте знакомую задачу на учебных данных.",
+      "fr": "Après la démo de Tan et Sadanani, testez une tâche familière sur des données fictives.",
+      "es": "Tras la demo de Tan y Sadanani, prueba una tarea conocida con datos de ejemplo."
+    }
+  },
+  {
+    "id": "tan-compiler",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://react.dev/blog/2025/10/07/react-compiler-1",
+    "title": "React Compiler v1.0",
+    "date": "2025-10-07",
+    "locator": "Enforce the Rules of React with compiler-powered linting",
+    "lesson": "lint-repeat-mistakes",
+    "notes": {
+      "vi": "Tan, Savona và Zhang hướng dẫn bật cảnh báo của trình biên dịch qua eslint-plugin-react-hooks.",
+      "en": "Tan, Savona and Zhang show how to enable compiler checks via eslint-plugin-react-hooks.",
+      "zh": "Tan、Savona 和 Zhang 介绍如何通过 eslint-plugin-react-hooks 启用编译器检查。",
+      "ru": "Тан, Савона и Чжан показывают, как включить проверки через eslint-plugin-react-hooks.",
+      "fr": "Tan, Savona et Zhang montrent comment activer les contrôles via eslint-plugin-react-hooks.",
+      "es": "Tan, Savona y Zhang explican cómo activar comprobaciones con eslint-plugin-react-hooks."
+    }
+  },
+  {
+    "id": "tan-engineering-bot",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://grok.com/marketplace/bots/engineering-lead",
+    "title": "Engineering Lead",
+    "date": null,
+    "locator": "Notification policy",
+    "lesson": "decompose-and-track",
+    "notes": {
+      "vi": "Gom cập nhật thường lệ vào bản tin. Báo ngay khi PR bị chặn hoặc cần gộp.",
+      "en": "Batch routine updates and flag blocked or merge-ready PRs promptly.",
+      "zh": "合并常规更新，及时提醒受阻或可合并的 PR。",
+      "ru": "Соберите обычные обновления в сводку, а о блокировках и готовности PR сообщайте сразу.",
+      "fr": "Regroupez les mises à jour courantes et signalez vite les PR bloquées ou prêtes à fusionner.",
+      "es": "Agrupa avisos rutinarios y destaca las PR bloqueadas o listas para integrar."
+    }
+  },
+  {
+    "id": "tan-skeleton",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2017-10-11-skeleton-screen-loading-in-ember-js/",
+    "title": "Skeleton Screen Loading in Ember.js",
+    "date": "2017-10-11",
+    "locator": "Move data loading out of your route",
+    "lesson": null,
+    "notes": {
+      "vi": "Hiển thị khung trang trước, để từng vùng chờ dữ liệu của mình.",
+      "en": "Render the page shell first and let each region wait for its own data.",
+      "zh": "先显示页面框架，各区域分别等待数据。",
+      "ru": "Покажите каркас страницы, пока блоки загружают данные отдельно.",
+      "fr": "Affichez la structure de la page, puis chargez les données de chaque zone.",
+      "es": "Muestra primero la estructura de la página y carga cada zona por separado."
+    }
+  },
+  {
+    "id": "tan-communication",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2018-02-26-an-engineers-guide-to-communication/",
+    "title": "An Engineer’s Guide to Communication",
+    "date": "2018-02-26",
+    "locator": "Communicating non-violently",
+    "lesson": null,
+    "notes": {
+      "vi": "Tách điều quan sát được khỏi nhận xét về người viết mã.",
+      "en": "Separate what you observed from your judgment of the author.",
+      "zh": "区分观察到的事实与对作者的评价。",
+      "ru": "Отделите наблюдение от оценки автора.",
+      "fr": "Distinguez les faits de votre jugement sur la personne.",
+      "es": "Separa los hechos de tu opinión sobre la persona."
+    }
+  },
+  {
+    "id": "tan-lead",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-03-09-should-i-become-a-tech-lead/",
+    "title": "#1 Should I Become a Tech Lead?",
+    "date": "2019-03-09",
+    "locator": "There are only 2 types of decisions",
+    "lesson": null,
+    "notes": {
+      "vi": "Xem quyết định có thể đảo ngược đến đâu, rồi thiết kế một lần thử.",
+      "en": "Check how reversible a role change is before designing a trial.",
+      "zh": "先判断角色变化能否撤回，再设计试行方案。",
+      "ru": "Оцените обратимость смены роли и договоритесь о пробном периоде.",
+      "fr": "Vérifiez si le changement de rôle est réversible avant de le tester.",
+      "es": "Evalúa si el cambio de rol es reversible antes de probarlo."
+    }
+  },
+  {
+    "id": "tan-interviews",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-03-25-maximizing-success-in-engineering-interviews/",
+    "title": "#2 Maximizing Success in Engineering Interviews",
+    "date": "2019-03-25",
+    "locator": "Work the question · Compare the tradeoffs",
+    "lesson": null,
+    "notes": {
+      "vi": "Làm rõ yêu cầu, chia sẻ giả định rồi so hai cách giải.",
+      "en": "Clarify requirements, explain assumptions and compare two approaches.",
+      "zh": "先澄清需求，说明假设，再比较两种方案。",
+      "ru": "Уточните задачу, изложите допущения и сравните два решения.",
+      "fr": "Clarifiez la demande et les hypothèses, puis comparez deux solutions.",
+      "es": "Aclara los requisitos, explica tus supuestos y compara dos soluciones."
+    }
+  },
+  {
+    "id": "tan-narrowing",
+    "person": "lauren-tan",
+    "kind": "post",
+    "url": "https://www.no.lol/2019-12-27-type-narrowing/",
+    "title": "Type Narrowing in TypeScript",
+    "date": "2019-12-28",
+    "locator": "Type narrowing with assertion functions · Type narrowing with type guards",
+    "lesson": null,
+    "notes": {
+      "vi": "Dùng điều kiện để tách nhánh, dùng hàm xác nhận khi giá trị sai phải dừng.",
+      "en": "Use a guard to branch and an assertion when invalid input must stop execution.",
+      "zh": "类型守卫用于分支，断言函数用于必须拒绝无效输入的情况。",
+      "ru": "Условие разделяет ветви, а функция утверждения останавливает выполнение при ошибке.",
+      "fr": "Utilisez un garde pour bifurquer et une assertion pour interrompre le traitement.",
+      "es": "Usa una guarda para bifurcar y una aserción para detener entradas inválidas."
+    }
+  }
+]

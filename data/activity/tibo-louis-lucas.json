@@ -1,0 +1,38 @@
+[
+  {
+    "person": "tibo-louis-lucas",
+    "id": "tibo-distribution",
+    "lesson": "validate-paying-interest",
+    "title": "The SaaS Distribution Channel Bet Behind a $12M Portfolio",
+    "url": "https://saasclub.io/podcast/saas-distribution-channel-tibo-louis-lucas-tmaker/",
+    "date": null,
+    "locator": "SaaS Club · Episode summary, validation & co-makers",
+    "kind": "talk",
+    "notes": {
+      "vi": "Tách lời khen khỏi giao dịch và kiểm tra kênh nào đưa khách quay lại.",
+      "en": "Separate praise from payments and check which channel brings people back.",
+      "zh": "区分好评与付费，检查哪个渠道带来回头客。",
+      "ru": "Отделите похвалу от оплаты и выясните, какой канал возвращает клиентов.",
+      "fr": "Distinguez les compliments des paiements et mesurez les retours par canal.",
+      "es": "Distingue elogios de pagos y mide el retorno por canal."
+    }
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "id": "tibo-a3306c2d4be7",
+    "title": "How I acquired Typeframes",
+    "kind": "post",
+    "url": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+    "date": "2023-10-27",
+    "locator": "How I acquired Typeframes · agreement",
+    "lesson": null,
+    "notes": {
+      "vi": "Tibo kể cách trải nghiệm Typeframes trước khi đề nghị tiếp quản nó.",
+      "en": "Tibo describes using Typeframes before approaching its creator.",
+      "zh": "Tibo 讲述了提出收购前使用 Typeframes 的经历。",
+      "ru": "Тибо рассказывает, как пользовался Typeframes до предложения о покупке.",
+      "fr": "Tibo raconte comment il a utilisé Typeframes avant de proposer son rachat.",
+      "es": "Tibo cuenta cómo usó Typeframes antes de proponer su compra."
+    }
+  }
+]
