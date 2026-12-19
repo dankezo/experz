@@ -208,11 +208,13 @@ export function loadActivity() {
       study.related = related.get(id);
       study.guide = guide.map(([heading, text]) => [
         heading,
-        text.replace(
-          /@([ael])\b/g,
-          (_, key) =>
-            ({ a: study.analysis, e: study.example, l: study.limit })[key],
-        ),
+        text
+          .replaceAll("](@source)", "](" + entry.url + ")")
+          .replace(
+            /@([ael])\b/g,
+            (_, key) =>
+              ({ a: study.analysis, e: study.example, l: study.limit })[key],
+          ),
       ]);
       return {
         ...entry,

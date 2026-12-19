@@ -2,6 +2,8 @@ import { PeopleShelf } from "./PeopleShelf";
 import { EventSpotlight } from "./EventCalendar";
 import {
   archive,
+  archiveTerms,
+  ArchiveMatches,
   ArchiveReader,
   Library,
   libraryCount,
@@ -395,6 +397,15 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             experts.find((p) => p.id === a.person)?.topics.includes(topic)),
       )
     : [];
+  const archiveHits =
+    page === "discover" && query.trim()
+      ? archive.filter(
+          (a) =>
+            (!topic ||
+              experts.find((p) => p.id === a.person)?.topics.includes(topic)) &&
+            match(query, archiveTerms(a)),
+        )
+      : [];
   const plist = experts.filter(
     (p) =>
       (!topic || p.topics.includes(topic)) &&
@@ -406,8 +417,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       ]) ||
         filtered.some((c) => c.person === p.id) ||
         results.some((a) => a.person === p.id) ||
-        (query.trim() &&
-          archive.some((a) => a.person === p.id && match(query, [a.title])))),
+        archiveHits.some((a) => a.person === p.id)),
   );
   if (sort === 0 && query.trim()) {
     const direct = (p: Person) =>
@@ -853,6 +863,14 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             </PeopleShelf>
             {query || topic ? (
               <>
+                {!!archiveHits.length && (
+                  <ArchiveMatches
+                    key={query + ":" + topic}
+                    results={archiveHits}
+                    lang={lang}
+                    experts={experts}
+                  />
+                )}
                 {results.length > 0 && (
                   <>
                     {heading(t.feed)}
@@ -986,11 +1004,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         )}
         {page === "person" && person && profile(person)}
         {page === "original" && original && (
-          <ArchiveReader
-            entry={original}
-            p={experts.find((p) => p.id === original.person)!}
-            lang={lang}
-          />
+          <div style={styleFor(original.person)}>
+            <ArchiveReader
+              entry={original}
+              p={experts.find((p) => p.id === original.person)!}
+              lang={lang}
+            />
+          </div>
         )}
         {(page === "read" || page === "original") && article && (
           <div style={styleFor(article.person)}>

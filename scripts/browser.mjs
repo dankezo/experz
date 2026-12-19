@@ -163,8 +163,43 @@ try {
   await experiment.locator("button").click();
   assert.match(await experiment.innerText(), /1,25 lần/);
   assert.equal(await page.locator(".studyText ul").count(), 0);
+  assert.ok(await page.locator('.studyText a[href^="https://"]').count());
+  await page.setViewportSize({ width: 1440, height: 860 });
+  await page.locator(".studyContents button").nth(1).click();
+  await page.locator("#passage-1:focus").waitFor();
+  await page
+    .locator('.studyContents button[aria-current="location"]')
+    .nth(0)
+    .waitFor();
+  assert.ok(
+    await page
+      .locator(".studyText")
+      .evaluate((e) => e.getBoundingClientRect().width > innerWidth * 0.56),
+  );
   await page.locator('.relatedStudies a[href="#read/hotz-scheduling"]').click();
   await page.locator(".studyText h3").first().waitFor();
+  await page.setViewportSize({ width: 360, height: 760 });
+  await page.goto(base + "#person/tibo-louis-lucas/7");
+  const revid = page.locator(
+    'a.archiveRow[href="#original/tibo-f50b9aba6db3"]',
+  );
+  assert.match(await revid.locator(".briefTag").innerText(), /Revid/);
+  const preview = await revid.locator(".briefLine").innerText();
+  assert.match(preview, /19%/);
+  await revid.click();
+  assert.equal(await page.locator(".briefBox p").first().innerText(), preview);
+  assert.match(await page.locator(".briefBox").innerText(), /ChatGPT/);
+  assert.ok(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await page.locator(".archiveDetail .studyTop a").click();
+  await revid.waitFor();
+  await page.goto(base + "#discover");
+  await page.locator(".search input").first().fill("Revid");
+  await revid.waitFor();
+  await page.locator(".search input").first().fill("");
   await page.goto(base + "#discover");
   await page.setViewportSize({ width: 1440, height: 860 });
   const el = (s) => page.locator(s).first();

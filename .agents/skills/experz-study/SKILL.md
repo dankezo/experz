@@ -30,6 +30,10 @@ Giữ các đoạn liên quan trong cùng một mục, cách đoạn bằng mộ
 
 ## Ghi và kiểm
 
+Mỗi mục trong `data/library.json` có `brief` với `lang` là `vi`, một chủ đề ngắn trong `tag`, câu giới thiệu riêng trong `short` và phần giải thích bổ sung trong `detail`. Người đọc thấy câu đầu ở danh sách và cả hai khi mở thẻ. Ghi `basis` theo phần đã đọc. Dùng `text` khi đã đối chiếu nội dung, `description` khi chỉ có mô tả của nguồn và `title` khi chỉ có tiêu đề. Với tiêu đề, nêu chủ đề và một câu hỏi để người đọc tự kiểm. Không gán câu trả lời hay kết luận cho diễn giả.
+
+Trong bài phân tích, đặt liên kết ngay ở chi tiết có thể kiểm chứng bằng `[mốc hoặc tên tài liệu](@source)`. Dẫn tới tài liệu bổ trợ bằng URL HTTPS và kết nối một bài giải thích bước tiếp theo bằng `[câu hỏi cụ thể](#read/id-bai)`. Dùng dấu backtick cho lệnh hoặc tên biến. Kiểm tra cả đích lẫn ý nghĩa liên kết. Không đưa HTML vào đoạn văn.
+
 Trong data/guides.json mỗi ID chứa các cặp tiêu đề và nội dung VI. Dấu ? đầu tiêu đề tạo câu hỏi đóng mở. Các dòng có cùng số cột phân cách bằng dấu cách, dấu / và dấu cách tạo thành bảng. Có thể dùng @a, @e, @l để tham chiếu analysis, example, limit trong data/studies.json. Xem tan-blind-controls, karpathy-micrograd và tan-communication.
 
 Trong data/activity ghi locator có thể tra lại và tóm tắt ngắn sáu ngôn ngữ. Dùng lesson bằng null khi chưa có kỹ thuật phù hợp. Giữ cùng ID khi chuyển từ tài liệu gốc sang bài có ghi chú hoặc lưu ánh xạ cho link cũ. Không đăng toàn văn tài liệu bên thứ ba chỉ vì đã trích được cục bộ.
