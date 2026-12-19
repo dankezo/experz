@@ -4,7 +4,7 @@ import { strings } from "./ui";
 import {
   Languages,
   ArrowUpRight,
-  ExternalLink,
+  PanelTopOpen,
   LoaderCircle,
 } from "lucide-react";
 import { SourceReader } from "./SourceReader";
@@ -194,6 +194,14 @@ const topic = {
   fr: "Sujet",
   es: "Tema",
   ru: "Тема",
+};
+const showEmbed = {
+  vi: "Mở bài nhúng",
+  en: "Show embed",
+  zh: "展开嵌入内容",
+  fr: "Afficher la publication intégrée",
+  es: "Ver publicación insertada",
+  ru: "Показать публикацию",
 };
 const closeLabel = {
   vi: "Thu gọn",
@@ -422,12 +430,8 @@ export function Body({ p, lang }: { p: Post; lang: Lang }) {
           <button onClick={() => set(!original)}>
             <Languages size={15} />
             {active
-              ? full
-                ? t.original
-                : p.lang.toUpperCase()
-              : machine
-                ? w[2]
-                : t.translated}
+              ? (full ? t.original + " · " : "") + p.lang.toUpperCase()
+              : (machine ? w[2] : t.translated) + " · " + lang.toUpperCase()}
           </button>
         )}
         {canTranslate && (
@@ -438,8 +442,8 @@ export function Body({ p, lang }: { p: Post; lang: Lang }) {
         )}
         {canExpand && (
           <button aria-expanded={opened} disabled={busy} onClick={togglePost}>
-            <ExternalLink size={14} />
-            {opened ? closeLabel[lang] : w[0]}
+            <PanelTopOpen size={14} />
+            {opened ? closeLabel[lang] : widget ? showEmbed[lang] : w[0]}
           </button>
         )}
         {busy && <LoaderCircle className="spinner" size={16} />}

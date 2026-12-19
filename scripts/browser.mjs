@@ -173,6 +173,10 @@ try {
   const card = page.locator(".postCard").first();
   const text = card.locator(".postText");
   assert.equal(await text.textContent(), sample.translations.vi);
+  assert.match(
+    await card.locator(".postActions button").first().innerText(),
+    /Bản gốc · EN/,
+  );
   const target = await text.locator("a").getAttribute("href");
   assert.equal(target, "https://t.co/UeV4pJ4NFx");
   await card.locator(".postActions button").first().click();
