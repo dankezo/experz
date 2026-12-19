@@ -1,0 +1,90 @@
+[
+  {
+    "person": "jacky-zhao",
+    "id": "zhao-light",
+    "lesson": null,
+    "title": "Experiments in procedural dappled light shaders",
+    "url": "https://jzhao.xyz/posts/dappled-light",
+    "date": "2026-08-02",
+    "kind": "post",
+    "locator": "Golden warm fringe · Noise and L-Systems · Adding depth · Composition",
+    "notes": {
+      "vi": "Tạo khung cành có quy luật, rồi dùng nhiễu cho tán lá và độ mờ để gợi chiều sâu.",
+      "en": "Generate the branch structure first, then use noise for foliage and blur for depth.",
+      "zh": "先生成分枝结构，再用噪声表现树叶，用模糊表现纵深。",
+      "ru": "Сначала постройте ветви, затем добавьте шум для листвы и размытие для глубины.",
+      "fr": "Dessinez les ramifications, puis utilisez du bruit pour les feuilles et du flou pour la profondeur.",
+      "es": "Genera primero las ramas, luego usa ruido para las hojas y desenfoque para la profundidad."
+    },
+    "resources": [
+      {
+        "label": "Sunlit · CSS",
+        "url": "https://github.com/jackyzha0/sunlit"
+      },
+      {
+        "label": "Sunlit · Demo",
+        "url": "https://sunlit.pages.dev/"
+      }
+    ]
+  },
+  {
+    "person": "jacky-zhao",
+    "id": "zhao-diff",
+    "lesson": "anchor-large-diffs",
+    "title": "Beating Myers algorithm on large diffs",
+    "url": "https://jzhao.xyz/posts/beating-myers-on-large-diffs",
+    "date": "2026-07-21",
+    "kind": "post",
+    "locator": "Building the diff from what we already know · Fuzzing for correctness · Results",
+    "notes": {
+      "vi": "Lưu vị trí từng lần thay chữ để dựng bản so sánh nhanh hơn. Áp bản vá lên tệp cũ để kiểm tra kết quả.",
+      "en": "Keep the ranges of text replacements to build a diff, then apply the patch to the original as a check.",
+      "zh": "记录每次替换的范围来生成差异，再把补丁应用到原文件核对结果。",
+      "ru": "Сохраняйте диапазоны замен для построения diff и проверяйте патч на исходном файле.",
+      "fr": "Conservez les plages remplacées pour produire le diff, puis testez le correctif sur l’original.",
+      "es": "Guarda los intervalos de texto sustituidos para generar el diff y comprueba el parche sobre el original."
+    },
+    "resources": [
+      {
+        "label": "jsdiff",
+        "url": "https://github.com/kpdecker/jsdiff"
+      },
+      {
+        "label": "Jacky Zhao · Results",
+        "url": "https://jzhao.xyz/posts/beating-myers-on-large-diffs#results"
+      }
+    ]
+  },
+  {
+    "person": "jacky-zhao",
+    "id": "zhao-self-test",
+    "lesson": null,
+    "title": "Enabling Agent 3 to Self-Test at Scale with REPL-Based Verification",
+    "url": "https://frontier.replit.com/automated-self-testing/",
+    "date": "2025-12-15",
+    "kind": "post",
+    "locator": "Putting the REPL back into Replit · More state information · Testing as a subagent",
+    "notes": {
+      "vi": "Cho agent dùng thử như người thật rồi đọc lại dữ liệu đã lưu từ một phiên mới.",
+      "en": "Have the agent try the user flow and read the saved data back in a fresh session.",
+      "zh": "让智能体实际走一遍用户流程，再用新会话读取保存的数据。",
+      "ru": "Попросите агента пройти путь пользователя и прочитать сохранённые данные в новом сеансе.",
+      "fr": "Demandez à l’agent de suivre le parcours utilisateur puis de relire les données dans une nouvelle session.",
+      "es": "Pide al agente que siga el recorrido del usuario y lea los datos guardados en una sesión nueva."
+    },
+    "resources": [
+      {
+        "label": "Playwright",
+        "url": "https://playwright.dev/"
+      },
+      {
+        "label": "Puppeteer",
+        "url": "https://pptr.dev/"
+      },
+      {
+        "label": "Cypress",
+        "url": "https://www.cypress.io/"
+      }
+    ]
+  }
+]

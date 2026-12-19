@@ -106,5 +106,41 @@
     "ru": "Райан создал прототип сайта для связи с депутатами.",
     "fr": "Ryan a prototypé un site pour contacter les élus.",
     "es": "Ryan hizo un prototipo web para contactar con representantes."
+  },
+  {
+    "person": "jacky-zhao",
+    "vi": "Jacky Zhao đã viết cả một chương trình vẽ bóng cây để trang ghi chú của mình có nắng xuyên kẽ lá.",
+    "en": "Jacky Zhao wrote a shader to let sunlight filter through leaves on his notes site.",
+    "zh": "Jacky Zhao 为自己的笔记网站写了一个模拟树叶间阳光的着色器。",
+    "ru": "Джэки Чжао написал шейдер, чтобы на сайте с заметками сквозь листву пробивалось солнце.",
+    "fr": "Jacky Zhao a écrit un shader pour faire filtrer le soleil à travers les feuilles sur son site de notes.",
+    "es": "Jacky Zhao programó un shader para que la luz se filtrara entre las hojas en su sitio de notas."
+  },
+  {
+    "person": "anthony-fu",
+    "vi": "Trong lúc trì hoãn làm slide, Anthony Fu lại viết công cụ giúp mã di chuyển giữa các slide.",
+    "en": "While putting off slide prep, Anthony Fu built a tool to animate code between slides.",
+    "zh": "Anthony Fu 在拖延做幻灯片时，写出了让代码在幻灯片之间移动的工具。",
+    "ru": "Откладывая подготовку слайдов, Энтони Фу написал инструмент для анимации кода между ними.",
+    "fr": "En repoussant la préparation de ses diapositives, Anthony Fu a créé un outil pour animer le code entre elles.",
+    "es": "Mientras posponía sus diapositivas, Anthony Fu creó una herramienta para animar el código entre ellas."
+  },
+  {
+    "person": "julia-evans",
+    "vi": "Julia Evans từng viết chương trình biến các chữ số của π thành nhạc MIDI.",
+    "en": "Julia Evans once turned the digits of π into MIDI music.",
+    "zh": "Julia Evans 曾写程序把圆周率的数字变成 MIDI 音乐。",
+    "ru": "Джулия Эванс превратила цифры числа π в музыку MIDI.",
+    "fr": "Julia Evans a transformé les chiffres de π en musique MIDI.",
+    "es": "Julia Evans convirtió los dígitos de π en música MIDI."
+  },
+  {
+    "person": "george-hotz",
+    "vi": "George Hotz bắt đầu tinygrad hơn hai năm trước khi lập tiny corp.",
+    "en": "George Hotz started tinygrad over two years before founding tiny corp.",
+    "zh": "George Hotz 在创办 tiny corp 两年多以前就开始了 tinygrad 项目。",
+    "ru": "Джордж Хотц начал tinygrad более чем за два года до основания tiny corp.",
+    "fr": "George Hotz a lancé tinygrad plus de deux ans avant de fonder tiny corp.",
+    "es": "George Hotz empezó tinygrad más de dos años antes de fundar tiny corp."
   }
 ]

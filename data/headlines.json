@@ -82,5 +82,14 @@
   "matt-procthor": "Robot học tìm đồ hay thuộc đường trong một căn nhà?",
   "tibo-a3306c2d4be7": "Đọc lại một thương vụ từ phía người đã dùng sản phẩm",
   "linus-objects": "Đổi tên tệp thì Git có lưu lại nguyên nội dung?",
-  "tim-linked": "Một mã tác giả nên dẫn người đọc tới đâu?"
+  "tim-linked": "Một mã tác giả nên dẫn người đọc tới đâu?",
+  "zhao-diff": "Agent đã biết mình sửa chỗ nào, sao còn mất bốn giây tìm lại?",
+  "zhao-light": "Vì sao bóng cây vẽ bằng máy trông như bùn khô?",
+  "zhao-self-test": "Nút báo “Đã lưu”. Dữ liệu có còn sau khi mở lại?",
+  "fu-deps": "Đọc một dòng nâng phiên bản, làm sao biết phải thử lại phần nào?",
+  "fu-shiki": "Làm sao để một dòng mã trượt đúng chỗ khi đổi slide?",
+  "evans-debug": "Đổi tên xong, tải lại vẫn thấy tên cũ. Lỗi ở đâu?",
+  "evans-git-objects": "Đổi tên một tệp, Git có phải lưu lại cả nội dung?",
+  "hotz-scheduling": "Hai GPU, bốn phép tính. Chia đều việc đã đủ nhanh chưa?",
+  "hotz-dependencies": "Một lớp chuyển đổi dữ liệu có đáng giữ lại?"
 }

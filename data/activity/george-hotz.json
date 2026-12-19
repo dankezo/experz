@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hotz-scheduling",
+    "person": "george-hotz",
+    "kind": "post",
+    "notes": {
+      "vi": "Vì sao hai GPU cùng nhận 10 ms tính toán mà phải mất 19 ms mới xong?",
+      "en": "Why does a job take 19 ms when each GPU gets just 10 ms of computation?",
+      "zh": "两块 GPU 各只分到了 10 毫秒的计算任务，为什么还要等 19 毫秒才能完成？",
+      "fr": "Pourquoi faut-il 19 ms pour finir si chaque GPU ne reçoit que 10 ms de calcul ?",
+      "ru": "Почему задача занимает 19 мс, если на каждый из двух GPU приходится лишь 10 мс вычислений?",
+      "es": "¿Por qué tarda 19 ms la tarea si cada GPU solo hace 10 ms de cálculo?"
+    },
+    "resources": [
+      {
+        "label": "tinygrad",
+        "url": "https://github.com/tinygrad/tinygrad"
+      },
+      {
+        "label": "tinygrad · Developer documentation",
+        "url": "https://docs.tinygrad.org/"
+      },
+      {
+        "label": "PyTorch · Asynchronous execution",
+        "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html#asynchronous-execution"
+      }
+    ],
+    "lesson": "compare-execution-plans",
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/07/06/can-tinygrad-win.html",
+    "title": "Can tinygrad win?",
+    "date": "2025-07-06",
+    "locator": "Can tinygrad win? · multi-machine scheduling · steps 1–3"
+  },
+  {
+    "id": "hotz-dependencies",
+    "person": "george-hotz",
+    "kind": "post",
+    "notes": {
+      "vi": "Lần theo một yêu cầu từ ứng dụng tới mô hình để phân biệt phần đổi tên trường với phần giữ đúng nghĩa dữ liệu.",
+      "en": "Trace a request from app to model to distinguish a field rename from a conversion that preserves meaning.",
+      "zh": "从应用到模型追踪请求，区分字段改名和保持语义的转换。",
+      "ru": "Проследите путь запроса от приложения до модели и отличите переименование поля от преобразования его смысла.",
+      "fr": "Suivez une requête de l’application au modèle pour distinguer renommage et préservation du sens.",
+      "es": "Sigue una petición desde la aplicación hasta el modelo y distingue un cambio de nombre de una conversión que preserva el significado."
+    },
+    "resources": [
+      {
+        "label": "tinygrad",
+        "url": "https://github.com/tinygrad/tinygrad"
+      },
+      {
+        "label": "LLVM",
+        "url": "https://llvm.org/"
+      },
+      {
+        "label": "Transformers · Chat templates",
+        "url": "https://huggingface.co/docs/transformers/chat_templating"
+      }
+    ],
+    "lesson": null,
+    "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html",
+    "title": "Five years of tinygrad",
+    "date": "2025-12-29",
+    "locator": "Five years of tinygrad · LLVM removal · LLM server example"
+  }
+]

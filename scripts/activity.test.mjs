@@ -4,6 +4,60 @@ import { readFileSync } from "node:fs";
 import { loadActivity, loadLives } from "./activity.mjs";
 import { hash } from "./version.mjs";
 const items = loadActivity();
+test("reading links resolve to the original and a different study", () => {
+  const byId = new Map(items.map((entry) => [entry.id, entry]));
+  for (const { id, url, study } of items) {
+    const text = study.guide.map(([, body]) => body).join("\n");
+    const links = [];
+    const plain = text.replace(
+      /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|#read\/[a-z0-9-]+(?:\/\d+)?)\)|`([^`\n]+)`/g,
+      (_, label, href) => {
+        if (href) links.push(href);
+        return "";
+      },
+    );
+    assert.doesNotMatch(plain, /\]\(|@source/, id);
+    assert.ok(links.includes(url), id);
+    assert.ok(
+      links.some((link) => link.startsWith("#read/")),
+      id,
+    );
+    for (const href of links) {
+      if (href.startsWith("https://")) {
+        const u = new URL(href);
+        assert.ok(!u.username && !u.password, id);
+        continue;
+      }
+      const [, dest, time] = href.split("/");
+      const linked = byId.get(dest);
+      assert.ok(linked && dest !== id, id + " → " + href);
+      if (time)
+        assert.ok(
+          linked.study.video && Number(time) < linked.study.duration,
+          href,
+        );
+    }
+  }
+});
+test("every original has a distinct, attributed preview and reading brief", () => {
+  const sources = JSON.parse(readFileSync("data/library.json", "utf8"));
+  for (const { brief, id, title } of sources) {
+    assert.equal(brief.lang, "vi", id);
+    assert.ok(["title", "text", "description"].includes(brief.basis), id);
+    assert.ok(
+      brief.tag.trim() && brief.short.trim() && brief.detail.trim(),
+      id,
+    );
+    assert.notEqual(brief.short, title, id);
+    assert.notEqual(brief.detail, brief.short, id);
+  }
+  for (const key of ["short", "detail"])
+    assert.equal(
+      new Set(sources.map((a) => a.brief[key])).size,
+      sources.length,
+      key,
+    );
+});
 test("career sources and chapter links are tied to the right person and recording", () => {
   const lives = loadLives(items);
   const videos = new Set();

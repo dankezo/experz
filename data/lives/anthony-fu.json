@@ -1,0 +1,106 @@
+{
+  "person": "anthony-fu",
+  "intro": [
+    "Thành viên nhóm nòng cốt của Vue, Vite và Nuxt. Fu tạo công cụ để lập trình viên kiểm thử mã với Vitest và trình bày cách mã thay đổi qua từng slide với Slidev."
+  ],
+  "early": {
+    "text": "Fu bắt đầu đóng góp mã nguồn mở năm 2015, cũng là năm anh vào ngành khoa học máy tính tại Đại học Tamkang ở Tân Bắc. Kỳ thực tập hè 2016 tại Fastfish đưa anh đến với phần mềm bán hàng viết bằng C# và ASP.NET. Anh ghi trong CV rằng một phần việc ở đây là tối ưu cách tạo câu lệnh SQL. Đến năm 2020, ở ByteDance, anh chuyển sang xây giao diện để người khác thử và chọn các công cụ phát triển.",
+    "sources": [
+      {
+        "label": "Anthony Fu · CV",
+        "url": "https://resume.antfu.me/"
+      },
+      {
+        "label": "Anthony Fu",
+        "url": "https://antfu.me/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "title": "Học khoa học máy tính và triển khai phần mềm",
+      "period": "2015–2020",
+      "story": "Từ hệ thống bán hàng đến nơi trưng bày các công cụ ít cần viết mã, Fu đã làm cả phía máy chủ lẫn giao diện. Tại ByteDance, tài liệu, bản minh họa và chỗ để chạy thử cùng nằm trong một sản phẩm.",
+      "from": 0
+    },
+    {
+      "title": "Thử công cụ trước cộng đồng Vue",
+      "period": "2021–2023",
+      "story": "Các bài nói của anh ở Vue Beijing và VueDay cho thấy hai việc lập trình viên gặp hằng ngày. Họ phải chờ bao lâu để nhìn thấy thay đổi vừa viết, và làm thế nào để dùng lại một phần chức năng trong nhiều màn hình? Sang NuxtLabs, anh tham gia đưa Vite vào Nuxt 3.",
+      "from": 2
+    },
+    {
+      "title": "Cho người đọc nhìn thấy điều đã thay đổi",
+      "period": "2024–2026",
+      "story": "Trên sân khấu, Fu tìm cách để mắt người nghe theo kịp đoạn mã khi đổi slide. Trong kho mã, anh muốn người duyệt hiểu vì sao một thư viện được cài. Cả hai bài toán đều đòi hỏi giữ lại ngữ cảnh khi công cụ chỉ còn hiển thị kết quả cuối.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "2015–2019",
+      "track": "study",
+      "title": "Học khoa học máy tính tại Đại học Tamkang",
+      "detail": "Fu ghi lại quá trình học cử nhân ở Tân Bắc cùng thời gian bắt đầu làm mã nguồn mở trên GitHub.",
+      "impact": "Các dự án công khai của anh có trước khi anh làm việc tại NuxtLabs nhiều năm.",
+      "label": "Anthony Fu · CV",
+      "url": "https://resume.antfu.me/"
+    },
+    {
+      "date": "06–09/2020",
+      "track": "career",
+      "title": "Thực tập phát triển giao diện tại ByteDance",
+      "detail": "Anh tham gia xây nơi giới thiệu nền tảng low-code và no-code ở Thượng Hải.",
+      "impact": "Người tìm công cụ có thể đọc tài liệu, xem ví dụ và chạy mã thử ngay tại đó.",
+      "label": "Anthony Fu · CV",
+      "url": "https://resume.antfu.me/"
+    },
+    {
+      "date": "03/2021",
+      "track": "study",
+      "title": "Giới thiệu Vite tại Vue Beijing",
+      "detail": "Fu trình bày cách dùng Vite trong quá trình phát triển giao diện.",
+      "impact": "Bản ghi và slide cho phép đối chiếu trải nghiệm lúc phát triển ứng dụng với công cụ kiểm thử về sau.",
+      "label": "Talks",
+      "url": "https://antfu.me/talks"
+    },
+    {
+      "date": "09/2021",
+      "track": "career",
+      "title": "Gia nhập NuxtLabs",
+      "detail": "CV ghi nhận công việc tích hợp Vite vào Nuxt 3 và phát triển unplugin.",
+      "impact": "Một giao diện lập trình chung giúp người viết phần mở rộng phục vụ cả Vite lẫn Webpack.",
+      "label": "Anthony Fu · CV",
+      "url": "https://resume.antfu.me/"
+    },
+    {
+      "date": "03/2024",
+      "track": "tech",
+      "title": "Giải thích cách Shiki Magic Move hoạt động",
+      "detail": "Fu trở lại thử nghiệm cùng Eduardo San Martin Morote, ghép các phần mã tương ứng giữa hai slide.",
+      "impact": "Người thuyết trình có thể đánh dấu phần thay đổi qua chuyển động mà không phải gán mã định danh cho từng từ.",
+      "label": "Anthony Fu",
+      "url": "https://antfu.me/posts/shiki-magic-move",
+      "related": "fu-shiki"
+    },
+    {
+      "date": "04/2025",
+      "track": "tech",
+      "title": "Thử phân loại thư viện bằng pnpm",
+      "detail": "Fu dùng tên danh mục để phân biệt công cụ kiểm thử, thư viện giao diện và các nhóm khác.",
+      "impact": "Người duyệt thay đổi phiên bản biết nên kiểm tra khâu nào của sản phẩm.",
+      "label": "Anthony Fu",
+      "url": "https://antfu.me/posts/categorize-deps",
+      "related": "fu-deps"
+    },
+    {
+      "date": "10/2025",
+      "track": "study",
+      "title": "Giới thiệu Vite DevTools tại ViteConf",
+      "detail": "Fu trình bày bộ công cụ dành cho người phát triển dự án Vite ở Amsterdam.",
+      "impact": "Bản ghi đi kèm slide để người xem đối chiếu các thao tác với từng khung trình bày.",
+      "label": "Talks",
+      "url": "https://antfu.me/talks"
+    }
+  ]
+}

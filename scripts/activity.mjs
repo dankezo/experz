@@ -134,6 +134,13 @@ function snapshot(entry, stat) {
 export function loadActivity() {
   const folder = "data/activity/";
   const guides = read("data/guides.json");
+  const related = new Map();
+  for (const [a, b] of read("data/related.json")) {
+    if (a === b || !guides[a] || !guides[b] || related.get(a)?.includes(b))
+      throw Error("Invalid study pair " + a + " / " + b);
+    related.set(a, [...(related.get(a) || []), b]);
+    related.set(b, [...(related.get(b) || []), a]);
+  }
   const headlines = read("data/headlines.json");
   const metrics = read("data/metrics.json");
   const studies = read("data/studies.json"),
@@ -198,13 +205,16 @@ export function loadActivity() {
         )
       )
         throw Error("Missing reading guide " + id);
+      study.related = related.get(id);
       study.guide = guide.map(([heading, text]) => [
         heading,
-        text.replace(
-          /@([ael])\b/g,
-          (_, key) =>
-            ({ a: study.analysis, e: study.example, l: study.limit })[key],
-        ),
+        text
+          .replaceAll("](@source)", "](" + entry.url + ")")
+          .replace(
+            /@([ael])\b/g,
+            (_, key) =>
+              ({ a: study.analysis, e: study.example, l: study.limit })[key],
+          ),
       ]);
       return {
         ...entry,

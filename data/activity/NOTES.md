@@ -61,3 +61,7 @@ Các cột trên chỉ đếm mục có phân tích theo loại nguồn. Bản g
 **Boris Cherny.** Đối chiếu hai luồng X với [bản ngày 02/01](https://threadreaderapp.com/thread/2007179832300581177.html) và [bản ngày 31/01](https://threadreaderapp.com/thread/2017742741636321619). Tách quy trình của nhóm khỏi thói quen cá nhân. Hai trang Office Hours không ghi ngày phát hành. Chỉ lấy nội dung từ lượt nói của Boris trong bản chép.
 
 Đã kiểm tra cấu trúc và liên kết nội bộ bằng mã. Chưa phát lại toàn bộ video hoặc kiểm định độc lập tất cả các bản dịch. Các mốc do nền tảng hoặc bên chép lại cung cấp có thể lệch vài giây.
+
+**Đợt 19/12/2026.** Các bài mới của [Jacky Zhao](https://jzhao.xyz/thoughts/craft), [Anthony Fu](https://antfu.me/talks), [Julia Evans](https://jvns.ca/talks/) và [George Hotz](https://geohot.github.io/blog/) có bài viết của tác giả làm nguồn. Các bản ghi bổ sung nằm trong thư viện chờ đối chiếu lời thoại. Bài của Zhao về tự kiểm thử ghi công đồng tác giả. Chỉ xếp vào danh sách sự kiện khi có bằng chứng cho buổi nói chuyện hoặc phỏng vấn.
+
+**Bài về cụm GPU.** Phần liên hệ Starlink với phần mềm mạng lấy từ đoạn 16:22 tại [TomorrowX](https://www.elonmuskarchive.org/video/tomorrowx-summit-2026-11). Experz minh họa bằng [DDP trong PyTorch](https://docs.pytorch.org/docs/2.16/notes/ddp.html). Giả định tổng số mẫu cố định, thời gian tính giảm một nửa trên hai GPU, cùng đơn giá và chỉ tính thời gian chờ chưa trùng với tính toán.

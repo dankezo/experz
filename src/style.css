@@ -1477,3 +1477,116 @@ form p {
     font-size: 17px;
   }
 }
+
+/* Horizontal discovery. Preserve reading order in short result sets. */
+.shelf {
+  --gap: 18px;
+  --visible: 5;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #65705d transparent;
+  padding: 4px 0 10px;
+  margin: -4px 0 -10px;
+}
+.shelf .people {
+  column-gap: var(--gap);
+}
+.shelf .people > * {
+  scroll-snap-align: start;
+}
+.shelf .persona:focus-within {
+  outline: 2px solid var(--lime);
+  outline-offset: -2px;
+}
+.shelf .people.compact {
+  display: grid;
+  grid-template-columns: none;
+  grid-auto-columns: 100%;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  row-gap: 0;
+}
+.shelf .compact .invite {
+  display: none;
+}
+.shelfArrows {
+  display: flex;
+  gap: 6px;
+}
+.shelfArrows button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--lime);
+}
+.shelfArrows button:disabled {
+  color: #73737f;
+  cursor: default;
+}
+.shelfArrows button:enabled:hover {
+  background: #28331d;
+  border-color: var(--lime);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shelf {
+    scroll-behavior: smooth;
+  }
+}
+@media (max-width: 1160px) {
+  .shelf {
+    --gap: 12px;
+  }
+}
+@media (max-width: 990px) {
+  .shelf {
+    --gap: 16px;
+    --visible: 3;
+  }
+}
+@media (max-width: 760px) {
+  .shelf {
+    --gap: 13px;
+    --visible: 2;
+  }
+  .discover .filters {
+    gap: 10px;
+  }
+  .discover .filters .pills {
+    margin: 0;
+    padding-right: 12px;
+    mask-image: linear-gradient(to right, black calc(100% - 16px), transparent);
+  }
+}
+@media (max-width: 520px) {
+  .shelf {
+    --gap: 10px;
+  }
+}
+/* A full shelf grows by columns. Shorter lists flow left to right. */
+.shelf .people:not(.compact) {
+  --card: calc((100% + var(--gap)) / var(--visible) - var(--gap));
+  grid-template-columns: repeat(var(--visible), var(--card));
+  grid-auto-columns: var(--card);
+  grid-auto-flow: var(--flow, row);
+  grid-template-rows: var(--shelf-rows, none);
+}
+.shelf .people:has(.persona:nth-child(16)) {
+  --flow: column;
+  --shelf-rows: repeat(3, auto);
+}
+@media (max-width: 990px) {
+  .shelf .people:has(.persona:nth-child(10)) {
+    --flow: column;
+    --shelf-rows: repeat(3, auto);
+  }
+}
+@media (max-width: 760px) {
+  .shelf .people:has(.persona:nth-child(7)) {
+    --flow: column;
+    --shelf-rows: repeat(3, auto);
+  }
+}

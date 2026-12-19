@@ -328,5 +328,45 @@
       "fr": "774665ee5fb3",
       "es": "774665ee5fb3"
     }
+  },
+  "anchor-large-diffs": {
+    "updated": "2026-12-19",
+    "from": {
+      "vi": "fd0d819400b4",
+      "zh": "fd0d819400b4",
+      "ru": "fd0d819400b4",
+      "fr": "fd0d819400b4",
+      "es": "fd0d819400b4"
+    }
+  },
+  "categorize-deps": {
+    "updated": "2026-12-19",
+    "from": {
+      "vi": "c4c2d7413a99",
+      "zh": "c4c2d7413a99",
+      "ru": "c4c2d7413a99",
+      "fr": "c4c2d7413a99",
+      "es": "c4c2d7413a99"
+    }
+  },
+  "trace-first-mismatch": {
+    "updated": "2026-12-19",
+    "from": {
+      "vi": "24af075d4454",
+      "zh": "24af075d4454",
+      "ru": "24af075d4454",
+      "fr": "24af075d4454",
+      "es": "24af075d4454"
+    }
+  },
+  "compare-execution-plans": {
+    "updated": "2026-12-19",
+    "from": {
+      "vi": "6b53f23b7cc3",
+      "zh": "6b53f23b7cc3",
+      "ru": "6b53f23b7cc3",
+      "fr": "6b53f23b7cc3",
+      "es": "6b53f23b7cc3"
+    }
   }
 }

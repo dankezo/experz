@@ -21,6 +21,7 @@ export type Activity = {
   resources?: { url: string; label: string }[];
   study: {
     guide?: string[][];
+    related?: string[];
     analysis: string;
     example: string;
     limit: string;
@@ -311,7 +312,12 @@ export function CopyAgent({
         activity.note,
         "[Experz · VI] " +
           activity.study.guide
-            ?.map(([title, body]) => title.replace(/^\?/, "") + "\n" + body)
+            ?.map(
+              ([title, body]) =>
+                title.replace(/^\?/, "") +
+                "\n" +
+                body.replaceAll("](#read/", "](" + link("#read/")),
+            )
             .join("\n\n"),
         activity.url + " · " + activity.locator,
         link("studies/" + activity.id + ".md"),

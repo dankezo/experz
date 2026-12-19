@@ -1,3 +1,5 @@
+import { Inline, Contents } from "./StudyReading";
+import { GpuExperiment } from "./GpuExperiment";
 import { sourcePlan } from "./source";
 import { SourceReader } from "./SourceReader";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -420,13 +422,16 @@ export function Study({
     );
     if (container && current) container.scrollTop = current.offsetTop - 6;
   }, [at, item.id]);
+  const related = items.filter((a) => s.related?.includes(a.id));
   const more = items
-    .filter((a) => a.person === expert.id && a.id !== item.id)
+    .filter(
+      (a) => a.person === expert.id && a.id !== item.id && !related.includes(a),
+    )
     .sort((a, b) => Number(b.kind === item.kind) - Number(a.kind === item.kind))
     .slice(0, 4);
   const by = "#person/" + item.person;
   return (
-    <article className="studyPage">
+    <article className="studyPage inDepth">
       <div className="studyTop">
         <a href={by + "/1"}>
           <ArrowLeft size={17} />
@@ -556,25 +561,46 @@ export function Study({
                 />
               )}
               <div>
-                <small>EXPERZ　/　{w[4]}</small>
+                <small>
+                  EXPERZ　/　{w[4]}
+                  {lang !== "vi" && " · VI"}
+                </small>
                 {lang === "vi" && <h2>{item.headline}</h2>}
                 <p className="lead">{item.note}</p>
               </div>
             </div>
           </div>
           <div className="studyText" lang="vi">
-            {s.guide?.map(([heading, text]) => {
+            {s.guide?.map(([heading, text], index) => {
               const lines = text.split("\n");
               if (heading.startsWith("?"))
                 return (
-                  <details key={heading} className="quiz">
+                  <details
+                    data-passage=""
+                    tabIndex={-1}
+                    id={"passage-" + index}
+                    key={heading}
+                    className="quiz"
+                  >
                     <summary>{heading.slice(1)}</summary>
-                    <p>{text}</p>
+                    <p>
+                      <Inline text={text} />
+                    </p>
                   </details>
                 );
               return (
-                <section key={heading}>
-                  <h2>{heading}</h2>
+                <section
+                  data-passage=""
+                  tabIndex={-1}
+                  id={"passage-" + index}
+                  key={heading}
+                  className={
+                    lines.length === 1 && text.length < 330
+                      ? "briefPassage"
+                      : undefined
+                  }
+                >
+                  <h3>{heading}</h3>
                   {lines.length > 1 &&
                   lines.every((line) => line.includes(" / ")) ? (
                     <div className="tableWrap">
@@ -582,7 +608,9 @@ export function Study({
                         <thead>
                           <tr>
                             {lines[0].split(" / ").map((th) => (
-                              <th key={th}>{th}</th>
+                              <th key={th}>
+                                <Inline text={th} />
+                              </th>
                             ))}
                           </tr>
                         </thead>
@@ -590,21 +618,36 @@ export function Study({
                           {lines.slice(1).map((line) => (
                             <tr key={line}>
                               {line.split(" / ").map((value, i) => (
-                                <td key={i}>{value}</td>
+                                <td key={i}>
+                                  <Inline text={value} />
+                                </td>
                               ))}
                             </tr>
                           ))}
                         </tbody>
                       </table>
                     </div>
+                  ) : text.includes("\n\n") ? (
+                    text.split(/\n{2,}/).map((paragraph, i) => (
+                      <p key={i}>
+                        <Inline text={paragraph} />
+                      </p>
+                    ))
                   ) : lines.length > 1 ? (
                     <ul>
                       {lines.map((line) => (
-                        <li key={line}>{line}</li>
+                        <li key={line}>
+                          <Inline text={line} />
+                        </li>
                       ))}
                     </ul>
                   ) : (
-                    <p>{text}</p>
+                    <p>
+                      <Inline text={text} />
+                    </p>
+                  )}
+                  {item.id === "musk-tomorrowx-training" && index === 1 && (
+                    <GpuExperiment />
                   )}
                 </section>
               );
@@ -622,6 +665,25 @@ export function Study({
                 ))}
               </div>
             </div>
+          )}
+          {related.length > 0 && (
+            <section className="relatedStudies">
+              <h2>{t.next}</h2>
+              {related.map((a) => (
+                <a key={a.id} href={"#read/" + a.id} className="readNext">
+                  <Thumbnail
+                    video={a.study.video}
+                    base={base}
+                    path={"stories/" + a.id + ".svg"}
+                    width={78}
+                    height={52}
+                    alt=""
+                  />
+                  <span>{lang === "vi" ? a.headline : a.title}</span>
+                  <ArrowRight size={16} />
+                </a>
+              ))}
+            </section>
           )}
           <div className="readerBottom">
             {mark}
@@ -654,34 +716,37 @@ export function Study({
               </div>
             </div>
           )}
-          {lesson && (
-            <>
-              <h2>{t.techniques}</h2>
-              <a className="toLesson" href={"#lesson/" + lesson.id}>
-                <BookOpen size={18} />
-                {lesson.title}
-                <ChevronRight size={16} />
+          <div className="readingRail">
+            <Contents item={item} lang={lang} />
+            {lesson && (
+              <>
+                <h2>{t.techniques}</h2>
+                <a className="toLesson" href={"#lesson/" + lesson.id}>
+                  <BookOpen size={18} />
+                  {lesson.title}
+                  <ChevronRight size={16} />
+                </a>
+              </>
+            )}
+            <h2>{w[10]}</h2>
+            {more.map((a) => (
+              <a key={a.id} className="readNext" href={"#read/" + a.id}>
+                <Thumbnail
+                  video={a.study.video}
+                  base={base}
+                  path={"stories/" + a.id + ".svg"}
+                  width={78}
+                  height={52}
+                  alt=""
+                />
+                <span>{lang === "vi" ? a.headline : a.title}</span>
               </a>
-            </>
-          )}
-          <h2>{w[10]}</h2>
-          {more.map((a) => (
-            <a key={a.id} className="readNext" href={"#read/" + a.id}>
-              <Thumbnail
-                video={a.study.video}
-                base={base}
-                path={"stories/" + a.id + ".svg"}
-                width={78}
-                height={52}
-                alt=""
-              />
-              <span>{lang === "vi" ? a.headline : a.title}</span>
+            ))}
+            <a href={by} className="allAuthor">
+              {expert.name}
+              <ArrowRight size={16} />
             </a>
-          ))}
-          <a href={by} className="allAuthor">
-            {expert.name}
-            <ArrowRight size={16} />
-          </a>
+          </div>
         </aside>
       </div>
     </article>

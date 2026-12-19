@@ -35,5 +35,12 @@
   {"person":"mark-zuckerberg","url":"https://about.meta.com/media-gallery/executives/mark-zuckerberg/","type":"page","relation":"directory","optional":true},
   {"person":"mark-zuckerberg","type":"feed","url":"https://lexfridman.com/feed/podcast/","include":["Mark Zuckerberg"],"relation":"mention","optional":true},
   {"person":"tim-berners-lee","type":"page","url":"https://imaginationinaction.co/2701davos/speakers/sir-tim-berners-lee","relation":"event","optional":true},
-  {"person":"elon-musk","type":"page","url":"https://ir.spacex.com/events/","relation":"event","optional":true}
+  {"person":"elon-musk","type":"page","url":"https://ir.spacex.com/events/","relation":"event","optional":true},
+  {"person":"jacky-zhao","url":"https://jzhao.xyz/index.xml","type":"feed","optional":true},
+  {"person":"anthony-fu","url":"https://antfu.me/feed.xml","type":"feed","optional":true},
+  {"person":"julia-evans","url":"https://github.com/rbspy/rbspy/releases.atom","type":"feed","relation":"project","optional":true},
+  {"person":"george-hotz","url":"https://geohot.github.io/blog/feed.xml","type":"feed","optional":true},
+  {"person":"jacky-zhao","url":"https://frontier.replit.com/author/jacky-zhao/","type":"page","relation":"directory","optional":true},
+  {"person":"anthony-fu","url":"https://antfu.me/talks","type":"page","relation":"directory","optional":true},
+  {"person":"julia-evans","url":"https://jvns.ca/talks/","type":"page","relation":"directory","optional":true}
 ]

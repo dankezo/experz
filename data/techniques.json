@@ -2945,5 +2945,373 @@
         "exercise": "Traslada una guía conservando sus marcadores."
       }
     }
+  },
+  {
+    "id": "anchor-large-diffs",
+    "person": "jacky-zhao",
+    "topic": "Web",
+    "level": 3,
+    "tools": [
+      {
+        "label": "jsdiff",
+        "url": "https://github.com/kpdecker/jsdiff"
+      },
+      {
+        "label": "Jacky Zhao · Results",
+        "url": "https://jzhao.xyz/posts/beating-myers-on-large-diffs#results"
+      }
+    ],
+    "source": {
+      "lang": "en",
+      "title": "Beating Myers algorithm on large diffs",
+      "url": "https://jzhao.xyz/posts/beating-myers-on-large-diffs",
+      "date": "2026-07-21",
+      "locator": "Building the diff from what we already know · Fuzzing for correctness · Results"
+    },
+    "text": {
+      "vi": {
+        "title": "Dựng bản vá từ vị trí đã sửa",
+        "summary": "Lưu vị trí từng lần thay chữ để dựng bản so sánh nhanh hơn. Áp bản vá lên tệp cũ để kiểm tra kết quả.",
+        "steps": [
+          "Ghi các khoảng ký tự trên bản gốc trong lúc thay thế.",
+          "Mở rộng đến biên dòng ở cả hai bản rồi gộp phần có ngữ cảnh trùng.",
+          "Áp bản vá lên bản gốc và so với nội dung đã ghi."
+        ],
+        "limit": "Cần lịch sử thay thế chính xác trên cùng một phiên bản.",
+        "exercise": "Thử xóa ký tự xuống dòng nối hai dòng thành một."
+      },
+      "en": {
+        "title": "Build a diff from recorded edits",
+        "summary": "Keep the ranges of text replacements to build a diff, then apply the patch to the original as a check.",
+        "steps": [
+          "Record the original ranges as you replace text.",
+          "Expand to line boundaries on both sides and merge overlapping context.",
+          "Apply the patch to the original and compare with the written file."
+        ],
+        "limit": "Requires an accurate edit log for the same base version.",
+        "exercise": "Delete a newline so two lines become one."
+      },
+      "zh": {
+        "title": "根据编辑范围生成差异",
+        "summary": "记录每次替换的范围来生成差异，再把补丁应用到原文件核对结果。",
+        "steps": [
+          "替换文本时记录原始范围。",
+          "两侧扩展到行边界，合并上下文重叠的部分。",
+          "把补丁应用到原文件，核对写入结果。"
+        ],
+        "limit": "需要同一基础版本的准确编辑记录。",
+        "exercise": "删除换行符，把两行合成一行。"
+      },
+      "ru": {
+        "title": "Построить diff из записанных правок",
+        "summary": "Сохраняйте диапазоны замен для построения diff и проверяйте патч на исходном файле.",
+        "steps": [
+          "Записывайте исходные диапазоны при замене текста.",
+          "Расширьте диапазоны до границ строк с обеих сторон и объедините пересечения контекста.",
+          "Примените патч к оригиналу и сравните результат с записанным файлом."
+        ],
+        "limit": "Нужны точные сведения о правках одной исходной версии.",
+        "exercise": "Удалите перенос, чтобы две строки слились в одну."
+      },
+      "fr": {
+        "title": "Produire un diff à partir des modifications",
+        "summary": "Conservez les plages remplacées pour produire le diff, puis testez le correctif sur l’original.",
+        "steps": [
+          "Notez les plages initiales à chaque remplacement.",
+          "Étendez aux lignes entières des deux côtés et fusionnez les contextes qui se recoupent.",
+          "Appliquez le correctif à l’original et comparez au fichier écrit."
+        ],
+        "limit": "Il faut un relevé exact des modifications de la même version initiale.",
+        "exercise": "Supprimez un saut de ligne pour joindre deux lignes."
+      },
+      "es": {
+        "title": "Genera un diff a partir de las ediciones",
+        "summary": "Guarda los intervalos de texto sustituidos para generar el diff y comprueba el parche sobre el original.",
+        "steps": [
+          "Registra los intervalos originales al sustituir texto.",
+          "Amplía hasta los límites de línea en ambas versiones y combina el contexto solapado.",
+          "Aplica el parche al original y compara el resultado con el archivo guardado."
+        ],
+        "limit": "Necesitas un registro exacto de la misma versión inicial.",
+        "exercise": "Borra un salto para unir dos líneas."
+      }
+    }
+  },
+  {
+    "id": "categorize-deps",
+    "person": "anthony-fu",
+    "topic": "Web",
+    "level": 2,
+    "tools": [
+      {
+        "label": "pnpm · Catalogs",
+        "url": "https://pnpm.io/catalogs"
+      },
+      {
+        "label": "pnpm",
+        "url": "https://github.com/pnpm/pnpm"
+      }
+    ],
+    "source": {
+      "lang": "en",
+      "title": "Categorize Your Dependencies",
+      "url": "https://antfu.me/posts/categorize-deps",
+      "date": "2025-04-28",
+      "locator": "Categorize Your Dependencies · PNPM Catalogs · Tooling Support"
+    },
+    "text": {
+      "vi": {
+        "title": "Phân nhóm gói theo công dụng bằng pnpm",
+        "summary": "Đặt tên danh mục pnpm theo việc từng gói đảm nhiệm để người duyệt biết nên kiểm tra phần nào.",
+        "steps": [
+          "Tìm nơi dùng từng gói và xem mã nào đi vào sản phẩm.",
+          "Đặt tên nhóm trong catalogs của pnpm-workspace.yaml và tham chiếu bằng catalog:tên trong package.json.",
+          "Khi nâng phiên bản, kiểm tra từng nơi dùng tên nhóm đó."
+        ],
+        "limit": "Tên nhóm không quyết định những gì được đóng gói.",
+        "exercise": "Chọn hai gói cùng ở devDependencies nhưng cần hai phép thử khác nhau."
+      },
+      "en": {
+        "title": "Group pnpm packages by purpose",
+        "summary": "Name pnpm catalogs by purpose so reviewers know which behavior to check after an upgrade.",
+        "steps": [
+          "Find where each package is used and what ships.",
+          "Name groups under catalogs in pnpm-workspace.yaml and use catalog:name in package.json.",
+          "Check each consumer of that group during upgrades."
+        ],
+        "limit": "Labels do not control bundling.",
+        "exercise": "Pick two devDependencies that require different checks."
+      },
+      "zh": {
+        "title": "按用途组织 pnpm 包",
+        "summary": "按用途命名 pnpm 目录，让评审者知道升级后要检查什么。",
+        "steps": [
+          "查清各个包在哪里使用、哪些代码会发布。",
+          "在 pnpm-workspace.yaml 的 catalogs 中分组，在 package.json 使用 catalog:组名。",
+          "升级时检查引用该组的各个项目。"
+        ],
+        "limit": "组名不控制打包。",
+        "exercise": "选两个需要不同检查的 devDependencies。"
+      },
+      "ru": {
+        "title": "Группируйте пакеты pnpm по назначению",
+        "summary": "Назовите каталоги pnpm по назначению пакетов, чтобы при обновлении было ясно, что проверять.",
+        "steps": [
+          "Найдите места использования и проверьте, что попадает в релиз.",
+          "В pnpm-workspace.yaml задайте группы в catalogs, а в package.json укажите catalog:имя.",
+          "При обновлении проверьте всех потребителей группы."
+        ],
+        "limit": "Имя группы не управляет сборкой.",
+        "exercise": "Найдите две записи devDependencies с разными проверками."
+      },
+      "fr": {
+        "title": "Grouper les paquets pnpm par usage",
+        "summary": "Nommez les catalogues pnpm selon le rôle des paquets pour orienter les tests après une mise à jour.",
+        "steps": [
+          "Repérez les usages et le code livré.",
+          "Nommez les groupes sous catalogs dans pnpm-workspace.yaml et indiquez catalog:nom dans package.json.",
+          "À chaque mise à jour, vérifiez les projets utilisant ce groupe."
+        ],
+        "limit": "Le nom ne commande pas la mise en paquet.",
+        "exercise": "Choisissez deux entrées de devDependencies à tester différemment."
+      },
+      "es": {
+        "title": "Agrupa los paquetes de pnpm por función",
+        "summary": "Nombra los catálogos de pnpm por función para guiar las pruebas tras una actualización.",
+        "steps": [
+          "Identifica los usos y el código que se entrega.",
+          "Define grupos en catalogs en pnpm-workspace.yaml y usa catalog:nombre en package.json.",
+          "Al actualizar, revisa cada proyecto que usa el grupo."
+        ],
+        "limit": "La etiqueta no controla el empaquetado.",
+        "exercise": "Elige dos entradas de devDependencies que requieran pruebas diferentes."
+      }
+    }
+  },
+  {
+    "id": "trace-first-mismatch",
+    "person": "julia-evans",
+    "level": 1,
+    "topic": "Engineering",
+    "source": {
+      "url": "https://jvns.ca/blog/2022/08/30/a-way-to-categorize-debugging-skills/",
+      "title": "Some ways to get better at debugging",
+      "date": "2022-08-30",
+      "locator": "§2 learn the system · §3 learn your tools · §4 learn strategies · §5 get experience",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Chrome DevTools · Network",
+        "url": "https://developer.chrome.com/docs/devtools/network/"
+      },
+      {
+        "label": "The Pocket Guide to Debugging",
+        "url": "https://wizardzines.com/zines/debugging-guide/"
+      }
+    ],
+    "text": {
+      "vi": {
+        "title": "Đặt điểm kiểm tra giữa hai nơi có thể gây lỗi",
+        "summary": "Lần theo một lần đổi tên từ nút Lưu đến lúc tải lại để biết chính xác bước nào cần kiểm tra.",
+        "steps": [
+          "Lặp lại một thao tác với dữ liệu dễ nhận ra.",
+          "Ghi giá trị dự kiến ở chỗ dữ liệu đi từ phần này sang phần khác.",
+          "So với giá trị thật rồi thu hẹp đoạn cần kiểm tra."
+        ],
+        "limit": "Điểm đầu tiên thấy sai có thể nằm sau nguyên nhân thật.",
+        "exercise": "Trang hiện An dù GET trả về Bình. Bạn sẽ đo ở đâu tiếp?"
+      },
+      "en": {
+        "title": "Probe the boundary between two possible causes",
+        "summary": "Trace a name change from Save to reload and find the first unexpected result.",
+        "steps": [
+          "Reproduce one action with a distinctive value.",
+          "Predict what should cross a boundary between components.",
+          "Compare the observed value and narrow the search."
+        ],
+        "limit": "The first visible discrepancy can occur downstream of the cause.",
+        "exercise": "The page shows An but GET returns Bình. Where would you look next?"
+      },
+      "zh": {
+        "title": "在两个可能的故障点之间取证",
+        "summary": "从点击保存到刷新页面，追踪改名流程中第一个偏离预期的结果。",
+        "steps": [
+          "用容易识别的值复现一次操作。",
+          "预测组件间应传递的值。",
+          "比较实际值并缩小排查范围。"
+        ],
+        "limit": "最先看到偏差的位置可能在根因下游。",
+        "exercise": "GET 返回 Bình，页面却显示 An。下一步检查哪里？"
+      },
+      "ru": {
+        "title": "Проверьте границу между двумя возможными причинами",
+        "summary": "Проследите изменение имени от сохранения до перезагрузки и найдите первое расхождение.",
+        "steps": [
+          "Повторите действие с заметным значением.",
+          "Предскажите, какие данные получит следующий компонент.",
+          "Сравните с фактическими данными и сузьте поиск."
+        ],
+        "limit": "Первое видимое расхождение может возникнуть позже самой ошибки.",
+        "exercise": "GET возвращает Bình, но на экране An. Где искать дальше?"
+      },
+      "fr": {
+        "title": "Tester la frontière entre deux causes possibles",
+        "summary": "Suivez un changement de nom de l’enregistrement au rechargement pour repérer le premier écart.",
+        "steps": [
+          "Reproduisez une action avec une valeur reconnaissable.",
+          "Prévoyez la valeur qui doit passer entre deux composants.",
+          "Comparez avec la valeur observée pour cibler la suite."
+        ],
+        "limit": "Le premier écart visible peut se situer en aval de la cause.",
+        "exercise": "GET renvoie Bình et la page affiche An. Que vérifier ensuite ?"
+      },
+      "es": {
+        "title": "Comprueba el límite entre dos causas posibles",
+        "summary": "Sigue el cambio de nombre desde el guardado hasta la recarga y localiza la primera discrepancia.",
+        "steps": [
+          "Repite una acción con un valor fácil de reconocer.",
+          "Anticipa qué valor debe pasar entre dos componentes.",
+          "Compáralo con el valor observado para acotar la búsqueda."
+        ],
+        "limit": "La primera diferencia visible puede aparecer después de la causa.",
+        "exercise": "GET devuelve Bình y la pantalla muestra An. ¿Dónde mirarías ahora?"
+      }
+    }
+  },
+  {
+    "id": "compare-execution-plans",
+    "person": "george-hotz",
+    "level": 2,
+    "topic": "Systems",
+    "source": {
+      "url": "https://geohot.github.io/blog/jekyll/update/2025/07/06/can-tinygrad-win.html",
+      "title": "Can tinygrad win?",
+      "date": "2025-07-06",
+      "locator": "Can tinygrad win? · multi-machine scheduling · steps 1–3",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "tinygrad",
+        "url": "https://github.com/tinygrad/tinygrad"
+      },
+      {
+        "label": "tinygrad · Developer documentation",
+        "url": "https://docs.tinygrad.org/"
+      },
+      {
+        "label": "PyTorch · Asynchronous execution",
+        "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html#asynchronous-execution"
+      }
+    ],
+    "text": {
+      "vi": {
+        "title": "So hai lịch chạy trên cùng một bài toán",
+        "summary": "Vì sao hai GPU cùng nhận 10 ms tính toán mà phải mất 19 ms mới xong?",
+        "steps": [
+          "Vẽ mũi tên từ mỗi phép tính đến nơi cần kết quả của nó.",
+          "Đặt các phép tính lên hai GPU và tính cả thời gian truyền.",
+          "Kiểm tra đầu ra rồi đo đến khi mọi việc hoàn tất."
+        ],
+        "limit": "Độ trễ của một lượt và số lượt mỗi giây có thể ưu tiên hai lịch khác nhau.",
+        "exercise": "A và C đều mất 8 ms. C phải chờ A. Hai GPU có thể xong sau 10 ms không?"
+      },
+      "en": {
+        "title": "Compare schedules on the same workload",
+        "summary": "Why does a job take 19 ms when each GPU gets just 10 ms of computation?",
+        "steps": [
+          "Draw an arrow from each operation to its consumers.",
+          "Assign work to two GPUs and include transfer time.",
+          "Check outputs and time both devices to completion."
+        ],
+        "limit": "Latency and throughput can favor different schedules.",
+        "exercise": "A and C each take 8 ms. C depends on A. Can two GPUs finish in 10 ms?"
+      },
+      "zh": {
+        "title": "用同一任务比较两种调度方案",
+        "summary": "两块 GPU 各只分到了 10 毫秒的计算任务，为什么还要等 19 毫秒才能完成？",
+        "steps": [
+          "从每个运算画箭头指向使用其结果的运算。",
+          "把任务分给两块 GPU，计入传输时间。",
+          "核对结果并计时至两块设备都完成。"
+        ],
+        "limit": "单次延迟和吞吐量可能对应不同的最佳方案。",
+        "exercise": "A 和 C 各耗时 8 毫秒，C 要等 A。用两块 GPU 能在 10 毫秒内完成吗？"
+      },
+      "ru": {
+        "title": "Сравните два расписания на одной задаче",
+        "summary": "Почему задача занимает 19 мс, если на каждый из двух GPU приходится лишь 10 мс вычислений?",
+        "steps": [
+          "Покажите стрелками зависимости между операциями.",
+          "Распределите работу на два GPU и учтите передачу данных.",
+          "Сверьте результаты и измерьте время до завершения на обоих устройствах."
+        ],
+        "limit": "Для минимальной задержки и максимальной пропускной способности могут потребоваться разные расписания.",
+        "exercise": "A и C занимают по 8 мс. C ждёт A. Успеют ли два GPU за 10 мс?"
+      },
+      "fr": {
+        "title": "Comparer deux ordonnancements à charge identique",
+        "summary": "Pourquoi faut-il 19 ms pour finir si chaque GPU ne reçoit que 10 ms de calcul ?",
+        "steps": [
+          "Reliez chaque calcul à ceux qui utilisent son résultat.",
+          "Répartissez le travail sur deux GPU en comptant les transferts.",
+          "Vérifiez les sorties et chronométrez les deux GPU jusqu’à la fin."
+        ],
+        "limit": "La latence et le débit peuvent favoriser des choix différents.",
+        "exercise": "A et C prennent 8 ms chacun. C attend A. Deux GPU peuvent-ils finir en 10 ms ?"
+      },
+      "es": {
+        "title": "Compara dos planes con la misma carga",
+        "summary": "¿Por qué tarda 19 ms la tarea si cada GPU solo hace 10 ms de cálculo?",
+        "steps": [
+          "Une cada operación con las que necesitan su resultado.",
+          "Reparte el trabajo entre dos GPU e incluye las transferencias.",
+          "Verifica las salidas y mide hasta que ambas GPU terminen."
+        ],
+        "limit": "La latencia y el rendimiento por segundo pueden favorecer planes diferentes.",
+        "exercise": "A y C tardan 8 ms cada una. C espera a A. ¿Pueden dos GPU acabar en 10 ms?"
+      }
+    }
   }
 ]
