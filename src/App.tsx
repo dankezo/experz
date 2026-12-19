@@ -1,3 +1,9 @@
+import {
+  rememberListClick,
+  snapshot,
+  useListPosition,
+  noteParent,
+} from "./visit";
 import { Posts } from "./Posts";
 import { PeopleShelf } from "./PeopleShelf";
 import { EventSpotlight } from "./EventCalendar";
@@ -15,7 +21,7 @@ import {
 import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
-import { depth, Study, Journey, LessonVideo, videoFrom, clock } from "./Depth";
+import { depth, Study, Journey, LessonVideo, videoFrom } from "./Depth";
 import {
   useEffect,
   useRef,
@@ -103,6 +109,7 @@ const match = (q: string, items: string[]) => {
   if (!q.trim()) return true;
   const content = clean(items.join(" "));
   const terms = clean(q).match(/[\p{L}\p{N}]+/gu) || [];
+  if (!terms.length) return content.includes(clean(q.trim()));
   if (terms.length <= 3) return terms.every((term) => content.includes(term));
   const core = terms.filter(
     (term) =>
@@ -124,10 +131,12 @@ const match = (q: string, items: string[]) => {
         "an",
       ].includes(term),
   );
+  const words = new Set(content.match(/[\p{L}\p{N}]+/gu));
   return (
     core.length > 0 &&
-    core.filter((term) => content.includes(term)).length >=
-      Math.ceil(core.length * 0.7)
+    core.filter(
+      (term) => words.has(term) || (term.length >= 4 && content.includes(term)),
+    ).length >= Math.ceil(core.length * 0.7)
   );
 };
 const styleFor = (id: string) =>
@@ -160,6 +169,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   const search = useRef<HTMLInputElement>(null);
   const modal = useRef<HTMLDialogElement>(null);
   const [page, id, tab = "0"] = route.split("/");
+  useListPosition(route);
   const original = archive.find((a) => a.id === id);
   const person = experts.find((p) => p.id === id);
   const lesson = cards.find((c) => c.id === id);
@@ -176,11 +186,22 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     order(0);
   }
   useEffect(() => {
-    const go = () => {
+    const go = (event?: HashChangeEvent) => {
+      noteParent(event);
       const next = location.hash.slice(1) || "discover";
       setRoute(next === "paths" ? "news" : next);
-      reset();
       copy(false);
+      const saved = snapshot();
+      if (saved.filters && saved.position) {
+        const { query, topic, sort, level, tool } = saved.filters;
+        setQuery(query);
+        filter(topic);
+        order(sort);
+        setLevel(level);
+        setTool(tool);
+        return;
+      }
+      reset();
       if (next.startsWith("person/") && next.split("/").length > 2) {
         requestAnimationFrame(() =>
           document
@@ -351,9 +372,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         ref={search}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder={
-          page === "person" ? t.search + " · " + person?.name : t.query
-        }
+        placeholder={page === "person" ? t.search : t.query}
         aria-label={t.search}
         onKeyDown={(e) => {
           if (e.key === "Escape") reset();
@@ -859,7 +878,23 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           <SkyBot base={base} lang={lang} />
         </section>
       )}
-      <main key={page === "read" ? id : route} className={"wrap " + page}>
+      <main
+        key={page === "read" ? id : route}
+        className={"wrap " + page}
+        onClick={(e) => {
+          if (
+            [
+              "discover",
+              "person",
+              "techniques",
+              "saved",
+              "news",
+              "latest",
+            ].includes(page)
+          )
+            rememberListClick(e, { query, topic, sort, level, tool });
+        }}
+      >
         {page === "discover" && (
           <>
             {!query && !topic && (
@@ -918,6 +953,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                       {results.map((item) => (
                         <Story
                           key={item.id}
+                          hits={
+                            query.trim()
+                              ? item.study.chapters.filter((c) =>
+                                  match(query, [c.title, c.note]),
+                                )
+                              : []
+                          }
                           item={item}
                           lang={lang}
                           base={base}

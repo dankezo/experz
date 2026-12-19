@@ -1,3 +1,4 @@
+import { useListField, usePostPosition, useResultLimit } from "./visit";
 import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import {
   ArrowUpRight,
@@ -146,12 +147,15 @@ export function Posts({
   match: (q: string, fields: string[]) => boolean;
 }) {
   const [data, save] = useState<Record<string, Feed>>({});
-  const [part, select] = useState("index");
-  const [network, filter] = useState("");
+  const [part, select] = useListField("part", "index");
+  const [network, filter] = useListField("network", "");
   const [error, setError] = useState(false);
   const [retry, refresh] = useState(0);
   const [stale, resync] = useState(false);
-  const [limit, show] = useState(10);
+  const [limit, show] = useResultLimit(
+    10,
+    JSON.stringify([query, part, network]),
+  );
   const [day, tick] = useState(() => new Date().toISOString().slice(0, 10));
   const t = strings(lang),
     w = labels[lang],
@@ -207,7 +211,7 @@ export function Posts({
       });
     return () => ctrl.abort();
   }, [base, person.id, key, active, retry, stale, current?.version]);
-  useEffect(() => show(10), [query, part, network]);
+  usePostPosition(!!active);
   const rows =
     part === "index"
       ? recent
@@ -289,6 +293,11 @@ export function Posts({
               </button>
             ))}
         </div>
+      )}
+      {active && (query.trim() || network) && (
+        <small className="postHitCount" role="status">
+          {t.feed} · {hits.length} / {rows.length}
+        </small>
       )}
       {error ? (
         <div className="postMessage" role="alert">

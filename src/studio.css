@@ -790,3 +790,71 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
     min-height: 38px;
   }
 }
+
+.profileLayout .profile .bioLinks {
+  align-items: stretch;
+}
+.profileLayout .profileLinks summary {
+  height: 100%;
+}
+@media (max-width: 979px) {
+  .profileBody:has(.postFeed) {
+    min-height: calc(100svh - 12px);
+  }
+}
+@media (max-width: 380px) {
+  .person .profileLayout .tabs {
+    grid-template-columns: 0.84fr 0.84fr 1.1fr 1.22fr;
+  }
+  .person .profileLayout .tabs a {
+    font-size: 11px;
+    padding-inline: 2px;
+  }
+}
+@media (min-width: 761px) {
+  .postFilters {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}
+.postHitCount {
+  display: block;
+  margin: 6px 0 12px;
+  color: #b9bfda;
+  font-variant-numeric: tabular-nums;
+}
+.chapterResults {
+  display: grid;
+  gap: 4px;
+  margin-block: 6px;
+}
+.chapterResults a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 9px 10px;
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+  background: #ffffff08;
+}
+.chapterResults b {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.chapterResults a:is(:hover, :focus-visible) {
+  background: #ffffff15;
+}
+.fbViewport {
+  max-width: 500px;
+  margin-top: 14px;
+  overflow-x: auto;
+}
+.fbViewport iframe {
+  display: block;
+  margin: 0;
+  min-width: 350px;
+}

@@ -1,4 +1,5 @@
-import { useEffect, useState, useRef, type ReactNode } from "react";
+import { useListField, useResultLimit, profileReturn } from "./visit";
+import { useEffect, useRef, type ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -11,9 +12,9 @@ import {
   BookOpen,
 } from "lucide-react";
 import type { Lang, Person, Lesson, Link } from "./ui";
-import { strings } from "./ui";
+import { strings, clock } from "./ui";
 import { words, Story, type Activity } from "./News";
-import { clock, videoFrom, Player } from "./Depth";
+import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
 import appearances from "../data/appearances.json";
 import { Calendar } from "./EventCalendar";
@@ -156,7 +157,7 @@ export function ArchiveReader({
   return (
     <article className="studyPage archiveDetail">
       <div className="studyTop">
-        <a href={"#person/" + p.id + "/7"}>
+        <a {...profileReturn(p.id, "7")}>
           <ArrowLeft size={17} />
           {p.name}
         </a>
@@ -322,7 +323,7 @@ export function ArchiveMatches({
   lang: Lang;
   experts: Person[];
 }) {
-  const [limit, show] = useState(6);
+  const [limit, show] = useListField("archiveCount", 6);
   const l = labels[lang];
   return (
     <section className="library">
@@ -371,7 +372,8 @@ export function Library({
   tab: string;
   empty: ReactNode;
 }) {
-  const [filter, set] = useState(
+  const [filter, set] = useListField(
+    "type",
     (
       { 2: "post", 3: "talk", 4: "video", 7: "source" } as Record<
         string,
@@ -379,8 +381,7 @@ export function Library({
       >
     )[tab] || "all",
   );
-  const [limit, show] = useState(12);
-  useEffect(() => show(12), [query, filter]);
+  const [limit, show] = useResultLimit(12, JSON.stringify([query, filter]));
   const w = words(lang),
     t = strings(lang),
     l = labels[lang];
@@ -602,8 +603,8 @@ export function Events({
   lang: Lang;
   base: string;
 }) {
-  const [videoOnly, filter] = useState(false),
-    [year, setYear] = useState("");
+  const [videoOnly, filter] = useListField("videos", false),
+    [year, setYear] = useListField("year", "");
   const l = eventLabels[lang];
   const events = [...feed, ...library.filter((a) => a.person === p.id)]
     .flatMap((item) => {

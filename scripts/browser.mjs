@@ -133,6 +133,22 @@ try {
       }, hash);
       await page.locator(selector).first().waitFor();
       await page.evaluate(() => document.fonts.ready);
+      if (hash === "person/lauren-tan/10") {
+        const metrics = await page.evaluate(() => {
+          const height = (s) =>
+            document.querySelector(s).getBoundingClientRect().height;
+          return [
+            height(".bioLinks .agentCopy"),
+            height(".profileLinks summary"),
+            height(".tabs"),
+          ];
+        });
+        assert.ok(
+          Math.abs(metrics[0] - metrics[1]) < 1,
+          locale + " profile actions",
+        );
+        assert.ok(metrics[2] <= 52, locale + " tabs");
+      }
       assert.equal(
         await page.evaluate(
           () => document.documentElement.scrollWidth > innerWidth,
@@ -165,6 +181,15 @@ try {
             version: "test",
             platform: "X",
           },
+          {
+            person: "lauren-tan",
+            date: current ? today : "2021-04-04",
+            lang: "en",
+            version: "test",
+            platform: "X",
+            url: "https://x.com/poteto/status/2133398629218210138",
+            preview: "Preview only",
+          },
         ],
       },
     });
@@ -182,12 +207,43 @@ try {
   await card.locator(".postActions button").first().click();
   assert.equal(await text.textContent(), sample.text);
   assert.equal(await text.locator("a").getAttribute("href"), target);
+  // Exercise the actual resize message format without contacting X in CI.
+  await page.route("https://platform.twitter.com/embed/**", (route) =>
+    route.fulfill({
+      contentType: "text/html",
+      body: `<script>parent.postMessage({"twttr.embed":{method:"twttr.private.resize",params:[{height:656}]}}, "*")</script>`,
+    }),
+  );
+  await page.locator(".postCard button[aria-expanded]").first().click();
+  await page.waitForFunction(
+    () => document.querySelector(".nativeX")?.clientHeight === 656,
+  );
+  await page.evaluate(() =>
+    window.postMessage(
+      {
+        "twttr.embed": {
+          method: "twttr.private.resize",
+          params: [{ height: 990 }],
+        },
+      },
+      "*",
+    ),
+  );
+  await page.evaluate(
+    () =>
+      new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
+  );
+  assert.equal(
+    await page.locator(".nativeX").evaluate((el) => el.clientHeight),
+    656,
+  );
+  await page.locator(".postCard button[aria-expanded]").first().click();
   assert.deepEqual(requests, ["index.json"]);
   await page.locator(".olderPosts select").selectOption("2021");
-  await page.locator('.postCard time[datetime="2021-04-04"]').waitFor();
+  await card.locator('time[datetime="2021-04-04"]').waitFor();
   assert.deepEqual(requests, ["index.json", "2021.json"]);
   await page.locator(".postPeriod").click();
-  await page.locator('.postCard time[datetime="' + today + '"]').waitFor();
+  await card.locator('time[datetime="' + today + '"]').waitFor();
   assert.equal(requests.length, 2);
   await page.unroute(feedURL + "*.json");
   await page.goto(base + "#discover");
@@ -249,7 +305,47 @@ try {
   await page.goto(base + "#discover");
   await page.locator(".search input").first().fill("Revid");
   await revid.waitFor();
-  await page.locator(".search input").first().fill("");
+  const queryBox = page.locator(".search input").first();
+  const phrase = "chuỗi cung ứng từ một đồ vật";
+  await queryBox.fill(phrase);
+  const chapterLink = page.locator(
+    '.chapterResults a[href="#read/musk-tomorrowx-training/299"]',
+  );
+  await chapterLink.click();
+  await page.waitForSelector('iframe[src*="start=299&"]');
+  await page.goBack();
+  await chapterLink.waitFor();
+  assert.equal(await queryBox.inputValue(), phrase);
+  await queryBox.fill("");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base + "#person/tibo-louis-lucas/1");
+  const libraryFilter = page.locator(".libraryTools select").first();
+  await libraryFilter.selectOption("source");
+  await page.locator(".loadMore").first().click();
+  const row18 = page.locator(".archiveRow").nth(17);
+  await row18.scrollIntoViewIfNeeded();
+  const before = (await row18.boundingBox()).y;
+  await row18.click();
+  await page.locator(".briefBox").first().waitFor();
+  await page.goBack();
+  await row18.waitFor();
+  assert.equal(await libraryFilter.inputValue(), "source");
+  await page.waitForFunction(
+    (y) =>
+      Math.abs(
+        document.querySelectorAll(".archiveRow")[17]?.getBoundingClientRect()
+          .top - y,
+      ) < 3,
+    before,
+  );
+  await page.goto(base + "#person/tibo-louis-lucas/10");
+  const picker = page.locator(".olderPosts select");
+  await picker.selectOption("2025");
+  const inside = page.locator('.postCard a[href^="#original/"]').first();
+  await inside.click();
+  await page.locator(".archiveDetail .studyTop a").click();
+  await inside.waitFor();
+  assert.equal(await picker.inputValue(), "2025");
   await page.goto(base + "#discover");
   await page.setViewportSize({ width: 1440, height: 860 });
   const el = (s) => page.locator(s).first();

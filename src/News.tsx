@@ -16,7 +16,14 @@ import {
   Pause,
   ChevronLeft,
 } from "lucide-react";
-import { strings, accent, type Person, type Lesson, type Lang } from "./ui";
+import {
+  clock,
+  strings,
+  accent,
+  type Person,
+  type Lesson,
+  type Lang,
+} from "./ui";
 export type Activity = {
   resources?: { url: string; label: string }[];
   study: {
@@ -455,6 +462,7 @@ export function Story({
   expert,
   rank,
   feature = false,
+  hits = [],
 }: {
   item: Activity;
   lang: Lang;
@@ -462,7 +470,10 @@ export function Story({
   expert: Person;
   rank?: number;
   feature?: boolean;
+  hits?: Activity["study"]["chapters"];
 }) {
+  const hit = hits.length === 1 ? hits[0] : undefined;
+  const href = "#read/" + item.id + (hit ? "/" + hit.time : "");
   const w = words(lang),
     Tag = icon[item.kind],
     stat = item.metrics;
@@ -471,7 +482,7 @@ export function Story({
       className={"story " + (feature ? "feature" : "")}
       style={{ "--accent": accent[item.person] } as CSSProperties}
     >
-      <a className="cover" href={"#read/" + item.id} aria-label={item.title}>
+      <a className="cover" href={href} aria-label={item.title}>
         <Thumbnail
           video={item.study.video}
           base={base}
@@ -492,7 +503,7 @@ export function Story({
           <a href={"#person/" + item.person}>{expert.name}</a>
           <time>{item.date ? dateText(item.date, lang) : w.undated}</time>
         </div>
-        <a className="headline" href={"#read/" + item.id}>
+        <a className="headline" href={href}>
           <h3 title={item.title}>
             {lang === "vi" ? item.headline : item.title}
           </h3>
@@ -525,8 +536,18 @@ export function Story({
             </span>
           )}
         </div>
+        {!!hits.length && (
+          <div className="chapterResults" lang="vi">
+            {hits.map((c) => (
+              <a key={c.time} href={"#read/" + item.id + "/" + c.time}>
+                <b>{clock(c.time)}</b>
+                <span>{c.title}</span>
+              </a>
+            ))}
+          </div>
+        )}
         <div className="storyActions">
-          <a href={"#read/" + item.id}>
+          <a href={href}>
             {strings(lang).read}
             <ChevronRight size={15} />
           </a>
@@ -535,6 +556,7 @@ export function Story({
             base={base}
             person={expert}
             activity={item}
+            chapter={hit}
             compact
           />
         </div>

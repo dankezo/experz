@@ -212,20 +212,71 @@ const closeLabel = {
   fr: "Réduire",
 };
 const external = { target: "_blank", rel: "noreferrer" };
+function Tweet({ src, title }: { src: string; title: string }) {
+  const ref = useRef<HTMLIFrameElement>(null);
+  const [height, setHeight] = useState<number>();
+  useEffect(() => {
+    function receive(event: MessageEvent) {
+      if (
+        event.origin !== "https://platform.twitter.com" ||
+        !ref.current ||
+        event.source !== ref.current.contentWindow
+      )
+        return;
+      const data = event.data?.["twttr.embed"];
+      const h = data?.params?.[0]?.height;
+      if (data?.method === "twttr.private.resize" && Number.isFinite(h))
+        setHeight(Math.min(1600, Math.max(180, h)));
+    }
+    window.addEventListener("message", receive);
+    return () => window.removeEventListener("message", receive);
+  }, []);
+  return (
+    <iframe
+      ref={ref}
+      className="nativePost nativeX"
+      style={{ height }}
+      src={src}
+      title={title}
+      referrerPolicy="no-referrer"
+      sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+    />
+  );
+}
+function Facebook({ url }: { url: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [width, resize] = useState(0);
+  useEffect(() => {
+    const observer = new ResizeObserver(([entry]) =>
+      resize(Math.max(350, Math.floor(entry.contentRect.width))),
+    );
+    observer.observe(ref.current!);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <div ref={ref} className="fbViewport">
+      {width > 0 && (
+        <iframe
+          className="nativePost"
+          title="Facebook"
+          src={
+            "https://www.facebook.com/plugins/post.php?show_text=true&width=" +
+            width +
+            "&href=" +
+            encodeURIComponent(url)
+          }
+          referrerPolicy="no-referrer"
+        />
+      )}
+    </div>
+  );
+}
 function embed(p: Post, lang: Lang) {
   const path = new URL(p.url).pathname;
   if (p.platform === "X" || p.platform === "GitHub" || p.platform === "Blog") {
     const plan = sourcePlan(p.url, lang);
     if (p.platform === "X" && plan.kind === "embed")
-      return (
-        <iframe
-          className="nativePost nativeX"
-          src={plan.src}
-          title={p.title || p.platform}
-          referrerPolicy="no-referrer"
-          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-        />
-      );
+      return <Tweet src={plan.src} title={p.title || p.platform} />;
     if (plan.kind !== "external")
       return (
         <SourceReader
@@ -240,10 +291,7 @@ function embed(p: Post, lang: Lang) {
   if (p.platform === "Instagram" && /^\/(?:p|reel)\/[\w-]+/.test(path))
     src =
       "https://www.instagram.com" + path.replace(/\/?$/, "/embed/captioned/");
-  if (p.platform === "Facebook")
-    src =
-      "https://www.facebook.com/plugins/post.php?show_text=true&width=500&href=" +
-      encodeURIComponent(p.url);
+  if (p.platform === "Facebook") return <Facebook url={p.url} />;
   if (p.platform === "Threads" && /^\/@[\w.]+\/post\/[\w-]+/.test(path))
     src = "https://www.threads.com" + path.replace(/\/?$/, "/embed");
   return src ? (
