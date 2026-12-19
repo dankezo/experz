@@ -100,3 +100,14 @@ Sau khi quét nguồn và chạy `python tools/video_queue.py`, có thể chạy
 `data/appearances.json` dùng ID bài từ activity hoặc library. Đặt ngày buổi diễn thuyết trong date, chính xác tới năm, tháng hoặc ngày tùy nguồn. Nếu chưa rõ, bỏ trống. Giao diện ghi nhãn ngày đăng khi chỉ biết ngày đăng. Lưu liên kết chương trình trong evidence nếu khác bài gốc. Với trang chỉ có tiêu đề và chương trình, giữ ở library. Khi có phân tích, chuyển sang activity và giữ ID để cả hai tab cùng mở bài mới.
 
 Bản xuất `appearances.json` và `people/{id}/profile.json` có reader, recording, study, source, evidence, date và source_date. Giá trị study trống nghĩa là chưa có phân tích. Lịch sắp tới được quản lý riêng trong upcoming.json. Sau sự kiện, cần bằng chứng về việc tham gia để ghi vào lịch sử.
+
+## Posts
+
+Mỗi hồ sơ có `#person/{id}/10`. Khi mở tab, trang lấy `posts/{id}/index.json` với bài của 12 tháng gần nhất tính theo ngày UTC và số mục cũ từng năm. Khi chọn năm mới tải `posts/{id}/{năm}.json`. Nếu một năm nằm cả hai phía mốc cắt, kho chỉ chứa phần cũ. Bản dựng mỗi ngày chuyển phần hết hạn sang kho. Mỗi bản dịch bám theo phiên bản của mục. Liên kết `posts` trong profile.json dành cho agent.
+
+- `python tools/post_x.py --new` tìm URL được chia sẻ trên Hacker News qua API Algolia và đối chiếu tài khoản bằng oEmbed của X. Tối đa 50 URL mới mỗi lượt. Bỏ `--new` để rà lại lịch sử trong chỉ mục. Đọc `.experz/x-review.json` và kiểm lại nguồn trực tiếp trước khi thêm vào `data/posts-x.json`.
+- `python tools/post_feeds.py` đọc các tài khoản Bluesky đã đối chiếu. Kiểm tra `.experz/post-candidates.json` cho bài mới và bài thay đổi CID. Giữ URI, CID và liên kết trong `data/posts-open.json`.
+- `python tools/post_indexes.py` tìm đầu mối trong [Zuckerberg Files](https://epublications.marquette.edu/zuckerberg_files_transcripts/) và [kho thư Linux](https://lkml.iu.edu/hypermail/linux/kernel/). Đọc `.experz/post-index-review.json` rồi đối chiếu tác giả, ngày và URL gốc. Thêm mục vào `data/posts-social.json` hoặc `data/posts-lkml.json`. Nguồn Instagram, Threads và Facebook khác được duyệt thủ công qua từng permalink.
+- `scripts/posts.mjs` nối thêm bài viết đã biết ngày từ Learn và loại bỏ liên kết trùng. `data/post-titles.json` chỉ dịch tiêu đề nếu bản nguồn vẫn khớp. Các nhánh thu thập đưa ứng viên vào artifact riêng của workflow, mọi thay đổi dữ liệu xuất bản đi qua PR.
+
+Mỗi mục có `person`, `url`, `date`, `lang` và đúng một trường nội dung. `text` là nguyên văn bài ngắn. `preview` là trích đoạn. `title` ghi chủ đề hoặc tên tài liệu. `translations` chỉ dịch phần hiện có. Duy trì nhãn, đích của từng liên kết trong `links` và xuống dòng. Đừng trích chủ đề như lời tác giả. Phương tiện nhúng chỉ tải sau thao tác mở. Trang có thể cần đăng nhập hoặc bài có thể bị gỡ. Đây là danh mục nguồn công khai đã tìm thấy, không bảo đảm toàn bộ lịch sử tài khoản.

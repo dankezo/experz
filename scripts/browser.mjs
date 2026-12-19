@@ -120,6 +120,7 @@ try {
       ["person/lauren-tan/9", ".eventRow"],
       ["person/matt-deitke/9", ".eventRow"],
       ["person/lauren-tan/1", ".libraryEntry"],
+      ["person/lauren-tan/10", ".postCard, .postMessage"],
       ["person/lauren-tan/4", ".library .youtubeThumb"],
       ["read/tan-judges", ".chapterPanel"],
       ["read/karpathy-hackertube", ".studyImage"],
@@ -141,6 +142,51 @@ try {
       );
     }
   }
+  // Use fixed post dates so the archive switch is testable after any release.
+  const requests = [];
+  const feedURL = base + "posts/lauren-tan/";
+  const sample = JSON.parse(
+    await readFile("data/posts-social.json", "utf8"),
+  ).find((p) => p.url.endsWith("/2097732320606507506"));
+  const today = new Date().toISOString().slice(0, 10);
+  await page.route(feedURL + "*.json", async (route) => {
+    const file = route.request().url().split("/").pop();
+    requests.push(file);
+    const current = file === "index.json";
+    await route.fulfill({
+      json: {
+        version: "demo",
+        person: "lauren-tan",
+        archive: current ? { 2021: 1 } : undefined,
+        items: [
+          {
+            ...sample,
+            date: current ? today : "2021-04-04",
+            version: "test",
+            platform: "X",
+          },
+        ],
+      },
+    });
+  });
+  await page.goto(base + "#person/lauren-tan/10");
+  const card = page.locator(".postCard").first();
+  const text = card.locator(".postText");
+  assert.equal(await text.textContent(), sample.translations.vi);
+  const target = await text.locator("a").getAttribute("href");
+  assert.equal(target, "https://t.co/UeV4pJ4NFx");
+  await card.locator(".postActions button").first().click();
+  assert.equal(await text.textContent(), sample.text);
+  assert.equal(await text.locator("a").getAttribute("href"), target);
+  assert.deepEqual(requests, ["index.json"]);
+  await page.locator(".olderPosts select").selectOption("2021");
+  await page.locator('.postCard time[datetime="2021-04-04"]').waitFor();
+  assert.deepEqual(requests, ["index.json", "2021.json"]);
+  await page.locator(".postPeriod").click();
+  await page.locator('.postCard time[datetime="' + today + '"]').waitFor();
+  assert.equal(requests.length, 2);
+  await page.unroute(feedURL + "*.json");
+  await page.goto(base + "#discover");
   const rail = page.locator(".shelf");
   await page.locator(".shelfArrows button").last().click();
   await page.waitForFunction(
@@ -240,7 +286,7 @@ try {
   await el(".saved .persona a").click();
   await el(".profile").waitFor();
 
-  assert.equal(await page.locator(".tabs a").count(), 3);
+  assert.equal(await page.locator(".tabs a").count(), 4);
   await el('.tabs a[href$="/9"]').click();
   await el('.eventRow[href="#read/tan-judges"] .youtubeThumb').waitFor();
   assert.ok((await page.locator(".eventRow").count()) >= 16);

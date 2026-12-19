@@ -37,6 +37,15 @@ jobs:
       - name: Backfill public author archives and conference recordings
         if: always()
         run: python tools/archives.py
+      - name: Discover public social posts for review
+        if: always()
+        run: python tools/post_feeds.py
+      - name: Verify newly indexed X permalinks
+        if: always()
+        run: python tools/post_x.py --new
+      - name: Check public Facebook, Threads and kernel release indexes
+        if: always()
+        run: python tools/post_indexes.py
       - name: Reconcile video sources and missing transcript work
         if: always()
         run: python tools/video_queue.py
@@ -50,6 +59,9 @@ jobs:
           path: |
             .experz/candidates.json
             .experz/archives.json
+            .experz/post-candidates.json
+            .experz/x-review.json
+            .experz/post-index-review.json
             .experz/video-queue.json
             .experz/health.json
           include-hidden-files: true
