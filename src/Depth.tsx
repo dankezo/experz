@@ -1,3 +1,4 @@
+import { Speech } from "./Speech";
 import { MediaFrame } from "./MediaFrame";
 import { profileReturn } from "./visit";
 import { Inline, Contents } from "./StudyReading";
@@ -570,6 +571,7 @@ export function Study({
                   <ArrowUpRight size={15} />
                 </a>
               </div>
+              {!s.transcript && <Speech id={item.id} lang={lang} />}
               <div className="checkStatus">
                 {s.transcript ? (
                   <>

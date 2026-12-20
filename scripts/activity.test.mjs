@@ -264,3 +264,27 @@ test("publisher timestamps stay distinct from editorial notes and point inside v
     }
   }
 });
+
+test("editorial passages and clip links are traceable to distinct recordings", () => {
+  const sources = JSON.parse(readFileSync("data/transcript-sources.json")).items;
+  const notes = JSON.parse(readFileSync("data/transcript-notes.json"));
+  const library = JSON.parse(readFileSync("data/library.json"));
+  for (const [id, passages] of Object.entries(notes)) {
+    const entry = library.find((a) => a.id === id);
+    assert.equal(sources[id].status, "text_ready");
+    assert.equal(sources[id].text.timing, "source");
+    assert.equal(new URL(entry.url).searchParams.get("v"), sources[id].video);
+    for (const [i, passage] of passages.entries()) {
+      assert.ok(passage.application.trim() && passage.context.trim());
+      assert.ok(Number.isInteger(passage.time));
+      assert.ok(passage.time > (passages[i - 1]?.time ?? -1));
+      assert.ok(passage.time < entry.recording.duration);
+    }
+  }
+  for (const item of library.filter((a) => a.recording?.clip)) {
+    const parent = new URL(item.via);
+    assert.equal(parent.hostname, "www.youtube.com");
+    assert.match(parent.searchParams.get("v"), /^[A-Za-z0-9_-]{11}$/);
+    assert.notEqual(parent.searchParams.get("v"), sources[item.id].video);
+  }
+});

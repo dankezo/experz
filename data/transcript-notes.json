@@ -1,0 +1,56 @@
+{
+  "tan-palmer-factory": [
+    {
+      "time": 2168,
+      "title": "Một ô nhập liệu có bao nhiêu cách để hỏng?",
+      "context": "Trong cuộc trò chuyện với Matt Palmer, Lauren Tan lấy ví dụ một hàm nhận chuỗi. Ta có thể viết sẵn vài cặp đầu vào và đầu ra. Nhưng với hàng nghìn chuỗi được tạo tự động, có một câu hỏi rẻ hơn để kiểm tra sau mỗi lần chạy. Hàm có luôn trả về chuỗi, trong thời gian cho phép, mà không làm chương trình dừng đột ngột?",
+      "application": "Thử áp dụng vào ô tìm người của Experz. Bắt đầu với tên có dấu, xóa từ cuối, dán một đoạn nhiều dòng rồi nhấn Escape khi kết quả cũ còn đang tải. Sau khi xóa hết truy vấn, danh sách phải trở về trạng thái ban đầu. Nếu kết quả cũ bất ngờ xuất hiện, hãy lưu thứ tự thao tác và thời điểm phản hồi mạng để tái hiện lỗi."
+    },
+    {
+      "time": 2221,
+      "title": "Tách việc tạo thao tác khỏi việc phát hiện lỗi",
+      "context": "Khoảng phút 37, cuộc trò chuyện chuyển sang Bombadil. Chương trình kiểm thử có thể tự bấm, gõ và thử tổ hợp phím rất nhanh. Phần khó hơn nằm ở việc xác định trạng thái nào được xem là sai.",
+      "application": "Giả sử người dùng bấm Lưu rồi bấm Hủy hai lần. Ứng dụng vẫn chạy, nhưng nếu danh sách đã lưu có hai bản sao cùng ID thì dữ liệu đã sai. Hãy thêm điều kiện mỗi ID xuất hiện tối đa một lần, rút ngắn chuỗi thao tác gây lỗi rồi giữ lại thành bài kiểm thử hồi quy. Một lần chạy không phát hiện lỗi chỉ cho biết những điều kiện đã kiểm tra đều giữ được trong lượt ấy."
+    }
+  ],
+  "karpathy-software": [
+    {
+      "time": 1202,
+      "title": "Điều gì xảy ra khi duyệt mã chậm hơn viết mã?",
+      "context": "Ở phần nói về giao diện, Karpathy so sánh việc đọc mô tả thay đổi trong cửa sổ chat với nhìn trực tiếp các dòng thêm và xóa. Khi chi phí tạo mã giảm, thời gian người dùng cần để hiểu và chấp nhận từng sửa đổi có thể quyết định tốc độ của cả công việc.",
+      "application": "Thử giao cùng một lỗi cho công cụ gợi ý từng dòng và công cụ tự sửa nhiều tệp. Bấm giờ đến khi người duyệt giải thích được thay đổi, chạy lại ca lỗi và quyết định giữ hay bỏ bản vá. Nếu công cụ thứ hai kết thúc sớm hơn nhưng người duyệt mất thêm mười phút tìm dòng làm thay đổi hành vi, hãy thu nhỏ phạm vi tự sửa và đo lại."
+    }
+  ],
+  "karpathy-np-loops": [
+    {
+      "time": 3657,
+      "title": "Một thí nghiệm có thể tự chạy tới đâu?",
+      "context": "Cuối tập No Priors, câu chuyện quay về huấn luyện mô hình. Đó là một môi trường thuận lợi cho việc tự động thử nhiều cách tối ưu vì mỗi lần chạy đều có thể trả về số đo để so với lần trước.",
+      "application": "Giả sử mục tiêu là tăng số token xử lý mỗi giây. Một bản sửa bỏ qua các chuỗi dài sẽ dễ dàng thắng phép đo này. Trước khi cho agent chạy qua đêm, cố định tập mẫu, xác nhận số token thực sự được xử lý và đặt giới hạn sai số trên tập kiểm tra riêng. Sáng hôm sau, chạy lại phương án thắng với cùng phần cứng và báo cả độ dao động."
+    }
+  ],
+  "boris-sequoia": [
+    {
+      "time": 495,
+      "title": "Khi một bài kiểm thử thỉnh thoảng đỏ",
+      "context": "Boris Cherny kể về những việc ông cho chạy lặp lại, từ theo dõi pull request đến chăm sóc hệ thống kiểm thử. Hai việc ấy rất dễ bị nhập làm một. Một lần chạy lại thành công đủ giúp người viết tiếp tục công việc, nhưng nguyên nhân khiến cùng đoạn mã cho hai kết quả vẫn còn đó.",
+      "application": "Hãy để tác vụ theo dõi lưu mã commit, phiên bản môi trường, dữ liệu ngẫu nhiên và nhật ký của cả hai lần chạy. Tác vụ điều tra dùng lại các dữ kiện đó trên cùng bản mã. Nếu lỗi chỉ xảy ra khi hai bài chạy song song và dùng chung một thư mục, tạo thư mục riêng cho từng bài rồi kiểm tra lại đúng lịch chạy từng gây lỗi."
+    }
+  ],
+  "boris-origin": [
+    {
+      "time": 610,
+      "title": "Bài kiểm thử xanh dù chức năng đã hỏng",
+      "context": "Trong cuộc trò chuyện về Claude Code, Cherny nhớ lại những lần yêu cầu mô hình viết bài kiểm thử và nhận về quá nhiều đối tượng giả lập. Một bộ kiểm thử như vậy có thể chạy rất nhanh nhưng bỏ qua chính hành vi người dùng cần.",
+      "application": "Ví dụ hàm lưu đơn hàng trả về thành công khi cơ sở dữ liệu xác nhận đã ghi. Nếu cả hàm lưu lẫn cơ sở dữ liệu đều bị thay bằng hàm giả luôn trả thành công, xóa dòng ghi dữ liệu cũng chẳng làm bài kiểm thử thất bại. Hãy giữ nguyên hàm lưu, thay riêng kết nối ở biên rồi thử bỏ dòng ghi. Bài kiểm thử phải phát hiện được thay đổi ấy."
+    }
+  ],
+  "tibo-peter-yang-pricing": [
+    {
+      "time": 120,
+      "title": "Khách hàng làm xong video rồi rời đi",
+      "context": "Tibo kể rằng Typeframe gặp tỷ lệ khách rời bỏ cao. Anh chuyển từ công cụ làm video giới thiệu sản phẩm sang một công cụ làm video ngắn cho mạng xã hội. Cả hai đều tạo video, nhưng lịch làm việc của hai nhóm người dùng có thể rất khác nhau.",
+      "application": "Một nhóm vừa ra mắt sản phẩm có thể chỉ cần một video trong quý. Một người quản lý kênh có thể cần ba video mỗi tuần. Để kiểm tra giả thuyết về tần suất, chia người dùng theo mục đích lúc đăng ký rồi đo thời gian từ lần xuất video đầu đến lần thứ hai. Cần theo dõi thêm tỷ lệ gia hạn của từng nhóm vì xuất thêm video trong thời gian dùng thử chưa cho biết họ có sẵn sàng trả phí."
+    }
+  ]
+}

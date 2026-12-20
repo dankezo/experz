@@ -193,6 +193,22 @@ const appearances = Object.entries(read("data/appearances.json")).map(
 );
 const editions = read("data/editions.json");
 const readings = read("data/lesson-reads.json");
+const speech = read("data/transcript-sources.json");
+for (const [id, notes] of Object.entries(read("data/transcript-notes.json"))) {
+  const entry = speech.items[id];
+  entry.notes = notes.map((note) => ({
+    ...note,
+    lang: "vi",
+    basis: "editorial",
+    reader: root + "#original/" + id + "/" + note.time,
+    url:
+      "https://www.youtube.com/watch?v=" +
+      entry.video +
+      "&t=" +
+      note.time +
+      "s",
+  }));
+}
 const version = hash(
   JSON.stringify([
     people,
@@ -201,6 +217,7 @@ const version = hash(
     lives,
     editions,
     readings,
+    speech,
     library,
     posts,
     upcoming,
@@ -228,6 +245,7 @@ emit(
 for (const { person, part, body } of feeds)
   emit("posts/" + person + "/" + part + ".json", body);
 emit("lesson-reads.json", { version, locale: "vi", items: readings });
+emit("transcript-sources.json", { version, ...speech });
 emit("library.json", { version, items: library, status: "source_only" });
 emit("upcoming.json", { version, items: upcoming });
 emit("appearances.json", { version, items: appearances });
@@ -364,6 +382,12 @@ emit("coverage.json", {
       appearances: appearances.filter((entry) => entry.person === p.id).length,
       studies: feed.length,
       recordings_in_studies: sources.length,
+      source_text_status: Object.values(speech.items)
+        .filter((item) => item.person === p.id)
+        .reduce((totals, { status }) => {
+          totals[status] = (totals[status] || 0) + 1;
+          return totals;
+        }, {}),
       library_videos: library.filter(
         (a) => a.person === p.id && a.kind === "video",
       ).length,
@@ -386,7 +410,15 @@ const profiles = people.map((person) => {
     version,
     items: activity.filter((a) => a.person === person.id),
   });
+  emit(path + "transcript-sources.json", {
+    version,
+    checked: speech.checked,
+    items: Object.fromEntries(
+      Object.entries(speech.items).filter(([, row]) => row.person === person.id),
+    ),
+  });
   emit(path + "profile.json", {
+    transcript_sources: root + path + "transcript-sources.json",
     ...person,
     life: lives[person.id],
     posts: root + "posts/" + person.id + "/index.json",
@@ -575,6 +607,7 @@ emit(
 - posts/bulletin.json aggregates reviewed public posts over the trailing year. Filter to the requested date window, exclude future dates, and cite each original URL. Coverage varies by author.
 - Public posts are linked from each profile under posts. Load a year from the archive only on request. Only text is an original post. Titles, previews and translations must never be cited as full original text.
 - [Worked examples by technique ID](${root}lesson-reads.json) include Experz scenarios (vi) and companion study IDs (read). These examples are editorial illustrations. Cite the linked study sources for author claims.
+- [Speech sources](${root}transcript-sources.json) are keyed by library or study ID. text_ready means a transcript was located and still needs review. Written versions, translations and caption tracks are separate. Timings refer to the linked edition. Check speakers against the recording.
 - [Public author directories](${root}library.json) include Vietnamese reading briefs. Check brief.basis (text, description or title) before use. Title-only previews are reading prompts. Publisher markers are translated navigation hints from chapter descriptions. Verify claims against the linked source. [Announced events](${root}upcoming.json) have local dates and time zones. Recheck the organizer before citing.
 - [Source studies and video notes](${root}studies/index.json) — select an ID, then read only its Markdown. VI editorial examples are separate from source claims. Check original timestamps. Profiles include sourced career events.
 - [Coverage per person](${root}coverage.json) — selected public sources only. Partial review never implies a complete transcription.

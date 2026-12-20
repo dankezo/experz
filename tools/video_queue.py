@@ -9,6 +9,8 @@ import re
 import sys
 
 from discovery import save
+from public_web import fetch
+from http.client import HTTPException
 from registry import ROOT, read_json, require
 import transcripts
 
@@ -68,6 +70,70 @@ def search_videos(name):
         return json.loads(r.read(4000000))["hits"]
 
 
+# Public indexes only. An exact video ID in a sitemap is a lead, never proof of speech.
+CATALOGS = {
+    "https://realalpha.app/sitemaps/episodes.xml": r"https://realalpha[.]app/v/([a-zA-Z0-9_-]{11})/",
+    "https://www.usetranscribe.io/sitemaps/transcripts.xml": r"https://www[.]usetranscribe[.]io/yt/([a-zA-Z0-9_-]{11})/[a-zA-Z0-9_-]+",
+    "https://blumify.io/sitemaps/transcripts.xml": r"https://blumify[.]io/t/youtube/([a-zA-Z0-9_-]{11})/[a-zA-Z0-9_-]+",
+}
+
+
+def discover_texts(rows, get=fetch):
+    pending = {}
+    for row in rows:
+        if row["status"] in ("find_transcript", "captions_only", "catalog_only", "written_only", "translation_only"):
+            pending.setdefault(row["video"], []).append(row)
+    errors = []
+    if not pending:
+        return errors
+    robots = {}
+    for sitemap, pattern in CATALOGS.items():
+        try:
+            data, _, url = get(sitemap, robots=robots)
+            if urlsplit(url).hostname != urlsplit(sitemap).hostname:
+                raise ValueError("Unexpected catalog redirect")
+            entries = re.findall(r"<loc>([^<>]{1,512})</loc>", data.decode("utf-8"))
+            if not entries:
+                raise ValueError("No catalog records")
+            for link in entries:
+                found = re.fullmatch(pattern, link)
+                if found:
+                    for row in pending.get(found[1], []):
+                        if link == row.get("availability", {}).get("text", {}).get("url"):
+                            continue
+                        candidates = row.setdefault("transcript_candidates", [])
+                        if link not in candidates and len(candidates) < 6:
+                            candidates.append(link)
+        except (HTTPException, OSError, ValueError) as exc:
+            errors.append({"catalog": sitemap, "error": str(exc)[:120]})
+    return errors
+
+
+def apply_review(rows, decisions, index):
+    """Keep rejected identities out of discovery and retry inconclusive checks."""
+    checked = {(r["person"], r["video"]): r for r in decisions}
+    for row in rows:
+        key = row["person"], row["video"]
+        decision = checked.get(key)
+        if row["status"] == "verify_identity" and decision:
+            if decision["decision"] in ("excluded", "duplicate", "unresolved", "unavailable"):
+                row.update(status=decision["decision"], reason=decision["reason"])
+        if row["status"] != "find_transcript":
+            continue
+        source_id = row.get("study") or row.get("source_id")
+        match = index.get(source_id)
+        if match and key == (match["person"], match["video"]):
+            row.update(status=match["status"], availability=match)
+        if source_id and "local_review" not in row and (transcripts.folder(source_id) / "index.json").exists():
+            review = transcripts.coverage(source_id)
+            row["local_review"] = {
+                "total": review["segments"],
+                "unread": len(review["unread"]),
+                "uncertain": review["counts"]["uncertain"],
+                "complete": review["complete"],
+            }
+
+
 def reconcile(state, person=None):
     data = ROOT / "data"
     recordings = read_json(data / "recordings.json")
@@ -110,6 +176,10 @@ def reconcile(state, person=None):
                 recording=item.get("recording", {}),
                 status="find_transcript",
             )
+    # Retain retryable leads even when a channel or search rotates them out.
+    for r in read_json(data / "video-review.json")["items"]:
+        if r["decision"] in ("unavailable", "unresolved"):
+            row(r["person"], r["video"])["title"] = r["title"]
     for identity in state.get("seen", {}):
         pid, url = identity.split("|", 1)
         vid = video_id(url)
@@ -155,6 +225,7 @@ if __name__ == "__main__":
     parser.add_argument("--state", type=Path, default=ROOT / ".experz/state.json")
     parser.add_argument("--out", type=Path, default=ROOT / ".experz/video-queue.json")
     parser.add_argument("--person")
+    parser.add_argument("--catalogs", action="store_true", help="Match public transcript directories by exact video ID")
     parser.add_argument("--channels", action="store_true", help="Check the multi-person channel watchlist")
     parser.add_argument("--third-party", action="store_true", help="Queue independent video leads from public HN submissions")
     parser.add_argument("--metadata-limit", type=int, default=0,
@@ -187,6 +258,10 @@ if __name__ == "__main__":
             errors.extend({"channel": h, "error": str(x["warnings"])} for h, x in stats.items() if not x["videos"])
         except (OSError, ValueError) as exc:
             errors.append({"channel": "watchlist", "error": str(exc)})
+    apply_review(rows, read_json(ROOT / "data/video-review.json")["items"],
+                 read_json(ROOT / "data/transcript-sources.json")["items"])
+    if args.catalogs:
+        errors.extend(discover_texts(rows))
     if args.metadata_limit:
         from video_metadata import inspect_leads
         errors.extend(inspect_leads(rows, args.state.parent / "video-metadata.json", args.metadata_limit))

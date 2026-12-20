@@ -9485,5 +9485,1422 @@
       "duration": 4189,
       "role": "interview"
     }
+  },
+  {
+    "id": "karpathy-dalle",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=gMc90bqHMSM",
+    "via": "https://www.youtube.com/channel/UCDugJtO2FzKR1WZdcUoe7Xw",
+    "title": "Deep Learning Deep Dive Episode #2: DALL-E and friends in image generation",
+    "date": "2021-02-24",
+    "brief": {
+      "lang": "vi",
+      "tag": "Sinh ảnh",
+      "short": "Karpathy và Justin lấy DALL·E làm điểm xuất phát để khảo sát các cách tạo ảnh từ văn bản.",
+      "detail": "Nếu hai câu chỉ khác vị trí của một vật, chi tiết nào trong ảnh phải thay đổi để chứng tỏ mô hình hiểu quan hệ không gian?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "DeepLearningDeepDive",
+      "duration": 6688,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "karpathy-tesla-vision",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=j0z4FweCy4M",
+    "via": "https://www.youtube.com/channel/UC5WjFrtBdufl6CZojX3D8dQ",
+    "title": "Tesla AI Day 2021",
+    "date": "2021-08-19",
+    "brief": {
+      "lang": "vi",
+      "tag": "Tesla Vision",
+      "short": "Chương Tesla Vision bắt đầu ở 48:44 trong chương trình AI Day 2021 của Tesla.",
+      "detail": "Theo dõi cách hệ thống hợp nhất các góc camera trước khi chuyển kết quả cho bộ lập kế hoạch. Chương kế tiếp có diễn giả khác.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Tesla",
+      "duration": 11000,
+      "start": 2924,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-lstm",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=qPcCk1V1JO8",
+    "via": "https://www.youtube.com/channel/UCvgcuMHIa0STHmqvA4yaRuQ",
+    "title": "Recurrent Neural Networks & Long Short-Term Memory - Andrej Karpathy, Research Scientist, OpenAI",
+    "date": "2016-02-17",
+    "brief": {
+      "lang": "vi",
+      "tag": "Mạng hồi quy",
+      "short": "Buổi RE•WORK của Karpathy nói về cách mạng hồi quy xử lý chuỗi và vai trò của LSTM.",
+      "detail": "Thử theo dõi một thông tin từ đầu câu tới động từ ở cuối câu. Cơ chế nào cho phép trạng thái cũ tồn tại sau nhiều bước?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "RE•WORK",
+      "duration": 946,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-pong",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=tqrcjHuNdmQ",
+    "via": "https://www.youtube.com/channel/UCTgM-VlXKuylPrZ_YGAJHOw",
+    "title": "Deep RL Bootcamp  Lecture 4B Policy Gradients Revisited",
+    "date": "2017-10-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Policy gradient",
+      "short": "Bài 4B của Deep RL Bootcamp ở Berkeley quay lại cách học chính sách hành động.",
+      "detail": "Khi một ván Pong kết thúc có thưởng, hãy lần ngược xem hành động lấy mẫu ở từng khung hình nhận tín hiệu cập nhật thế nào.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "AI Prism",
+      "duration": 2095,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-skydeck",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=tsTeEkzO9xc",
+    "via": "https://www.youtube.com/channel/UCnbWshJ1fonPidtzQq-CA_w",
+    "title": "Andrej Karpathy's Keynote & Winner Pitches at UC Berkeley AI Hackathon 2024 Awards Ceremony",
+    "date": "2024-07-02",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hackathon",
+      "short": "Phần phát biểu của Karpathy mở đầu buổi trình diễn dự án tại UC Berkeley năm 2024.",
+      "detail": "Sau phần mở màn, chọn một đội và xem họ chứng minh điều gì ngay trong bản chạy thử. Các phần thuyết trình thuộc về từng đội.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Berkeley SkyDeck",
+      "duration": 5547,
+      "start": 245,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-vision-school",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=u6aEYuemt0M",
+    "via": "https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA",
+    "title": "Deep Learning for Computer Vision (Andrej Karpathy, OpenAI)",
+    "date": "2016-09-27",
+    "brief": {
+      "lang": "vi",
+      "tag": "Thị giác máy tính",
+      "short": "Bài giảng năm 2016 tại Deep Learning School đi từ hình ảnh tới mô hình học sâu.",
+      "detail": "Một ảnh dịch sang bên vài pixel có thể làm thay đổi rất nhiều giá trị đầu vào. Tìm xem cách tổ chức các lớp giúp mô hình nhận ra cùng vật thể ra sao.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 5116,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-heroes",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=xxu4IqwKw0w",
+    "via": "https://www.youtube.com/channel/UCcIXc5mJsHVYTZR1maL5l9w",
+    "title": "deeplearning.ai's Heroes of Deep Learning: Andrej Karpathy",
+    "date": "2017-08-25",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hành trình nghiên cứu",
+      "short": "DeepLearning.AI phỏng vấn Karpathy trong loạt Heroes of Deep Learning.",
+      "detail": "Đối chiếu một lựa chọn học tập trong cuộc trò chuyện với cách ông xây dựng bài giảng thị giác máy tính.",
+      "basis": "title"
+    },
+    "recording": {
+      "channel": "DeepLearningAI",
+      "duration": 911
+    }
+  },
+  {
+    "id": "karpathy-software-stack",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=y57wwucbXR8",
+    "via": "https://www.youtube.com/channel/UC3q8O3Bh2Le8Rj1-Q-_UUbA",
+    "title": "Building the Software 2 0 Stack (Andrej Karpathy)",
+    "date": "2018-08-29",
+    "brief": {
+      "lang": "vi",
+      "tag": "Software 2.0",
+      "short": "Karpathy trình bày tại Databricks về sự dịch chuyển từ mã viết tay sang hành vi học từ dữ liệu.",
+      "detail": "Nếu một bộ phân loại liên tục nhận nhầm biển báo, đội phát triển sẽ sửa ở đâu và lưu phiên bản nào để tái hiện được lỗi?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Databricks",
+      "duration": 1074,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "evans-pycon-opening",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=N_H6JpkgM8s",
+    "via": "https://www.youtube.com/channel/UCgxzjK6GuOHVKR_08TT4hJQ",
+    "title": "Opening Statements - Julia Evans - PyCon 2015",
+    "date": "2015-04-10",
+    "brief": {
+      "lang": "vi",
+      "tag": "PyCon 2015",
+      "short": "Phần mở đầu mang tên Julia Evans trong chương trình PyCon 2015.",
+      "detail": "Phân biệt đoạn mở màn này với bài dài về lập trình hệ thống cùng năm. Bản ghi được mở trực tiếp tại kênh hội nghị.",
+      "basis": "title"
+    },
+    "recording": {
+      "channel": "PyCon 2015",
+      "duration": 1415,
+      "external": true
+    }
+  },
+  {
+    "id": "zuckerberg-deposition",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=C7UC2ie0XIE",
+    "via": "https://www.youtube.com/channel/UCAM1ZvNFyjSKpGNArfUL6XA",
+    "title": "Mark Zuckerberg Video Deposition - New Mexico vs. Facebook Trial - 9/10/2026",
+    "date": "2026-09-10",
+    "brief": {
+      "lang": "vi",
+      "tag": "Tư liệu công khai",
+      "short": "Văn phòng Tổng chưởng lý New Mexico công bố bản ghi lấy lời khai của Zuckerberg.",
+      "detail": "Đọc theo từng cặp câu hỏi và câu trả lời. Các tiền đề người hỏi đưa ra cần được phân biệt với điều nhân chứng xác nhận.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "New Mexico Attorney General Raúl Torrez",
+      "duration": 5870,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "wang-gov-summit",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=rnVQICBZg54",
+    "via": "https://www.youtube.com/channel/UCAHS4cP-uIXdrpCsSfGq_OA",
+    "title": "Scale Gov Summit 2024: Alexandr Wang Keynote",
+    "date": "2024-06-28",
+    "brief": {
+      "lang": "vi",
+      "tag": "Scale Gov Summit",
+      "short": "Bài phát biểu chính của Wang tại Scale Gov Summit 2024 trên kênh Scale.",
+      "detail": "Khi xem, tách mục tiêu mà nhà cung cấp đặt ra khỏi bằng chứng triển khai mà một đơn vị sử dụng có thể kiểm tra.",
+      "basis": "title"
+    },
+    "recording": {
+      "channel": "Scale",
+      "duration": 1140
+    }
+  },
+  {
+    "id": "hotz-amd-stage",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=QyrQeeDZUG4",
+    "via": "https://www.youtube.com/channel/UCKokVIwdt6nOdJ9miYq1JFw",
+    "title": "George Hotz AMD Advancing AI 2026",
+    "date": "2026-07-22",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phần cứng AI",
+      "short": "Dom đăng lại phần của Hotz tại AMD Advancing AI 2026 và ghi rõ đã được phép.",
+      "detail": "Khi một con số hiệu năng được nêu trên sân khấu, tìm tên GPU, kích thước mô hình và loại tác vụ để biết có thể so sánh với máy của mình hay không.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Dom",
+      "duration": 1765,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-comma-con",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=werrvv0MVXQ",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "comma ai | COMMA CON 2025 | George Hotz | Outwit, Outplay, Outlast | President",
+    "date": "2025-11-08",
+    "brief": {
+      "lang": "vi",
+      "tag": "COMMA CON",
+      "short": "Bản lưu bài nói của Hotz ở COMMA CON tháng 11 năm 2025.",
+      "detail": "Đối chiếu những ưu tiên của đội khi ra mắt thiết bị mới với mục tiêu ban đầu của openpilot.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 2681,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-alignment",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=iFUmWho7fBE",
+    "via": "https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
+    "title": "The AI Alignment Debate: Can We Develop Truly Beneficial AI? (HQ version)",
+    "date": "2023-08-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Mục tiêu của AI",
+      "short": "George Hotz và Connor Leahy tranh luận về cách phát triển AI có lợi cho con người.",
+      "detail": "Tìm một tình huống cả hai cùng chấp nhận và nghe xem họ bắt đầu bất đồng ở dự đoán về năng lực mô hình hay ở hậu quả của một sai lầm.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Machine Learning Street Talk",
+      "duration": 5399,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-lex-openai",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=1v-qvVIje4Y",
+    "via": "https://www.youtube.com/watch?v=dNrTrx42DGQ",
+    "title": "George Hotz criticizes OpenAI | Lex Fridman Podcast Clips",
+    "date": "2023-07-01",
+    "brief": {
+      "lang": "vi",
+      "tag": "OpenAI",
+      "short": "Lex Clips trích phần Hotz bình luận về OpenAI từ tập 387.",
+      "detail": "Bản phỏng vấn đầy đủ giúp xác định câu hỏi ban đầu của Fridman và phần giải thích tiếp theo của khách mời.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Clips",
+      "duration": 904,
+      "role": "interview",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-whisper",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Mr0rWJhv9jU",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | can tinygrad whisper? | AMD Rant | Giving up on AMD | Speech to Text",
+    "date": "2023-06-04",
+    "brief": {
+      "lang": "vi",
+      "tag": "Nhận dạng giọng nói",
+      "short": "Hotz thử chạy Whisper trên tinygrad trong buổi phát tháng 6 năm 2023.",
+      "detail": "Cùng một tệp âm thanh, có thể so sánh lần lượt đặc trưng đầu vào, đầu ra bộ mã hóa và chuỗi từ giải mã để khoanh vùng sai lệch.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 20000,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-sxsw",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ESXOAJRdcwQ",
+    "via": "https://www.youtube.com/channel/UC2YKXCQ8wt1RFpQEELwILCQ",
+    "title": "Jailbreaking the Simulation with George Hotz | SXSW 2019",
+    "date": "2019-03-08",
+    "brief": {
+      "lang": "vi",
+      "tag": "Giả thuyết mô phỏng",
+      "short": "Tại SXSW 2019, Hotz trình bày một thí nghiệm tư duy về thế giới mô phỏng.",
+      "detail": "Theo dõi đâu là giả định ban đầu và đâu là kết luận chỉ đúng khi chấp nhận giả định ấy.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "SXSW",
+      "duration": 3359,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-llama",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=0kRDs9BW2NU",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | can we fit a LLaMA inside a tinygrad? | $1499 comma.ai/shop/comma-three",
+    "date": "2023-03-09",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chạy LLaMA",
+      "short": "Buổi lập trình tháng 3 năm 2023 đặt câu hỏi liệu tinygrad có chạy được LLaMA.",
+      "detail": "Lúc nạp trọng số và lúc tạo từng token, bộ nhớ phải chứa những gì? So sánh hai phép đo để tìm khoản phát sinh khi chuỗi dài thêm.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 17280,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-sed",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Yi6kwUZDtkw",
+    "via": "https://www.youtube.com/channel/UCBKM3HATRILZyG9jGNJKGXQ",
+    "title": "Special Episode with George Hotz",
+    "date": "2022-12-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phỏng vấn",
+      "short": "Software Engineering Daily dành một tập đặc biệt để trò chuyện cùng Hotz.",
+      "detail": "Đặt lời kể của người sáng lập cạnh một buổi lập trình trực tiếp để xem lựa chọn kỹ thuật xuất hiện trong mã thế nào.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Software Engineering Daily",
+      "duration": 3319,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-twitter-architecture",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=z6xslDMimME",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | so how does twitter work? | API | GraphQL | requests | Backend | Scala",
+    "date": "2022-11-17",
+    "brief": {
+      "lang": "vi",
+      "tag": "Kiến trúc web",
+      "short": "Buổi phát tháng 11 năm 2022 bàn về cách tổ chức giao diện và dịch vụ phía sau Twitter.",
+      "detail": "Một dòng trên bảng tin cần dữ liệu về bài viết, tác giả và lượt tương tác. Có thể tách trách nhiệm hiển thị và trách nhiệm tổng hợp dữ liệu như thế nào?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 6679,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-openpilot-model",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LhIaDbF0X6o",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | can tinygrad run the openpilot model? | github.com/geohot/tinygrad",
+    "date": "2022-06-12",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chuyển mô hình",
+      "short": "Hotz thử đưa mô hình openpilot sang tinygrad trong buổi phát tháng 6 năm 2022.",
+      "detail": "Chọn một đầu vào cố định rồi so đầu ra trung gian của hai môi trường. Lớp đầu tiên sai khác có ích hơn việc chỉ nhìn kết quả cuối.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 19285,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-nvidia-driver",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=oVUK1ychsb4",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | aside: nvidia open source kernel driver | geohot/cuda_ioctl_sniffer",
+    "date": "2022-05-22",
+    "brief": {
+      "lang": "vi",
+      "tag": "Trình điều khiển",
+      "short": "Bản lưu tháng 5 năm 2022 về trình điều khiển mã nguồn mở của NVIDIA.",
+      "detail": "Theo dõi ranh giới công việc giữa chương trình của người dùng, thư viện tính toán và trình điều khiển của hệ điều hành.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 24095,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-reason",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=XpUyL3IuULo",
+    "via": "https://www.youtube.com/channel/UC0uVZd8N7FfIZnPu0y7o95A",
+    "title": "This Hacker Is Teaching a Smartphone App to Drive Your Car",
+    "date": "2021-08-23",
+    "brief": {
+      "lang": "vi",
+      "tag": "Xe tự lái",
+      "short": "ReasonTV thực hiện chân dung về Hotz và tham vọng đưa phần mềm lái xe lên điện thoại.",
+      "detail": "Đối chiếu hình ảnh nguyên mẫu trong phóng sự với thiết bị chuyên dụng mà comma công bố sau đó.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "ReasonTV",
+      "duration": 1764,
+      "role": "subject"
+    }
+  },
+  {
+    "id": "hotz-comma-three",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=jJn2OzOLIzo",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "comma ai | George Hotz Announcing COMMA THREE at COMMA_CON | comma.ai/shop/products/three",
+    "date": "2021-08-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Thiết bị",
+      "short": "Hotz giới thiệu comma three tại COMMA_CON năm 2021.",
+      "detail": "Đặt thiết bị vào một vòng xử lý hình ảnh để hiểu vì sao vị trí cảm biến, công suất và nhiệt độ cùng ảnh hưởng tới thiết kế.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 4359,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-dave-lee",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=q6iagfjs83U",
+    "via": "https://www.youtube.com/channel/UCi2G5aQTN0YwGIfnt1u7Nbg",
+    "title": "George Hotz: Self-Driving Cars & the Future of AI",
+    "date": "2021-07-31",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phỏng vấn",
+      "short": "Dave Lee trao đổi với Hotz về xe tự lái và tương lai của AI.",
+      "detail": "Ghi lại điều kiện đi kèm một dự đoán trong cuộc trò chuyện để đối chiếu với các lần công bố sản phẩm sau này.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Dave Lee",
+      "duration": 8027,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-beginners",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=N2bXEUSAiTI",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | what is programming? (noob lessons!) | Science & Technology",
+    "date": "2020-07-31",
+    "brief": {
+      "lang": "vi",
+      "tag": "Nhập môn",
+      "short": "Buổi phát dành cho người bắt đầu lập trình từ câu hỏi máy tính làm gì với mã nguồn.",
+      "detail": "Thử đoán kết quả trước khi Hotz chạy một ví dụ và tìm đúng bước mà máy làm khác dự đoán.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 6782,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-neural-engine",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=JAyw7OAcXDE",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | tinygrad: triggering the Apple Neural Engine from C++ | Apple M1 | Part6",
+    "date": "2020-11-22",
+    "brief": {
+      "lang": "vi",
+      "tag": "Apple Silicon",
+      "short": "Hotz thử dùng C++ để giao công việc cho Apple Neural Engine.",
+      "detail": "Nếu phép tính nhỏ chạy quá nhanh, thời gian chuẩn bị dữ liệu có thể quyết định kết quả. So lần đầu với các lần gọi lại.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 33361,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-bythebay",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=IxuU5L2MEII",
+    "via": "https://www.youtube.com/channel/UCKvhw2CPR-0S4XZ1bNlihnw",
+    "title": "ai.bythebay.io: George Hotz, Self-Driving Lessons from Comma AI",
+    "date": "2017-05-24",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dữ liệu lái xe",
+      "short": "Bài nói tại AI By the Bay về kinh nghiệm làm xe tự lái của comma.",
+      "detail": "Một tình huống hiếm trên đường đi qua những bước nào trước khi trở thành ca kiểm thử cho phiên bản kế tiếp?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "FunctionalTV",
+      "duration": 2436,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-agentic",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=erBX3gTZqJI",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | how I actually use agentic coding | Agentic AI",
+    "date": "2026-02-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Tác nhân viết mã",
+      "short": "Trong buổi phát ngày 2 tháng 2 năm 2026, Hotz trình diễn cách dùng tác nhân khi viết mã.",
+      "detail": "Lần theo một yêu cầu từ lúc giao việc đến lúc đọc thay đổi và chạy thử để xem phần nào vẫn cần người quyết định.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 4268,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-gas-town-3",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=KSwXGmeDja8",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Chatting | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 3",
+    "date": "2026-02-02",
+    "brief": {
+      "lang": "vi",
+      "tag": "Gas Town · 3",
+      "short": "Phần trò chuyện khép lại loạt ba bản ghi về Gas Town và tác nhân điều khiển máy.",
+      "detail": "Đối chiếu nhận xét cuối buổi với hai phần lập trình trước đó, nhất là những lúc người dùng phải can thiệp.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 9951,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-gas-town-2",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=VBMUMuZBxw0",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 2",
+    "date": "2026-02-01",
+    "brief": {
+      "lang": "vi",
+      "tag": "Gas Town · 2",
+      "short": "Phần lập trình thứ hai tiếp tục thử nghiệm tác nhân điều khiển máy tính.",
+      "detail": "Khi hai tác nhân cùng sửa một dự án, kiểm tra nơi lưu trạng thái công việc và cách phát hiện hai thay đổi xung đột.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 13590,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-gas-town-1",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=awOxxHnsiv0",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Programming | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 1",
+    "date": "2026-02-01",
+    "brief": {
+      "lang": "vi",
+      "tag": "Gas Town · 1",
+      "short": "Phần mở màn của buổi lập trình với Gas Town ngày 1 tháng 2 năm 2026.",
+      "detail": "Quan sát trạng thái ban đầu của dự án, quyền thao tác của tác nhân và điều kiện để một việc được xem là đã xong.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 3952,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-laptop",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=M96O0Sn1LXA",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Just Chatting | microstream: laptop olympics opening ceremony | testing laptops",
+    "date": "2025-12-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Laptop Olympics",
+      "short": "Buổi phát ngắn mở màn Laptop Olympics của Hotz tháng 12 năm 2025.",
+      "detail": "Muốn so hai máy khi lập trình, nên giữ cùng bản mã, chế độ nguồn và trạng thái bộ nhớ đệm của trình biên dịch.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 3845,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-framework",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=XqX8USYNc84",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Just Chatting | microstream: framework 16 unboxing | frame.work/si/en/laptop16",
+    "date": "2025-12-02",
+    "brief": {
+      "lang": "vi",
+      "tag": "Framework 16",
+      "short": "Hotz mở hộp máy tính Framework 16 vào đầu tháng 12 năm 2025.",
+      "detail": "Lần theo những phần mà người dùng có thể thay riêng và những chi tiết vẫn phụ thuộc vào thiết kế bo mạch.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 4972,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-comma-four",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=oLVt9qia5Q0",
+    "via": "https://www.youtube.com/channel/UCwgKmJM4ZJQRJ-U5NjvR2dg",
+    "title": "George Hotz | Just Chatting | comma four launch! | comma.ai/shop/comma-four | comma 4 | openpilot",
+    "date": "2025-11-26",
+    "brief": {
+      "lang": "vi",
+      "tag": "Ra mắt sản phẩm",
+      "short": "Buổi phát của Hotz nhân dịp ra mắt comma four tháng 11 năm 2025.",
+      "detail": "So với lần giới thiệu comma three, hãy tìm một thay đổi có thể nhận ra từ phần cứng và một thay đổi cần xem dữ liệu sử dụng mới đánh giá được.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 5489,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-clip-4090",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=1hIx3cx_6Y4",
+    "via": "https://www.youtube.com/watch?v=6fFUfyT-EyA&t=15504s",
+    "title": "How NVIDIA Limits the RTX 4090 for AI (2024) | George Hotz",
+    "date": "2026-12-20",
+    "brief": {
+      "lang": "vi",
+      "tag": "RTX 4090",
+      "short": "Hotz bàn về giới hạn của dòng GPU chơi game khi huấn luyện AI.",
+      "detail": "Một card tính nhanh vẫn có thể chậm khi phải trao đổi dữ liệu với card bên cạnh. Xem giả định của Hotz về cấu hình nhiều GPU.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 526,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-compression",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=nNMDlZPdFZY",
+    "via": "https://www.youtube.com/watch?v=_L3gNaAVjQ4&t=8845s",
+    "title": "George Hotz in 2020: AI Is Compression and GPT-3 Is Overhyped",
+    "date": "2026-12-19",
+    "brief": {
+      "lang": "vi",
+      "tag": "GPT-3",
+      "short": "Năm 2020, Hotz nhìn AI qua bài toán nén và nêu hoài nghi về GPT-3.",
+      "detail": "Thử so lập luận khi đó với việc dự đoán token. Đoạn này phản ánh nhận định ở thời điểm GPT-3 xuất hiện.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 688,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-hiring",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=BDhyOZzwwYo",
+    "via": "https://www.youtube.com/watch?v=QXRXyVNltXY&t=9077s",
+    "title": "Why George Hotz Says People, Not Money, Limit Startups (2024)",
+    "date": "2026-12-18",
+    "brief": {
+      "lang": "vi",
+      "tag": "Tuyển dụng",
+      "short": "Hotz nhìn tăng trưởng của một đội kỹ thuật qua số người có thể đảm nhận công việc khó.",
+      "detail": "Nếu ngân sách tăng gấp đôi, phần việc nào vẫn phụ thuộc vào thời gian hướng dẫn của người có kinh nghiệm?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 596,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-simulator",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zrd6oMzvglI",
+    "via": "https://www.youtube.com/watch?v=hDkLoRyiIeI&t=181s",
+    "title": "How comma.ai Trains Cars in a Simulator, and Why Robotaxis Don't Pay (2022) | George Hotz",
+    "date": "2026-12-17",
+    "brief": {
+      "lang": "vi",
+      "tag": "Mô phỏng",
+      "short": "Trong cuộc trò chuyện với Software Engineering Daily, Hotz nói về mô phỏng tại comma.",
+      "detail": "Chọn một lỗi lái xe hiếm gặp và hỏi bộ mô phỏng phải tái tạo phản ứng của những xe xung quanh tới mức nào.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 799,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-ai-code",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=dFA-wCFA_ek",
+    "via": "https://www.youtube.com/watch?v=dNrTrx42DGQ&t=4505s",
+    "title": "Why George Hotz Called AI Code the Scariest Kind (2023)",
+    "date": "2026-12-16",
+    "brief": {
+      "lang": "vi",
+      "tag": "Đọc mã",
+      "short": "Đoạn năm 2023 ghi lại lo ngại của Hotz khi dùng mã do AI tạo.",
+      "detail": "Một thay đổi đúng ở ví dụ đầu tiên có thể sai ở đầu vào trống. Tìm cách kiểm tra mà người duyệt có thể lặp lại.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 620,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-phone-speed",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=h4efYrq35gc",
+    "via": "https://www.youtube.com/watch?v=4zwFDrsLm64&t=24322s",
+    "title": "George Hotz Trains an AI on His Phone, and Why Speed Isn't the Goal (2025)",
+    "date": "2026-12-15",
+    "brief": {
+      "lang": "vi",
+      "tag": "Thiết bị di động",
+      "short": "Hotz chuyển từ tối ưu phép nhân ma trận sang thử học máy trên điện thoại.",
+      "detail": "Với thiết bị chạy pin, thời gian hoàn thành và năng lượng cho mỗi lần chạy có thể dẫn đến hai lựa chọn khác nhau.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 624,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-limits",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=XuLIEKKKAYQ",
+    "via": "https://www.youtube.com/watch?v=hDkLoRyiIeI&t=1441s",
+    "title": "What's Really Holding AI Back? George Hotz Explains (2022)",
+    "date": "2026-12-14",
+    "brief": {
+      "lang": "vi",
+      "tag": "Năng lực AI",
+      "short": "Đoạn phát năm 2022 ghi lại cách Hotz lý giải trở ngại của AI thời điểm ấy.",
+      "detail": "Khi nghe một dự đoán, thử xác định tài nguyên nào phải tăng và kết quả quan sát được nào sẽ thay đổi theo.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 887,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-jira",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=WVX3Mv5MW3I",
+    "via": "https://www.youtube.com/watch?v=QXRXyVNltXY&t=3425s",
+    "title": "Why George Hotz Refuses to Use Jira or Scrum (2024)",
+    "date": "2026-12-13",
+    "brief": {
+      "lang": "vi",
+      "tag": "Quản lý dự án",
+      "short": "Hotz giải thích vì sao ông tránh dùng Jira và Scrum trong nhóm của mình.",
+      "detail": "Nếu không có bảng việc chung, người mới sẽ tìm ai đang phụ trách một lỗi bằng cách nào?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 898,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-driving-data",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=npd33neTb0Y",
+    "via": "https://www.youtube.com/watch?v=IxuU5L2MEII&t=1553s",
+    "title": "George Hotz: Why Bad Drivers Don't Ruin Self-Driving Data (2017)",
+    "date": "2026-12-12",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chất lượng dữ liệu",
+      "short": "Năm 2017 Hotz bàn về ảnh hưởng của người lái kém trong dữ liệu huấn luyện.",
+      "detail": "Một thao tác bất thường xuất hiện một lần và một thói quen sai lặp lại hàng nghìn lần sẽ gây hai vấn đề khác nhau.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 746,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-translation",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=PXQ2ZtrO-hg",
+    "via": "https://www.youtube.com/watch?v=N2bXEUSAiTI&t=165s",
+    "title": "Why Most Programmers Are Just Translators (2020) | George Hotz",
+    "date": "2026-12-11",
+    "brief": {
+      "lang": "vi",
+      "tag": "Nghề lập trình",
+      "short": "Hotz ví một phần công việc của lập trình viên với dịch thuật.",
+      "detail": "Thử viết yêu cầu của người dùng thành một ca kiểm thử để thấy những chỗ người viết mã phải tự quyết định.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 1116,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-gpu-choice",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=NLg0kfU4yAk",
+    "via": "https://www.youtube.com/watch?v=Pbbi3k5XTcs&t=2082s",
+    "title": "RTX 5090 vs a $599 AMD GPU: Where NVIDIA Really Wins (2025) | George Hotz",
+    "date": "2026-12-10",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chọn GPU",
+      "short": "Hotz so sánh RTX 5090 với một GPU AMD có mức giá thấp hơn.",
+      "detail": "Cùng một tác vụ, cần tính cả thời gian thiết lập môi trường và chi phí chạy nhiều lần để biết khi nào chênh lệch giá đáng tiền.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 972,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-loc",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=sqgTSa_leuQ",
+    "via": "https://www.youtube.com/watch?v=Gm0t-kAsHuY&t=15259s",
+    "title": "George Hotz: Why His AI Framework Fits in 10,000 Lines (2024)",
+    "date": "2026-12-09",
+    "brief": {
+      "lang": "vi",
+      "tag": "Thiết kế tinygrad",
+      "short": "Hotz giải thích mục tiêu giữ một framework học máy trong khoảng mười nghìn dòng.",
+      "detail": "Tìm chức năng nào được dùng chung giữa nhiều toán tử. Số dòng phụ thuộc cả cách đếm phần mã sinh tự động.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 620,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-cache",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=CTucVmpct2Y",
+    "via": "https://www.youtube.com/watch?v=lNGFAI7R0PE&t=4734s",
+    "title": "Why Tenstorrent Built an AI Chip With No Caches (2025) | George Hotz",
+    "date": "2026-12-08",
+    "brief": {
+      "lang": "vi",
+      "tag": "Tenstorrent",
+      "short": "Cuộc thảo luận về thiết kế chip Tenstorrent tập trung vào bộ nhớ đệm.",
+      "detail": "Nếu phần mềm tự lên lịch chuyển dữ liệu, cần biết trước điều gì về kích thước và thứ tự truy cập các khối?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 683,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-amd",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=vltHIuIXdVg",
+    "via": "https://www.youtube.com/watch?v=6fFUfyT-EyA&t=397s",
+    "title": "Why George Hotz Gave Up on AMD GPUs (2024)",
+    "date": "2026-12-07",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hỗ trợ GPU",
+      "short": "Hotz kể về trải nghiệm với GPU AMD trong một buổi phát năm 2024.",
+      "detail": "Đối chiếu phiên bản trình điều khiển và loại tác vụ trước khi áp kết luận này cho một cấu hình hiện nay.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 1118,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-robotaxi",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=DO3CCI9h0cM",
+    "via": "https://www.youtube.com/watch?v=06uotu7aKug&t=953s",
+    "title": "George Hotz: Why Cruise Burned $10 Billion and Waymo Survived (2025)",
+    "date": "2026-12-06",
+    "brief": {
+      "lang": "vi",
+      "tag": "Robotaxi",
+      "short": "Hotz đưa ra cách lý giải khác biệt về đường đi của Cruise và Waymo.",
+      "detail": "Phân biệt dữ liệu hoạt động được nêu trong cuộc trò chuyện với suy đoán của diễn giả về nguyên nhân.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 508,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-cube",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LcD8-ulz4Ic",
+    "via": "https://www.youtube.com/watch?v=Sk35MKtCXfQ&t=3121s",
+    "title": "Why Matrix Multiplication Is Really a Cube (2023) | George Hotz",
+    "date": "2026-12-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Ma trận",
+      "short": "Hotz minh họa phép nhân ma trận bằng một khối có ba chiều.",
+      "detail": "Vẽ hai trục cho hàng và cột đầu ra. Mỗi bước dọc trục thứ ba cộng thêm một tích vào cùng ô.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 701,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-kit",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=QIGY3o000xs",
+    "via": "https://www.youtube.com/watch?v=AerjS7PTNYs&t=25s",
+    "title": "How comma.ai Planned to Beat Tesla With a $999 Kit (2016) | George Hotz",
+    "date": "2026-12-04",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phần cứng xe",
+      "short": "Đoạn năm 2016 trình bày ý tưởng bộ thiết bị gắn thêm của comma.",
+      "detail": "So với một hệ thống tích hợp từ nhà máy, những cảm biến nào phải dựa vào thiết kế có sẵn của xe?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 1102,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-kernels",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-6AwNZ4G9aY",
+    "via": "https://www.youtube.com/watch?v=lNGFAI7R0PE&t=12259s",
+    "title": "Why Hand-Written GPU Code Can't Keep Up With AI Research (2025) | George Hotz",
+    "date": "2026-12-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Mã GPU",
+      "short": "Hotz bàn về tốc độ thay đổi của mô hình và công sức viết lại mã GPU chuyên dụng.",
+      "detail": "Khi kích thước tensor thay đổi mỗi tuần, hãy so thời gian tinh chỉnh từng kernel với thời gian cải tiến bộ sinh mã.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 785,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-forecast",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=LhirmMK-CcU",
+    "via": "https://www.youtube.com/watch?v=06uotu7aKug&t=1531s",
+    "title": "Why Self-Driving Is Still About 8 Years Away (2025) | George Hotz",
+    "date": "2026-12-02",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dự báo",
+      "short": "Đoạn năm 2025 ghi lại ước tính của Hotz về thời gian phát triển xe tự lái.",
+      "detail": "Mốc dự đoán chỉ so sánh được khi biết phạm vi địa lý, điều kiện đường sá và mức giám sát được giả định.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 593,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-mini",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=bXsMY6KXtyM",
+    "via": "https://www.youtube.com/watch?v=yyHU5SJ-BPA&t=50s",
+    "title": "George Hotz Shrinks tinygrad to 800 Lines (2023)",
+    "date": "2026-12-01",
+    "brief": {
+      "lang": "vi",
+      "tag": "Framework tối giản",
+      "short": "Hotz thử thu nhỏ tinygrad trong một buổi viết mã năm 2023.",
+      "detail": "Đặt một mạng nhỏ lên cả hai phiên bản rồi liệt kê những tính năng đã bỏ để đạt kích thước mới.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 821,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-adoption",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=awQXwv09BEk",
+    "via": "https://www.youtube.com/watch?v=yhzU43ewcEA&t=1450s",
+    "title": "Why Every Carmaker Will End Up Using openpilot (2020) | George Hotz",
+    "date": "2026-11-30",
+    "brief": {
+      "lang": "vi",
+      "tag": "openpilot",
+      "short": "Hotz dự đoán về việc các hãng xe sử dụng openpilot trong cuộc nói chuyện năm 2020.",
+      "detail": "Tách khả năng chạy thử trên một mẫu xe khỏi thỏa thuận của một hãng triển khai trên cả dòng sản phẩm.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 610,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-chips",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ouL2-7If4_w",
+    "via": "https://www.youtube.com/watch?v=lNGFAI7R0PE&t=14609s",
+    "title": "What an AI Chip Startup Must Build to Beat NVIDIA (2025) | George Hotz",
+    "date": "2026-11-29",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chip AI",
+      "short": "Hotz phân tích những phần một công ty chip AI cần xây bên cạnh phần cứng.",
+      "detail": "Thử lần theo hành trình từ một mô hình có sẵn đến lần chạy đầu tiên trên chip mới để nhận ra chi phí chuyển đổi.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 1014,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-levels",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=yCiPk7wU-GE",
+    "via": "https://www.youtube.com/watch?v=IxuU5L2MEII&t=115s",
+    "title": "Self-Driving Levels Are About Who Pays When It Crashes (2017) | George Hotz",
+    "date": "2026-11-28",
+    "brief": {
+      "lang": "vi",
+      "tag": "Mức tự động hóa",
+      "short": "Hotz nhìn các cấp độ lái tự động qua tình huống hệ thống cần người tiếp quản.",
+      "detail": "Khi điều kiện hoạt động thay đổi, ai cần nhận cảnh báo và còn bao nhiêu thời gian để phản ứng?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 684,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-stack",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=9IpaZZ5zJIs",
+    "via": "https://www.youtube.com/watch?v=h8PzTlTcfDg&t=15116s",
+    "title": "What tinygrad Is: A Full ML Stack in 13,000 Lines | George Hotz",
+    "date": "2026-11-27",
+    "brief": {
+      "lang": "vi",
+      "tag": "Kiến trúc tinygrad",
+      "short": "Đoạn giới thiệu lần theo các lớp của tinygrad ở phiên bản khoảng mười ba nghìn dòng.",
+      "detail": "Bắt đầu từ một phép cộng tensor và tìm nơi biểu thức trừu tượng trở thành lệnh dành cho phần cứng.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 537,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-sequence",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=0HTK1LyIT74",
+    "via": "https://www.youtube.com/watch?v=yhzU43ewcEA&t=224s",
+    "title": "How openpilot Learns to Drive Like a Language Model (2020) | George Hotz",
+    "date": "2026-11-26",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dữ liệu chuỗi",
+      "short": "Hotz đặt bài toán học lái xe cạnh cách mô hình ngôn ngữ học trên chuỗi.",
+      "detail": "Hãy thử xác định một bước dự đoán ở mỗi bài toán. Khi xe thay đổi hướng, dữ liệu quan sát tiếp theo cũng thay đổi.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 871,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-numpy",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=J4hzgDPgz7A",
+    "via": "https://www.youtube.com/watch?v=VgSQ1GOC86s&t=244s",
+    "title": "How to Multiply Matrices Faster Than NumPy (2022) | George Hotz",
+    "date": "2026-11-25",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hiệu năng",
+      "short": "Hotz bắt đầu từ tệp trống để thử các cách nhân ma trận rồi so với NumPy.",
+      "detail": "Muốn lặp lại phép đo, hãy giữ cùng kiểu số và số luồng, đồng thời kiểm tra sai số của kết quả trước khi so tốc độ.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 994,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-bandwidth",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-ElWi5dJRv8",
+    "via": "https://www.youtube.com/watch?v=Sk35MKtCXfQ&t=4336s",
+    "title": "How Fast Can Your GPU Run an LLM? Memory Bandwidth Decides (2023) | George Hotz",
+    "date": "2026-11-24",
+    "brief": {
+      "lang": "vi",
+      "tag": "Băng thông",
+      "short": "Hotz dùng băng thông bộ nhớ để ước tính tốc độ sinh token của GPU.",
+      "detail": "Với một chuỗi đơn, chia lượng byte có thể đọc mỗi giây cho số byte trọng số phải đọc lại ở mỗi bước để tính một giới hạn lý tưởng.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 610,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-android",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=JS_54gbm2RA",
+    "via": "https://www.youtube.com/watch?v=Gm0t-kAsHuY",
+    "title": "Training a Neural Network on an Android Phone with tinygrad (2024) | George Hotz",
+    "date": "2026-11-23",
+    "brief": {
+      "lang": "vi",
+      "tag": "Android",
+      "short": "Hotz trình diễn huấn luyện một mạng nhỏ trên điện thoại Android với tinygrad.",
+      "detail": "Tìm bước cập nhật trọng số để phân biệt một vòng huấn luyện với lần chạy chỉ tạo dự đoán.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 618,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-pytorch",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=WVXvloG8VdY",
+    "via": "https://www.youtube.com/watch?v=Sk35MKtCXfQ&t=2591s",
+    "title": "Why Beating PyTorch Is Harder Than Beating Waymo (2023) | George Hotz",
+    "date": "2026-11-22",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hệ sinh thái",
+      "short": "Năm 2023, Hotz so độ khó cạnh tranh với PyTorch và với Waymo.",
+      "detail": "Một framework có thể chạy nhanh ở một phép thử nhưng vẫn thiếu toán tử hoặc công cụ mà dự án cũ đang dùng.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 488,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "hotz-clip-slow",
+    "person": "george-hotz",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=VdCLSj1Zw2g",
+    "via": "https://www.youtube.com/watch?v=oLVt9qia5Q0&t=1344s",
+    "title": "Why Software Is Slow, and It Isn't Your Language | George Hotz",
+    "date": "2026-11-21",
+    "brief": {
+      "lang": "vi",
+      "tag": "Độ trễ",
+      "short": "Hotz bàn về các nguyên nhân làm phần mềm chậm ngoài lựa chọn ngôn ngữ.",
+      "detail": "Với một thao tác mở tệp, thử đo thời gian chờ ổ đĩa và thời gian xử lý riêng trước khi quyết định viết lại.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 570,
+      "role": "speaker",
+      "clip": true
+    }
+  },
+  {
+    "id": "wang-profile",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=e9TgL8GyOSA",
+    "via": "https://www.youtube.com/channel/UCYfSsE0xixM1BIZKEkvFARg",
+    "title": "From MIT Dropout to Billionaire: The Rise of Alexandr Wang (Founder of Scale AI)",
+    "date": "2026-11-12",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chân dung",
+      "short": "Alberto Rivas kể về quãng đường từ MIT đến Scale AI của Alexandr Wang.",
+      "detail": "Đây là lời kể của một kênh độc lập. Có thể đối chiếu với phần Wang tự mô tả những khách hàng đầu tiên trong cuộc trò chuyện với Y Combinator.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Alberto Rivas Software",
+      "duration": 1217,
+      "role": "subject"
+    }
   }
 ]

@@ -1,3 +1,4 @@
+import { Speech, hasTranscript, speechLabels } from "./Speech";
 import { useListField, useResultLimit, profileReturn } from "./visit";
 import { useEffect, useRef, type ReactNode } from "react";
 import {
@@ -16,6 +17,7 @@ import { strings, clock } from "./ui";
 import { words, Story, type Activity } from "./News";
 import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
+import notes from "../data/transcript-notes.json";
 import markers from "../data/video-markers.json";
 import recordings from "../data/recordings.json";
 import appearances from "../data/appearances.json";
@@ -293,9 +295,15 @@ export function ArchiveReader({
   const info = entry.recording,
     labelsVideo = videoLabels[lang];
   const chapters = videoMarkers(entry.id);
+  const passages = notes[entry.id as keyof typeof notes] ?? [];
   const seek =
     offset &&
-    [0, info?.start, ...chapters.map((c) => c.time)].includes(Number(offset))
+    [
+      0,
+      info?.start,
+      ...chapters.map((c) => c.time),
+      ...passages.map((p) => p.time),
+    ].includes(Number(offset))
       ? Number(offset)
       : undefined;
   const route = "#original/" + entry.id + "/";
@@ -348,6 +356,7 @@ export function ArchiveReader({
               {info.duration ? " · " + clock(info.duration) : ""}
             </div>
           )}
+          <Speech id={entry.id} lang={lang} />
           <div className="briefBox">
             <div className="briefMeta">
               <span className="briefTag" lang="vi">
@@ -379,6 +388,11 @@ export function ArchiveReader({
                 />
               )}
               <div className="playBar">
+                {info?.clip && (
+                  <a href={entry.via} target="_blank" rel="noreferrer">
+                    {speechLabels(lang)[2]} <ArrowUpRight size={15} />
+                  </a>
+                )}
                 {(!!info?.start || !!chapters.length) && (
                   <>
                     <a href={route + 0}>
@@ -425,7 +439,18 @@ export function ArchiveReader({
               url={entry.url}
             />
           )}
-          {entry.via !== entry.url && (
+          {passages.map((passage) => (
+            <section className="speechNote" lang="vi" key={passage.time}>
+              <a href={route + passage.time}>
+                <Play size={14} />
+                {clock(passage.time)} · Ghi chú Experz · VI
+              </a>
+              <h2>{passage.title}</h2>
+              <p>{passage.context}</p>
+              <p>{passage.application}</p>
+            </section>
+          ))}
+          {!info?.clip && entry.via !== entry.url && (
             <div className="citeRow">
               <a href={entry.via} target="_blank" rel="noreferrer">
                 {new URL(entry.via).hostname}
@@ -634,6 +659,8 @@ export function Library({
     all: l[0],
     video: w.video,
     timed: jumpLabel[lang],
+    transcript: speechLabels(lang)[0],
+    clip: speechLabels(lang)[1],
     post: w.post,
     talk: w.talk,
     slides: l[5],
@@ -707,6 +734,9 @@ export function Library({
       types: [
         item.kind,
         "notes",
+        ...(item.study.transcript || hasTranscript(item.id)
+          ? ["transcript"]
+          : []),
         ...(item.study.video ? ["video"] : []),
         ...(item.study.chapters.length ? ["timed"] : []),
         ...(bound.length ? ["tech"] : []),
@@ -749,7 +779,15 @@ export function Library({
     });
   }
   for (const a of collection) {
-    if (!match(query, [...archiveTerms(a), a.url])) continue;
+    const passages = notes[a.id as keyof typeof notes] ?? [];
+    if (
+      !match(query, [
+        ...archiveTerms(a),
+        a.url,
+        ...passages.flatMap((p) => [p.title, p.context, p.application]),
+      ])
+    )
+      continue;
     const kind = formatOf(a);
     const chapters = videoMarkers(a.id);
     const hits = query.trim()
@@ -760,9 +798,13 @@ export function Library({
       date: a.date || "",
       types: [
         "source",
-        kind,
+        ...(passages.length ? ["notes"] : []),
+        ...(hasTranscript(a.id) ? ["transcript"] : []),
+        ...(a.recording?.clip ? ["clip"] : [kind]),
         ...(chapters.length ? ["timed"] : []),
-        ...(a.kind === "video" && a.recording?.role !== "subject"
+        ...(a.kind === "video" &&
+        !a.recording?.clip &&
+        a.recording?.role !== "subject"
           ? ["talk"]
           : []),
       ],
@@ -803,18 +845,20 @@ export function Library({
   }
   // Keep announcements and forecasts accessible in their original collections.
   const contextOnly = new Set([
+    ...collection.filter((a) => a.recording?.clip).map((a) => a.id),
     "tan-mts-demo",
     "zuck-letter",
     "musk-economist-forecast",
     "tan-engineering-bot",
   ]);
   const films = results.filter((r) => r.types.includes("video")).length;
+  const filmView = ["video", "timed", "clip", "transcript"].includes(filter);
   const selected = results
     .filter((r) => filter !== "all" || query.trim() || !contextOnly.has(r.id))
     .filter((r) => filter === "all" || r.types.includes(filter))
     .sort(
       (a, b) =>
-        (filter === "video" || filter === "timed"
+        (filmView
           ? 0
           : Number(a.types.includes("source")) -
             Number(b.types.includes("source"))) || b.date.localeCompare(a.date),
@@ -864,15 +908,12 @@ export function Library({
         ))}
       {selected.slice(0, limit).map((r, i) => (
         <div className="libraryEntry" key={r.id}>
-          {filter !== "video" &&
-            filter !== "timed" &&
+          {!filmView &&
             r.types.includes("source") &&
             !selected[i - 1]?.types.includes("source") && (
               <h2 className="sourceDivider">{l[2]}</h2>
             )}
-          {(filter === "video" || filter === "timed") && r.film
-            ? r.film
-            : r.entry}
+          {filmView && r.film ? r.film : r.entry}
         </div>
       ))}
       {selected.length > limit && (
