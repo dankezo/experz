@@ -102,6 +102,9 @@
       "es": "VOY CONTIGO",
       "fr": "JE VIENS AVEC TOI",
       "ru": "Я ИДУ С ТОБОЙ"
+    },
+    "intro": {
+      "vi": "Hotz nối bài viết về cảm giác mất phương hướng trước AI với một ca khúc. Anh mô tả việc làm video cho bài hát và những chỗ công cụ tạo sinh vẫn chưa theo kịp ý mình."
     }
   },
   {
@@ -132,6 +135,9 @@
       "es": "Mi lista de libros de fin de año",
       "fr": "Ma liste de lectures de fin d’année",
       "ru": "Мой список книг к концу года"
+    },
+    "intro": {
+      "vi": "Danh sách đọc cuối năm của Bill Gates, kèm lý do ông chọn từng cuốn cho kỳ nghỉ."
     }
   },
   {
@@ -175,6 +181,9 @@
       "es": "Tecnofeudalismo",
       "fr": "Technoféodalisme",
       "ru": "Технофеодализм"
+    },
+    "intro": {
+      "vi": "Ai đủ sức cạnh tranh khi hạ tầng AI tập trung trong tay vài công ty? Hotz nhìn cuộc tranh luận qua vận động chính sách và quyền tiếp cận tài nguyên tính toán."
     }
   },
   {
@@ -380,6 +389,9 @@
       "es": "La IA ya es más inteligente que yo",
       "fr": "L’IA est désormais plus intelligente que moi",
       "ru": "ИИ теперь умнее меня"
+    },
+    "intro": {
+      "vi": "Hotz tách khả năng viết một đoạn mã nhỏ khỏi khả năng dẫn dắt cả dự án. Phần đáng chú ý là cách anh nhận ra mô hình đã vượt mình ở việc thứ nhất."
     }
   },
   {
@@ -395,6 +407,9 @@
       "es": "Dario Amodei",
       "fr": "Dario Amodei",
       "ru": "Дарио Амодеи"
+    },
+    "intro": {
+      "vi": "Hotz nêu nỗi lo về một chủ thể có nhiều quyền lực hơn tất cả những bên còn lại cộng lại và đặt câu hỏi điều gì có thể duy trì thế cân bằng."
     }
   },
   {
@@ -424,6 +439,9 @@
       "es": "slopcore",
       "fr": "slopcore",
       "ru": "slopcore"
+    },
+    "intro": {
+      "vi": "Hotz chất vấn lập luận giới hạn quyền tiếp cận GPU vì an toàn và đặt lại câu hỏi ai sẽ có quyền phát triển thế hệ AI kế tiếp."
     }
   }
 ]

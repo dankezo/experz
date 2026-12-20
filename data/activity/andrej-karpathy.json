@@ -9,7 +9,7 @@
     "locator": "HackerTube · comment filtering",
     "lesson": "inspect-training-data",
     "notes": {
-      "vi": "Khi lọc video từ bình luận, loại spam rồi ưu tiên video được nhiều người đề cử.",
+      "vi": "Karpathy dựng HackerTube từ các đường dẫn YouTube trong bình luận Hacker News. Khi một video xuất hiện nhiều lần, làm sao phân biệt lời giới thiệu độc lập với một người đi rải cùng đường dẫn?",
       "en": "Filter spam from comments, then favor videos recommended by several people.",
       "zh": "从评论中筛选视频，先去掉垃圾信息，再优先考虑多人推荐的视频。",
       "ru": "Отсейте спам и отдайте приоритет роликам, которые советуют несколько человек.",

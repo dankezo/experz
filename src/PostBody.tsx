@@ -27,6 +27,7 @@ export type Post = {
   text?: string;
   title?: string;
   preview?: string;
+  intro?: Partial<Record<Lang, string>>;
   links?: LinkSpan[];
   reader?: string;
   uri?: string;
@@ -416,7 +417,10 @@ export function Body({
     globalThis as typeof globalThis & { Translator?: TranslatorApi }
   ).Translator;
   const source = live ?? split(p.text || p.title || p.preview || "", p.links);
-  const translatedText = live ? undefined : p.translations?.[lang];
+  const translatedText =
+    live || (p.translations?.[lang] === p.title && !p.text)
+      ? undefined
+      : p.translations?.[lang];
   const translation =
     machine ?? (translatedText ? split(translatedText, p.links) : null);
   const active = !!translation && !original;
@@ -563,6 +567,51 @@ export function Body({
       window.prompt(actions[lang][0], p.url);
     }
   };
+  if (p.platform === "Blog" && !full) {
+    const intro = p.intro?.[lang] || p.intro?.vi;
+    const localTitle = p.translations?.[lang];
+    const more = {
+      vi: "Đọc tiếp",
+      en: "Read more",
+      zh: "继续阅读",
+      fr: "Lire la suite",
+      ru: "Читать дальше",
+      es: "Leer más",
+    }[lang];
+    return (
+      <div className="postPaper blogCard">
+        {byline}
+        <a
+          className="blogLead"
+          href={p.reader || p.url}
+          {...(!p.reader ? external : {})}
+        >
+          <h3 lang={localTitle ? lang : p.lang}>{localTitle || p.title}</h3>
+          {intro && (
+            <p lang={p.intro?.[lang] ? lang : "vi"}>
+              {!p.intro?.[lang] && <small>VI · </small>}
+              {intro}
+            </p>
+          )}
+          <span>
+            {more} <ArrowUpRight size={15} />
+          </span>
+        </a>
+        <div className="postFoot">
+          <a href={p.url} {...external}>
+            <time dateTime={day}>{date}</time>
+            <ArrowUpRight size={14} />
+          </a>
+          <button
+            onClick={copyLink}
+            aria-label={copied ? actions[lang][1] : actions[lang][0]}
+          >
+            {copied ? <Check size={16} /> : <Link2 size={16} />}
+          </button>
+        </div>
+      </div>
+    );
+  }
   const control =
     visibleText && (translation || (!linkOnly && canTranslate)) ? (
       <button
@@ -584,6 +633,59 @@ export function Body({
             : w[1]}
       </button>
     ) : null;
+  const menu = (
+    <div className="postActions">
+      {control}
+      {canReadLive && (
+        <button disabled={busy} onClick={() => run(true)}>
+          <BookOpen size={15} />
+          {actions[lang][2]}
+        </button>
+      )}
+      {full && !paper && !control && (
+        <button onClick={showLocal}>
+          <BookOpen size={15} />
+          {actions[lang][2]}
+        </button>
+      )}
+      {native && !opened && (
+        <button onClick={nativeAction}>
+          <PanelTopOpen size={15} />
+          {showEmbed[lang]}
+        </button>
+      )}
+      {!social && widget && (
+        <button aria-expanded={opened} onClick={() => open(!opened)}>
+          <BookOpen size={15} />
+          {opened ? closeLabel[lang] : w[0]}
+        </button>
+      )}
+      {full &&
+        otherLanguage &&
+        !translation &&
+        !canTranslate &&
+        !linkOnly &&
+        p.platform !== "LKML" && (
+          <a href={google} {...external}>
+            {w[7]}
+            <ArrowUpRight size={14} />
+          </a>
+        )}
+      {busy && <LoaderCircle className="spinner" size={16} />}
+      {p.reader && <a href={p.reader}>{w[4]}</a>}
+      {!paper && (
+        <a
+          className="sourceLink"
+          href={p.url}
+          {...external}
+          aria-label={t.original + " · " + p.platform + " · " + date}
+        >
+          <time dateTime={day}>{date}</time>
+          <ArrowUpRight size={14} />
+        </a>
+      )}
+    </div>
+  );
   return (
     <>
       {showNative && (
@@ -631,67 +733,18 @@ export function Body({
               <time dateTime={day}>{date}</time>
               <ArrowUpRight size={14} />
             </a>
+            {menu}
             <button
               onClick={copyLink}
               title={actions[lang][0]}
               aria-label={copied ? actions[lang][1] : actions[lang][0]}
             >
               {copied ? <Check size={16} /> : <Link2 size={16} />}
-              {copied ? actions[lang][1] : actions[lang][0]}
             </button>
           </div>
         </div>
       )}
-      <div className="postActions">
-        {control}
-        {canReadLive && (
-          <button disabled={busy} onClick={() => run(true)}>
-            <BookOpen size={15} />
-            {actions[lang][2]}
-          </button>
-        )}
-        {full && !paper && !control && (
-          <button onClick={showLocal}>
-            <BookOpen size={15} />
-            {actions[lang][2]}
-          </button>
-        )}
-        {native && !opened && (
-          <button onClick={nativeAction}>
-            <PanelTopOpen size={15} />
-            {showEmbed[lang]}
-          </button>
-        )}
-        {!social && widget && (
-          <button aria-expanded={opened} onClick={() => open(!opened)}>
-            <BookOpen size={15} />
-            {opened ? closeLabel[lang] : w[0]}
-          </button>
-        )}
-        {otherLanguage &&
-          !translation &&
-          !canTranslate &&
-          !linkOnly &&
-          p.platform !== "LKML" && (
-            <a href={google} {...external}>
-              {w[7]}
-              <ArrowUpRight size={14} />
-            </a>
-          )}
-        {busy && <LoaderCircle className="spinner" size={16} />}
-        {p.reader && <a href={p.reader}>{w[4]}</a>}
-        {!paper && (
-          <a
-            className="sourceLink"
-            href={p.url}
-            {...external}
-            aria-label={t.original + " · " + p.platform + " · " + date}
-          >
-            <time dateTime={day}>{date}</time>
-            <ArrowUpRight size={14} />
-          </a>
-        )}
-      </div>
+      {!paper && menu}
       {failed && <small role="status">{w[3]}</small>}
     </>
   );

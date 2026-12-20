@@ -322,5 +322,23 @@
       "fr": "Utilisez un garde pour bifurquer et une assertion pour interrompre le traitement.",
       "es": "Usa una guarda para bifurcar y una aserción para detener entradas inválidas."
     }
+  },
+  {
+    "id": "tan-code-memory",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE&t=253s",
+    "title": "Poteto's secret to quality AI Code",
+    "date": "2026-12-16",
+    "locator": "04:13 · Syntax 1064 · Lauren Tan",
+    "lesson": "lint-repeat-mistakes",
+    "notes": {
+      "vi": "Agent đã đọc quy ước nhưng lần sửa tiếp theo vẫn phạm cùng một lỗi. Lauren Tan giải thích vì sao đưa quy tắc vào kiểu dữ liệu có thể thay đổi kết quả của lần chạy sau.",
+      "en": "Tan explains how types can enforce a rule that an agent might miss in project notes.",
+      "zh": "Tan 解释如何用类型系统落实智能体可能漏读的项目规则。",
+      "fr": "Tan montre comment les types peuvent faire respecter une règle que l’agent risque de manquer dans les notes.",
+      "es": "Tan explica cómo los tipos hacen cumplir una regla que el agente podría pasar por alto en las notas.",
+      "ru": "Тан объясняет, как проверка типов помогает соблюдать правило, которое агент может пропустить в документации."
+    }
   }
 ]

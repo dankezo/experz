@@ -242,6 +242,7 @@ export function collectPosts(activity = loadActivity()) {
     const existing = map.get(key);
     if (existing) {
       if (p.reader) existing.reader = p.reader;
+      if (p.intro) existing.intro = p.intro;
       return;
     }
     map.set(key, { ...p, platform: type });
@@ -259,6 +260,7 @@ export function collectPosts(activity = loadActivity()) {
         lang: "en",
         title: a.title,
         reader: "#read/" + a.id,
+        intro: a.notes,
       });
   for (const a of get("library"))
     if (
@@ -274,6 +276,7 @@ export function collectPosts(activity = loadActivity()) {
         lang: "en",
         title: a.title,
         reader: "#original/" + a.id,
+        intro: { vi: a.brief.short },
       });
   return [...map.values()]
     .sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url))

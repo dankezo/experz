@@ -155,6 +155,7 @@ if __name__ == "__main__":
     parser.add_argument("--state", type=Path, default=ROOT / ".experz/state.json")
     parser.add_argument("--out", type=Path, default=ROOT / ".experz/video-queue.json")
     parser.add_argument("--person")
+    parser.add_argument("--channels", action="store_true", help="Check the multi-person channel watchlist")
     parser.add_argument("--third-party", action="store_true", help="Queue independent video leads from public HN submissions")
     args = parser.parse_args()
     state = read_json(args.state) if args.state.exists() else {}
@@ -168,7 +169,23 @@ if __name__ == "__main__":
     if args.third_party:
         people = read_json(ROOT / "data/people.json")
         errors = third_party(rows, [p for p in people if not args.person or p["id"] == args.person], search_videos)
+    if args.channels:
+        from recording_watch import scan
+        try:
+            leads, stats = scan(args.state.parent / "channel-review.json")
+            known = {(r["person"], r["video"]) for r in rows}
+            for lead in leads:
+                key = lead["person"], video_id(lead["url"])
+                if key in known or not key[1] or (args.person and args.person != key[0]):
+                    continue
+                known.add(key)
+                rows.append(dict(**lead, video=key[1], status="verify_identity", lessons=[], chapter_notes=0))
+            errors.extend({"channel": h, "error": str(x["warnings"])} for h, x in stats.items() if not x["videos"])
+        except (OSError, ValueError) as exc:
+            errors.append({"channel": "watchlist", "error": str(exc)})
     save(args.out, {"items": rows, "errors": errors})
+    if errors:
+        print("::warning::Video discovery incomplete. See errors in video-queue.json")
     sys.stdout.reconfigure(encoding="utf-8")
     print(
         json.dumps(

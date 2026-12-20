@@ -8686,5 +8686,468 @@
       "role": "subject",
       "start": 222
     }
+  },
+  {
+    "id": "tan-palmer-factory",
+    "person": "lauren-tan",
+    "kind": "video",
+    "title": "Software factories, the future of engineering, and mindset with Lauren Tan",
+    "date": "2026-12-10",
+    "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+    "via": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Vòng phản hồi",
+      "short": "Matt Palmer và Lauren Tan bàn cách tổ chức một dây chuyền phát triển phần mềm với agent chạy trên máy chủ.",
+      "detail": "Hãy hình dung thay đổi nhỏ trên màn hình đăng nhập. Agent có thể tự kiểm tra mã biên dịch được, nhưng ai nhận ra câu báo lỗi khiến khách hiểu sai? Khi nghe phần về phản hồi, phân loại tín hiệu nào có thể tự động trả về và tín hiệu nào phải quan sát người dùng."
+    },
+    "recording": {
+      "channel": "Matt Palmer",
+      "duration": 5561,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tan-pocock-pstack",
+    "person": "lauren-tan",
+    "kind": "video",
+    "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+    "date": "2026-10-02",
+    "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+    "via": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "pstack",
+      "short": "Matt Pocock hỏi Tan cách giữ chất lượng khi nhiều agent cùng mở yêu cầu hợp nhất mã.",
+      "detail": "Theo một thay đổi từ lúc giao việc đến khi chạy thật. Đếm riêng yêu cầu đã mở, đã hợp nhất và phải sửa lại. Nếu tốc độ tạo bản vá tăng gấp đôi nhưng năng lực duyệt không đổi, khâu nào sẽ tích việc đầu tiên?"
+    },
+    "recording": {
+      "channel": "Matt Pocock",
+      "duration": 3936,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tan-forget-memo",
+    "person": "lauren-tan",
+    "kind": "video",
+    "title": "Forget About Memo | Lauren Tan",
+    "date": "2024-07-25",
+    "url": "https://www.youtube.com/watch?v=lvhPq5chokM",
+    "via": "https://conf2024.react.dev/talks/5",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "React Compiler",
+      "short": "Tại React Conf, Tan trình bày bài toán tối ưu kết xuất giao diện mà lập trình viên thường giải bằng cách tự ghi nhớ kết quả tính toán.",
+      "detail": "Đặt một bộ lọc sản phẩm cạnh ô đổi màu nền. Gõ tên sản phẩm phải lọc lại danh sách, đổi màu thì không cần. Khi xem trình diễn, hãy theo dõi dữ liệu nào quyết định kết quả và lúc nào React có thể dùng lại giá trị trước."
+    },
+    "recording": {
+      "channel": "React Conf",
+      "duration": 2001,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "tan-mts-agents",
+    "person": "lauren-tan",
+    "kind": "video",
+    "title": "Are Agents About to Replace Software Engineering? | Lauren Tan and Roshan Sadanani",
+    "date": "2026-08-13",
+    "url": "https://www.youtube.com/watch?v=A63sedG-p5Q",
+    "via": "https://www.youtube.com/watch?v=A63sedG-p5Q",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Grok Bot",
+      "short": "Tan và Roshan Sadanani trình diễn GrokBot và kể lại giai đoạn tìm người dùng bên trong Cursor.",
+      "detail": "Theo dõi một việc đồng nghiệp thực sự giao cho bot. Người giao cung cấp ngữ cảnh nào, bot tự lấy được gì và ai đánh giá kết quả? Ba ranh giới ấy quyết định một bản demo có thể trở thành công cụ dùng hằng ngày hay không."
+    },
+    "recording": {
+      "channel": "MTS",
+      "duration": 1721,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "musk-spacex-offices",
+    "person": "elon-musk",
+    "kind": "video",
+    "title": "Elon's SpaceX Tour - Offices",
+    "date": "2010-11-11",
+    "url": "https://www.youtube.com/watch?v=yFbrK_sRV9Q",
+    "via": "https://www.youtube.com/watch?v=yFbrK_sRV9Q",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "SpaceX",
+      "short": "Musk dẫn người xem qua khu văn phòng ở trụ sở SpaceX tại Hawthorne năm 2010.",
+      "detail": "Đặt bản ghi này cạnh chuyến tham quan Starbase nhiều năm sau. Ở mỗi nơi, một kỹ sư muốn trao đổi với người trực tiếp lắp ráp thì phải đi qua những bước nào? Chỉ so những chi tiết quan sát được trong từng bản ghi."
+    },
+    "recording": {
+      "channel": "SpaceX",
+      "duration": 193,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-stanford-knn",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "CS231n Winter 2016: Lecture 2: Data-driven approach, kNN, Linear Classification 1",
+    "date": "2016-01-06",
+    "url": "https://www.youtube.com/watch?v=8inugqHkfvE",
+    "via": "https://www.youtube.com/watch?v=8inugqHkfvE",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Phân loại ảnh",
+      "short": "Trong bài thứ hai của CS231n năm 2016, Karpathy đi từ cách tìm ảnh láng giềng gần nhất đến phân loại tuyến tính.",
+      "detail": "Dịch một bức ảnh sang phải một vài điểm ảnh. Mắt người vẫn thấy cùng một vật, nhưng phép đo khoảng cách trên từng pixel có thể thay đổi rất nhiều. Khi so hai bộ phân loại, hãy hỏi mỗi bộ thực sự lưu điều gì từ tập huấn luyện."
+    },
+    "recording": {
+      "channel": "Andrej Karpathy",
+      "duration": 3448,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-stanford-rnn",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "CS231n Winter 2016: Lecture 10: Recurrent Neural Networks, Image Captioning, LSTM",
+    "date": "2016-02-08",
+    "url": "https://www.youtube.com/watch?v=yCC09vCHzF8",
+    "via": "https://www.youtube.com/watch?v=yCC09vCHzF8",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Mô hình chuỗi",
+      "short": "Karpathy dùng bài toán viết chú thích ảnh để giới thiệu mạng hồi tiếp và LSTM trong CS231n.",
+      "detail": "Khi dự đoán từ tiếp theo trong câu, mô hình lấy thông tin nào từ ảnh, thông tin nào từ những từ đã sinh? Thử vẽ hai luồng dữ liệu đến cùng một bước dự đoán."
+    },
+    "recording": {
+      "channel": "Andrej Karpathy",
+      "duration": 4194,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "ryan-unprompted",
+    "person": "ryan-lopopolo",
+    "kind": "video",
+    "title": "Paul McMillan & Ryan Lopopolo - Code Is Free: Securing Software | [un]prompted 2026",
+    "date": "2026-03-25",
+    "url": "https://www.youtube.com/watch?v=U2O14Jd3MBU",
+    "via": "https://www.youtube.com/watch?v=U2O14Jd3MBU",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Kiểm soát thay đổi",
+      "short": "Ryan Lopopolo và Paul McMillan phân tích bài toán bảo đảm an toàn khi chi phí tạo mã giảm.",
+      "detail": "Lần theo yêu cầu sửa lỗi qua khâu tạo mã, kiểm tra và cho phép triển khai. Ai có quyền xác nhận kết quả ở mỗi khâu? Tách phần việc của kỹ sư sản phẩm khỏi đánh giá của đội an toàn."
+    },
+    "recording": {
+      "channel": "unprompted",
+      "duration": 1497,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "boris-chm",
+    "person": "boris-cherny",
+    "kind": "video",
+    "title": "Anthropic's Boris Cherny, Creator of Claude Code Talks About AI's Past, Present, and Future",
+    "date": "2026-09-26",
+    "url": "https://www.youtube.com/watch?v=djDt8J2_YVs",
+    "via": "https://www.youtube.com/watch?v=djDt8J2_YVs",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Claude Code",
+      "short": "Computer History Museum trò chuyện với Boris Cherny về Claude Code và sự thay đổi trong công việc lập trình.",
+      "detail": "Ở một phiên, công cụ chỉ gợi ý dòng tiếp theo. Ở phiên sau, nó được giao cả thay đổi. Chỗ nào kỹ sư phải chuyển từ mô tả thao tác sang định nghĩa kết quả chấp nhận được?"
+    },
+    "recording": {
+      "channel": "Computer History Museum",
+      "duration": 4317,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "gates-microsoft-smith",
+    "person": "bill-gates",
+    "kind": "video",
+    "title": "Bill Gates: Starting the Digital Revolution",
+    "date": "2025-03-13",
+    "url": "https://www.youtube.com/watch?v=H1PgccykclM",
+    "via": "https://www.youtube.com/watch?v=H1PgccykclM",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Lịch sử phần mềm",
+      "short": "Brad Smith và Bill Gates nhìn lại nửa thế kỷ đầu của Microsoft qua hồi ký của Gates.",
+      "detail": "Tìm một lựa chọn thuở đầu của Microsoft rồi ghi lại những thông tin người trong cuộc đã có vào lúc đó. Thử giải thích quyết định ấy mà không dùng kết quả thành công nhiều năm sau."
+    },
+    "recording": {
+      "channel": "Microsoft",
+      "duration": 1607,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "zuck-bloomberg-essay",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "title": "Zuckerberg AI Manifesto: Key Takeaways",
+    "date": "2026-08-11",
+    "url": "https://www.youtube.com/watch?v=Fp_b1Hz9CEc",
+    "via": "https://www.youtube.com/watch?v=Fp_b1Hz9CEc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Phân phối AI",
+      "short": "Bloomberg News chọn các luận điểm chính trong bài viết dài của Zuckerberg về quyền tiếp cận mô hình AI.",
+      "detail": "Bản tin chỉ dài hơn một phút. Khi quyết định đưa mô hình vào sản phẩm, cần trở về văn bản và giấy phép tương ứng để kiểm tra từng quyền. Đây là phần diễn giải của Bloomberg."
+    },
+    "recording": {
+      "channel": "Bloomberg News",
+      "duration": 81,
+      "role": "subject"
+    }
+  },
+  {
+    "id": "wang-squawk-box",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "title": "Scale AI CEO Alexandr Wang on U.S.-China AI race: We need to unleash U.S. energy to enable AI boom",
+    "date": "2025-01-23",
+    "url": "https://www.youtube.com/watch?v=x9Ekl9Izd38",
+    "via": "https://www.youtube.com/watch?v=x9Ekl9Izd38",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Hạ tầng AI",
+      "short": "CNBC phỏng vấn Alexandr Wang vào đầu năm 2025 về cuộc đua phát triển AI giữa Mỹ và Trung Quốc.",
+      "detail": "Ghi riêng đánh giá về tình hình lúc phỏng vấn và những điều ông dự đoán. Với mỗi nhận xét, xác định ông đang so sánh khả năng tính toán, dữ liệu hay sản phẩm đã đến tay người dùng."
+    },
+    "recording": {
+      "channel": "CNBC Television",
+      "duration": 470,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "deitke-ben-le",
+    "person": "matt-deitke",
+    "kind": "video",
+    "title": "MATT DEITKE: Thiên Tài AI 24 Tuổi Khiến MARK ZUCKERBERG Phải Đích Thân Chiêu Mộ",
+    "date": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=Bgx1eEwRRPk",
+    "via": "https://www.youtube.com/watch?v=Bgx1eEwRRPk",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Sự nghiệp AI",
+      "short": "Kênh Người Bên Lề dựng chân dung Matt Deitke qua những bước ngoặt học thuật và việc chuyển sang Meta.",
+      "detail": "Từ 03:44, video đề cập lựa chọn giữa con đường học thuật và nghiên cứu tại doanh nghiệp. Đây là lời bình của kênh. Khi đánh giá đóng góp kỹ thuật, hãy đối chiếu trực tiếp các công trình ProcTHOR và Molmo trong Learn."
+    },
+    "recording": {
+      "channel": "Người Bên Lề",
+      "duration": 1128,
+      "role": "subject",
+      "start": 224
+    }
+  },
+  {
+    "id": "tibo-authority",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "title": "How He Built $1M/Month SaaS Business with Zero Original Ideas - Tibo Maker (Thibault LOUIS-LUCAS)",
+    "date": "2026-09-01",
+    "url": "https://www.youtube.com/watch?v=nJlseXk5mck",
+    "via": "https://www.youtube.com/watch?v=nJlseXk5mck",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Kiểm chứng nhu cầu",
+      "short": "Tibo kể với Gabe Marusca về thời gian dùng vốn đầu tư để theo đuổi những ý tưởng chưa tạo ra doanh thu.",
+      "detail": "Khi sang câu chuyện Tweet Hunter và Taplio, tìm thay đổi trong cách chọn người mua đầu tiên. Bằng chứng nào đã có trước lúc bắt đầu viết phần mềm và bằng chứng nào chỉ xuất hiện sau khi bán?"
+    },
+    "recording": {
+      "channel": "Authority in the Wild with Gabe Marusca",
+      "duration": 3060,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "linus-foundation-keynote",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "title": "Keynote: Linus Torvalds, Creator of Linux... - Dirk Hohndel, Ericsson & Linus Torvalds, Linux & Git",
+    "date": "2026-11-02",
+    "url": "https://www.youtube.com/watch?v=0PSA2LFFlvk",
+    "via": "https://www.youtube.com/watch?v=0PSA2LFFlvk",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Linux",
+      "short": "Dirk Hohndel đối thoại với Linus Torvalds trên sân khấu của Linux Foundation.",
+      "detail": "Đặt buổi nói chuyện này cạnh các lần hai người gặp nhau trước đó. Chọn một chủ đề về bảo trì Linux rồi đối chiếu câu hỏi, phiên bản kernel và điều kiện của dự án ở từng thời điểm."
+    },
+    "recording": {
+      "channel": "The Linux Foundation",
+      "duration": 2224,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tim-bbc-hardtalk",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "title": "1997: TIM BERNERS-LEE warns the WEB could DIVIDE US | HARDtalk | Past Predictions | BBC Archive",
+    "date": "2023-12-27",
+    "url": "https://www.youtube.com/watch?v=BOHyLkp7TpE",
+    "via": "https://www.youtube.com/watch?v=BOHyLkp7TpE",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Web mở",
+      "short": "Trong cuộc phỏng vấn HARDtalk năm 1997, Tim Sebastian hỏi Berners-Lee về nguy cơ Web tạo thêm chia rẽ.",
+      "detail": "BBC đưa bản ghi lên YouTube năm 2023. Hãy đặt câu trả lời vào bối cảnh năm 1997, khi truy cập Internet còn là một rào cản. Ai có khả năng công bố một trang và ai có phương tiện để đọc nó?"
+    },
+    "recording": {
+      "channel": "BBC Archive",
+      "duration": 435,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "zhao-cloudcannon",
+    "person": "jacky-zhao",
+    "kind": "video",
+    "title": "Building digital gardens with QUARTZ – Static Feedback #9",
+    "date": "2023-11-06",
+    "url": "https://www.youtube.com/watch?v=YCvV7Izqggc",
+    "via": "https://www.youtube.com/watch?v=YCvV7Izqggc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Quartz",
+      "short": "Mike Neumegen hỏi Jacky Zhao cách Quartz biến tập ghi chú thành khu vườn tri thức trên web.",
+      "detail": "Thử lần theo một ghi chú khi đổi tên tệp. Liên kết tới nó, các trang nó trỏ đến và địa chỉ công khai có nhất thiết phải đổi cùng nhau? Đó là ba việc khác nhau một trình dựng trang cần xử lý."
+    },
+    "recording": {
+      "channel": "CloudCannon",
+      "duration": 2695,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "zhao-boswell",
+    "person": "jacky-zhao",
+    "kind": "video",
+    "title": "Obsidian, Quartz 4 and Open Source w/ Jacky Zhao",
+    "date": "2024-04-06",
+    "url": "https://www.youtube.com/watch?v=v5LGaczJaf0",
+    "via": "https://www.youtube.com/watch?v=v5LGaczJaf0",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Obsidian",
+      "short": "Brandon Boswell trò chuyện với Jacky Zhao về Obsidian, Quartz 4 và công việc phát triển nguồn mở.",
+      "detail": "Theo dõi ranh giới giữa cách tác giả sắp xếp ghi chú riêng và cách người đọc lần đầu khám phá trang. Một ghi chú chỉ có vài liên kết có thể rất rõ với người viết nhưng thiếu điểm bắt đầu cho khách mới."
+    },
+    "recording": {
+      "channel": "Brandon Boswell",
+      "duration": 2679,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "fu-vueuse",
+    "person": "anthony-fu",
+    "kind": "video",
+    "title": "Anthony Fu - VueUse for writing flexible and reactive Vue composables: Vue.js Forge Episode 4",
+    "date": "2023-08-18",
+    "url": "https://www.youtube.com/watch?v=S8rRfOlCNEc",
+    "via": "https://www.youtube.com/watch?v=S8rRfOlCNEc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "VueUse",
+      "short": "Anthony Fu trình bày cách dùng VueUse để viết hàm có thể phản ứng khi dữ liệu thay đổi.",
+      "detail": "Lấy một ô nhập tìm kiếm làm ví dụ. Nếu hàm chỉ nhận chuỗi tại lúc khởi tạo, lần gõ kế tiếp sẽ được quan sát ở đâu? So với cách truyền giá trị phản ứng, hãy kiểm tra cả lúc dừng theo dõi khi đóng màn hình."
+    },
+    "recording": {
+      "channel": "Vue School",
+      "duration": 247,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "fu-devtools",
+    "person": "anthony-fu",
+    "kind": "video",
+    "title": "Anthony Fu - Vue, Vite, Vitest, UnoCSS",
+    "date": "2022-03-03",
+    "url": "https://www.youtube.com/watch?v=At91HkUmAY0",
+    "via": "https://www.youtube.com/watch?v=At91HkUmAY0",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Công cụ web",
+      "short": "devtools.fm cùng Anthony Fu đi qua Vue, Vite, Vitest và UnoCSS.",
+      "detail": "Một lần lưu tệp có thể kích hoạt nhiều công cụ. Thử vẽ đường đi từ thay đổi mã nguồn tới giao diện cập nhật và kết quả kiểm thử. Khâu nào phải chạy lại, khâu nào có thể dùng kết quả cũ?"
+    },
+    "recording": {
+      "channel": "devtools-fm",
+      "duration": 3151,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "evans-misadventures",
+    "person": "julia-evans",
+    "kind": "video",
+    "title": "Julia Evans - On kubernetes scheduler bugs, TCP performance regressions and debugging tips - #2",
+    "date": "2021-01-05",
+    "url": "https://www.youtube.com/watch?v=fuQhh8hMd2s",
+    "via": "https://www.youtube.com/watch?v=fuQhh8hMd2s",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Gỡ lỗi hệ thống",
+      "short": "Julia Evans kể lại những lần điều tra lỗi bộ lập lịch Kubernetes và hiệu năng TCP.",
+      "detail": "Một dịch vụ phản hồi chậm có thể đang chờ được cấp tài nguyên hoặc đã chạy nhưng mất thời gian truyền dữ liệu. Khi nghe hai câu chuyện, tìm phép đo đầu tiên giúp Evans phân biệt những giả thuyết đó."
+    },
+    "recording": {
+      "channel": "Software Misadventures Podcast",
+      "duration": 2789,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-matmul",
+    "person": "george-hotz",
+    "kind": "video",
+    "title": "How tinygrad Turns a Matmul Into Fast GPU Code | George Hotz",
+    "date": "2026-10-30",
+    "url": "https://www.youtube.com/watch?v=7RZOrhQGVXE",
+    "via": "https://www.youtube.com/watch?v=7RZOrhQGVXE",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "tinygrad",
+      "short": "Đoạn trích buổi phát ngày 21/07/2024 theo chân Hotz khi biến phép nhân ma trận thành mã chạy trên GPU.",
+      "detail": "Khi so các chiến lược tìm cách thực thi, giữ nguyên kích thước ma trận, loại số và thiết bị. Tách thời gian tìm phương án khỏi thời gian chạy nó để biết cần lặp bao nhiêu lần mới bù chi phí tìm kiếm."
+    },
+    "recording": {
+      "channel": "George Hotz Clips",
+      "duration": 567,
+      "role": "speaker"
+    }
   }
 ]

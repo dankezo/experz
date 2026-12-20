@@ -377,6 +377,93 @@ export function LessonVideo({
     </div>
   );
 }
+export function Guide({ item }: { item: Activity }) {
+  const s = item.study;
+  return (
+    <div className="studyText" lang="vi">
+      {s.guide?.map(([heading, text], index) => {
+        const lines = text.split("\n");
+        if (heading.startsWith("?"))
+          return (
+            <details
+              data-passage=""
+              tabIndex={-1}
+              id={"passage-" + index}
+              key={heading}
+              className="quiz"
+            >
+              <summary>{heading.slice(1)}</summary>
+              <p>
+                <Inline text={text} />
+              </p>
+            </details>
+          );
+        return (
+          <section
+            data-passage=""
+            tabIndex={-1}
+            id={"passage-" + index}
+            key={heading}
+            className={
+              lines.length === 1 && text.length < 330
+                ? "briefPassage"
+                : undefined
+            }
+          >
+            <h3>{heading}</h3>
+            {lines.length > 1 && lines.every((line) => line.includes(" / ")) ? (
+              <div className="tableWrap">
+                <table>
+                  <thead>
+                    <tr>
+                      {lines[0].split(" / ").map((th) => (
+                        <th key={th}>
+                          <Inline text={th} />
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {lines.slice(1).map((line) => (
+                      <tr key={line}>
+                        {line.split(" / ").map((value, i) => (
+                          <td key={i}>
+                            <Inline text={value} />
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : text.includes("\n\n") ? (
+              text.split(/\n{2,}/).map((paragraph, i) => (
+                <p key={i}>
+                  <Inline text={paragraph} />
+                </p>
+              ))
+            ) : lines.length > 1 ? (
+              <ul>
+                {lines.map((line) => (
+                  <li key={line}>
+                    <Inline text={line} />
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p>
+                <Inline text={text} />
+              </p>
+            )}
+            {item.id === "musk-tomorrowx-training" && index === 1 && (
+              <GpuExperiment />
+            )}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
 export function Study({
   item,
   expert,
@@ -565,89 +652,7 @@ export function Study({
               </div>
             </div>
           </div>
-          <div className="studyText" lang="vi">
-            {s.guide?.map(([heading, text], index) => {
-              const lines = text.split("\n");
-              if (heading.startsWith("?"))
-                return (
-                  <details
-                    data-passage=""
-                    tabIndex={-1}
-                    id={"passage-" + index}
-                    key={heading}
-                    className="quiz"
-                  >
-                    <summary>{heading.slice(1)}</summary>
-                    <p>
-                      <Inline text={text} />
-                    </p>
-                  </details>
-                );
-              return (
-                <section
-                  data-passage=""
-                  tabIndex={-1}
-                  id={"passage-" + index}
-                  key={heading}
-                  className={
-                    lines.length === 1 && text.length < 330
-                      ? "briefPassage"
-                      : undefined
-                  }
-                >
-                  <h3>{heading}</h3>
-                  {lines.length > 1 &&
-                  lines.every((line) => line.includes(" / ")) ? (
-                    <div className="tableWrap">
-                      <table>
-                        <thead>
-                          <tr>
-                            {lines[0].split(" / ").map((th) => (
-                              <th key={th}>
-                                <Inline text={th} />
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {lines.slice(1).map((line) => (
-                            <tr key={line}>
-                              {line.split(" / ").map((value, i) => (
-                                <td key={i}>
-                                  <Inline text={value} />
-                                </td>
-                              ))}
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  ) : text.includes("\n\n") ? (
-                    text.split(/\n{2,}/).map((paragraph, i) => (
-                      <p key={i}>
-                        <Inline text={paragraph} />
-                      </p>
-                    ))
-                  ) : lines.length > 1 ? (
-                    <ul>
-                      {lines.map((line) => (
-                        <li key={line}>
-                          <Inline text={line} />
-                        </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <p>
-                      <Inline text={text} />
-                    </p>
-                  )}
-                  {item.id === "musk-tomorrowx-training" && index === 1 && (
-                    <GpuExperiment />
-                  )}
-                </section>
-              );
-            })}
-          </div>
+          <Guide item={item} />
           {item.resources?.length && (
             <div className="sourceTools">
               <h2>{t.tools}</h2>

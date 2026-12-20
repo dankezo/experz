@@ -117,3 +117,9 @@ Mỗi mục có `person`, `url`, `date`, `lang` và đúng một trường nội
 ### Video phỏng vấn và phim về nhân vật
 
 Lệnh `python tools/video_queue.py --third-party` bổ sung các đường dẫn YouTube được chia sẻ trên Hacker News vào hàng chờ. Workflow hằng ngày kiểm tra tối đa 100 bài chia sẻ mới khớp với tên của mỗi người, gộp theo người và mã video. Lỗi từng truy vấn nằm trong `errors` của tệp kết quả. Các dòng `verify_identity` chưa đủ điều kiện xuất bản. Một kênh khác có thể ghi hình người nói hoặc làm phóng sự về họ. Xác minh người nói hoặc chủ đề chính bằng nguồn phát hành, phân vai theo [hướng dẫn biên tập](../.agents/skills/experz-study/SKILL.md), rồi gửi qua PR. Đừng gán lời bình của nhà sản xuất cho nhân vật.
+
+### Theo dõi video cho toàn bộ hồ sơ
+
+GitHub Actions chạy Daily source discovery theo lịch 23:17 UTC (06:17 giờ Việt Nam ngày kế tiếp). Giờ bắt đầu thực tế có thể trễ. Chạy thủ công bằng `python tools/video_queue.py --third-party --channels`. Mỗi kênh trong [danh sách](video_channels.json) được kiểm tra bằng mã kênh. Tên của mọi người trong people.json và các bí danh công khai được so với tiêu đề và mô tả có sẵn. Feed và trang video chỉ trả về một cửa sổ gần đây. Tiếp tục dùng archives.py và tìm kiếm theo tên để bổ sung bản ghi cũ, buổi phát trực tiếp và kênh ngoài danh sách.
+
+Xem báo cáo từng người trong Actions, sau đó tải discovery-review. Trong channel-review.json, kiểm tra số video, cảnh báo theo kênh và ngày đầu/cuối gặp ứng viên. Trong video-queue.json, xác minh người nói, kênh, vai trò và khả năng phát trước khi xếp nguồn. Nếu kênh lỗi, ứng viên cũ vẫn được giữ trong bộ nhớ đệm. Bản ghi không có bản chép lời đã đối chiếu chỉ có mô tả nguồn. Người duyệt quyết định nhập PR. Xem [đợt kiểm tra toàn bộ hồ sơ](../research/video-round.md).

@@ -172,6 +172,7 @@ const appearances = Object.entries(read("data/appearances.json")).map(
   },
 );
 const editions = read("data/editions.json");
+const readings = read("data/lesson-reads.json");
 const version = hash(
   JSON.stringify([
     people,
@@ -179,6 +180,7 @@ const version = hash(
     activity,
     lives,
     editions,
+    readings,
     library,
     posts,
     upcoming,
@@ -205,6 +207,7 @@ emit(
 );
 for (const { person, part, body } of feeds)
   emit("posts/" + person + "/" + part + ".json", body);
+emit("lesson-reads.json", { version, locale: "vi", items: readings });
 emit("library.json", { version, items: library, status: "source_only" });
 emit("upcoming.json", { version, items: upcoming });
 emit("appearances.json", { version, items: appearances });
@@ -545,6 +548,7 @@ emit(
 - [Versioned manifest](${root}manifest.json)
 - posts/bulletin.json aggregates reviewed public posts over the trailing year. Filter to the requested date window, exclude future dates, and cite each original URL. Coverage varies by author.
 - Public posts are linked from each profile under posts. Load a year from the archive only on request. Only text is an original post. Titles, previews and translations must never be cited as full original text.
+- [Worked examples by technique ID](${root}lesson-reads.json) include Experz scenarios (vi) and companion study IDs (read). These examples are editorial illustrations. Cite the linked study sources for author claims.
 - [Public author directories](${root}library.json) include Vietnamese reading briefs. Check brief.basis (text, description or title) before use. Title-only previews are reading prompts. Verify claims against the linked source. [Announced events](${root}upcoming.json) have local dates and time zones. Recheck the organizer before citing.
 - [Source studies and video notes](${root}studies/index.json) — select an ID, then read only its Markdown. VI editorial examples are separate from source claims. Check original timestamps. Profiles include sourced career events.
 - [Coverage per person](${root}coverage.json) — selected public sources only. Partial review never implies a complete transcription.

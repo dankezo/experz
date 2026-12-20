@@ -1272,5 +1272,23 @@
       "Khi nào nên dừng việc rút gọn?",
       "Hãy thử thêm hội thoại nhiều lượt, tin nhắn rỗng và một ứng dụng cũ vẫn gửi turns. Nếu có khách hàng bên ngoài phụ thuộc vào tên trường cũ, lớp chuyển đổi chính là nơi giữ lời hứa tương thích. Bạn có thể dời nó ra rìa hệ thống để phần còn lại chỉ dùng một định dạng.\n\nĐể quyết định có triển khai, đo thời gian xử lý và bộ nhớ trên cùng tập yêu cầu rồi tính cả chi phí duy trì hai phiên bản. Nếu chỉ tiết kiệm được một hàm đổi tên nhưng buộc vài khách hàng cập nhật đồng loạt, giữ hàm đó có thể rẻ hơn. Bài học hữu ích từ tinygrad ở đây là cách truy lại nguồn gốc của một yêu cầu. Số dòng đã xóa tự nó chưa chứng minh hệ thống tốt hơn.\n\nCó một cách phát hiện tầng trung gian vẫn còn làm việc quan trọng. Xem [cách Anthony Fu tách các loại phụ thuộc](#read/fu-deps), rồi đánh dấu thư viện nào tham gia lúc tạo bản phát hành và thư viện nào còn được gọi khi khách sử dụng. Thời điểm phát sinh lỗi cho biết bạn cần thử nhánh nào."
     ]
+  ],
+  "tan-code-memory": [
+    [
+      "Lỗi trở lại trong một pull request hoàn toàn hợp lý",
+      "Thứ Hai, khách bấm “Theo dõi đơn” và tới một trang trắng. Lần theo đường dẫn, bạn thấy phần cuối là `/undefined`. Đơn hàng đã được đánh dấu là gửi đi, nhưng không có mã vận chuyển. Người sửa đầu tiên thêm một câu vào tài liệu rồi vá nút bấm. Thứ Sáu, một agent khác làm tính năng nhập đơn hàng loạt. Nó không chạm vào nút bấm, kiểm thử giao diện vẫn xanh, còn dữ liệu lỗi lại xuất hiện.\n\nĐây là tình huống minh họa của Experz. Nó đặt ra câu hỏi trong [cuộc trò chuyện của Tan với Syntax](@source) ở phút 04:13. Nếu người hoặc agent nhận việc tiếp theo chưa từng đọc cuộc trò chuyện hôm nay, điều gì trong dự án sẽ giúp họ nhận ra mình vừa lặp lại lỗi cũ?"
+    ],
+    [
+      "Hai cách mô tả một đơn hàng",
+      "Giả sử hệ thống chỉ có một đường gửi hàng và luôn cấp mã ngay khi gửi. Ban đầu, nhóm lưu `status` và trường tùy chọn `trackingId?: string`. Trình kiểm tra TypeScript chấp nhận cả đơn nháp chưa có mã lẫn đơn đã gửi chưa có mã. Máy đang làm đúng hợp đồng mà nhóm viết ra. Chính hợp đồng đó rộng hơn quy tắc kinh doanh.\n\nThử thay nó bằng `type Order = { status: \"draft\" } | { status: \"sent\", trackingId: string }`. Khi một nhánh trả về `{ status: \"sent\" }` ở vị trí cần một `Order`, lỗi xuất hiện ngay lúc kiểm tra kiểu. Ở chiều đọc, kiểm tra `order.status === \"sent\"` cũng cho TypeScript biết có thể dùng mã vận chuyển. Một thay đổi ở nơi mô tả trạng thái đã tác động lên cả hai đầu của luồng dữ liệu."
+    ],
+    [
+      "Thử phá bản sửa trước khi tin nó",
+      "Chạy lại chính thao tác nhập đơn hàng loạt. Nếu dữ liệu đến từ CSV rồi bị ép kiểu bằng `as Order`, trình biên dịch vẫn có thể cho qua. Thử thêm một dòng có trạng thái đã gửi và ô mã bỏ trống. Kết quả mong đợi là thông báo đúng số dòng, không ghi đơn sai vào kho, và vẫn xử lý được dòng hợp lệ theo chính sách nhập liệu của nhóm.\n\nBây giờ thay đổi giả định. Một hãng vận chuyển chỉ cấp mã sau vài phút. Nếu ép lập trình viên điền mã ngay, rất có thể họ sẽ nhập chuỗi rỗng cho qua. Hãy thêm trạng thái `awaitingTracking` và quyết định giao diện cần hiện gì khi chờ. Một quy tắc tốt phải mô tả đúng điều thực sự xảy ra ngoài hệ thống."
+    ],
+    [
+      "Vì sao vẫn cần để lại một đoạn văn?",
+      "Ở [phút 07:20 trong bản chép lời](https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai/transcript), Tan chỉ ra giới hạn của việc tự động đánh giá tài liệu. Máy biết một dòng có phải bình luận hay không. Nó khó biết liệu câu đó có giải thích được một ngoại lệ quan trọng cho người tiếp theo hay không.\n\nTrong ví dụ này, hãy ghi lại lý do hãng vận chuyển cấp mã muộn và đường dẫn tới hợp đồng tích hợp. Để kiểu dữ liệu và kiểm thử chịu trách nhiệm phát hiện trạng thái sai. Sau đó [giao cùng một lỗi cho hai phiên agent độc lập](#read/tan-blind-controls) và quan sát xem phiên nào còn có thể tạo đơn sai mà vượt qua toàn bộ kiểm tra."
+    ]
   ]
 }

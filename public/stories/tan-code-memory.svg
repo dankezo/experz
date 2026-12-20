@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" shape-rendering="crispEdges">
+<title>Type checks at the shipping gate</title>
+<style>@media(prefers-reduced-motion: no-preference){.signal{animation:scan 2.2s steps(15) infinite}@keyframes scan{0%,15%{transform:translateX(-15px)}85%,100%{transform:translateX(15px)}}}</style>
+<path fill="#10223b" d="M0 0h144v96H0z"/>
+<path fill="#18465f" d="M0 13h144v2H0zm0 67h144v2H0zM9 0h2v96H9zm124 0h2v96h-2z"/>
+<path fill="#081625" stroke="#56d6c4" stroke-width="2" d="M19 21h56v53H19z"/>
+<path stroke="#bd95fe" stroke-width="4" d="M25 30h19m5 0h17M33 39h10m4 0h19M33 48h27M25 65h6"/>
+<path fill="#f792aa" d="M33 55h18v4H33z"/>
+<path fill="#ffd37a" d="M88 34h36v30H88z"/><path fill="#d6805c" d="M88 45h36v19H88z"/><path fill="#fff2c1" d="M102 34h8v17h-8z"/>
+<path class="signal" fill="#56ffce" d="M105 27h2v44h-2z"/>
+<path stroke="#9efcd6" stroke-width="4" fill="none" d="m108 60 7 7 15-17"/>
+</svg>

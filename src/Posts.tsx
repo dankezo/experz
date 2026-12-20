@@ -272,40 +272,42 @@ export function Posts({
   );
   return (
     <div className="postFeed">
-      <div className="postTools">
-        {search}
-        {historyPicker}
-      </div>
-      {current && (
-        <div className="postFilters">
-          <button
-            className="postPeriod"
-            aria-pressed={part === "index"}
-            disabled={part === "index"}
-            onClick={() => choose("index")}
-          >
-            <CalendarDays size={15} />
-            {w[0]}
-          </button>
-          {platforms.length > 0 &&
-            ["", ...platforms].map((name) => (
-              <button
-                key={name}
-                style={ink(name)}
-                onClick={() => filter(name)}
-                aria-pressed={network === name}
-              >
-                {name && <Brand name={name} />}
-                {name || t.all}{" "}
-                <span>
-                  {name
-                    ? rows.filter((p) => p.platform === name).length
-                    : rows.length}
-                </span>
-              </button>
-            ))}
+      <div className="postControls">
+        <div className="postTools">
+          {search}
+          {historyPicker}
         </div>
-      )}
+        {current && (
+          <div className="postFilters">
+            <button
+              className="postPeriod"
+              aria-pressed={part === "index"}
+              disabled={part === "index"}
+              onClick={() => choose("index")}
+            >
+              <CalendarDays size={15} />
+              {w[0]}
+            </button>
+            {platforms.length > 0 &&
+              ["", ...platforms].map((name) => (
+                <button
+                  key={name}
+                  style={ink(name)}
+                  onClick={() => filter(name)}
+                  aria-pressed={network === name}
+                >
+                  {name && <Brand name={name} />}
+                  {name || t.all}{" "}
+                  <span>
+                    {name
+                      ? rows.filter((p) => p.platform === name).length
+                      : rows.length}
+                  </span>
+                </button>
+              ))}
+          </div>
+        )}
+      </div>
       {active && (query.trim() || network) && (
         <small className="postHitCount" role="status">
           {t.feed} · {hits.length} / {rows.length}

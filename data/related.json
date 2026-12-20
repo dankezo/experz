@@ -4,5 +4,7 @@
   ["tan-judges", "tan-blind-controls"],
   ["evans-debug", "zhao-self-test"],
   ["linus-objects", "evans-git-objects"],
-  ["karpathy-hackertube", "karpathy-llm-wiki"]
+  ["karpathy-hackertube", "karpathy-llm-wiki"],
+  ["tan-code-memory", "tan-aie-constraints"],
+  ["tan-code-memory", "tan-blind-controls"]
 ]

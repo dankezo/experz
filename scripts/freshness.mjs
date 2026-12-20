@@ -56,3 +56,33 @@ for (const p of people.sort((a, b) => a.last.localeCompare(b.last)))
   console.log(
     `| ${p.name} | ${p.last || "—"} | ${p.week} | ${p.month || "**0**"} | ${p.queue} |`,
   );
+
+console.log("\n## Video theo hồ sơ\n");
+const queuePath = ".experz/video-queue.json";
+const scanPath = ".experz/channel-review.json";
+if (!existsSync(queuePath) || !existsSync(scanPath)) {
+  console.log("Thiếu báo cáo dò video. Kiểm tra bước quét kênh.");
+} else {
+  const { items, errors = [] } = read(queuePath);
+  const { channels, checked } = read(scanPath);
+  const all = Object.entries(channels);
+  const failed = all.filter(([, c]) => !c.videos).map(([name]) => name);
+  console.log(
+    `Quét lúc ${checked} · ${all.length - failed.length}/${all.length} kênh · ${all.reduce((n, [, c]) => n + c.videos, 0)} mục · ${errors.length} lỗi nguồn.\n`,
+  );
+  if (failed.length) console.log("Chưa đọc được · " + failed.join(", ") + "\n");
+  console.log(
+    "Các số bên dưới là khối lượng công việc trong hàng chờ. Một kết quả trùng tên cần được kiểm tra trước khi xuất bản.\n",
+  );
+  console.log(
+    "| Hồ sơ | Chờ xác minh | Cần bản chép lời | Đã ghi chú một phần |",
+  );
+  console.log("|---|---:|---:|---:|");
+  for (const p of people) {
+    const count = (status) =>
+      items.filter((r) => r.person === p.id && r.status === status).length;
+    console.log(
+      `| ${p.name} | ${count("verify_identity")} | ${count("find_transcript")} | ${count("partial_notes")} |`,
+    );
+  }
+}

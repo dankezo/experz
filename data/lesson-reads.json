@@ -1,0 +1,150 @@
+{
+  "question-requirements": {
+    "read": "musk-starbase-process",
+    "vi": "Một nhóm mất ba ngày mỗi lần phát hành vì phải chờ đủ hai chữ ký. Người duyệt thứ hai bảo rằng mình chỉ xác nhận đã nhận được email. Trước khi làm công cụ nhắc ký, hãy tìm người đặt ra quy định ấy và hỏi lần gần nhất họ chặn được một lỗi là khi nào. Nếu mục tiêu là truy vết, nhật ký triển khai có thể cung cấp đúng bằng chứng cần giữ."
+  },
+  "delete-before-optimizing": {
+    "read": "musk-starbase-process",
+    "vi": "Mỗi bản dựng mất tám phút để xuất báo cáo PDF. Một kỹ sư định chia công việc ra bốn máy rồi nhận ra bước tiếp theo chỉ đọc tệp JSON. Hãy thử bỏ PDF ở một nhánh thử nghiệm và chạy cả quy trình phát hành, kể cả bước kiểm toán cuối tháng. Đó là nơi một phụ thuộc ít dùng có thể lộ ra."
+  },
+  "shorten-cycle-time": {
+    "read": "musk-starbase-process",
+    "vi": "Một thay đổi mất mười phút để viết, sáu phút chạy kiểm thử và đến sáng hôm sau mới có người xem. Dù giảm thời gian chạy test còn ba phút, người viết vẫn đợi qua đêm. Hãy đặt ba dấu thời gian lên cùng một dòng trước khi chọn việc cần tăng tốc."
+  },
+  "automate-last": {
+    "read": "musk-starbase-process",
+    "vi": "Bot tự gắn nhãn mọi lỗi vừa mở. Một tuần sau, hai đội vẫn phải đọc lại từng phiếu vì mỗi bên hiểu “khẩn cấp” theo một cách. Thử cho hai người phân loại độc lập mười trường hợp rồi so chỗ bất đồng. Viết bot lúc này sẽ đóng cứng cả phần quy tắc còn đang tranh cãi."
+  },
+  "premium-first": {
+    "read": "musk-tesla-first-market",
+    "vi": "Bạn có thể làm mười bộ cảm biến mỗi tháng, trong khi khách phổ thông chỉ mua ở mức giá đòi hỏi dây chuyền hàng nghìn chiếc. Một phòng thí nghiệm lại sẵn sàng trả cao để đo chính xác hơn. Bán cho nhóm này chỉ giúp đi tiếp nếu việc phục vụ họ cũng làm giảm chi phí của thế hệ sau."
+  },
+  "factory-as-product": {
+    "read": "musk-tesla-factory",
+    "vi": "Trạm lắp ráp vừa tăng từ 60 lên 90 chiếc mỗi giờ, còn trạm kiểm định chỉ nhận được 50. Cuối ca, kho hàng chờ phình ra. Muốn biết khoản đầu tư có đáng tiền, hãy đếm số sản phẩm đạt chuẩn rời khỏi toàn tuyến và theo dõi thời gian từng chiếc nằm chờ."
+  },
+  "decompose-and-track": {
+    "read": "tan-engineering-bot",
+    "vi": "Một khách báo bị trừ tiền hai lần. Bot tìm thấy hai yêu cầu thanh toán rồi đóng phiếu. Còn thiếu một mắt xích quan trọng vì yêu cầu thứ hai có thể đã bị lớp chống lặp chặn. Tách việc tra giao dịch, đối chiếu sổ cái và xác nhận hoàn tiền giúp người tiếp nhận nhìn ngay ra câu hỏi còn bỏ ngỏ."
+  },
+  "context-connectors": {
+    "read": "tan-context-routines",
+    "vi": "Một kỹ sư hỏi vì sao nút thanh toán biến mất. Tài liệu nói tính năng đã mở, còn cấu hình chỉ bật cho 5% tài khoản. Để trả lời cho một khách cụ thể, agent cần biết môi trường, thời điểm và quyền xem cấu hình. Nạp thêm hàng loạt tài liệu thiết kế vẫn bỏ sót cả ba."
+  },
+  "blind-skill-eval": {
+    "read": "tan-blind-controls",
+    "vi": "Hai câu trả lời cùng sửa được lỗi. Bản của công cụ mới có tiêu đề bắt mắt hơn và luôn được đặt bên trái. Hãy giấu tên, đổi chỗ hai bản rồi đối chiếu theo mã câu trả lời. Nếu người chấm vẫn chọn bên trái, cặp đó chưa cho biết công cụ nào làm tốt hơn."
+  },
+  "cross-model-judge": {
+    "read": "tan-judges",
+    "vi": "Hai mô hình cùng khen một bản vá vì nó vượt qua bộ test. Khi chạy với giỏ hàng rỗng, chương trình vẫn lỗi. Một ca có đáp án đã biết như thế giúp đo xem người chấm thứ hai thực sự tìm ra sai sót nào mà người đầu bỏ qua."
+  },
+  "lint-repeat-mistakes": {
+    "read": "tan-code-memory",
+    "vi": "Sau lần thứ ba phải nhắc agent đừng ghi mã truy cập vào log, hãy thử đưa một dòng vi phạm vào nhánh thử. Bộ kiểm tra có chỉ ra đúng dòng trước khi mã được nhập vào nhánh chính không? Nếu chưa, quy tắc vẫn phụ thuộc vào trí nhớ của người đọc."
+  },
+  "inspect-training-data": {
+    "read": "karpathy-pretraining-corpus",
+    "vi": "Mô hình phân loại hóa đơn đạt điểm gần tuyệt đối. Khi mở vài cặp ảnh, bạn thấy cùng một hóa đơn đã được cắt mép rồi xuất hiện ở cả tập học lẫn tập kiểm tra. Chia lại theo mã hóa đơn gốc sẽ cho một phép thử sát hơn với ngày nhận khách hàng mới."
+  },
+  "check-initial-loss": {
+    "read": "karpathy-gpt-bigram",
+    "vi": "Ở bước đầu, mô hình đoán đều mười lớp sẽ gán xác suất 0,1 cho đáp án đúng. Với log tự nhiên, mất mát khi ấy xấp xỉ 2,30. Nếu thấy 23, hãy kiểm tra xem mã có đang cộng mười phần tử thay vì lấy trung bình trước khi giảm tốc độ học."
+  },
+  "overfit-one-batch": {
+    "read": "karpathy-mlp",
+    "vi": "Bạn chuẩn bị chạy huấn luyện qua đêm. Trước khi dành cả cụm máy, thử lặp lại đúng 32 mẫu có nhãn nhất quán, tắt biến đổi ngẫu nhiên và xem mô hình đủ lớn có nhớ được chúng không. Nếu ngay cả bài dễ này cũng thất bại, hãy kiểm tra đường đi từ nhãn tới gradient."
+  },
+  "visualize-predictions": {
+    "read": "karpathy-batchnorm",
+    "vi": "Hai lần huấn luyện cùng đạt 92% chính xác. Bản mới sai gần hết ảnh chụp ban đêm nhưng thắng thêm ở ban ngày. Đặt ảnh đầu vào, nhãn thật và độ tin cậy cạnh nhau theo từng nhóm sẽ cho thấy phần mà một đường biểu diễn trung bình đã che mất."
+  },
+  "inspect-tokenization": {
+    "read": "karpathy-tokenizer-view",
+    "vi": "Bạn tính chi phí theo số ký tự rồi phát hiện hai câu tiếng Việt trông hệt nhau lại dùng lượng token khác nhau. Thử so các mã Unicode của chữ có dấu và tách cả hai bằng đúng bộ mã hóa đang dùng. Chuỗi nhìn giống nhau vẫn có thể được lưu thành những dãy byte khác nhau."
+  },
+  "repo-map": {
+    "read": "ryan-just-in-time",
+    "vi": "Cần sửa cách tính thuế ở trang thanh toán. Kho có bốn thư mục mang tên billing, một bản đã ngừng dùng và hai bản chỉ chứa dữ liệu thử. Một sơ đồ nhỏ dẫn từ điểm nhận yêu cầu đến mô-đun đang chạy và lệnh kiểm thử giúp agent tìm đúng chỗ trước khi đọc sâu."
+  },
+  "browser-feedback": {
+    "read": "ryan-harness",
+    "vi": "Nút lưu có trong DOM, test đơn vị xanh, nhưng trên điện thoại bàn phím che kín nút. Hãy cho agent thực hiện lại thao tác nhập ở đúng kích thước màn hình, bấm lưu rồi tải lại trang để kiểm tra dữ liệu. Mỗi bước loại trừ một kiểu thành công giả khác nhau."
+  },
+  "architecture-lints": {
+    "read": "ryan-quality-loops",
+    "vi": "Để hiện số đơn hàng, một trang quản trị nhập trực tiếp mô-đun truy vấn cơ sở dữ liệu. Đoạn mã chạy được nhưng bỏ qua kiểm tra quyền ở tầng dịch vụ. Nếu quy ước phân tầng có thể diễn đạt bằng hướng phụ thuộc, công cụ kiểm tra có thể bắt lỗi ngay ở dòng import."
+  },
+  "doc-gardening": {
+    "read": "ryan-aie-quality",
+    "vi": "Hướng dẫn khởi động vẫn ghi một lệnh đã đổi tên từ hai tháng trước. Máy của thành viên cũ có bí danh nên ai cũng tưởng tài liệu đúng. Thử chạy từng bước trên môi trường mới rồi gắn phép thử ấy vào đúng nơi sẽ báo lỗi khi lệnh đổi lần sau."
+  },
+  "plan-first": {
+    "read": "boris-reconsider",
+    "vi": "Đổi tên cột trong cơ sở dữ liệu mất một câu lệnh. Khó hơn là giữ phiên bản dịch vụ cũ hoạt động trong lúc triển khai cuốn chiếu. Viết ra trạng thái giữa chừng, cách đọc cả hai tên và thời điểm có thể quay lui sẽ làm lộ phần việc dễ bị bỏ qua."
+  },
+  "parallel-worktrees": {
+    "read": "boris-team-worktrees",
+    "vi": "Bạn đang lần một lỗi khó tái hiện thì có bản vá gấp. Mở thư mục làm việc thứ hai giúp giữ nguyên hiện trường của lỗi đầu. Nhưng nếu hai tiến trình vẫn ghi cùng một cơ sở dữ liệu thử, chúng có thể làm hỏng kết quả của nhau ngay cả khi mã đã tách riêng."
+  },
+  "shared-claude-md": {
+    "read": "boris-lightcone",
+    "vi": "Mỗi người mới đều phải hỏi vì sao test thanh toán chạy được ở máy đồng nghiệp mà hỏng ở máy mình. Câu trả lời nằm trong một lệnh tạo dữ liệu mẫu ở lịch sử chat. Đưa lệnh đó và dấu hiệu chạy thành công vào hướng dẫn của kho rồi thử lại bằng phiên làm việc trống."
+  },
+  "verify-code": {
+    "read": "boris-setup",
+    "vi": "Agent báo đã sửa lỗi xuất CSV. Tệp tải được, nhưng một địa chỉ chứa dấu phẩy bị tách thành hai cột. Hãy đọc tệp bằng một trình phân tích độc lập và so từng ô với bản ghi ban đầu. Phép kiểm tra giờ gắn với điều người nhận thực sự cần."
+  },
+  "measure-agent-cost": {
+    "read": "boris-spotify",
+    "vi": "Một lần chạy tốn 2 đô và giải quyết 4 trong 10 phiếu. Phương án khác tốn 3 đô cho cùng đợt và giải quyết 8 phiếu. Chi phí mỗi phiếu hoàn tất lần lượt là 0,50 và 0,375 đô, trước khi tính công kiểm tra. Đổi mẫu số đã đủ làm thứ tự đảo chiều."
+  },
+  "prototype-in-parallel": {
+    "read": "boris-lenny",
+    "vi": "Đội đang tranh luận nên để bộ lọc ở cạnh trái hay trong thanh tìm kiếm. Cho hai nguyên mẫu dùng chung dữ liệu và giao cùng một việc, tìm ba đơn bị trả trong tuần. Quan sát lần bấm nhầm đầu tiên thường giúp chọn hướng nhanh hơn một vòng góp ý về màu sắc."
+  },
+  "bridge-the-gap": {
+    "read": "gates-impact",
+    "vi": "Một lớp học nhận đủ máy tính, nhưng chỉ vài em nộp được bài. Hãy lần theo từng bước từ lúc nhận máy, đăng nhập, mở đề đến lúc gửi kết quả. Nếu phần lớn dừng ở đăng nhập, cấp thêm máy sẽ khó thay đổi số bài hoàn thành."
+  },
+  "model-switch-drill": {
+    "read": "zuck-portability",
+    "vi": "Một dịch vụ đổi mô hình trong một buổi chiều rồi mất hai tuần để sửa cách đọc kết quả gọi công cụ. Thử chạy song song trên bản sao các yêu cầu đã ẩn dữ liệu riêng tư. Đếm cả số lần đầu ra đúng ý nhưng sai cấu trúc mà ứng dụng cần."
+  },
+  "test-by-condition": {
+    "read": "wang-snow",
+    "vi": "Xe nhận đúng 990 trong 1.000 biển báo. Cả mười lỗi đều nằm trong hai mươi ảnh có tuyết. Tỷ lệ đúng toàn tập là 99%, còn trong tuyết chỉ đạt 50%. Đội cần thêm ảnh nào phụ thuộc vào nơi xe sẽ chạy và mức độ nguy hiểm của từng lỗi."
+  },
+  "point-before-count": {
+    "read": "matt-points",
+    "vi": "Trong ảnh có năm chiếc cốc, mô hình cũng trả lời năm. Khi yêu cầu đánh dấu từng chiếc, bạn thấy nó đếm chiếc ở giữa hai lần và bỏ sót chiếc sau bình nước. Hai lỗi triệt tiêu nhau ở kết quả cuối nhưng hiện rõ trên các điểm đánh dấu."
+  },
+  "validate-paying-interest": {
+    "read": "tibo-distribution",
+    "vi": "Một trăm lượt thích cho ý tưởng đặt lịch chưa cho biết ai muốn trả phí. Hãy mời một nhóm nhỏ dùng dịch vụ thủ công với giá và thời hạn cụ thể. Ghi lại lúc họ từ chối, lúc họ thanh toán và việc họ có quay lại ở kỳ tiếp theo hay không."
+  },
+  "remove-special-case": {
+    "read": "linus-list",
+    "vi": "Xóa nút đầu danh sách liên kết thường cần sửa biến đầu, còn nút giữa lại cần sửa trường next của nút trước. Nếu lưu địa chỉ của nơi đang trỏ tới nút cần xóa, cả hai thao tác trở thành cùng một phép gán. Thử vẽ trường hợp danh sách chỉ có một phần tử."
+  },
+  "stable-resource-ids": {
+    "read": "tim-cool-uris",
+    "vi": "Một bài hướng dẫn đổi tác giả rồi chuyển từ PDF sang HTML. Hàng nghìn đường dẫn cũ có cả tên người viết lẫn đuôi tệp. Nếu từ đầu cấp địa chỉ theo tài liệu và để máy chủ chọn cách trình bày, cả hai lần đổi có thể diễn ra mà người trích dẫn vẫn tìm được bài."
+  },
+  "anchor-large-diffs": {
+    "read": "zhao-diff",
+    "vi": "Bạn vừa thay một khối mã dài trong trình soạn thảo. Tệp đã lưu xong, nhưng khung xem thay đổi vẫn quay. Chính trình soạn thảo đã nhận lệnh thay từ đâu đến đâu. Nếu giữ lại thông tin ấy, ta có thể dựng phần màu đỏ và xanh ngay từ thao tác vừa diễn ra. Cái khó là chứng minh bản vá dựng nhanh vẫn đúng đến từng dấu xuống dòng."
+  },
+  "categorize-deps": {
+    "read": "fu-deps",
+    "vi": "Thư viện hoạt động trên máy tác giả rồi vỡ ngay khi cài ở dự án khác. Một gói cần lúc chạy vô tình có mặt nhờ công cụ phát triển trong kho. Đóng gói và cài bản phát hành vào thư mục trống giúp phân biệt thứ người viết cần khi dựng với thứ người dùng cần khi chạy."
+  },
+  "trace-first-mismatch": {
+    "read": "evans-debug",
+    "vi": "Giỏ hàng hiện 120.000 đồng, hóa đơn lại ghi 100.000. Hãy đi cùng một mã đơn qua trình duyệt, yêu cầu HTTP, dịch vụ và bản ghi lưu trữ. Nếu phản hồi đã thiếu thuế, sửa cách định dạng tiền trên giao diện chỉ làm con số sai trông hợp lý hơn."
+  },
+  "compare-execution-plans": {
+    "read": "hotz-scheduling",
+    "vi": "Một cách nhân ma trận mất 40 mili giây để tìm lịch chạy rồi tiết kiệm 2 mili giây mỗi lần. Phải chạy đến lần thứ 20 mới hòa vốn. Với kích thước thay đổi liên tục, phép đo ổn định trên một ma trận có thể hứa hẹn nhiều hơn thứ ứng dụng nhận được."
+  }
+}

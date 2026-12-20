@@ -91,5 +91,6 @@
   "evans-debug": "Đổi tên xong, tải lại vẫn thấy tên cũ. Lỗi ở đâu?",
   "evans-git-objects": "Đổi tên một tệp, Git có phải lưu lại cả nội dung?",
   "hotz-scheduling": "Hai GPU, bốn phép tính. Chia đều việc đã đủ nhanh chưa?",
-  "hotz-dependencies": "Một lớp chuyển đổi dữ liệu có đáng giữ lại?"
+  "hotz-dependencies": "Một lớp chuyển đổi dữ liệu có đáng giữ lại?",
+  "tan-code-memory": "Để lần sau agent không thể viết lại cùng một lỗi"
 }

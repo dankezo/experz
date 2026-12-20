@@ -225,3 +225,19 @@ test("third-party films keep publisher credits and never imply attendance or aut
     if (r.role === "subject") assert.equal(events[id], undefined, id);
   }
 });
+
+test("each technique opens a distinct case and a full study by the same person", () => {
+  const cards = JSON.parse(readFileSync("data/techniques.json", "utf8"));
+  const cases = JSON.parse(readFileSync("data/lesson-reads.json", "utf8"));
+  assert.equal(
+    new Set(Object.values(cases).map((c) => c.vi)).size,
+    cards.length,
+  );
+  for (const card of cards) {
+    const pair = cases[card.id];
+    assert.ok(pair.vi.length > 130, card.id);
+    const article = items.find((a) => a.id === pair.read);
+    assert.equal(article?.person, card.person, card.id);
+    assert.ok(article.study.guide.length >= 2, card.id);
+  }
+});

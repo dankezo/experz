@@ -183,5 +183,35 @@
         "Ở phần bên trong xưởng, Musk nói về việc tách các trạm để thấy nơi công việc dồn lại. Với một nhóm phần mềm, thử đếm số PR chờ từng bước qua nhiều ngày."
       ]
     ]
+  },
+  "tan-code-memory": {
+    "transcript": "https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai/transcript",
+    "chapters": [
+      [
+        "04:13",
+        "Quy tắc nằm ở đâu sau khi cuộc trò chuyện kết thúc?",
+        "Tan lấy hệ thống kiểu làm ví dụ. Khi một điều kiện nghiệp vụ đã nằm trong cách biểu diễn dữ liệu, lần sửa kế tiếp phải thỏa điều kiện đó để vượt qua bước kiểm tra."
+      ],
+      [
+        "05:03",
+        "Bộ nhớ của dự án",
+        "Mã nguồn lưu lại quyết định của nhóm qua những giới hạn mà công cụ có thể thực thi. Hãy xác định một điều kiện có thể kiểm tra trước khi thêm chỉ dẫn mới."
+      ],
+      [
+        "07:02",
+        "Cú pháp giúp nhận ra một bình luận",
+        "Tan phân biệt việc nhận diện một cấu trúc có cú pháp rõ với việc đánh giá nội dung văn bản tự do."
+      ],
+      [
+        "07:20",
+        "Điều mà lint khó chấm",
+        "Công cụ có thể nhận biết một tệp Markdown được thêm vào. Việc nó bổ sung kiến thức cần thiết hay chỉ lặp lại nội dung khác khó kiểm tra tự động hơn nhiều."
+      ],
+      [
+        "08:36",
+        "Bình luận còn ảnh hưởng cả lần sửa sau",
+        "Một lời giải thích cho cách làm tạm có thể trở thành ngữ cảnh cho agent kế tiếp. Đọc lại quy tắc cùng đoạn mã đang thực thi để phát hiện khi hai bên mâu thuẫn."
+      ]
+    ]
   }
 }

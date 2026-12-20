@@ -142,3 +142,10 @@ test("the reviewed refresh is present exactly once per source", () => {
     assert.equal(byUrl.get(p.url).person, p.person, p.url);
   }
 });
+
+test("blog cards have an introduction and a destination beyond the headline", () => {
+  for (const p of posts.filter((p) => p.platform === "Blog")) {
+    assert.ok(p.intro?.vi && p.intro.vi !== p.title, p.url);
+    assert.match(p.reader || p.url, /^(?:#(?:read|original)\/|https:\/\/)/);
+  }
+});

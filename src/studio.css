@@ -1805,3 +1805,261 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
     padding-inline: 2px;
   }
 }
+
+/* Give the original and its translation one quiet row. */
+.outsideSource .publication {
+  margin: 10px 0 16px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+}
+.outsideSource .publication a {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: var(--accent);
+  font-size: 14px;
+  min-height: 36px;
+  background: none;
+  padding: 0;
+  border: 0;
+  font-weight: 600;
+}
+.outsideSource .publication .translateExternal {
+  color: #bac3dc;
+}
+.outsideSource .publication a:hover,
+.blogLead:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.outsideSource + .editorial {
+  margin-top: 12px;
+  padding-top: 20px;
+}
+.blogLead {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.blogLead h3 {
+  font-size: 21px;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
+  margin: 16px 0 6px;
+}
+.blogLead p {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 8px;
+  color: #d2d8eb;
+}
+.blogLead span,
+.lessonCompanion {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--accent, #b9eb87);
+  font-size: 14px;
+  font-weight: 650;
+  min-height: 36px;
+}
+.blogLead span {
+  color: var(--brand);
+}
+.lesson .reader {
+  max-width: 1180px;
+}
+.lesson .readerTop {
+  margin-bottom: 16px;
+}
+.lesson .content h1 {
+  font-size: clamp(27px, 3vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  margin: 10px 0 16px;
+  text-wrap: balance;
+}
+.lessonColumns {
+  display: grid;
+  gap: 26px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.lessonColumns article,
+.lessonChecklist {
+  min-width: 0;
+}
+.lesson .lessonLead {
+  margin: 0;
+  color: #e1e6f3;
+  line-height: 1.55;
+  font-size: clamp(18px, 1.55vw, 21px);
+}
+.lessonColumns .editorial {
+  margin: 14px 0;
+  padding: 16px 0 0;
+}
+.lessonColumns .editorial p {
+  margin: 0.7em 0 1em;
+  font-size: clamp(17px, 1.45vw, 19px);
+  line-height: 1.75;
+}
+.lessonColumns .studyText h3 {
+  font-size: clamp(20px, 1.75vw, 25px);
+  line-height: 1.35;
+  margin: 22px 0 12px;
+}
+.lessonCompanion {
+  border-bottom: 1px solid #ffffff30;
+  padding: 2px 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lessonCompanion:hover {
+  border-color: currentColor;
+}
+.lessonCompanion svg {
+  flex-shrink: 0;
+}
+.lessonChecklist {
+  border: 1px solid #ffffff24;
+  background: #1a1e37;
+  border-radius: 16px;
+  padding: 20px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.lessonChecklist h3 {
+  font-size: 17px;
+  margin: 18px 0 8px;
+}
+.lessonChecklist h3:first-child,
+.lessonChecklist ol,
+.lessonChecklist p {
+  margin-top: 0;
+}
+.lessonChecklist .exercise {
+  margin: 16px 0;
+  padding: 14px;
+  line-height: 1.55;
+  background: #11152a;
+}
+.lessonChecklist .evidence {
+  margin: 8px 0 0;
+  font-size: 14px;
+  padding: 12px;
+}
+.lessonChecklist .evidence svg {
+  flex-shrink: 0;
+}
+@media (min-width: 980px) {
+  body:has(main:is(.person, .news, .lesson)) header:has(.bar) {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    backdrop-filter: blur(18px);
+  }
+  .lessonColumns {
+    grid-template-columns: minmax(0, 1fr) clamp(316px, 27vw, 366px);
+    gap: clamp(32px, 4vw, 64px);
+  }
+  .person .profileLayout .profileSide,
+  .lessonChecklist,
+  .news .latestByAuthor {
+    position: sticky;
+    top: 82px;
+    align-self: start;
+    max-height: calc(100dvh - 96px);
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #515979 transparent;
+  }
+  .person .profileLayout .tabs,
+  .person .postControls,
+  .person .libraryTools,
+  .news .rankFilters {
+    position: sticky;
+    z-index: 5;
+    top: 69px;
+    background: #181c36;
+  }
+  .person .profileLayout .tabs {
+    height: 48px;
+    margin-bottom: 0;
+    z-index: 6;
+    scroll-margin-top: 80px;
+  }
+  .person .postControls,
+  .person .libraryTools {
+    top: 117px;
+    padding: 10px 0 2px;
+    margin-top: 0;
+  }
+  .person .libraryTools {
+    padding-bottom: 10px;
+  }
+  .person .postFilters {
+    margin: 8px 0 4px;
+  }
+  .person .postCard,
+  .person .libraryEntry {
+    scroll-margin-top: 240px;
+  }
+  .news .rankFilters {
+    padding: 8px 0;
+  }
+  .news .latestByAuthor {
+    top: 144px;
+    max-height: calc(100dvh - 160px);
+  }
+  .news .postCard {
+    scroll-margin-top: 154px;
+  }
+}
+
+.sourceReader .readingBar:empty {
+  display: none;
+}
+.sourceReader .readingBar {
+  background: #181c36;
+  border: 0;
+  border-bottom: 1px solid #ffffff24;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 3px 0;
+}
+.sourceReader .readingBar [aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent);
+}
+.sourceReader .readingBar > * {
+  padding: 5px 9px;
+}
+@media (min-width: 980px) {
+  .lesson .readingBar {
+    top: 69px;
+  }
+}
+
+.postCard .postFoot .postActions {
+  display: contents;
+}
+.postCard .postFoot .postActions:empty {
+  display: none;
+}
+.postCard .postFoot {
+  gap: 2px 14px;
+  justify-content: flex-start;
+}
+.postCard .postFoot > button:last-child {
+  margin-left: auto;
+  min-width: 32px;
+  justify-content: center;
+}
+.postCard .postFoot .postActions .readTranslation {
+  color: #c6cee4;
+}
+.postCard .postFoot .postActions button:hover {
+  color: var(--brand);
+}

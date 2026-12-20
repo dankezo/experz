@@ -645,7 +645,8 @@ try {
     (r) => r.abort(),
   );
   await page.goto(base + "#read/tan-reframe");
-  await page.getByText("Không tải được bài tại đây.").waitFor();
+  await el(".outsideSource .publication").waitFor();
+  assert.equal(await page.locator(".outsideSource .readingBar").count(), 0);
   assert.match(await el(".publication a").getAttribute("href"), /pull\/1326$/);
   await page.route("https://karpathy.github.io/2019/04/25/recipe/**", (r) =>
     r.fulfill({
@@ -653,6 +654,27 @@ try {
       body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
     }),
   );
+  await page.goto(base + "#lesson/anchor-large-diffs");
+  await el(".lessonColumns .studyText section").waitFor();
+  assert.match(await el(".lessonColumns .studyText").innerText(), /4.262/);
+  assert.equal(await page.locator(".lessonColumns .readingBar").count(), 0);
+  await page.goto(base + "#person/andrej-karpathy/10");
+  await el(".postCard").waitFor();
+  await page.evaluate(() => window.scrollTo(0, 1250));
+  await page.waitForTimeout(300);
+  if (page.viewportSize().width >= 980) {
+    for (const selector of [".tabs", ".profileSide", ".postControls"]) {
+      const top = await el(selector).evaluate(
+        (e) => e.getBoundingClientRect().top,
+      );
+      assert.ok(top >= 68 && top < 145, selector + " displaced: " + top);
+    }
+  }
+  await page.locator(".postFilters button").filter({ hasText: "Blog" }).click();
+  const blog = page.locator(".blogLead").filter({ hasText: "HackerTube" });
+  await blog.waitFor();
+  assert.match(await blog.innerText(), /Hacker News/);
+  assert.equal(await blog.getAttribute("href"), "#read/karpathy-hackertube");
   await page.goto(base + "#lesson/inspect-training-data");
   await page.getByText("Last paragraph.").waitFor();
   assert.ok(
