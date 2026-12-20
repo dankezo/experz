@@ -53,7 +53,7 @@ jobs:
         run: python tools/post_indexes.py
       - name: Reconcile video sources and missing transcript work
         if: always()
-        run: python tools/video_queue.py
+        run: python tools/video_queue.py --third-party
       - name: Check published source health
         if: always()
         run: python tools/health.py

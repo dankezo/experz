@@ -195,3 +195,33 @@ test("each profile has localized facts and all appearances link to the same sour
     if (e.evidence) assert.equal(new URL(e.evidence).protocol, "https:");
   }
 });
+
+test("third-party films keep publisher credits and never imply attendance or authorship", () => {
+  const library = JSON.parse(readFileSync("data/library.json", "utf8"));
+  const events = JSON.parse(readFileSync("data/appearances.json", "utf8"));
+  const seen = new Set(
+    items
+      .filter((a) => a.study.video)
+      .map((a) => a.person + "/" + a.study.video),
+  );
+  for (const item of library.filter((a) => a.kind === "video")) {
+    const { id, recording: r, person, url, brief } = item;
+    const video = new URL(url).searchParams.get("v") || url;
+    assert.ok(!seen.has(person + "/" + video), id);
+    seen.add(person + "/" + video);
+    if (!r) continue;
+    assert.ok(r.channel.trim(), id);
+    if (!r.external)
+      assert.ok(Number.isInteger(r.duration) && r.duration > 0, id);
+    if (r.start !== undefined)
+      assert.ok(
+        Number.isInteger(r.start) && r.start >= 0 && r.start < r.duration,
+        id,
+      );
+    if (r.role) {
+      assert.ok(["subject", "interview", "speaker"].includes(r.role), id);
+      assert.notEqual(brief.basis, "title", id);
+    }
+    if (r.role === "subject") assert.equal(events[id], undefined, id);
+  }
+});

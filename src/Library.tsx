@@ -1,5 +1,5 @@
 import { useListField, useResultLimit, profileReturn } from "./visit";
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -16,11 +16,117 @@ import { strings, clock } from "./ui";
 import { words, Story, type Activity } from "./News";
 import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
+import recordings from "../data/recordings.json";
 import appearances from "../data/appearances.json";
 import { Calendar } from "./EventCalendar";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
 export const archive = library;
+const videoLabels = {
+  vi: [
+    "Phỏng vấn",
+    "Phim về nhân vật",
+    "Xem từ đầu",
+    "Kênh đăng",
+    "Xem tiếp",
+    "Mở trên YouTube",
+  ],
+  en: [
+    "Interview",
+    "Profile film",
+    "From start",
+    "Published by",
+    "Watch next",
+    "Open on YouTube",
+  ],
+  zh: [
+    "访谈",
+    "人物专题",
+    "从头观看",
+    "发布频道",
+    "接着看",
+    "在 YouTube 上观看",
+  ],
+  fr: [
+    "Entretien",
+    "Portrait",
+    "Depuis le début",
+    "Chaîne",
+    "À suivre",
+    "Voir sur YouTube",
+  ],
+  es: [
+    "Entrevista",
+    "Perfil",
+    "Desde el inicio",
+    "Canal",
+    "A continuación",
+    "Abrir en YouTube",
+  ],
+  ru: [
+    "Интервью",
+    "Фильм о герое",
+    "С начала",
+    "Канал",
+    "Смотреть дальше",
+    "Открыть на YouTube",
+  ],
+};
+function videoType(a: Original, lang: Lang) {
+  const role = a.recording?.role;
+  return role === "subject"
+    ? videoLabels[lang][1]
+    : role === "interview"
+      ? videoLabels[lang][0]
+      : words(lang).video;
+}
+function VideoListRow({
+  href,
+  video,
+  title,
+  channel,
+  detail,
+  date,
+  duration,
+  category,
+  curated = false,
+}: {
+  href: string;
+  video?: string;
+  title: string;
+  channel?: string;
+  detail: string;
+  date?: string;
+  duration?: number;
+  category: string;
+  curated?: boolean;
+}) {
+  return (
+    <article className={curated ? "filmRow story" : "filmRow"}>
+      <a href={href} className="filmLink">
+        <div className="filmThumb">
+          <Thumbnail
+            video={video}
+            width={288}
+            height={162}
+            alt=""
+            loading="lazy"
+          />
+          {duration ? <time>{clock(duration)}</time> : <Play size={14} />}
+        </div>
+        <div className="filmInfo">
+          <div className="filmCredit">
+            <b>{category}</b>
+            {date && <time>{date}</time>}
+          </div>
+          <h3>{title}</h3>
+          {channel && <div className="publisher">{channel}</div>}
+          <p>{detail}</p>
+        </div>
+      </a>
+    </article>
+  );
+}
 const briefs = {
   vi: ["Tóm tắt", "Theo mô tả nguồn", "Gợi ý từ tiêu đề"],
   en: ["Summary", "From the description", "Topic from the title"],
@@ -31,6 +137,7 @@ const briefs = {
 };
 export const archiveTerms = (a: (typeof library)[number]) => [
   a.title,
+  a.recording?.channel || "",
   a.brief.tag,
   a.brief.short,
   a.brief.detail,
@@ -154,10 +261,19 @@ export function ArchiveReader({
   lang: Lang;
 }) {
   const video = videoFrom(entry.url);
+  const info = entry.recording,
+    labelsVideo = videoLabels[lang];
+  const [seek, jump] = useState<number>();
+  const next = library
+    .filter((a) => a.person === p.id && a.kind === "video" && a.id !== entry.id)
+    .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+    .slice(0, 4);
   return (
-    <article className="studyPage archiveDetail">
+    <article
+      className={"studyPage archiveDetail" + (video ? " videoDetail" : "")}
+    >
       <div className="studyTop">
-        <a {...profileReturn(p.id, "7")}>
+        <a {...profileReturn(p.id, entry.kind === "video" ? "4" : "7")}>
           <ArrowLeft size={17} />
           {p.name}
         </a>
@@ -165,9 +281,16 @@ export function ArchiveReader({
       <div className="studyGrid">
         <section>
           <div className="studyLabel">
-            {labels[lang][2]} {entry.date && " · " + entry.date}
+            {entry.kind === "video" ? videoType(entry, lang) : labels[lang][2]}{" "}
+            {entry.date && " · " + entry.date}
           </div>
-          <h1 lang="en">{entry.title}</h1>
+          <h1>{entry.title}</h1>
+          {info && (
+            <div className="videoCredit">
+              {labelsVideo[3]} · <b>{info.channel}</b>
+              {info.duration ? " · " + clock(info.duration) : ""}
+            </div>
+          )}
           <div className="briefBox">
             <div className="briefMeta">
               <span className="briefTag" lang="vi">
@@ -189,10 +312,30 @@ export function ArchiveReader({
           </div>
           {video ? (
             <>
-              <Player id={video.id} time={0} title={entry.title} lang={lang} />
-              <div className="citeRow">
+              {!info?.external && (
+                <Player
+                  id={video.id}
+                  time={seek ?? 0}
+                  auto={seek !== undefined}
+                  title={entry.title}
+                  lang={lang}
+                />
+              )}
+              <div className="playBar">
+                {!!info?.start && (
+                  <>
+                    <button onClick={() => jump(0)}>
+                      <Play size={14} />
+                      {labelsVideo[2]}
+                    </button>
+                    <button onClick={() => jump(info.start)}>
+                      <Play size={14} />
+                      {clock(info.start)}
+                    </button>
+                  </>
+                )}
                 <a href={entry.url} target="_blank" rel="noreferrer">
-                  YouTube <ArrowUpRight size={15} />
+                  {labelsVideo[5]} <ArrowUpRight size={15} />
                 </a>
               </div>
             </>
@@ -223,13 +366,35 @@ export function ArchiveReader({
               url={entry.url}
             />
           )}
-          <div className="citeRow">
-            <a href={entry.via} target="_blank" rel="noreferrer">
-              {p.name} · {new URL(entry.via).hostname}
-              <ArrowUpRight size={14} />
-            </a>
-          </div>
+          {entry.via !== entry.url && (
+            <div className="citeRow">
+              <a href={entry.via} target="_blank" rel="noreferrer">
+                {new URL(entry.via).hostname}
+                <ArrowUpRight size={14} />
+              </a>
+            </div>
+          )}
         </section>
+        {video && next.length > 0 && (
+          <aside className="nextFilms">
+            <h2>{labelsVideo[4]}</h2>
+            {next.map((a) => (
+              <a key={a.id} href={"#original/" + a.id}>
+                <Thumbnail
+                  video={videoFrom(a.url)?.id}
+                  width={128}
+                  height={72}
+                  alt=""
+                  loading="lazy"
+                />
+                <span>
+                  {a.title}
+                  <small>{a.recording?.channel}</small>
+                </span>
+              </a>
+            ))}
+          </aside>
+        )}
       </div>
     </article>
   );
@@ -277,7 +442,7 @@ function ArchiveRow({
         ? w.talk
         : kind === "post"
           ? w.post
-          : w.video;
+          : videoType(a, lang);
   const Icon =
     kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
   return (
@@ -301,7 +466,8 @@ function ArchiveRow({
             {a.brief.tag}
           </span>
           {author && author + " · "}
-          {kindLabel} · {a.date || new URL(a.url).hostname}
+          {kindLabel} · {a.recording?.channel && a.recording.channel + " · "}
+          {a.date || new URL(a.url).hostname}
           {a.brief.basis === "title" && " · " + briefs[lang][2]}
           {lang !== "vi" ? " · VI" : ""}
         </small>
@@ -402,6 +568,7 @@ export function Library({
     date: string;
     types: string[];
     entry: ReactNode;
+    film?: ReactNode;
   }[] = [];
   function related(source: string) {
     const hits = cards.filter((c) => key(source) === key(c.source.url));
@@ -416,6 +583,7 @@ export function Library({
     ...c.tools.map((d) => d.label),
   ];
   for (const item of feed) {
+    const channel = recordings[item.id as keyof typeof recordings]?.channel;
     const bound = related(
       item.study.video
         ? "https://www.youtube.com/watch?v=" + item.study.video
@@ -428,6 +596,7 @@ export function Library({
       !hits.length &&
       !match(query, [
         item.headline,
+        channel || "",
         item.title,
         item.note,
         item.study.analysis,
@@ -440,6 +609,20 @@ export function Library({
       continue;
     results.push({
       id: item.id,
+      film:
+        item.study.video && !hits.length ? (
+          <VideoListRow
+            curated
+            href={"#read/" + item.id}
+            video={item.study.video}
+            title={lang === "vi" ? item.headline : item.title}
+            category={l[3]}
+            channel={channel}
+            date={item.date || ""}
+            duration={item.study.duration}
+            detail={item.note}
+          />
+        ) : undefined,
       date: item.date || "",
       types: [
         item.kind,
@@ -449,7 +632,7 @@ export function Library({
       ],
       entry: (
         <>
-          <Story item={item} base={base} expert={p} lang={lang} />
+          <Story profile item={item} base={base} expert={p} lang={lang} />
           {!!bound.length && (
             <div className="bound">
               {bound.map((c) => (
@@ -490,7 +673,26 @@ export function Library({
     results.push({
       id: a.id,
       date: a.date || "",
-      types: ["source", kind, ...(a.kind === "video" ? ["talk"] : [])],
+      types: [
+        "source",
+        kind,
+        ...(a.kind === "video" && a.recording?.role !== "subject"
+          ? ["talk"]
+          : []),
+      ],
+      film:
+        a.kind === "video" ? (
+          <VideoListRow
+            href={"#original/" + a.id}
+            video={videoFrom(a.url)?.id}
+            title={a.title}
+            channel={a.recording?.channel}
+            category={videoType(a, lang)}
+            date={a.date || ""}
+            duration={a.recording?.duration}
+            detail={a.brief.short}
+          />
+        ) : undefined,
       entry: <ArchiveRow a={a} lang={lang} />,
     });
   }
@@ -501,18 +703,32 @@ export function Library({
     "musk-economist-forecast",
     "tan-engineering-bot",
   ]);
+  const films = results.filter((r) => r.types.includes("video")).length;
   const selected = results
     .filter((r) => filter !== "all" || query.trim() || !contextOnly.has(r.id))
     .filter((r) => filter === "all" || r.types.includes(filter))
     .sort(
       (a, b) =>
-        Number(a.types.includes("source")) -
-          Number(b.types.includes("source")) || b.date.localeCompare(a.date),
+        (filter === "video"
+          ? 0
+          : Number(a.types.includes("source")) -
+            Number(b.types.includes("source"))) || b.date.localeCompare(a.date),
     );
   return (
     <div className="library">
       <div className="libraryTools">
         {search}
+        {films > 0 && filter !== "video" && (
+          <button
+            type="button"
+            className="quickFilms"
+            aria-label={w.video + " · " + films}
+            onClick={() => set("video")}
+          >
+            <Play size={14} />
+            <b>{w.video}</b> <span>{films}</span>
+          </button>
+        )}
         <select
           aria-label={t.lessons}
           value={filter}
@@ -543,11 +759,12 @@ export function Library({
         ))}
       {selected.slice(0, limit).map((r, i) => (
         <div className="libraryEntry" key={r.id}>
-          {r.types.includes("source") &&
+          {filter !== "video" &&
+            r.types.includes("source") &&
             !selected[i - 1]?.types.includes("source") && (
               <h2 className="sourceDivider">{l[2]}</h2>
             )}
-          {r.entry}
+          {filter === "video" && r.film ? r.film : r.entry}
         </div>
       ))}
       {selected.length > limit && (

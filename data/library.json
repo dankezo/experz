@@ -1357,6 +1357,10 @@
       "short": "Trước lúc một bộ phim xuất hiện trên màn hình, Ruby giúp đội sản xuất Netflix làm những việc gì?",
       "detail": "Bài nói ở RubyConf Australia tập trung vào phần mềm phục vụ người làm phim. Thử tìm một công việc mà đội hậu trường cần hoàn tất trước khi phim có thể đến với người xem.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Ruby Australia",
+      "duration": 1898
     }
   },
   {
@@ -1373,6 +1377,10 @@
       "short": "Bản Reactathon xuất phát từ lỗi JavaScript chỉ lộ ra khi người dùng đã chạy ứng dụng.",
       "detail": "Chọn một lời gọi có thể nhận giá trị undefined rồi thử chỉ ra nơi khai báo kiểu giúp phát hiện lỗi trước khi phát hành.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Real World React",
+      "duration": 2145
     }
   },
   {
@@ -1389,6 +1397,10 @@
       "short": "Nhóm Studio UI trình bày những giao diện theo sát hành trình từ đề xuất kịch bản đến phát hành phim.",
       "detail": "Tìm vai trò riêng của React, TypeScript và GraphQL trong việc chuyển dữ liệu sản xuất đến người đang quyết định bước tiếp theo.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Netflix UI JS Talks",
+      "external": true
     }
   },
   {
@@ -1405,6 +1417,10 @@
       "short": "Tan bàn về những tương tác nhỏ mà lập trình viên có thể chăm chút khi Ember đã lo cập nhật giao diện.",
       "detail": "Bài tại EmberConf 2015 giúp đặt câu hỏi người dùng nhìn thấy gì giữa hai lần đổi trạng thái, đặc biệt trong lúc chờ thao tác hoàn tất.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Confreaks",
+      "duration": 1582
     }
   },
   {
@@ -1421,6 +1437,10 @@
       "short": "Bản js.la nhìn chuyện thử TypeScript từ góc độ nhóm vừa thiếu thời gian vừa chưa tin công cụ mới.",
       "detail": "Từ ví dụ làm phim ở Netflix, thử chọn một thay đổi nhỏ có thể cho đồng nghiệp thấy lợi ích mà không đòi họ chuyển cả dự án.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "js.la",
+      "duration": 1362
     }
   },
   {
@@ -1437,6 +1457,10 @@
       "short": "Ẩn sau tiêu đề vui về Handlebars là cách tạo vốn từ chung cho người viết giao diện.",
       "detail": "Tại EmberCamp, Tan nói về việc ghép từ khóa, hàm hỗ trợ và thành phần. Thử đọc tên của chúng như một câu mô tả màn hình.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Ember Videos",
+      "duration": 1635
     }
   },
   {
@@ -1453,6 +1477,10 @@
       "short": "Bài dotJS tại Paris bàn về cách tìm ra những lỗi dữ liệu trước khi phát hành.",
       "detail": "Lấy một trường dữ liệu mà máy chủ có thể bỏ trống rồi so cách mô tả nó trong GraphQL với cách giao diện đọc nó.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "dotconferences",
+      "duration": 1261
     }
   },
   {
@@ -1469,6 +1497,10 @@
       "short": "Bản Code Europe cân nhắc ưu, nhược điểm của mô hình umbrella khi ứng dụng nguyên khối làm nhóm chậm lại.",
       "detail": "Trước khi chia nhỏ ứng dụng, hãy tìm xem điều đang gây chậm là quá trình triển khai, thời gian chạy hay việc phối hợp giữa các đội.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Code Europe",
+      "duration": 3103
     }
   },
   {
@@ -1485,6 +1517,10 @@
       "short": "Những thói quen từ Ember 1.x nào cần xem lại khi chuyển sang 2.0?",
       "detail": "Bài ở EmberConf mượn kinh nghiệm từ cộng đồng React và Flux. Hãy lần theo một thay đổi dữ liệu để tìm nơi có trách nhiệm cập nhật nó.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Ember Videos",
+      "duration": 1759
     }
   },
   {
@@ -1501,6 +1537,10 @@
       "short": "Từ phía người phát hành, một tiện ích Ember cần gì để người khác tin tưởng cài vào ứng dụng?",
       "detail": "Tan bàn về việc chia sẻ lời giải qua tiện ích. Hãy xem phần nào người dùng có thể dựa vào mà không phải hiểu mã nguồn bên trong.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Ember Videos",
+      "duration": 1961
     }
   },
   {
@@ -1517,6 +1557,10 @@
       "short": "Bản TSConf dùng kinh nghiệm ở Netflix để bàn cách thuyết phục nhóm đầu tư vào hệ kiểu.",
       "detail": "Thử đổi câu “chúng ta nên dùng TypeScript” thành một đề nghị có phạm vi thử, chi phí và một loại lỗi cụ thể mà nhóm muốn giảm.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "SitePen",
+      "duration": 1594
     }
   },
   {
@@ -1533,6 +1577,10 @@
       "short": "Tan kể cách học viết API Phoenix từ kinh nghiệm làm giao diện và thiết kế.",
       "detail": "Phần dành cho người mới nhắc tới Plug và kiểm thử. Thử lần theo các bước xử lý một yêu cầu thay vì tìm bản sao của lớp đối tượng quen thuộc.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Confreaks",
+      "duration": 2061
     }
   },
   {
@@ -1549,6 +1597,10 @@
       "short": "Ở React Rally, Tan hỏi hệ kiểu có thể giúp người viết JavaScript tự tin hơn vào phần nào của chương trình.",
       "detail": "Thử phân biệt lỗi gọi một giá trị không phải hàm với lỗi tính ra một con số sai dù mọi biến đều đúng kiểu.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "ReactRally",
+      "duration": 1782
     }
   },
   {
@@ -1565,6 +1617,10 @@
       "short": "Từ giao diện sang Elixir, Tan kể những thói quen hướng đối tượng cần cân nhắc lại.",
       "detail": "Bản Erlang and Elixir Factory 2017 gợi ý xem một yêu cầu web như dữ liệu đi qua các bước xử lý. Có thể thử từng bước độc lập đến đâu?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Erlang Solutions",
+      "duration": 2552
     }
   },
   {
@@ -4301,6 +4357,10 @@
       "short": "Đây là bản rút gọn phần Lauren Tan trình bày về React tại hội nghị năm 2024.",
       "detail": "Rapid Tech Recaps đã biên tập lại phiên gốc. Nếu cần dẫn nguyên lời hoặc xác định phạm vi một tính năng, hãy đối chiếu video đầy đủ được dẫn trong phần mô tả.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Rapid Tech Recaps",
+      "duration": 418
     }
   },
   {
@@ -4317,6 +4377,10 @@
       "short": "Tại TED năm 2022, Musk trao đổi với Chris Anderson khi đề nghị mua Twitter còn là tin thời sự.",
       "detail": "Tách các mục tiêu ông nêu khi ấy khỏi thay đổi thực sự xảy ra về sau. Một lời giải thích động cơ có thể kiểm tra bằng quyết định sản phẩm nào?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 3285
     }
   },
   {
@@ -4333,6 +4397,10 @@
       "short": "Tesla Autonomy Day 2019 đặt mạng nơ-ron vào bài toán lái xe tự động.",
       "detail": "Đây là bản ghi cả sự kiện. Khi trích một phát biểu về kỹ thuật, cần kiểm tra người đang thuyết trình và phân biệt minh họa trên sân khấu với kết quả trên đường.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Tesla",
+      "duration": 13940
     }
   },
   {
@@ -4349,6 +4417,10 @@
       "short": "Mạng nơ-ron giữ vai trò gì trong phần trình bày tại Autonomy Day?",
       "detail": "Khi xem, tách phần nhận diện những gì xuất hiện trên ảnh khỏi phần quyết định xe sẽ làm gì tiếp theo.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Tesla",
+      "duration": 13940
     }
   },
   {
@@ -4365,6 +4437,10 @@
       "short": "Karpathy nhìn lại sự thay đổi trong cách tạo ra phần mềm.",
       "detail": "Ở từng ví dụ, hãy hỏi con người chỉ định hành vi bằng cách nào và sau đó dùng gì để kiểm tra kết quả.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Y Combinator",
+      "duration": 2371
     }
   },
   {
@@ -4381,6 +4457,10 @@
       "short": "Cuộc trò chuyện giữa Jesse Chen và Boris Cherny.",
       "detail": "Khi xem, thử ghi lại một quyết định của mỗi người và hoàn cảnh khiến họ chọn cách đó.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "@Scale",
+      "duration": 2465
     }
   },
   {
@@ -4397,6 +4477,10 @@
       "short": "Buổi chia sẻ về Claude Code và sự thay đổi trong cách giao việc lập trình cho agent.",
       "detail": "Ở mỗi ví dụ, hãy xác định người viết mã còn trực tiếp làm bước nào và ai kiểm tra kết quả.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "AI Engineer",
+      "duration": 1092
     }
   },
   {
@@ -4413,6 +4497,10 @@
       "short": "Bill Gates đặt hai bài toán rất khác nhau cạnh nhau tại TED 2009, sốt rét và giáo dục.",
       "detail": "Khi đánh giá một dự án thiện nguyện, bên nào có thể quan sát thay đổi sớm hơn? Hãy tìm thước đo cho người hưởng lợi thay vì chỉ đếm tiền đã chi.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1217
     }
   },
   {
@@ -4429,6 +4517,10 @@
       "short": "Gates trình bày tại TED 2010 vì sao ông quan tâm đến một hướng thiết kế lò phản ứng hạt nhân khác.",
       "detail": "Mốc phát thải bằng không vào năm 2050 là mục tiêu được nêu trong bài. Công nghệ nào đang được đề xuất và điều kiện nào còn phải chứng minh?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1772
     }
   },
   {
@@ -4445,6 +4537,10 @@
       "short": "Gates đặt câu hỏi cách các bang ở Mỹ ghi nhận chi phí dài hạn ảnh hưởng thế nào tới tiền dành cho trường học.",
       "detail": "Theo dõi lập luận của ông về nghĩa vụ lương hưu và y tế. Nếu chỉ nhìn số dư của năm nay, khoản chi nào của những năm sau có thể bị khuất?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 646
     }
   },
   {
@@ -4461,6 +4557,10 @@
       "short": "Một nhận xét “đạt yêu cầu” mỗi năm cho giáo viên biết rất ít về tiết học tiếp theo.",
       "detail": "Gates giới thiệu chương trình phản hồi mà quỹ của ông đề xuất. Tìm một nhận xét đủ cụ thể để người dạy thử thay đổi ngay trong lần lên lớp sau.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 621
     }
   },
   {
@@ -4477,6 +4577,10 @@
       "short": "Bill và Melinda Gates kể lại quyết định dành tài sản từ Microsoft cho các hoạt động vì cộng đồng.",
       "detail": "Cuộc trò chuyện quay về chuyến đi Zanzibar năm 1993. Điều gì phải được quyết định sau khi hai người đã thống nhất sẽ cho đi?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1501
     }
   },
   {
@@ -4493,6 +4597,10 @@
       "short": "Sau Ebola, Gates cảnh báo tại TED 2015 về khoảng trống trong việc chuẩn bị cho khủng hoảng y tế.",
       "detail": "Đọc lại theo thời điểm phát biểu để phân biệt những năng lực tổ chức ông đề xuất đầu tư với dự báo cụ thể về một dịch bệnh tương lai.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 517
     }
   },
   {
@@ -4509,6 +4617,10 @@
       "short": "Giữa năm 2020, Gates đặt cạnh nhau các kịch bản tốt và xấu trong những tháng tiếp theo của đại dịch.",
       "detail": "Hãy ghi lại những điều chưa biết ở thời điểm phỏng vấn trước khi so với diễn biến về sau. Video phản ánh bối cảnh khi ấy.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 2587
     }
   },
   {
@@ -4525,6 +4637,10 @@
       "short": "Gates dùng phần chênh lệch giá giữa lựa chọn sạch và lựa chọn truyền thống để bàn nơi cần đổi mới.",
       "detail": "Thử so chi phí trên cùng một đơn vị dịch vụ, chẳng hạn một chuyến bay. Cải tiến nào có thể giảm khoản chênh để nhiều khách hàng chấp nhận hơn?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 2905
     }
   },
   {
@@ -4541,6 +4657,10 @@
       "short": "Ở TED 2022, Gates đề xuất tài trợ một đội liên ngành chuyên ứng phó với dịch bệnh.",
       "detail": "So với bài năm 2015, đề xuất lần này phân công trách nhiệm và đặt vấn đề nguồn lực cụ thể hơn ở đâu? Đây là đề xuất tổ chức của diễn giả.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 887
     }
   },
   {
@@ -4557,6 +4677,10 @@
       "short": "Zuckerberg nói về việc tìm mục đích tại lễ tốt nghiệp Harvard năm 2017.",
       "detail": "Khi nghe, hãy phân biệt mục tiêu một người tự đặt với cơ hội họ tạo cho người khác cùng tham gia. Hai cách nhìn dẫn tới lựa chọn dự án khác nhau thế nào?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Harvard University",
+      "duration": 1955
     }
   },
   {
@@ -4573,6 +4697,10 @@
       "short": "Meta Connect 2024 đưa AI, thiết bị đeo và thực tế hỗn hợp lên cùng một sân khấu.",
       "detail": "Chọn một thao tác được trình diễn rồi xác định phần nào phụ thuộc vào thiết bị và phần nào đến từ phần mềm. Kiểm tra cả tình trạng phát hành khi ấy.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Meta Developers",
+      "duration": 3122
     }
   },
   {
@@ -4589,6 +4717,10 @@
       "short": "Tại Connect 2023, Zuckerberg cùng khách mời giới thiệu Quest 3 và cách Meta kết hợp thế giới thật với nội dung số.",
       "detail": "Thử tìm một tương tác mất đi ý nghĩa nếu thay căn phòng thật bằng nền ảo hoàn toàn. Đó là cách kiểm tra giá trị của thực tế hỗn hợp.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Meta",
+      "duration": 5987
     }
   },
   {
@@ -4605,6 +4737,10 @@
       "short": "Bản trích SIGGRAPH 2024 tập trung vào trao đổi giữa Jensen Huang và Mark Zuckerberg về AI tạo sinh.",
       "detail": "Khi hai công ty bàn về sản phẩm tiếp theo, hãy phân biệt điều phụ thuộc vào năng lực tính toán với điều phụ thuộc vào cách người dùng tạo nội dung.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "ExpovistaTV",
+      "duration": 413
     }
   },
   {
@@ -4621,6 +4757,10 @@
       "short": "Zuckerberg và Alexandr Wang bàn về việc cam kết đầu tư lớn trước khi biết mô hình có hoạt động như kỳ vọng.",
       "detail": "Nghe hai phần về tổ chức lại đội ngũ Meta và xây hạ tầng. Quyết định nào có thể thử lại nhanh, quyết định nào buộc nhóm đặt cược từ sớm?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Cheeky Pint",
+      "duration": 8071
     }
   },
   {
@@ -4637,6 +4777,10 @@
       "short": "Mark Zuckerberg và Alexandr Wang cùng xuất hiện trong cuộc trò chuyện của Cheeky Pint.",
       "detail": "Con số trong tiêu đề được tính cho khoản đầu tư nào và trong khoảng thời gian nào?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Cheeky Pint",
+      "duration": 8071
     }
   },
   {
@@ -4653,6 +4797,10 @@
       "short": "Phần mở màn của Alexandr Wang tại Scale AI Leadership Summit.",
       "detail": "Wang chọn ví dụ nào để giải thích ưu tiên của Scale cho nhóm lãnh đạo doanh nghiệp?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Scale",
+      "duration": 996
     }
   },
   {
@@ -4669,6 +4817,10 @@
       "short": "Cuộc trò chuyện giữa Alexandr Wang và Chuck Robbins tại hội nghị của Scale.",
       "detail": "Hai người đặt yêu cầu nào cho hạ tầng khi chuyển một thử nghiệm AI thành dịch vụ dùng hằng ngày?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Scale",
+      "duration": 1858
     }
   },
   {
@@ -4685,6 +4837,10 @@
       "short": "Phỏng vấn về hành trình xây Scale AI, thay đổi công việc với agent và cạnh tranh quốc tế.",
       "detail": "Khi nào người nói mô tả cách nhóm đang làm việc và khi nào đang dự đoán tương lai?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Y Combinator",
+      "duration": 3672
     }
   },
   {
@@ -4701,6 +4857,10 @@
       "short": "Sau khi bán Tweet Hunter, Tibo trao đổi về mua sản phẩm nhỏ và rủi ro phụ thuộc nền tảng.",
       "detail": "Nếu nền tảng thay đổi chính sách, phần giá trị nào của sản phẩm vẫn nằm trong tay nhóm sáng lập?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Lemon Squeezy",
+      "duration": 2517
     }
   },
   {
@@ -4717,6 +4877,10 @@
       "short": "Tibo trao đổi với Kinner về cách tìm khách khi không mua quảng cáo hay gọi vốn đầu tư.",
       "detail": "Kênh nào đòi hỏi bỏ tiền, kênh nào đòi hỏi người sáng lập trực tiếp dành thời gian?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Kinner Sacchdev - Edbound AI",
+      "duration": 2221
     }
   },
   {
@@ -4733,6 +4897,10 @@
       "short": "Cuộc phỏng vấn lần lại 18 tháng từ lúc khởi đầu tới thương vụ bán phần mềm.",
       "detail": "Những mốc nào cho thấy đã có khách thật trước khi bên mua xuất hiện?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Darren Lee",
+      "duration": 3381
     }
   },
   {
@@ -4749,6 +4917,10 @@
       "short": "Hai mươi năm sau, Torvalds nhìn lại cách công cụ phục vụ nhân Linux trở thành hạ tầng cộng tác của nhiều dự án.",
       "detail": "Bản giới thiệu của GitHub nhắc tới mười ngày tạo nền móng. Hãy phân biệt những lựa chọn ban đầu với phần cộng đồng phát triển trong hai thập kỷ sau.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "GitHub",
+      "duration": 2509
     }
   },
   {
@@ -4765,6 +4937,10 @@
       "short": "Bản đăng tháng 9/2024 ghi cuộc trò chuyện giữa Linus Torvalds và Dirk Hohndel.",
       "detail": "Khi so với bản tháng 4 cùng năm, thử ghi lại câu hỏi nào được đặt lại và điều gì trong câu trả lời đã thay đổi.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "The Linux Foundation",
+      "duration": 1864
     }
   },
   {
@@ -4781,6 +4957,10 @@
       "short": "Đây là cuộc trò chuyện giữa Torvalds và Hohndel được công bố tháng 4/2024.",
       "detail": "Dùng làm mốc sớm để đối chiếu bản tháng 9. Thử tìm quyết định nào của người bảo trì cần cả kinh nghiệm kỹ thuật lẫn sự đồng thuận của cộng đồng.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "The Linux Foundation",
+      "duration": 1859
     }
   },
   {
@@ -4797,6 +4977,10 @@
       "short": "Berners-Lee hình dung một mạng nối dữ liệu có thể tra cứu thay vì chỉ nối các trang để đọc.",
       "detail": "Nếu hai bảng cùng đề cập một thành phố, máy tính cần thông tin nào để nhận ra đó là cùng một nơi dù cách viết tên khác nhau?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1011
     }
   },
   {
@@ -4813,6 +4997,10 @@
       "short": "Một năm sau lời kêu gọi công bố dữ liệu, Berners-Lee trở lại TED với các ví dụ về việc nối chúng lại.",
       "detail": "Chọn một kết quả và thử bỏ đi một nguồn dữ liệu. Câu hỏi nào lúc đó không còn trả lời được?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 364
     }
   },
   {
@@ -4829,6 +5017,10 @@
       "short": "Berners-Lee cảnh báo về sự tập trung quyền kiểm soát và những gì người dùng có thể không còn nhìn thấy trên Web.",
       "detail": "Đối chiếu hai tầng quyết định. Nhà cung cấp đường truyền quyết định dữ liệu đi qua ra sao, còn dịch vụ gợi ý quyết định điều gì xuất hiện trước mắt bạn.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 407
     }
   },
   {
@@ -4957,6 +5149,10 @@
       "short": "Zuckerberg bàn về cách ta thể hiện mình trong thế giới ảo ở phút 31:06.",
       "detail": "Nghe thêm đoạn về dịch thuật từ 1:37:05 và tự hỏi điều gì cần được giữ lại để hai người khác tiếng hiểu nhau.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 7213
     }
   },
   {
@@ -4973,6 +5169,10 @@
       "short": "Đoạn 23:01 đặt hướng phát triển AI của Meta vào cuộc thảo luận về mã nguồn mở.",
       "detail": "Đối chiếu tầm nhìn ở 47:48 với phần bàn về tài khoản tự động từ 1:08:25. Khi nào người dùng cần biết họ đang trò chuyện với máy?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 9718
     }
   },
   {
@@ -4989,6 +5189,10 @@
       "short": "Cuộc phỏng vấn diễn ra ngay trong không gian ảo nên người xem có thể quan sát cách hai nhân vật biểu đạt khi đối thoại.",
       "detail": "Từ phần Quest 3 ở 23:01, chuyển đến 37:50 để nghe hai người bàn về cảm giác thật trong một cuộc gặp qua thiết bị.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 3878
     }
   },
   {
@@ -5005,6 +5209,10 @@
       "short": "Từ phút 04:01, Musk và Fridman bàn về việc màn hình nên cho tài xế thấy những gì xe nhận biết.",
       "detail": "Đến 10:23, thử phân biệt tình huống thường gặp với tình huống hiếm mà hệ thống có thể hiểu sai.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 1965
     }
   },
   {
@@ -5021,6 +5229,10 @@
       "short": "Hai phần về Neuralink ở 09:39 và Autopilot ở 27:18 cùng đặt ra câu hỏi về cách con người trao đổi tín hiệu với máy.",
       "detail": "Nghe lại cuộc nói chuyện năm 2019 và ghi riêng những điều còn là dự kiến ở thời điểm ghi hình.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 2170
     }
   },
   {
@@ -5037,6 +5249,10 @@
       "short": "Ngay sau phần nói về Starship ở 15:12, Musk chuyển sang cách ông suy nghĩ về bài toán ở 25:23.",
       "detail": "Thử tìm xem câu hỏi nào trong cách thiết kế tên lửa cũng dùng được khi bàn về robot ở 1:43:53.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 9108
     }
   },
   {
@@ -5053,6 +5269,10 @@
       "short": "Ở 1:20:59, cuộc trò chuyện chuyển sang lượng tính toán hữu ích thu được trên mỗi watt điện.",
       "detail": "Muốn so sánh hai hệ thống theo cách này, cần thống nhất trước công việc nào được tính là hữu ích.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 8206
     }
   },
   {
@@ -5069,6 +5289,10 @@
       "short": "Trong buổi TED năm 2013, Musk bàn về thị trường xe điện đại chúng và cách sản xuất điện mặt trời.",
       "detail": "Đâu là trở ngại của việc sản xuất xe và đâu là trở ngại của hạ tầng cung cấp năng lượng cho xe?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1265
     }
   },
   {
@@ -5085,6 +5309,10 @@
       "short": "Ý tưởng đào đường hầm dưới Los Angeles mở đầu cuộc trò chuyện về tương lai giao thông năm 2017.",
       "detail": "Khi xem bản minh họa, thử lần theo hành trình từ lúc xe xếp hàng xuống hầm đến lúc trở lại mặt đường.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 2450
     }
   },
   {
@@ -5101,6 +5329,10 @@
       "short": "Buổi TED Connects ghi lại các câu hỏi đặt ra cho Gates trong giai đoạn đầu của đại dịch năm 2020.",
       "detail": "Đọc như tư liệu lịch sử và chú ý những thông tin còn thiếu vào thời điểm cuộc trò chuyện diễn ra.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 3111
     }
   },
   {
@@ -5117,6 +5349,10 @@
       "short": "Gates nhìn lại sự nghiệp công nghệ khi bàn về những vấn đề ông muốn giải quyết qua hoạt động thiện nguyện.",
       "detail": "Kinh nghiệm nào từ việc xây dựng phần mềm có thể áp dụng khi mục tiêu là cải thiện đời sống của một cộng đồng?",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "TED Podcasts",
+      "duration": 2674
     }
   },
   {
@@ -5133,6 +5369,10 @@
       "short": "Ở phút 06:42, Musk bàn với Ron Baron về thời gian chip phải chờ giữa các công đoạn trong nhà máy.",
       "detail": "Nghe tiếp đề xuất ở 08:24 rồi tách thời gian gia công thực tế khỏi thời gian chờ để hiểu cơ sở của mục tiêu rút ngắn chu kỳ.",
       "basis": "description"
+    },
+    "recording": {
+      "channel": "Matt Pocius on Tesla Stock & Money",
+      "duration": 3703
     }
   },
   {
@@ -5245,6 +5485,10 @@
       "short": "Bản ghi ViteConf giới thiệu bộ công cụ phát triển cho Vite.",
       "detail": "Khi xem phần minh họa, hãy chọn một thao tác bạn đang phải làm qua nhiều cửa sổ và đối chiếu số bước.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "ViteConf",
+      "duration": 1762
     }
   },
   {
@@ -5277,6 +5521,10 @@
       "short": "Phần ba tại COSCUP xoay quanh những việc phụ phát sinh khi theo đuổi một mục tiêu.",
       "detail": "Khi nào công cụ phụ bạn làm cho riêng mình đáng được tách ra thành dự án độc lập?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "COSCUP 開源人年會",
+      "duration": 3141
     }
   },
   {
@@ -5325,6 +5573,10 @@
       "short": "Bản ghi TSKaigi về cách đơn giản hóa việc kiểm tra mã với ESLint.",
       "detail": "Với dự án TypeScript, quy tắc nào bạn muốn dùng chung và quy tắc nào chỉ nên áp dụng cho một số tệp?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "TSKaigi",
+      "duration": 1824
     }
   },
   {
@@ -5469,6 +5721,10 @@
       "short": "Bản ghi Vue Fes Japan về những nhánh công việc bất ngờ trong quá trình đóng góp nguồn mở.",
       "detail": "Thử lần ngược từ một công cụ mới về nhu cầu ban đầu khiến nó xuất hiện.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vue.js日本ユーザーグループ",
+      "duration": 1471
     }
   },
   {
@@ -5549,6 +5805,10 @@
       "short": "Phiên CityJS Athens trong loạt bài về đơn giản hóa bộ công cụ lint.",
       "detail": "Xem một lỗi mẫu có thể được xử lý tự động hay vẫn cần người đọc hiểu ý định của đoạn mã.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "CITYAI CONFERENCE BY CITYJS",
+      "duration": 1792
     }
   },
   {
@@ -5565,6 +5825,10 @@
       "short": "Phần hai tại Frontend Nation bàn về lộ trình từng bước tới mã nguồn mở.",
       "detail": "Với một thư viện bạn đang dùng, thay đổi nhỏ nhất có thể gửi cho người bảo trì hôm nay là gì?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vue School",
+      "duration": 1655
     }
   },
   {
@@ -5629,6 +5893,10 @@
       "short": "Bản ghi React Paris cho phần đầu của loạt bài về hành trình làm mã nguồn mở.",
       "detail": "Đối chiếu phần nói về tập hợp với một việc bạn vừa làm cho mình mà người khác cũng có thể dùng.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "BeJS",
+      "duration": 1321
     }
   },
   {
@@ -5677,6 +5945,10 @@
       "short": "Bản ghi Vue Amsterdam về cách tiến dần vào công việc nguồn mở.",
       "detail": "Sau lần gửi bản sửa đầu tiên, việc gì sẽ thay đổi nếu bạn nhận trách nhiệm duy trì nó?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vuejs Amsterdam",
+      "duration": 1608
     }
   },
   {
@@ -5709,6 +5981,10 @@
       "short": "Bản trình bày tại Vue Fes Japan về góc nhìn tập hợp trong công việc nguồn mở.",
       "detail": "Hãy tìm một nhu cầu vừa xuất hiện ở hai dự án và xem phần nào đáng giải quyết chung.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vue.js日本ユーザーグループ",
+      "duration": 1495
     }
   },
   {
@@ -5725,6 +6001,10 @@
       "short": "Tại Nuxt Nation, chủ đề là trạng thái khi ấy và hướng phát triển tiếp của Nuxt DevTools.",
       "detail": "Ghi riêng phần tính năng đã được trình diễn và phần người nói mới dự kiến thực hiện.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vue School",
+      "duration": 2410
     }
   },
   {
@@ -5741,6 +6021,10 @@
       "short": "Bản ghi ViteConf của phần một trong loạt bài về quá trình Fu đến với mã nguồn mở.",
       "detail": "Nếu công cụ đang phục vụ nhiều nhóm, hãy thử chỉ ra một nhu cầu chung và một nhu cầu chỉ thuộc nhóm nhỏ.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "ViteConf",
+      "duration": 1087
     }
   },
   {
@@ -5837,6 +6121,10 @@
       "short": "Bản ghi StrasbourgJS bàn về trải nghiệm xây dựng ứng dụng Nuxt.",
       "detail": "Khi thử làm theo, đo khoảng thời gian từ lúc sửa tệp đến lúc nhìn thấy kết quả trên trang.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "StrasbourgJS",
+      "duration": 2250
     }
   },
   {
@@ -5853,6 +6141,10 @@
       "short": "Fu chia sẻ cách quản lý thông báo GitHub ở hội nghị dành cho người bảo trì.",
       "detail": "Bạn tách những thông báo đang chờ mình quyết định khỏi thông báo chỉ cần theo dõi như thế nào?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Anthony Fu",
+      "duration": 1118
     }
   },
   {
@@ -5901,6 +6193,10 @@
       "short": "Tại Vue Amsterdam, Fu chọn trải nghiệm lập trình viên làm chủ đề chính.",
       "detail": "Thử ghi lại mỗi lần người viết mã phải rời trình soạn thảo để tra cứu hoặc kiểm tra điều gì đó.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "JSWORLD Conference",
+      "duration": 1450
     }
   },
   {
@@ -5981,6 +6277,10 @@
       "short": "Bài nói tại ViteConf lấy cách xử lý theo nhu cầu làm điểm xuất phát.",
       "detail": "Khi mở trang đầu, phần mã nào cần xử lý ngay và phần nào có thể đợi tới lần chuyển trang?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "ViteConf",
+      "duration": 573
     }
   },
   {
@@ -6157,6 +6457,10 @@
       "short": "Phiên Vue.js Live giới thiệu những cách làm mới với Vue tại thời điểm ghi hình.",
       "detail": "Chọn một ví dụ và so lại số bước cần thiết với cách dựng cùng giao diện trong dự án hiện tại.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "JavaScript Conferences by GitNation",
+      "duration": 928
     }
   },
   {
@@ -6301,6 +6605,10 @@
       "short": "Bản ghi VueDay về cách ghép các phần logic trong ứng dụng Vue.",
       "detail": "Nếu hai thành phần cùng gọi một hàm, chúng cần dùng chung trạng thái hay mỗi bên cần một bản riêng?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Anthony Fu",
+      "duration": 1285
     }
   },
   {
@@ -6317,6 +6625,10 @@
       "short": "Phiên Vue Beijing giới thiệu cách làm việc với Vite trong những năm đầu của công cụ.",
       "detail": "Khi xem lại, hãy phân biệt thao tác trên máy chủ phát triển với bước tạo bản phát hành.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Vue Beijing",
+      "duration": 1008
     }
   },
   {
@@ -6589,6 +6901,10 @@
       "short": "Một buổi nhập môn React giới hạn trong một giờ.",
       "detail": "Khi xem, thử xác định thao tác nào làm trạng thái đổi và phần giao diện nào phản ánh thay đổi đó.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Hack the North",
+      "duration": 3604
     }
   },
   {
@@ -6605,6 +6921,10 @@
       "short": "Bắt đầu làm quen với Docker qua buổi hướng dẫn của Zhao.",
       "detail": "Bạn có thể chỉ ra đâu là bản đóng gói và đâu là tiến trình được chạy từ bản đó không?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Hack the North",
+      "duration": 3613
     }
   },
   {
@@ -7789,6 +8109,10 @@
       "short": "Làm sao mở đầu một chủ đề khó để người nghe còn muốn thử?",
       "detail": "Chọn một khái niệm bạn biết và thử giải thích bằng hiện tượng người nghe có thể tự quan sát.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Strange Loop Conference",
+      "duration": 2574
     }
   },
   {
@@ -7805,6 +8129,10 @@
       "short": "Mười năm làm quen với cách tên miền được phân giải.",
       "detail": "Đâu là câu hỏi về DNS mà việc ghi nhớ tên các loại bản ghi vẫn chưa trả lời được?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Ruby Central",
+      "duration": 2403
     }
   },
   {
@@ -7821,6 +8149,10 @@
       "short": "Di chuyển hạ tầng trong khi dịch vụ vẫn cần hoạt động ổn định.",
       "detail": "Tìm dấu hiệu đủ rõ để quyết định tiếp tục chuyển lưu lượng hay quay lại hệ thống cũ.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "CNCF [Cloud Native Computing Foundation]",
+      "duration": 1144
     }
   },
   {
@@ -7853,6 +8185,10 @@
       "short": "Tự xây công cụ tìm phần tốn thời gian trong ứng dụng Ruby.",
       "detail": "Làm sao kiểm tra công cụ đo có làm thay đổi hành vi của chương trình đang đo?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Recurse Center",
+      "duration": 3925
     }
   },
   {
@@ -7869,6 +8205,10 @@
       "short": "Điều gì khiến một kỹ sư trông như biết phép thuật khi gỡ lỗi?",
       "detail": "Hãy chọn một thao tác có thể tập lại trên máy mình sau buổi nói chuyện.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "USENIX",
+      "duration": 2139
     }
   },
   {
@@ -7885,6 +8225,10 @@
       "short": "Chọn công cụ gỡ lỗi theo điều bạn cần quan sát.",
       "detail": "Bạn cần nhìn trạng thái của một biến hay xem chương trình đang đợi hệ điều hành?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Strange Loop Conference",
+      "duration": 2196
     }
   },
   {
@@ -7901,6 +8245,10 @@
       "short": "Dùng Rust làm điểm bắt đầu học lập trình hệ thống.",
       "detail": "Phần nào của bài tập buộc bạn phải suy nghĩ về vòng đời dữ liệu?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Confreaks",
+      "duration": 1601
     }
   },
   {
@@ -7917,6 +8265,11 @@
       "short": "Kiến thức hệ thống giúp xử lý những việc hằng ngày nào?",
       "detail": "Thử tìm một tình huống cần nhìn xuống dưới lớp thư viện ứng dụng.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "PyCon 2015",
+      "duration": 1578,
+      "external": true
     }
   },
   {
@@ -7933,6 +8286,10 @@
       "short": "Tiếp cận công việc phát triển nhân hệ điều hành từ đâu?",
       "detail": "Với một thay đổi nhỏ trong môi trường thử, bạn quan sát kết quả bằng cách nào?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Strange Loop Conference",
+      "duration": 2010
     }
   },
   {
@@ -7949,6 +8306,10 @@
       "short": "Xem lời gọi hệ thống của chính chương trình đang chạy.",
       "detail": "Thử dự đoán những tệp mà một chương trình mẫu sẽ mở rồi đối chiếu với dấu vết thu được.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "!!Con",
+      "duration": 620
     }
   },
   {
@@ -7965,6 +8326,11 @@
       "short": "Khám phá dữ liệu công khai trong IPython Notebook với Pandas.",
       "detail": "Trước khi vẽ biểu đồ, hãy tìm xem một hàng đại diện cho ai hay sự kiện nào.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "PyCon 2014",
+      "duration": 1855,
+      "external": true
     }
   },
   {
@@ -7981,6 +8347,10 @@
       "short": "Cuộc trò chuyện về comma.ai, Openpilot và xe tự hành.",
       "detail": "Tìm cách người nói phân biệt tính năng hỗ trợ người lái với mục tiêu tự hành dài hạn.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 7176
     }
   },
   {
@@ -7997,6 +8367,10 @@
       "short": "Hotz trao đổi về mô phỏng và cách mạng nơ-ron học lái xe.",
       "detail": "Đoạn nào mô tả việc học từ ví dụ và đoạn nào bàn về giới hạn của môi trường mô phỏng?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 11326
     }
   },
   {
@@ -8013,6 +8387,10 @@
       "short": "Từ tiny corp đến GPT, cuộc phỏng vấn thứ 387 bao quát nhiều quan điểm của Hotz về AI.",
       "detail": "Đọc từng tuyên bố về tương lai cùng mốc thời gian của buổi trò chuyện để tránh nhầm dự đoán thành kết quả.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 11326
     }
   },
   {
@@ -8029,6 +8407,10 @@
       "short": "Một chuyến tham quan ngắn qua thư viện tinygrad.",
       "detail": "Thử theo dấu một phép tính từ lời gọi trong Python đến chỗ công việc được thực hiện.",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 10710
     }
   },
   {
@@ -8045,6 +8427,10 @@
       "short": "Khi tinygrad đã dài 4.317 dòng, Hotz giới thiệu teenygrad.",
       "detail": "Để thu nhỏ một thư viện học máy, tác giả giữ phần nào cho người đọc và lược phần nào?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 7880
     }
   },
   {
@@ -8061,6 +8447,10 @@
       "short": "Đưa thay đổi mới từ tinygrad về phiên bản nhỏ teenygrad.",
       "detail": "Trong số những thay đổi ấy, phần nào cần thiết để hai bản tiếp tục cho cùng kết quả?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 13835
     }
   },
   {
@@ -8077,6 +8467,224 @@
       "short": "Theo dõi công việc kết nối PyTorch với phần thực thi của tinygrad.",
       "detail": "Đâu là điểm chuyển từ thao tác của người dùng PyTorch sang phép tính mà tinygrad xử lý?",
       "basis": "title"
+    },
+    "recording": {
+      "channel": "george hotz archive",
+      "duration": 11444
+    }
+  },
+  {
+    "id": "musk-frontline-twitter",
+    "person": "elon-musk",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=d6z4H_geX5A",
+    "via": "https://www.pbs.org/wgbh/frontline/documentary/elon-musks-twitter-takeover/",
+    "title": "How Elon Musk Turned Twitter Into X (full documentary) | FRONTLINE",
+    "date": "2023-10-10",
+    "brief": {
+      "lang": "vi",
+      "tag": "Twitter → X",
+      "short": "Phim của FRONTLINE lần theo quá trình Elon Musk từ người dùng Twitter trở thành chủ sở hữu nền tảng.",
+      "detail": "Để hiểu điều gì thay đổi sau thương vụ, hãy đối chiếu kỳ vọng của Musk về quyền phát biểu với lời kể của đội phụ trách kiểm duyệt. Các nhận định trong phim thuộc về từng người được phỏng vấn.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "FRONTLINE PBS | Official",
+      "duration": 6828,
+      "role": "subject"
+    }
+  },
+  {
+    "id": "zuck-game-changers",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5WiDIhIkPoM",
+    "via": "https://www.youtube.com/watch?v=5WiDIhIkPoM",
+    "title": "Mark Zuckerberg: Building the Facebook Empire",
+    "date": "2013-05-28",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lịch sử Facebook",
+      "short": "Bloomberg dựng lại chặng đường của Zuckerberg từ ký túc xá Harvard đến khi Facebook lên sàn.",
+      "detail": "Một dịch vụ dành cho sinh viên và một công ty niêm yết phải trả lời những câu hỏi rất khác nhau. Theo dõi xem quyền quyết định sản phẩm thay đổi ra sao khi có thêm nhà đầu tư.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Bloomberg Originals",
+      "duration": 2718,
+      "role": "subject"
+    }
+  },
+  {
+    "id": "zuck-circuit-llama",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=YuIc4mq7zMU",
+    "via": "https://www.youtube.com/watch?v=YuIc4mq7zMU",
+    "title": "Meet The New Mark Zuckerberg | The Circuit",
+    "date": "2024-07-23",
+    "brief": {
+      "lang": "vi",
+      "tag": "Llama 3.1",
+      "short": "Emily Chang phỏng vấn Zuckerberg về lý do Meta muốn nhiều công ty khác xây sản phẩm trên Llama.",
+      "detail": "Khi nghe đến tính mở, hãy tách ba việc mà một đội kỹ thuật có thể cần làm với mô hình. Họ có thể tải trọng số, sửa mô hình và phân phối lại sản phẩm theo những điều kiện nào?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Bloomberg Originals",
+      "duration": 1441,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "linus-bloomberg-first-line",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=S5S9LIT-hdc",
+    "via": "https://www.youtube.com/watch?v=S5S9LIT-hdc",
+    "title": "My First Line of Code: Linus Torvalds",
+    "date": "2015-06-16",
+    "brief": {
+      "lang": "vi",
+      "tag": "Học lập trình",
+      "short": "Trong hai phút, Torvalds kể với Bloomberg về dòng mã đầu tiên của mình.",
+      "detail": "Thử ghi lại thao tác nào khiến ông nhận ra mình có thể điều khiển máy tính. Đó cũng là gợi ý để thiết kế một bài tập đầu tiên có kết quả nhìn thấy ngay.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Bloomberg Originals",
+      "duration": 133,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "linus-aalto-qa",
+    "person": "linus-torvalds",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=MShbP3OpASA",
+    "via": "https://www.youtube.com/watch?v=MShbP3OpASA",
+    "title": "Aalto Talk with Linus Torvalds [Full-length]",
+    "date": "2012-06-15",
+    "brief": {
+      "lang": "vi",
+      "tag": "Linux",
+      "short": "Will Cardwell phỏng vấn Torvalds tại Aalto rồi nhường phần đặt câu hỏi cho khán giả.",
+      "detail": "Bản ghi đầy đủ giữ lại câu hỏi dẫn đến từng câu trả lời. Nếu gặp một phát biểu ngắn lan truyền từ buổi này, hãy nghe cả câu hỏi và phần giải thích ngay sau đó.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "aaltouniversityace",
+      "duration": 3836,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "karpathy-no-priors",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=hM_h0UA7upI",
+    "via": "https://www.youtube.com/watch?v=hM_h0UA7upI",
+    "title": "No Priors Ep. 80 | With Andrej Karpathy from OpenAI and Tesla",
+    "date": "2024-09-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Xe tự lái",
+      "short": "Trên No Priors, Karpathy so sánh cách Tesla và Waymo phát triển xe tự lái rồi bàn về robot Optimus.",
+      "detail": "Một chiếc xe chạy tốt ở khu vực đã lập bản đồ và một hệ thống làm việc trên đường lạ giải quyết hai bài toán khác nhau. Khi so sánh, hãy ghi lại phạm vi hoạt động và tình huống cần người can thiệp.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+      "duration": 2656,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tibo-peter-yang-pricing",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=0UnZnonMN9o",
+    "via": "https://www.youtube.com/watch?v=0UnZnonMN9o",
+    "title": "How This Solo AI Founder Bootstrapped 5 Products to 1M+ / Month | Tibo Louis-Lucas",
+    "date": "2026-04-26",
+    "brief": {
+      "lang": "vi",
+      "tag": "Định giá SaaS",
+      "short": "Peter Yang hỏi Tibo cách kiểm tra ý tưởng và quyết định lúc bắt đầu thu tiền cho một sản phẩm AI.",
+      "detail": "So sánh phần đổi hướng sản phẩm ở 09:55 với phần thu tiền ở 13:08. Tín hiệu nào đến từ người dùng thử và tín hiệu nào chỉ xuất hiện khi khách phải trả tiền?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Peter Yang",
+      "duration": 2624,
+      "role": "interview",
+      "start": 595
+    }
+  },
+  {
+    "id": "tibo-le-trilliard",
+    "person": "tibo-louis-lucas",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=eJJM2JH6Nts",
+    "via": "https://www.youtube.com/watch?v=eJJM2JH6Nts",
+    "title": "La stratégie derrière ses SaaS à +400k€/mois (avec Tibo Louis-Lucas)",
+    "date": "2025-12-12",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phân phối SaaS",
+      "short": "Trong cuộc phỏng vấn bằng tiếng Pháp, Tibo kể cách vận hành nhiều sản phẩm song song và dùng công cụ miễn phí để tìm khách.",
+      "detail": "Ở 47:58, thử vẽ đường đi từ một người đến dùng tiện ích miễn phí tới lúc họ cần tính năng của sản phẩm trả phí. So với phần chia việc ở 08:19, ai sẽ duy trì tiện ích đó?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Le Trilliard",
+      "duration": 4521,
+      "role": "interview",
+      "start": 2878
+    }
+  },
+  {
+    "id": "gates-circuit-microsoft",
+    "person": "bill-gates",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=egeqfUGiETY",
+    "via": "https://www.youtube.com/watch?v=egeqfUGiETY",
+    "title": "Bill Gates, Satya Nadella & Steve Ballmer on Microsoft in the AI Era | The Circuit with Emily Chang",
+    "date": "2025-06-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Microsoft",
+      "short": "Emily Chang phỏng vấn ba thế hệ lãnh đạo Microsoft. Bill Gates nhìn lại 50 năm đầu tiên của công ty từ phút 03:07.",
+      "detail": "Phần về cuộc đua trình duyệt bắt đầu ở 10:12, phần về điện toán đám mây ở 17:54. Khi đối chiếu hai quyết định, chú ý ai đang kể và ai là người phụ trách Microsoft ở thời điểm đó.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Bloomberg Originals",
+      "duration": 2583,
+      "role": "interview",
+      "start": 187
+    }
+  },
+  {
+    "id": "deitke-knowvia-profile",
+    "person": "matt-deitke",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=u24r4tkr4Zg",
+    "via": "https://www.youtube.com/watch?v=u24r4tkr4Zg",
+    "title": "Who Is Matt Deitke And Why Is This Young AI Researcher So Valuable?",
+    "date": "2026-09-27",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dữ liệu 3D",
+      "short": "The Knowvia giới thiệu Matt Deitke qua hai dự án tạo dữ liệu cho AI là ProcTHOR và Objaverse.",
+      "detail": "Từ 03:42, xem cách một căn nhà mô phỏng tạo môi trường cho tác nhân di chuyển. Đến 06:12, so sánh với kho vật thể 3D mà mô hình cần nhận diện. Kênh cho biết có sử dụng hình minh họa AI và có thể dùng giọng đọc tổng hợp.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "The Knowvia",
+      "duration": 828,
+      "role": "subject",
+      "start": 222
     }
   }
 ]

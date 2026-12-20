@@ -228,6 +228,15 @@ async function xText(p: Post, signal: AbortSignal): Promise<Chunk[]> {
     (body.getAttribute("lang") && body.getAttribute("lang") !== p.lang)
   )
     throw Error();
+  // A repost can keep the reposter's ID and username in the envelope.
+  // The signature after the paragraph identifies who actually wrote it.
+  const signature = body.parentElement
+    ?.querySelector(":scope > a:last-child")
+    ?.getAttribute("href");
+  const signer = signature
+    ?.split(/[?#]/)[0]
+    .replace(/^https:\/\/twitter\.com\//, "https://x.com/");
+  if (signer?.toLowerCase() !== canonical) throw Error();
   const chunks: Chunk[] = [];
   for (const node of body.childNodes) {
     if (node.nodeType === Node.TEXT_NODE)
@@ -578,7 +587,21 @@ export function Body({
   return (
     <>
       {showNative && (
-        <div className={"nativeSheet " + status}>{near && widget}</div>
+        <div className={"nativeSheet " + status}>
+          {status === "loading" && (
+            <div className="postPending" aria-hidden="true" inert>
+              {byline}
+              {full ? (
+                <p lang={active ? lang : p.lang}>
+                  {(active ? translation! : source).map((c) => c.text).join("")}
+                </p>
+              ) : (
+                <div className="loadingLines" />
+              )}
+            </div>
+          )}
+          {near && widget}
+        </div>
       )}
       {paper && (
         <div className="postPaper">

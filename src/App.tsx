@@ -210,17 +210,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           "#" + next.split("/").slice(0, 2).join("/")
       )
         return;
-      if (next.startsWith("person/") && next.split("/").length > 2) {
-        requestAnimationFrame(() =>
-          document
-            .querySelector(
-              matchMedia("(min-width: 980px)").matches
-                ? ".profileLayout"
-                : ".tabs",
-            )
-            ?.scrollIntoView({ block: "start" }),
-        );
-      } else if (next.startsWith("read/") && next.split("/").length > 2) {
+      if (next.startsWith("read/") && next.split("/").length > 2) {
         requestAnimationFrame(() =>
           document.querySelector(".video")?.scrollIntoView({ block: "start" }),
         );
@@ -672,7 +662,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
-        <div className="profileLayout">
+        <div
+          className={"profileLayout" + (tab === "10" ? " readingPosts" : "")}
+        >
           <div className="profileSide">
             <div className="profile">
               <div className="portrait">
@@ -685,6 +677,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                   {p.name} {bookmark(p.id)}
                 </h1>
                 <b>{p.role}</b>
+              </div>
+              <div className="profileIntro">
                 <p>{p.bio}</p>
 
                 <div className="bioLinks">
@@ -1097,6 +1091,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {page === "original" && original && (
           <div style={styleFor(original.person)}>
             <ArchiveReader
+              key={original.id}
               entry={original}
               p={experts.find((p) => p.id === original.person)!}
               lang={lang}

@@ -113,3 +113,7 @@ Mỗi hồ sơ có `#person/{id}/10`. Khi mở tab, trang lấy `posts/{id}/inde
 - `scripts/posts.mjs` nối thêm bài viết đã biết ngày từ Learn và loại bỏ liên kết trùng. `data/post-titles.json` chỉ dịch tiêu đề nếu bản nguồn vẫn khớp. Các nhánh thu thập đưa ứng viên vào artifact riêng của workflow, mọi thay đổi dữ liệu xuất bản đi qua PR.
 
 Mỗi mục có `person`, `url`, `date`, `lang` và đúng một trường nội dung. `text` là nguyên văn bài ngắn. `preview` là trích đoạn. `title` ghi chủ đề hoặc tên tài liệu. `translations` chỉ dịch phần hiện có. Duy trì nhãn, đích của từng liên kết trong `links` và xuống dòng. Đừng trích chủ đề như lời tác giả. Phương tiện nhúng chỉ tải sau thao tác mở. Trang có thể cần đăng nhập hoặc bài có thể bị gỡ. Đây là danh mục nguồn công khai đã tìm thấy, không bảo đảm toàn bộ lịch sử tài khoản.
+
+### Video phỏng vấn và phim về nhân vật
+
+Lệnh `python tools/video_queue.py --third-party` bổ sung các đường dẫn YouTube được chia sẻ trên Hacker News vào hàng chờ. Workflow hằng ngày kiểm tra tối đa 100 bài chia sẻ mới khớp với tên của mỗi người, gộp theo người và mã video. Lỗi từng truy vấn nằm trong `errors` của tệp kết quả. Các dòng `verify_identity` chưa đủ điều kiện xuất bản. Một kênh khác có thể ghi hình người nói hoặc làm phóng sự về họ. Xác minh người nói hoặc chủ đề chính bằng nguồn phát hành, phân vai theo [hướng dẫn biên tập](../.agents/skills/experz-study/SKILL.md), rồi gửi qua PR. Đừng gán lời bình của nhà sản xuất cho nhân vật.

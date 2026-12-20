@@ -472,6 +472,7 @@ export function Story({
   expert,
   rank,
   feature = false,
+  profile = false,
   hits = [],
 }: {
   item: Activity;
@@ -480,10 +481,21 @@ export function Story({
   expert: Person;
   rank?: number;
   feature?: boolean;
+  profile?: boolean;
   hits?: Activity["study"]["chapters"];
 }) {
   const hit = hits.length === 1 ? hits[0] : undefined;
   const href = "#read/" + item.id + (hit ? "/" + hit.time : "");
+  const action = (
+    <CopyAgent
+      lang={lang}
+      base={base}
+      person={expert}
+      activity={item}
+      chapter={hit}
+      compact
+    />
+  );
   const w = words(lang),
     Tag = icon[item.kind],
     stat = item.metrics;
@@ -510,8 +522,9 @@ export function Story({
       </a>
       <div className="storyText">
         <div className="byline">
-          <a href={"#person/" + item.person}>{expert.name}</a>
+          {!profile && <a href={"#person/" + item.person}>{expert.name}</a>}
           <time>{item.date ? dateText(item.date, lang) : w.undated}</time>
+          {profile && action}
         </div>
         <a className="headline" href={href}>
           <h3 title={item.title}>
@@ -520,32 +533,34 @@ export function Story({
           <ChevronRight size={16} />
         </a>
         <p>{item.note}</p>
-        <div className="origin">
-          {stat && (
-            <a
-              href={stat.site === "HN" ? stat.reference : "#read/" + item.id}
-              target={stat.site === "HN" ? "_blank" : undefined}
-              rel="noreferrer"
-              title={stat.site + " · " + stat.measured}
-            >
-              {stat.site === "HN" ? (
-                <MessageSquareText size={14} />
-              ) : (
-                <Eye size={14} />
-              )}
-              {(stat.points ?? stat.views ?? 0).toLocaleString(lang)}{" "}
-              {stat.site === "HN" ? "HN" : w.views}{" "}
-              <time>· {dateText(stat.measured, lang)}</time>
-            </a>
-          )}
-          {!feature && (
-            <span>
-              {item.study.chapters.length
-                ? depthLabel(lang, item.study.chapters.length)
-                : item.locator}
-            </span>
-          )}
-        </div>
+        {(!profile || stat || item.study.chapters.length > 0) && (
+          <div className="origin">
+            {stat && (
+              <a
+                href={stat.site === "HN" ? stat.reference : "#read/" + item.id}
+                target={stat.site === "HN" ? "_blank" : undefined}
+                rel="noreferrer"
+                title={stat.site + " · " + stat.measured}
+              >
+                {stat.site === "HN" ? (
+                  <MessageSquareText size={14} />
+                ) : (
+                  <Eye size={14} />
+                )}
+                {(stat.points ?? stat.views ?? 0).toLocaleString(lang)}{" "}
+                {stat.site === "HN" ? "HN" : w.views}{" "}
+                <time>· {dateText(stat.measured, lang)}</time>
+              </a>
+            )}
+            {!feature && (!profile || item.study.chapters.length > 0) && (
+              <span>
+                {item.study.chapters.length
+                  ? depthLabel(lang, item.study.chapters.length)
+                  : item.locator}
+              </span>
+            )}
+          </div>
+        )}
         {!!hits.length && (
           <div className="chapterResults" lang="vi">
             {hits.map((c) => (
@@ -556,20 +571,15 @@ export function Story({
             ))}
           </div>
         )}
-        <div className="storyActions">
-          <a href={href}>
-            {strings(lang).read}
-            <ChevronRight size={15} />
-          </a>
-          <CopyAgent
-            lang={lang}
-            base={base}
-            person={expert}
-            activity={item}
-            chapter={hit}
-            compact
-          />
-        </div>
+        {!profile && (
+          <div className="storyActions">
+            <a href={href}>
+              {strings(lang).read}
+              <ChevronRight size={15} />
+            </a>
+            {action}
+          </div>
+        )}
       </div>
     </article>
   );
@@ -740,7 +750,7 @@ export function News({
     );
   }
   return (
-    <section>
+    <section className={feed ? "feedScreen" : "rankingScreen"}>
       <div className="sectionTitle">
         <h1>{t.news}</h1>
         <a href={base + (feed ? "bulletin.xml" : "activity.xml")}>
@@ -765,8 +775,10 @@ export function News({
                 <Newspaper size={16} />
               ) : k === "all" ? (
                 <CalendarDays size={16} />
-              ) : (
+              ) : k === "HN" ? (
                 <Flame size={16} />
+              ) : (
+                <Brand name={k} />
               )}
               {v}
             </button>
@@ -816,13 +828,17 @@ export function News({
         (fallback ?? (
           <div className="newsroom">
             <div className="dailyFeed">
-              <div className="feedSummary" role="status">
+              <div
+                className="feedSummary"
+                role="status"
+                hidden={!!stream.length}
+              >
                 {!stream.length && rows[0] && (
                   <span>
                     {copy[1]} · <b>{dateText(rows[0].date, lang)}</b>
                   </span>
                 )}
-                <span>{copy[4]}</span>
+                {!stream.length && <span>{copy[4]}</span>}
               </div>
               {!stream.length && (
                 <div className="nothing">
@@ -870,6 +886,7 @@ export function News({
             </div>
             <aside className="latestByAuthor">
               <h2>{copy[1]}</h2>
+              <p>{copy[4]}</p>
               {experts
                 .map((p) => ({ p, last: all.find((a) => a.person === p.id) }))
                 .sort((a, b) =>

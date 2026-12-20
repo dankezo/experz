@@ -18,6 +18,12 @@ class PostSources(unittest.TestCase):
         self.assertFalse(STATUS.fullmatch("https://example.org/poteto/status/2097732320606507506"))
         self.assertEqual(STATUS.fullmatch("https://twitter.com/poteto/status/2097732320606507506?s=20")[1], "poteto")
 
+    def test_repost_signature_is_not_the_account_in_the_envelope(self):
+        parser = Body()
+        parser.feed('<blockquote><p lang="en">Post</p> &mdash; Original '
+                    '<a href="https://x.com/original/status/2134040401988227159?ref_src=twsrc">Date</a></blockquote>')
+        self.assertEqual(parser.signature.groups(), ("original", "2134040401988227159"))
+
     def test_subject_indexes_do_not_confuse_other_authors(self):
         html = '<li><strong>Linux 7.0</strong>\n<ul><li><a name="07399" href="07399.html">Linus Torvalds</a><em>(Sun Apr 12 2026 - 17:06:55 EST)</em></ul>'
         self.assertEqual(list(linux_posts("2604.1", html))[0]["date"], "2026-04-12")

@@ -66,10 +66,8 @@ try {
     r.fulfill({
       json: {
         url: "https://x.com/poteto/status/2133398629218210138",
-        author_url: wrongAuthor
-          ? "https://x.com/different"
-          : "https://x.com/poteto",
-        html: '<blockquote class="twitter-tweet"><p lang="en">Line one<br><br>Line two <a href="https://example.org/post">link</a></p></blockquote>',
+        author_url: "https://x.com/poteto",
+        html: `<blockquote class="twitter-tweet"><p lang="en">Line one<br><br>Line two <a href="https://example.org/post">link</a></p> &mdash; <a href="https://x.com/${wrongAuthor ? "different" : "poteto"}/status/2133398629218210138?ref_src=twsrc">Date</a></blockquote>`,
       },
     }),
   );
@@ -191,6 +189,35 @@ try {
       );
     }
   }
+  // A documentary belongs in Video, never in first-person talks.
+  await page.goto(base + "#person/matt-deitke");
+  await page.locator(".quickFilms").click();
+  const profileVideo = page.locator(
+    '.filmLink[href="#original/deitke-knowvia-profile"]',
+  );
+  await profileVideo.waitFor();
+  assert.match(await profileVideo.innerText(), /The Knowvia/);
+  await profileVideo.click();
+  await page.locator(".videoDetail iframe").waitFor();
+  assert.match(
+    await page.locator(".videoDetail .studyLabel").innerText(),
+    /Phim về nhân vật/,
+  );
+  await page.locator(".videoDetail .playBar button").nth(1).click();
+  await page.locator('iframe[src*="u24r4tkr4Zg?start=222&"]').waitFor();
+  await page.locator(".videoDetail .studyTop a").click();
+  await profileVideo.waitFor();
+  assert.equal(
+    await page.locator(".libraryTools select").inputValue(),
+    "video",
+  );
+  await page.locator(".libraryTools select").selectOption("talk");
+  assert.equal(
+    await page
+      .locator('.library a[href="#original/deitke-knowvia-profile"]')
+      .count(),
+    0,
+  );
   // Use fixed post dates so the archive switch is testable after any release.
   const requests = [];
   const feedURL = base + "posts/lauren-tan/";

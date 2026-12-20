@@ -82,6 +82,12 @@ const colors: Record<string, string> = {
 };
 export function Brand({ name }: { name: string }) {
   const paths: Record<string, ReactNode> = {
+    YouTube: (
+      <path
+        fillRule="evenodd"
+        d="M4 4h16q4 0 4 8t-4 8H4q-4 0-4-8t4-8Zm5 4v8l7-4Z"
+      />
+    ),
     X: (
       <path
         d="M2 2h6.2l5 6.7L19 2h2.4l-7 8.2L22.8 22h-6.4l-5.6-7.7L4.1 22H1.6l8-9.2ZM5.4 3.8l12 16.4h2L7.3 3.8Z"

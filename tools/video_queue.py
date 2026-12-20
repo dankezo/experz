@@ -1,7 +1,8 @@
 """Reconcile published notes, the incremental watchlist and private transcript reviews."""
 
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlsplit, urlencode
+from urllib.request import Request, urlopen
 import argparse
 import json
 import re
@@ -31,6 +32,40 @@ def video_id(url):
     else:
         return None
     return key if re.fullmatch(r"[-a-zA-Z_0-9]{11}", key) else None
+
+
+def third_party(rows, people, search):
+    """Only propose public videos for editorial review. A title match proves no role."""
+    known = {(row["person"], row["video"]) for row in rows}
+    errors = []
+    for p in people:
+        name = p["name"]
+        try:
+            hits = search(name)
+        except (OSError, ValueError, KeyError) as e:
+            errors.append({"person": p["id"], "error": str(e)[:160]})
+            continue
+        for hit in hits:
+            title = hit.get("title") or ""
+            vid = video_id(hit.get("url") or "")
+            key = (p["id"], vid)
+            if not vid or key in known or not re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", title, re.I):
+                continue
+            known.add(key)
+            rows.append(dict(person=p["id"], video=vid, title=title[:240],
+                             url="https://www.youtube.com/watch?v=" + vid,
+                             via="https://news.ycombinator.com/item?id=" + str(hit["objectID"]),
+                             status="verify_identity", chapter_notes=0, lessons=[]))
+    return errors
+
+
+def search_videos(name):
+    query = urlencode({"query": name, "tags": "story", "restrictSearchableAttributes": "title",
+                       "hitsPerPage": 100})
+    req = Request("https://hn.algolia.com/api/v1/search_by_date?" + query,
+                  headers={"User-Agent": "ExperzBot/1.0"})
+    with urlopen(req, timeout=8) as r:
+        return json.loads(r.read(4000000))["hits"]
 
 
 def reconcile(state, person=None):
@@ -72,6 +107,7 @@ def reconcile(state, person=None):
                 url=item["url"],
                 title=item["title"],
                 source_id=item["id"],
+                recording=item.get("recording", {}),
                 status="find_transcript",
             )
     for identity in state.get("seen", {}):
@@ -119,6 +155,7 @@ if __name__ == "__main__":
     parser.add_argument("--state", type=Path, default=ROOT / ".experz/state.json")
     parser.add_argument("--out", type=Path, default=ROOT / ".experz/video-queue.json")
     parser.add_argument("--person")
+    parser.add_argument("--third-party", action="store_true", help="Queue independent video leads from public HN submissions")
     args = parser.parse_args()
     state = read_json(args.state) if args.state.exists() else {}
     archives = args.state.parent / "archives.json"
@@ -127,7 +164,11 @@ if __name__ == "__main__":
             if row["kind"] == "video":
                 state.setdefault("seen", {})[row["person"] + "|" + row["url"]] = True
     rows = reconcile(state, args.person)
-    save(args.out, {"items": rows})
+    errors = []
+    if args.third_party:
+        people = read_json(ROOT / "data/people.json")
+        errors = third_party(rows, [p for p in people if not args.person or p["id"] == args.person], search_videos)
+    save(args.out, {"items": rows, "errors": errors})
     sys.stdout.reconfigure(encoding="utf-8")
     print(
         json.dumps(
