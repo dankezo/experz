@@ -5,13 +5,13 @@
     "date": "2026-12-19",
     "lang": "en",
     "translations": {
-      "vi": "Giới hạn sử dụng Grok Bot và dữ liệu huấn luyện",
-      "zh": "Grok Bot 使用限制与训练数据",
-      "es": "Límites de uso de Grok Bot y datos de entrenamiento",
-      "fr": "Limites d’utilisation de Grok Bot et données d’entraînement",
-      "ru": "Ограничения Grok Bot и данные для обучения"
+      "vi": "Về giới hạn sử dụng Grok Bot, nguyên tắc của chúng tôi là hoặc doanh thu phải đủ để ít nhất hòa vốn, hoặc người dùng phải cho phép dùng dữ liệu đó để huấn luyện Grok.\n\nNếu vừa lỗ VỪA không thể huấn luyện thêm để Grok tốt hơn, rõ ràng chúng tôi không thể duy trì tình trạng đó lâu dài.",
+      "zh": "关于 Grok Bot 的使用限制，我们遵循的原则是，要么收入至少足以覆盖成本，要么用户必须允许 Grok 使用这些数据进行训练。\n\n既亏钱，又无法通过训练让 Grok 变得更好，显然是不可持续的。",
+      "fr": "Pour les limites d’utilisation de Grok Bot, nous appliquons le principe suivant. Soit les revenus couvrent au moins les coûts, soit l’utilisateur doit autoriser Grok à s’entraîner sur ces données.\n\nPerdre de l’argent ET ne pas pouvoir entraîner Grok pour l’améliorer, c’est évidemment intenable à long terme.",
+      "es": "En cuanto a los límites de uso de Grok Bot, nos regimos por el principio de que los ingresos deben cubrir al menos los costes o el usuario debe permitir que Grok se entrene con los datos.\n\nPerder dinero Y al mismo tiempo no poder entrenar a Grok para mejorarlo es, evidentemente, insostenible.",
+      "ru": "Что касается лимитов использования Grok Bot, мы придерживаемся такого принципа. Либо выручка должна как минимум покрывать расходы, либо пользователь должен разрешить Grok обучаться на этих данных.\n\nОчевидно, что долго нести убытки И при этом не иметь возможности обучать Grok, чтобы сделать его лучше, невозможно."
     },
-    "title": "Grok Bot usage limits and training data"
+    "text": "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data.\n\nBoth losing money AND not being able to train to make Grok better is obviously unsustainable."
   },
   {
     "person": "alexandr-wang",

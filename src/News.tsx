@@ -593,7 +593,7 @@ export function ranked(
 function highlights(bulletin: Bulletin, items: Activity[]) {
   if (bulletin.pending) return [];
   const authors = new Set<string>();
-  return digest(bulletin, items)
+  return digest(bulletin, items, true)
     .filter(
       (a) =>
         recentDate(a.date, 30, bulletin.today) &&
@@ -625,7 +625,7 @@ export function News({
   const find = (item: { person: string }) =>
     experts.find((p) => p.id === item.person)!;
   const feed = channel === "feed";
-  const all = digest(bulletin, items).filter((a) => find(a));
+  const all = digest(bulletin, items, true).filter((a) => find(a));
   const featured = all.find((a) => a.href === "#news/" + focus);
   const rows = all.filter(
     (a) =>
@@ -643,7 +643,7 @@ export function News({
   ].sort();
   usePostPosition(!preview && !bulletin.pending);
   if (preview) {
-    const top = highlights(bulletin, items).slice(0, 3);
+    const top = highlights(bulletin, items).slice(0, 4);
     if (!top.length) return null;
     return (
       <section className="frontNews">
@@ -657,32 +657,50 @@ export function News({
             <ArrowRight size={16} />
           </a>
         </div>
-        <div className="dispatchGrid">
-          {top.map((a) => (
-            <a
-              key={a.href}
-              className="dispatchCard"
-              href={a.href}
-              style={ink(a.post?.platform || "Blog")}
-            >
-              <div>
-                <img
-                  src={base + "art/" + a.person + ".webp"}
-                  alt=""
-                  width="38"
-                  height="38"
-                />
-                <b>{find(a).name}</b>
-                <Brand name={a.post?.platform || "Blog"} />
-              </div>
-              <strong>{description(a, lang)}</strong>
-              <small>
-                {a.post?.platform || w[a.story!.kind]} ·{" "}
-                <time>{dateText(a.date, lang)}</time>
-                <ArrowRight size={15} />
-              </small>
-            </a>
-          ))}
+        <div className="frontBulletin">
+          {top[0].post ? (
+            <PostCard
+              base={base}
+              p={top[0].post}
+              person={find(top[0])}
+              lang={lang}
+            />
+          ) : (
+            <Story
+              item={top[0].story!}
+              expert={find(top[0])}
+              lang={lang}
+              base={base}
+              feature
+            />
+          )}
+          <div className="dispatchGrid">
+            {top.slice(1).map((a) => (
+              <a
+                key={a.href}
+                className="dispatchCard"
+                href={a.href}
+                style={ink(a.post?.platform || "Blog")}
+              >
+                <div>
+                  <img
+                    src={base + "art/" + a.person + ".webp"}
+                    alt=""
+                    width="38"
+                    height="38"
+                  />
+                  <b>{find(a).name}</b>
+                  <Brand name={a.post?.platform || "Blog"} />
+                </div>
+                <strong>{description(a, lang)}</strong>
+                <small>
+                  {a.post?.platform || w[a.story!.kind]} ·{" "}
+                  <time>{dateText(a.date, lang)}</time>
+                  <ArrowRight size={15} />
+                </small>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
     );
@@ -713,7 +731,7 @@ export function News({
               p={featured.post}
               lang={lang}
               person={find(featured)}
-              autoEmbed
+              base={base}
             />
           ) : (
             <div className="nothing">{t.noResults}</div>
@@ -799,7 +817,7 @@ export function News({
           <div className="newsroom">
             <div className="dailyFeed">
               <div className="feedSummary" role="status">
-                {rows[0] && (
+                {!stream.length && rows[0] && (
                   <span>
                     {copy[1]} · <b>{dateText(rows[0].date, lang)}</b>
                   </span>
@@ -832,7 +850,7 @@ export function News({
                       p={a.post}
                       lang={lang}
                       person={find(a)}
-                      autoEmbed={i === 0}
+                      base={base}
                     />
                   ) : (
                     <Story

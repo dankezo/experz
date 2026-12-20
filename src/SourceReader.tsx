@@ -95,8 +95,10 @@ export function SourceReader({
   lang,
   title,
   hasNotes = true,
+  preferTranslation = false,
 }: {
   hasNotes?: boolean;
+  preferTranslation?: boolean;
   url: string;
   lang: Lang;
   title: string;
@@ -128,6 +130,7 @@ export function SourceReader({
         if (!job.signal.aborted) {
           setBody(text);
           setEdition(edition);
+          if (preferTranslation && edition?.text) toggle(true);
         }
       })
       .catch(() => {
@@ -137,7 +140,7 @@ export function SourceReader({
       job.abort();
       task.current?.abort();
     };
-  }, [url, lang]);
+  }, [url, lang, preferTranslation]);
   async function local() {
     if (!api || !root.current || busy) return;
 

@@ -1,5 +1,11 @@
 import { useListField, usePostPosition, useResultLimit } from "./visit";
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import {
   ArrowUpRight,
   Archive,
@@ -341,13 +347,13 @@ export function Posts({
         </div>
       ) : (
         <>
-          {hits.slice(0, limit).map((p, i) => (
+          {hits.slice(0, limit).map((p) => (
             <PostCard
               key={network + p.url}
               p={p}
               lang={lang}
               person={person}
-              autoEmbed={i === 0}
+              base={base}
             />
           ))}
           {hits.length > limit ? (
@@ -366,58 +372,90 @@ export function PostCard({
   p,
   lang,
   person,
-  autoEmbed = false,
+  base,
 }: {
   p: Post;
   lang: Lang;
   person: Person;
-  autoEmbed?: boolean;
+  base: string;
 }) {
   const t = strings(lang);
+  const host = new URL(p.url),
+    parts = host.pathname.split("/");
+  const handle =
+    p.platform === "X"
+      ? "@" + parts[1]
+      : p.platform === "Bluesky"
+        ? "@" + parts[2]
+        : p.platform === "Threads"
+          ? parts[1]
+          : p.platform === "GitHub" && parts[3] === "pull"
+            ? parts.slice(1, 3).join("/") + " #" + parts[4]
+            : p.platform === "Blog"
+              ? host.hostname.replace(/^www\./, "")
+              : p.platform;
+  const ref = useRef<HTMLElement>(null);
+  const [near, activate] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || near) return;
+    if (!("IntersectionObserver" in window)) {
+      activate(true);
+      return;
+    }
+    const watch = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          activate(true);
+          watch.disconnect();
+        }
+      },
+      { rootMargin: "480px 0px" },
+    );
+    watch.observe(el);
+    return () => watch.disconnect();
+  }, [near]);
+  const byline = (
+    <div className="postByline">
+      <a className="postAuthor" href={"#person/" + person.id + "/10"}>
+        <img
+          src={base + "art/" + person.id + ".webp"}
+          alt=""
+          width="46"
+          height="46"
+          loading="lazy"
+        />
+        <span>
+          <b>{person.name}</b>
+          <small>{handle}</small>
+        </span>
+      </a>
+      <a
+        className="postPlatform"
+        href={p.url}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={t.original + " · " + p.platform}
+      >
+        <Brand name={p.platform} />
+      </a>
+    </div>
+  );
   return (
     <article
+      ref={ref}
       className="postCard"
       data-platform={p.platform}
       data-version={p.version}
       style={ink(p.platform)}
-      key={p.url}
     >
-      <div className="postByline">
-        <span className="brandIcon">
-          <Brand name={p.platform} />
-        </span>
-        <div>
-          <a className="postAuthor" href={"#person/" + person.id + "/10"}>
-            {person.name}
-          </a>
-          <span>
-            {p.platform === "Blog"
-              ? new URL(p.url).hostname.replace(/^www\./, "")
-              : p.platform === "GitHub" && p.url.includes("/pull/")
-                ? new URL(p.url).pathname.split("/").slice(1, 3).join("/") +
-                  " #" +
-                  p.url.split("/").at(-1)
-                : p.platform}
-          </span>
-        </div>
-        <a
-          href={p.url}
-          target="_blank"
-          rel="noreferrer"
-          aria-label={t.original + " · " + p.platform + " · " + p.date}
-        >
-          <time dateTime={p.date}>
-            {new Date(p.date).toLocaleDateString(lang, {
-              day: "numeric",
-              month: "short",
-              year: "numeric",
-              timeZone: "UTC",
-            })}
-          </time>
-          <ArrowUpRight size={16} />
-        </a>
-      </div>
-      <Body p={p} lang={lang} autoEmbed={autoEmbed} />
+      <Body
+        key={p.version + lang}
+        p={p}
+        lang={lang}
+        byline={byline}
+        near={near}
+      />
     </article>
   );
 }

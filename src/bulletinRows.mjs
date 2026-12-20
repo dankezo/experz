@@ -1,5 +1,20 @@
+export function localDay(d = new Date()) {
+  const pad = (n) => String(n).padStart(2, "0");
+  return [d.getFullYear(), pad(d.getMonth() + 1), pad(d.getDate())].join("-");
+}
+
+// X Snowflake IDs encode milliseconds. Only localize if the source's UTC day agrees.
+export function displayDay(post) {
+  const id =
+    post.platform === "X" &&
+    /\/status\/(\d{15,20})(?:[/?#]|$)/.exec(post.url)?.[1];
+  if (!id) return post.date;
+  const d = new Date(Number(BigInt(id) >> 22n) + 1288834974657);
+  return d.toISOString().slice(0, 10) === post.date ? localDay(d) : post.date;
+}
+
 /**
- * Inclusive calendar days ending at UTC today. A zero window means all past dates.
+ * Inclusive calendar days ending at today. A zero window means all past dates.
  * @param {string|null} date
  * @param {number} days
  * @param {string} today
@@ -13,17 +28,18 @@ export const recentDate = (date, days, today) =>
  * @param {import('./News').Activity[]} stories
  * @returns {import('./bulletin').Entry[]}
  */
-export function digest(data, stories) {
+export function digest(data, stories, local = false) {
   const byId = new Map(stories.map((a) => ["#read/" + a.id, a]));
   const seen = new Set();
   const entries = [];
   for (const post of data.items) {
-    if (!recentDate(post.date, 365, data.today) || seen.has(post.url)) continue;
+    const date = local ? displayDay(post) : post.date;
+    if (!recentDate(date, 365, data.today) || seen.has(post.url)) continue;
     const story = byId.get(post.reader || "");
     seen.add(post.url);
     if (story) seen.add(story.url);
     entries.push({
-      date: post.date,
+      date,
       person: post.person,
       post,
       story,

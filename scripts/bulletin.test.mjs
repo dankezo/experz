@@ -50,3 +50,20 @@ test("bulletin merges shared posts and studies, skips old and future items and k
   );
   assert.equal(entries[1].story, study);
 });
+
+test("X cards and day groups agree with the local widget, while exports keep UTC", () => {
+  const post = {
+    platform: "X",
+    url: "https://x.com/elonmusk/status/2134430783687499789",
+    date: "2026-12-19",
+  };
+  const data = { today, items: [post] };
+  const local = new Date("2026-12-19T23:28:49.294Z");
+  assert.equal(digest(data, [])[0].date, post.date);
+  assert.equal(digest(data, [], true)[0].date, "2026-12-" + local.getDate());
+  const archive = { ...post, date: "2021-04-04" };
+  assert.equal(
+    digest({ today: archive.date, items: [archive] }, [], true)[0].date,
+    archive.date,
+  );
+});

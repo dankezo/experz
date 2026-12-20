@@ -61,6 +61,29 @@ try {
       body: `<script>parent.postMessage({"twttr.embed":{method:"twttr.private.resize",params:[{height:656}]}}, "*")</script>`,
     }),
   );
+  let wrongAuthor = true;
+  await page.route("https://publish.x.com/oembed**", (r) =>
+    r.fulfill({
+      json: {
+        url: "https://x.com/poteto/status/2133398629218210138",
+        author_url: wrongAuthor
+          ? "https://x.com/different"
+          : "https://x.com/poteto",
+        html: '<blockquote class="twitter-tweet"><p lang="en">Line one<br><br>Line two <a href="https://example.org/post">link</a></p></blockquote>',
+      },
+    }),
+  );
+  await page.route("https://public.api.bsky.app/**", (r) =>
+    r.fulfill({ json: { posts: [] } }),
+  );
+  for (const host of [
+    "www.facebook.com",
+    "www.threads.com",
+    "www.instagram.com",
+  ])
+    await page.route("https://" + host + "/**", (r) =>
+      r.fulfill({ contentType: "text/html", body: "ok" }),
+    );
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -206,21 +229,12 @@ try {
   });
   await page.goto(base + "#person/lauren-tan/10");
   const card = page.locator(".postCard").first();
-  const text = card.locator(".postText");
-  assert.equal(await text.textContent(), sample.translations.vi);
-  assert.match(
-    await card.locator(".postActions button").first().innerText(),
-    /Bản gốc · EN/,
-  );
-  const target = await text.locator("a").getAttribute("href");
-  assert.equal(target, "https://t.co/UeV4pJ4NFx");
-  await card.locator(".postActions button").first().click();
-  assert.equal(await text.textContent(), sample.text);
-  assert.equal(await text.locator("a").getAttribute("href"), target);
-  await page.locator(".postCard button[aria-expanded]").nth(1).click();
-  await page.waitForFunction(
-    () => document.querySelectorAll(".nativeX")[1]?.clientHeight === 656,
-  );
+  await card.locator(".nativeSheet.ready .nativeX").waitFor();
+  assert.equal(await card.locator(".postPaper").count(), 0);
+  const next = page.locator(".postCard").nth(1);
+  await next.scrollIntoViewIfNeeded();
+  await next.locator(".nativeSheet.ready .nativeX").waitFor();
+  assert.equal(await next.locator(".postText").count(), 0);
   await page.evaluate(() =>
     window.postMessage(
       {
@@ -237,13 +251,37 @@ try {
       new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
   );
   assert.equal(
-    await page
-      .locator(".nativeX")
-      .nth(1)
-      .evaluate((el) => el.clientHeight),
+    await next.locator(".nativeX").evaluate((el) => el.clientHeight),
     656,
   );
-  await page.locator(".postCard button[aria-expanded]").nth(1).click();
+  await card.locator(".readTranslation").click();
+  await card.locator(".postPaper").waitFor();
+  assert.ok(
+    (await card.locator(".postAuthor img").getAttribute("src")).endsWith(
+      "art/lauren-tan.webp",
+    ),
+  );
+  const text = card.locator(".postText");
+  assert.equal(await text.textContent(), sample.translations.vi);
+  const target = await text.locator("a").getAttribute("href");
+  assert.equal(target, "https://t.co/UeV4pJ4NFx");
+  await card.locator(".readTranslation").click();
+  assert.equal(await text.textContent(), sample.text);
+  assert.equal(await text.locator("a").getAttribute("href"), target);
+  await next.locator(".postActions button").first().click();
+  await next.locator('small[role="status"]').waitFor();
+  assert.equal(await next.locator(".postText").count(), 0);
+  wrongAuthor = false;
+  await next.locator(".postActions button").first().click();
+  await next.locator(".postText").waitFor();
+  assert.equal(
+    await next.locator(".postText").textContent(),
+    "Line one\n\nLine two link",
+  );
+  assert.equal(
+    await next.locator(".postText a").getAttribute("href"),
+    "https://example.org/post",
+  );
   assert.deepEqual(requests, ["index.json"]);
   await page.locator(".olderPosts select").selectOption("2021");
   await card.locator('time[datetime="2021-04-04"]').waitFor();

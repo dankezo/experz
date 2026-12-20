@@ -551,63 +551,197 @@ main.person {
   color: inherit;
 }
 .postCard {
-  border-radius: 17px;
-  border: 1px solid #393f60;
-  background: linear-gradient(
-    115deg,
-    color-mix(in srgb, var(--brand) 4%, #1a1e36),
-    #1a1d34 62%
-  );
-  margin-bottom: 14px;
-  padding: 20px 24px;
+  margin: 0 0 20px;
+  min-width: 0;
+  width: 100%;
   overflow-wrap: anywhere;
-  box-shadow: 0 8px 22px #10102620;
+  --accent: var(--brand);
 }
-.postCard:hover {
-  border-color: color-mix(in srgb, var(--brand) 37%, #262942);
+.postPaper {
+  background: linear-gradient(
+    125deg,
+    color-mix(in srgb, var(--brand) 5%, #191d33),
+    #171b31
+  );
+  border-radius: 18px;
+  border: 1px solid #3a415c;
+  padding: 19px 22px 12px;
 }
-.brandIcon {
-  width: 40px;
-  aspect-ratio: 1;
-  flex: none;
+.postPaper:hover {
+  border-color: color-mix(in srgb, var(--brand) 40%, #30344e);
+}
+.postByline {
+  justify-content: space-between;
+}
+.postByline .postAuthor {
+  display: flex;
+  min-width: 0;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+}
+.postAuthor img {
+  display: block;
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  object-position: 50% 34%;
+  image-rendering: pixelated;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #ffffff30;
+}
+.postAuthor span {
   display: grid;
-  place-items: center;
-  color: var(--brand);
-  background: color-mix(in srgb, var(--brand) 13%, #181b33);
-  border: 1px solid color-mix(in srgb, var(--brand) 18%, #191e35);
-  border-radius: 12px;
-}
-.brandIcon svg {
-  height: 21px;
-  width: 21px;
-}
-.postByline div {
-  display: grid;
-  gap: 3px;
-  font-size: 15px;
+  gap: 2px;
   min-width: 0;
 }
-.postByline div span {
-  font-size: 12px;
+.postAuthor b {
+  font-size: 17px;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: #fafbff;
+}
+.postAuthor small {
+  font-size: 14px;
+  color: #acb7d1;
+  line-height: 1.4;
+}
+.postAuthor:hover b,
+.postPlatform:hover {
   color: var(--brand);
 }
-.postByline a {
-  margin-left: auto;
-  font-size: 13px;
-  color: #bbbfd7;
-  flex-shrink: 0;
-  min-height: 40px;
+.postPlatform {
+  color: #e5ebff;
+  align-self: flex-start;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
 }
-.postByline a:hover,
-.postActions a:hover,
-.postActions button:hover {
-  color: var(--brand);
+.postPlatform svg {
+  width: 24px;
+  height: 24px;
 }
 .postStamp {
-  color: #adb4d5;
+  color: var(--brand);
   font-size: 12px;
-  font-weight: 500;
-  margin: 16px 0 6px;
+  font-weight: 550;
+  margin: 16px 0 7px;
+}
+.postFoot {
+  margin-top: 12px;
+  border-top: 1px solid #ffffff1c;
+  padding-top: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: #b7c1d9;
+}
+.postFoot button,
+.postFoot a {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  font-size: 13px;
+}
+.postFoot :is(button, a):hover {
+  color: var(--brand);
+}
+.nativeSheet {
+  max-width: 550px;
+  margin-inline: auto;
+}
+.nativeSheet .nativePost {
+  display: block;
+  margin: 0 auto;
+  border-radius: 14px;
+}
+.nativeSheet .fbViewport {
+  margin: 0 auto;
+}
+.nativeSheet.loading {
+  min-height: 244px;
+  background: linear-gradient(105deg, #1f263d, #171b31);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.nativeSheet.loading .mediaLoading {
+  margin: 0;
+}
+.nativeSheet.failed {
+  margin-bottom: 10px;
+}
+.postCard:has(.nativeSheet) {
+  max-width: 550px;
+  margin-inline: auto;
+}
+.postCard .postActions {
+  width: 100%;
+  margin: 6px auto 0;
+  padding: 0 6px;
+  gap: 0 16px;
+}
+.postCard .postActions:empty {
+  display: none;
+}
+.postCard .postActions :is(button, a) {
+  font-size: 13px;
+  min-height: 38px;
+}
+.postCard .postActions .sourceLink {
+  margin-left: auto;
+  color: #a8b6d0;
+  font-variant-numeric: tabular-nums;
+}
+.postCard .postActions .readTranslation {
+  color: var(--lime);
+}
+.postCard .postActions .sourceLink:hover {
+  color: var(--brand);
+}
+.postCard .postActions a[href^="#"] {
+  margin-left: 0;
+  color: #d5def7;
+}
+.postCard .postActions button:disabled {
+  opacity: 0.6;
+}
+.postCard .postPaper .postText {
+  font-weight: 420;
+  line-height: 1.53;
+  font-size: clamp(17px, 1.4vw, 20px);
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .postPaper {
+    padding: 15px 15px 9px;
+  }
+  .postByline .postAuthor {
+    gap: 10px;
+  }
+  .postAuthor img {
+    width: 40px;
+    height: 40px;
+  }
+  .postAuthor b {
+    font-size: 16px;
+  }
+  .postAuthor small {
+    font-size: 13px;
+  }
+  .postCard .postActions {
+    gap: 0 12px;
+    padding-inline: 2px;
+  }
+  .postCard .postActions :is(button, a),
+  .postFoot :is(button, a) {
+    font-size: 12px;
+  }
 }
 .postText {
   white-space: pre-wrap;
@@ -676,11 +810,6 @@ main.person {
   max-width: 540px;
 }
 @media (max-width: 760px) {
-  .postCard {
-    padding: 15px;
-    border-radius: 14px;
-    margin-bottom: 11px;
-  }
   .postTools .search {
     padding: 0 10px;
     gap: 6px;
@@ -702,24 +831,6 @@ main.person {
   .postFilters button {
     font-size: 12px;
     padding: 5px 9px;
-  }
-  .postByline a {
-    font-size: 11px;
-    gap: 3px;
-  }
-  .postByline div {
-    font-size: 14px;
-  }
-  .brandIcon {
-    width: 34px;
-    border-radius: 10px;
-  }
-  .brandIcon svg {
-    width: 18px;
-    height: 18px;
-  }
-  .postStamp {
-    margin-top: 12px;
   }
   .postActions {
     gap: 2px 12px;
@@ -857,20 +968,6 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
   min-width: 350px;
 }
 
-.postByline a.postAuthor {
-  margin: 0;
-  color: #f5f6ff;
-  font-size: inherit;
-  font-weight: 700;
-  min-height: 0;
-  line-height: 1.35;
-}
-.postByline a.postAuthor:hover {
-  color: var(--brand);
-}
-.postByline div {
-  overflow-wrap: anywhere;
-}
 .postCard .postActions button[aria-expanded] {
   color: var(--brand);
 }
@@ -945,7 +1042,8 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
 }
 .newsroom {
   display: grid;
-  grid-template-columns: minmax(0, 780px) minmax(320px, 1fr);
+  grid-template-columns: minmax(0, 550px) minmax(320px, 385px);
+  justify-content: center;
   gap: clamp(24px, 4vw, 72px);
   margin-top: 24px;
   align-items: start;
@@ -977,7 +1075,7 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
   color: var(--lime);
 }
 .singlePost {
-  max-width: 760px;
+  max-width: 550px;
   margin: 0 auto;
 }
 .singlePost .back {
@@ -1130,4 +1228,62 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
   margin: 10px 0 -12px;
   height: 2px;
   background: linear-gradient(90deg, transparent, var(--lime), transparent);
+}
+
+.frontBulletin {
+  display: grid;
+  grid-template-columns: minmax(0, 550px) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+.frontBulletin .dispatchGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.frontBulletin .dispatchCard {
+  padding: 16px 18px;
+  gap: 9px;
+}
+.frontBulletin .dispatchCard strong {
+  font-size: 16px;
+  line-height: 1.42;
+  -webkit-line-clamp: 2;
+}
+.frontBulletin .dispatchCard img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.frontBulletin .dispatchCard small {
+  font-size: 12px;
+}
+.frontBulletin .postCard {
+  margin-bottom: 0;
+}
+.profileBody .postFeed > .postCard {
+  max-width: 620px;
+  margin-inline: auto;
+}
+.profileBody .postFeed > .postCard:has(.nativeSheet) {
+  max-width: 550px;
+}
+@media (max-width: 940px) {
+  .frontBulletin {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+  .newsroom,
+  .news .rankFilters,
+  .news > .wrap .sectionTitle {
+    max-width: 600px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 760px) {
+  .frontBulletin {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
 }
