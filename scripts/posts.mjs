@@ -7,7 +7,14 @@ const get = (file) =>
   JSON.parse(readFileSync("data/" + file + ".json", "utf8"));
 const people = get("people");
 const editions = get("post-titles");
-const feeds = ["posts-social", "posts-open", "posts-x", "posts-lkml"];
+const feeds = [
+  "posts-social",
+  "posts-open",
+  "posts-refresh",
+  "posts-x",
+  "posts-lkml",
+  "posts-github",
+];
 const langs = new Set(["en", "vi", "fr", "es", "zh", "ru"]);
 const plainLinks = (s) =>
   (s.match(/https?:\/\/[^\s’“”<>"]+/g) ?? []).map((v) =>
@@ -16,6 +23,148 @@ const plainLinks = (s) =>
 function safe(href) {
   const url = new URL(href);
   return url.protocol === "https:" && !url.username && !url.password;
+}
+// A related link in Learn is not necessarily something this person wrote.
+// Keep the review evidence for shared publishers in research/authorship.md.
+const authorSites = new Map([
+  ["www.no.lol", ["lauren-tan", /^\/\d{4}-\d\d-\d\d-.+/]],
+  ["karpathy.github.io", ["andrej-karpathy", /^\/\d{4}\/\d\d\/\d\d\/.+/]],
+  ["karpathy.bearblog.dev", ["andrej-karpathy", /^\/[^/]+\/$/]],
+  ["borischerny.com", ["boris-cherny", /\/\d{4}\/\d\d\/\d\d\/.+\.html$/]],
+  ["hyperbo.la", ["ryan-lopopolo", /^\/w\/[^/]+\/$/]],
+  ["www.tmaker.io", ["tibo-louis-lucas", /^\/blog\/(?!tibo-s-blog\/?$)[^/]+$/]],
+  ["geohot.github.io", ["george-hotz", /^\/blog\/.+\.html$/]],
+  ["antfu.me", ["anthony-fu", /^\/posts\/[^/]+$/]],
+  ["jzhao.xyz", ["jacky-zhao", /^\/posts\/[^/]+$/]],
+  ["jvns.ca", ["julia-evans", /^\/blog\/\d{4}\/\d\d\/\d\d\/.+/]],
+]);
+const signed = new Map([
+  ["https://www.youtube.com/watch?v=8dbshqz1P1c", "bill-gates"],
+  [
+    "https://www.gatesnotes.com/home/home-page-topic/reader/holiday-books-2026",
+    "bill-gates",
+  ],
+  ["https://www.spacex.com/updates#xai-joins-spacex", "elon-musk"],
+  ["https://www.tesla.com/secret-master-plan", "elon-musk"],
+  ["https://www.tesla.com/master-plan-part-deux", "elon-musk"],
+  ["https://react.dev/blog/2025/10/07/react-compiler-1", "lauren-tan"],
+  ["https://openai.com/index/harness-engineering/", "ryan-lopopolo"],
+  ["https://about.fb.com/news/2021/10/founders-letter/", "mark-zuckerberg"],
+  [
+    "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+    "mark-zuckerberg",
+  ],
+  ["https://scale.com/blog/point-cloud-segmentation", "alexandr-wang"],
+  [
+    "https://scale.com/blog/open-source-dataset-for-wintry-conditions",
+    "alexandr-wang",
+  ],
+  ["https://eslint.org/blog/2024/04/eslint-config-inspector/", "anthony-fu"],
+  ...[
+    "nuxt-icon-v1-0",
+    "eslint-module",
+    "shiki-v1",
+    "nuxt-devtools-v1-0",
+    "introducing-nuxt-devtools",
+  ].map((slug) => ["https://nuxt.com/blog/" + slug, "anthony-fu"]),
+  ...["automated-self-testing", "free-the-models", "shell2"].map((slug) => [
+    "https://frontier.replit.com/" + slug + "/",
+    "jacky-zhao",
+  ]),
+  ["https://www.instagram.com/reel/DhEeVZJPtGQ", "bill-gates"],
+  ["https://www.instagram.com/p/DYPptLhkcRM", "mark-zuckerberg"],
+  ["https://www.instagram.com/p/DPCWz1SEepM", "mark-zuckerberg"],
+]);
+const reviewedPRs = new Map([
+  ["/cursor/plugins/pull/1422", "poteto"],
+  ["/cursor/plugins/pull/1326", "poteto"],
+  ["/cursor/plugins/pull/1308", "poteto"],
+  ["/anthropics/sandbox-runtime/pull/902", "bcherny"],
+]);
+// Extra public handles absent from the profile's short links menu.
+const xHandles = new Map([
+  ["matt-deitke", "mattdeitke"],
+  ["anthony-fu", "antfu7"],
+  ["tim-berners-lee", "timberners_lee"],
+]);
+const bluesky = new Map([
+  ["anthony-fu", ["antfu.me", "did:plc:2pdiyh6lip2aomv7kia3f2jo"]],
+  ["jacky-zhao", ["jzhao.xyz", "did:plc:2jpflw6cyk27tp34il2tud7o"]],
+  [
+    "tim-berners-lee",
+    ["timbl.bsky.social", "did:plc:jkmcb2wiljucyjjjzwhfuyb3"],
+  ],
+  ["bill-gates", ["billgates.bsky.social", "did:plc:mi6ksagk5h63opm4caifofuf"]],
+  ["boris-cherny", ["bcherny.bsky.social", "did:plc:pnadan6drac5qlqsmwl7b6ef"]],
+  ["julia-evans", ["b0rk.jvns.ca"]],
+]);
+const accounts = new Map(
+  people.map(({ id, links }) => [
+    id,
+    new Set(links.map((l) => l.url.replace(/\/$/, "").toLowerCase())),
+  ]),
+);
+export function matchesAuthor(p) {
+  const { person, url, authorLogin, uri } = p;
+  if (!accounts.has(person) || !URL.canParse(url) || !safe(url)) return false;
+  const { hostname, pathname, port } = new URL(url);
+  if (port) return false;
+  const account = (host, name) =>
+    accounts.get(person).has("https://" + host + "/" + name.toLowerCase());
+  if (signed.has(url)) return signed.get(url) === person;
+  if (authorSites.has(hostname)) {
+    const [owner, path] = authorSites.get(hostname);
+    return owner === person && path.test(pathname);
+  }
+  if (hostname === "x.com" || hostname === "twitter.com") {
+    const handle = pathname
+      .match(/^\/(\w+)\/status\/\d+\/?$/)?.[1]
+      ?.toLowerCase();
+    return (
+      !!handle && (account("x.com", handle) || xHandles.get(person) === handle)
+    );
+  }
+  if (hostname === "bsky.app") {
+    const [name, did] = bluesky.get(person) || [];
+    const match = pathname.match(/^\/profile\/([^/]+)\/post\/([a-z2-7]{13})$/);
+    return (
+      !!match &&
+      match[1] === name &&
+      (!uri ||
+        (!!did && uri === "at://" + did + "/app.bsky.feed.post/" + match[2]))
+    );
+  }
+  if (hostname === "github.com") {
+    if (!/^\/[\w.-]+\/[\w.-]+\/pull\/[1-9]\d*$/.test(pathname)) return false;
+    const known = reviewedPRs.get(pathname);
+    const login = authorLogin ?? known;
+    return (
+      !!login &&
+      /^[a-z\d-]+$/i.test(login) &&
+      (!known || known === login.toLowerCase()) &&
+      account("github.com", login)
+    );
+  }
+  if (hostname === "gist.github.com") {
+    const owner = pathname.match(/^\/([\w-]+)\/[0-9a-f]{32}$/)?.[1];
+    return !!owner && account("github.com", owner);
+  }
+  if (hostname === "www.facebook.com")
+    return (
+      person === "mark-zuckerberg" && /^\/zuck\/posts\/\w+\/?$/.test(pathname)
+    );
+  if (hostname === "www.threads.com" || hostname === "www.threads.net")
+    return (
+      person === "mark-zuckerberg" &&
+      /^\/@zuck\/post\/[\w-]+\/?$/.test(pathname)
+    );
+  if (hostname === "lkml.iu.edu")
+    return (
+      person === "linus-torvalds" &&
+      /^\/hypermail\/linux\/kernel\/\d{4}\.[0-3]\/\d+\.html$/.test(pathname) &&
+      /^Linux \d+\.\d+(?:-rc\d+)?$/.test(p.title)
+    );
+  return false;
 }
 export function platform(url) {
   const h = new URL(url).hostname.replace(/^www\./, "");
@@ -38,11 +187,10 @@ export function platform(url) {
   );
 }
 export function validatePost(p) {
-  const { date, person, url, text, title, translations = {}, links = [] } = p;
+  const { date, url, text, title, translations = {}, links = [] } = p;
   if (p.via && !safe(p.via)) throw Error("Invalid post provenance " + url);
   if (
-    !people.some((x) => x.id === person) ||
-    !safe(url) ||
+    !matchesAuthor(p) ||
     !/^\d{4}-\d\d-\d\d$/.test(date) ||
     new Date(date).toISOString().slice(0, 10) !== date ||
     !p.lang ||
@@ -76,25 +224,34 @@ export function validatePost(p) {
 }
 export function collectPosts(activity = loadActivity()) {
   const map = new Map();
+  const bylines = new Map();
   function add(p) {
-    const key =
-      p.person + "|" + p.url.replace("https://twitter.com/", "https://x.com/");
+    const edition = editions[p.reader];
+    if (edition && edition.title === p.title)
+      p.translations = edition.translations;
+    validatePost(p);
+    const type = platform(p.url);
+    const source =
+      type === "X" ? "X/" + new URL(p.url).pathname.split("/")[3] : p.url;
+    if (type === "X" || type === "GitHub") {
+      if (bylines.has(source) && bylines.get(source) !== p.person)
+        throw Error("Conflicting post authors " + p.url);
+      bylines.set(source, p.person);
+    }
+    const key = p.person + "|" + source;
     const existing = map.get(key);
     if (existing) {
       if (p.reader) existing.reader = p.reader;
       return;
     }
-    const edition = editions[p.reader];
-    if (edition && edition.title === p.title)
-      p.translations = edition.translations;
-    validatePost(p);
-    map.set(key, { ...p, platform: platform(p.url) });
+    map.set(key, { ...p, platform: type });
   }
   for (const name of feeds)
     if (existsSync("data/" + name + ".json")) for (const p of get(name)) add(p);
   const appearances = get("appearances");
+  // Imported Learn material can be about someone without being their post.
   for (const a of activity)
-    if (a.kind === "post" && a.date && !a.study.video)
+    if (a.kind === "post" && a.date && !a.study.video && matchesAuthor(a))
       add({
         person: a.person,
         date: a.date,
@@ -104,7 +261,12 @@ export function collectPosts(activity = loadActivity()) {
         reader: "#read/" + a.id,
       });
   for (const a of get("library"))
-    if (a.kind === "writing" && a.date?.length === 10 && !(a.id in appearances))
+    if (
+      a.kind === "writing" &&
+      a.date?.length === 10 &&
+      !(a.id in appearances) &&
+      matchesAuthor(a)
+    )
       add({
         person: a.person,
         url: a.url,

@@ -1,3 +1,4 @@
+import { MediaFrame } from "./MediaFrame";
 import { useEffect, useState, useRef } from "react";
 import type { Lang } from "./ui";
 import { strings } from "./ui";
@@ -18,6 +19,7 @@ export type Post = {
   platform: string;
   lang: string;
   version: string;
+  key?: string;
   text?: string;
   title?: string;
   preview?: string;
@@ -212,38 +214,7 @@ const closeLabel = {
   fr: "Réduire",
 };
 const external = { target: "_blank", rel: "noreferrer" };
-function Tweet({ src, title }: { src: string; title: string }) {
-  const ref = useRef<HTMLIFrameElement>(null);
-  const [height, setHeight] = useState<number>();
-  useEffect(() => {
-    function receive(event: MessageEvent) {
-      if (
-        event.origin !== "https://platform.twitter.com" ||
-        !ref.current ||
-        event.source !== ref.current.contentWindow
-      )
-        return;
-      const data = event.data?.["twttr.embed"];
-      const h = data?.params?.[0]?.height;
-      if (data?.method === "twttr.private.resize" && Number.isFinite(h))
-        setHeight(Math.min(1600, Math.max(180, h)));
-    }
-    window.addEventListener("message", receive);
-    return () => window.removeEventListener("message", receive);
-  }, []);
-  return (
-    <iframe
-      ref={ref}
-      className="nativePost nativeX"
-      style={{ height }}
-      src={src}
-      title={title}
-      referrerPolicy="no-referrer"
-      sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-    />
-  );
-}
-function Facebook({ url }: { url: string }) {
+function Facebook({ url, lang }: { url: string; lang: Lang }) {
   const ref = useRef<HTMLDivElement>(null);
   const [width, resize] = useState(0);
   useEffect(() => {
@@ -256,7 +227,9 @@ function Facebook({ url }: { url: string }) {
   return (
     <div ref={ref} className="fbViewport">
       {width > 0 && (
-        <iframe
+        <MediaFrame
+          lang={lang}
+          url={url}
           className="nativePost"
           title="Facebook"
           src={
@@ -265,7 +238,6 @@ function Facebook({ url }: { url: string }) {
             "&href=" +
             encodeURIComponent(url)
           }
-          referrerPolicy="no-referrer"
         />
       )}
     </div>
@@ -276,7 +248,15 @@ function embed(p: Post, lang: Lang) {
   if (p.platform === "X" || p.platform === "GitHub" || p.platform === "Blog") {
     const plan = sourcePlan(p.url, lang);
     if (p.platform === "X" && plan.kind === "embed")
-      return <Tweet src={plan.src} title={p.title || p.platform} />;
+      return (
+        <MediaFrame
+          className="nativePost nativeX"
+          url={p.url}
+          lang={lang}
+          src={plan.src}
+          title={p.title || p.platform}
+        />
+      );
     if (plan.kind !== "external")
       return (
         <SourceReader
@@ -287,19 +267,33 @@ function embed(p: Post, lang: Lang) {
         />
       );
   }
+  if (p.platform === "YouTube") {
+    const id = new URL(p.url).searchParams.get("v");
+    if (id && /^[a-zA-Z0-9_-]{11}$/.test(id))
+      return (
+        <MediaFrame
+          url={p.url}
+          lang={lang}
+          className="nativePost nativeVideo"
+          title={p.title || p.platform}
+          src={"https://www.youtube-nocookie.com/embed/" + id + "?hl=" + lang}
+        />
+      );
+  }
   let src = "";
   if (p.platform === "Instagram" && /^\/(?:p|reel)\/[\w-]+/.test(path))
     src =
       "https://www.instagram.com" + path.replace(/\/?$/, "/embed/captioned/");
-  if (p.platform === "Facebook") return <Facebook url={p.url} />;
+  if (p.platform === "Facebook") return <Facebook url={p.url} lang={lang} />;
   if (p.platform === "Threads" && /^\/@[\w.]+\/post\/[\w-]+/.test(path))
     src = "https://www.threads.com" + path.replace(/\/?$/, "/embed");
   return src ? (
-    <iframe
+    <MediaFrame
+      url={p.url}
+      lang={lang}
       title={p.platform}
       className="nativePost"
       src={src}
-      referrerPolicy="no-referrer"
     />
   ) : null;
 }
@@ -318,10 +312,21 @@ type TranslatorApi = {
     destroy: () => void;
   }>;
 };
-export function Body({ p, lang }: { p: Post; lang: Lang }) {
+export function Body({
+  p,
+  lang,
+  autoEmbed = false,
+}: {
+  p: Post;
+  lang: Lang;
+  autoEmbed?: boolean;
+}) {
   const t = strings(lang),
     w = phrases[lang];
-  const [opened, open] = useState(false);
+  const social = ["X", "Threads", "Instagram", "Facebook", "YouTube"].includes(
+    p.platform,
+  );
+  const [opened, open] = useState(autoEmbed && social);
   const [original, set] = useState(false);
   const [busy, wait] = useState(false);
   const [failed, fail] = useState<"load" | "translation" | null>(null);
@@ -339,10 +344,7 @@ export function Body({ p, lang }: { p: Post; lang: Lang }) {
   const active = !!translation && !original;
   const full = !!p.text || !!live;
   const widget = embed(p, lang);
-  const canExpand =
-    (!!widget &&
-      (!full || !!p.links?.some((l) => l.label.includes("pic.twitter.com")))) ||
-    (!!p.uri && !p.text);
+  const canExpand = (!!widget && (social || !full)) || (!!p.uri && !p.text);
   const linkOnly = source.every((c) => !!c.href || !c.text.trim());
   function togglePost() {
     if (live) {
@@ -505,7 +507,7 @@ export function Body({ p, lang }: { p: Post; lang: Lang }) {
               <ArrowUpRight size={14} />
             </a>
           )}
-        {(!canExpand || failed === "load" || opened) && (
+        {(social || !canExpand || failed === "load" || opened) && (
           <a href={p.url} {...external}>
             {p.platform === "Blog"
               ? new URL(p.url).hostname.replace(/^www\./, "")

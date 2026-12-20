@@ -1,3 +1,4 @@
+import { MediaFrame } from "./MediaFrame";
 import { lazy, Suspense, useState, useEffect, useRef } from "react";
 import { ArrowUpRight, ArrowDown, Languages } from "lucide-react";
 import type { Lang } from "./ui";
@@ -264,7 +265,15 @@ export function SourceReader({
           </span>
         )}
       </div>
-      {plan.kind === "embed" ? (
+      {plan.kind === "embed" && host === "x.com" ? (
+        <MediaFrame
+          lang={lang}
+          url={url}
+          className="nativePost nativeX"
+          src={plan.src}
+          title={title}
+        />
+      ) : plan.kind === "embed" ? (
         <iframe
           className={
             "sourceEmbed " + (host === "podcasts.apple.com" ? "audioEmbed" : "")

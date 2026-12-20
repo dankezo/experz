@@ -712,9 +712,6 @@ button,
     width: 100%;
     gap: 7px;
   }
-  .rankFilters .pills button:last-child {
-    grid-column: 1/-1;
-  }
   .rankFilters .pills button {
     margin: 0;
     white-space: normal;

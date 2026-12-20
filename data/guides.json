@@ -433,16 +433,20 @@
   ],
   "musk-two-catches": [
     [
-      "Một động từ có thể làm sai cả bản tin",
-      "Bạn mở điện thoại và thấy dòng chữ “SpaceX thu hồi cả hai tầng Starship”. Bên dưới là một đoạn phim quay cảnh một tầng tên lửa về gần tháp phóng. Trước khi chia sẻ lại, hãy thử tìm xem tác giả lấy đâu ra phần “cả hai”.\n\nTrong [bài đăng về mục tiêu của chuyến bay kế tiếp](@source), Musk dùng từ “aim”. Dịch thành “đặt mục tiêu” giữ được một chi tiết quan trọng về thời gian. Khi viết dòng đó, tác giả đang nói đến điều nhóm muốn thử. Chỉ cần lược mất động từ này, người dịch đã vô tình biến một dự định thành kết quả. Có thể đối chiếu thêm [bản lưu của thông báo](https://elonmuskarchive.org/posts/2132602904376680898).\n\nChuyến bay lại có hai đối tượng cần theo dõi riêng. Từ lúc tách nhau, tầng đẩy và tầng trên đi theo những hành trình khác nhau. Một góc máy cho thấy rõ kết quả của tầng này có thể chẳng ghi được gì về tầng kia."
+      "Hai cuộc hẹn cách nhau hơn 22 giờ",
+      "Mở [lịch bay số 15 của SpaceX](https://www.spacex.com/launches/starship-flight-15/) và tìm mốc 00:06:35. Đó là lúc tháp phóng dự kiến đón lại Super Heavy, tầng đẩy khổng lồ nằm dưới cùng lúc tên lửa rời bệ. Đến mốc 22:32:16, tầng trên Starship mới dự kiến bắt đầu đốt động cơ để hạ cánh. Cùng khởi hành trên một tên lửa, hai tầng có hai chuyến về cách nhau gần một ngày.\n\nKết quả thú vị nằm ở cuộc hẹn bị lỡ. SpaceX đã bắt được tầng trên sau hành trình lên quỹ đạo. Tầng đẩy, thứ đáng lẽ quay về chỉ sau vài phút, lại đi ra biển. Nếu phải tìm nguyên nhân, bạn sẽ xem lại hình ảnh hai cánh tay trên tháp hay dữ liệu động cơ từ lúc tên lửa còn ở xa?"
     ],
     [
-      "Nếu chỉ có phim của tầng đẩy",
-      "Giả sử bản ghi chính thức sau một chuyến bay xác nhận đã thu hồi tầng đẩy. Trong kho chưa có thông báo về tầng trên. Một biên tập viên vội ghi “thành công một nửa”, người khác chọn “thất bại một nửa”. Cả hai đều đã gán một kết quả cho phần còn thiếu.\n\nHãy giữ nguyên bản tin ban đầu và thêm dòng cập nhật có ngày, mã chuyến bay, bộ phận được nêu tên và đường dẫn tới đoạn xác nhận. Trong ví dụ này, người đọc có thể kết luận về tầng đẩy. Ô dành cho tầng trên vẫn để trạng thái chờ bằng chứng. Khi có báo cáo tiếp theo, chỉ cập nhật đúng dòng liên quan."
+      "Lúc tầng đẩy đổi hướng, tháp còn chưa có cơ hội thử",
+      "Sau khi tách tầng, Super Heavy vẫn đang bay ra xa bãi phóng. Nó phải bật lại động cơ để đổi quỹ đạo và quay về. SpaceX gọi lần đốt này là `boostback`. Gần mặt đất còn có một lần đốt khác để giảm tốc trước khi tháp đỡ lấy tầng đẩy. Cả hai đều cần lượng nhiên liệu còn lại sau khi đưa tầng trên lên cao.\n\nTrong [phần nhìn lại chuyến 15 của SpaceX](https://www.spacex.com/launches/starship-flight-16/), hãng cho biết lượng nhiên liệu còn ít khiến lần đốt quay về kết thúc sớm. Trong đoạn bay theo quán tính sau đó, hệ thống tự động hủy phương án về tháp và chuyển hướng ra vùng hạ cánh ngoài khơi. Biết thời điểm này, ta có thể loại ngay giả thuyết hai cánh tay trên tháp đã vồ hụt tầng đẩy.\n\nĐó cũng là lý do thay đổi cho chuyến kế tiếp bắt đầu từ khâu lập kế hoạch. SpaceX cho biết sẽ dùng dữ liệu của nhiều chuyến trước để hiệu chỉnh công cụ thiết kế nhiệm vụ và dành thêm chất đẩy cho cả lúc quay về lẫn lúc hạ cánh. Hãng chưa nêu trong bản mô tả này lượng dự trữ tăng bao nhiêu."
     ],
     [
-      "Một phép thử cho lần đọc tiếp theo",
-      "Quay lại tiêu đề và gạch dưới mỗi từ đòi hỏi bằng chứng riêng. Nếu bỏ đoạn phim đi, bạn còn chứng minh được điều gì bằng bài đăng? Nếu bỏ bài đăng đi, đoạn phim có cho biết số chuyến bay và ngày quay không? Cách tách nhỏ này cũng hữu ích khi [kiểm tra một dự báo AI nhiều năm sau](#read/musk-economist-forecast)."
+      "Một vệ tinh vừa được thả có thể giúp tàu mẹ trở về thế nào?",
+      "Với tầng trên, một câu hỏi khác xuất hiện khi tàu đã ở trên quỹ đạo. Tấm chắn nhiệt ở mặt ngoài còn nguyên vẹn đến đâu trước khi tàu lao qua khí quyển? Người ngồi dưới đất cần nhìn được bề mặt ấy từ bên ngoài.\n\nTheo kế hoạch chuyến 16, ba trong số 24 vệ tinh Starlink V3 sẽ mang camera để quan sát tấm chắn nhiệt và truyền ảnh về. Hình ảnh là một phần dữ liệu để đội điều khiển đánh giá khả năng quay về. Họ còn phải kiểm tra các hệ thống phục vụ tái nhập khí quyển, giảm tốc cuối hành trình và tiếp cận tháp. Một bức ảnh đẹp vẫn chưa cho biết động cơ có sẵn sàng cho lần đốt cuối hay không.\n\nĐặt [mục tiêu bắt cả hai tầng mà Musk nêu ngày 14/12](@source) cạnh những điều kiện trên, ta thấy ngay lần thử tới cần chứng minh điều gì. Một tầng phải giữ đủ khả năng quay về sau khi đẩy tàu đi. Tầng kia phải hoàn thành công việc trên quỹ đạo rồi vượt qua đợt kiểm tra trước khi về bãi. Đây là kế hoạch trước chuyến bay."
+    ],
+    [
+      "?Bắt đủ hai tầng đã cho biết bao giờ có thể phóng lại chưa?",
+      "Chưa. Hãy tìm mã của từng tầng và lần phóng tiếp theo dùng lại chính phần cứng ấy. Khoảng thời gian giữa hai lần phóng còn bao gồm kiểm tra, sửa chữa và chờ lịch. Sự khác biệt này ảnh hưởng trực tiếp đến [phép tính số chuyến cần cho các trung tâm dữ liệu trên quỹ đạo](#read/musk-orbital-data-centers)."
     ]
   ],
   "musk-tomorrowx-training": [
@@ -493,16 +497,20 @@
   ],
   "musk-orbital-data-centers": [
     [
-      "Tại sao xuất phát từ số chuyến phóng?",
-      "Khi nghe một đề xuất đặt trung tâm dữ liệu trên quỹ đạo, người làm phần mềm thường muốn biết có thể chạy bao nhiêu GPU. Trong [thông báo kết hợp SpaceX và xAI](@source), SpaceX đặt khả năng đưa thiết bị lên quỹ đạo bên cạnh kinh nghiệm tăng tần suất phóng Falcon để phục vụ Starlink. Điều đó gợi ra một phép kiểm tra đơn giản hơn trước khi bàn về tốc độ tính toán. Đến ngày hẹn, có thể đưa đủ thiết bị tới nơi hay chưa?\n\nĐể tách phần số học khỏi dự đoán của công ty, hãy dùng một ví dụ vận chuyển giả định. Ta cần giao 95 kiện có kích thước như nhau. Mỗi chuyến chở được tối đa tám kiện và mọi kiện đều có thể ghép chung. Mười một chuyến đầy chỉ giao được 88 kiện. Bảy kiện cuối vẫn cần một chuyến riêng. Vậy 12 là số chuyến ít nhất."
+      "Một triệu vệ tinh hay một triệu tấn?",
+      "Trong [thông báo sáp nhập xAI vào SpaceX](@source), có hai con số rất dễ nhớ lẫn. Một triệu vệ tinh mô tả quy mô chòm vệ tinh mà SpaceX hình dung. Còn một triệu tấn là khối lượng vệ tinh mà hãng đem vào phép tính cho một năm. Muốn biết tên lửa phải bay bao nhiêu chuyến, ta cần con số thứ hai.\n\nHãy bắt đầu bằng một chuyến. Trong mục [Orbital Data Centers](https://new.spacex.com/updates#xai-joins-spacex), SpaceX nêu kịch bản mỗi chuyến chở 200 tấn và mỗi tấn vệ tinh đem lại 100 kW công suất cho tính toán. Giả sử toàn bộ 200 tấn đều là vệ tinh hoạt động đúng thiết kế, chuyến đó bổ sung 20.000 kW, tức 20 MW.\n\nĐể thêm 100 GW, tương đương 100.000 MW, phép chia còn lại là `100.000 ÷ 20 = 5.000` chuyến. Chia đều cho 365 ngày, ta được gần 14 chuyến mỗi ngày trên toàn bộ hệ thống phóng."
     ],
     [
-      "Mười hai chuyến có đủ cho mười hai tuần?",
-      "Hãy thêm một điều kiện. Lịch cho phép tối đa một chuyến mỗi tuần. Đến cuối tuần thứ ba, một chuyến phải lùi lại. Trong hai tuần đã chạy, ta giao được nhiều nhất 16 kiện. Chín tuần còn lại chỉ giao thêm được 72, tổng cộng 88. Dù tính trung bình từ đầu năm đẹp đến mấy, không còn cách đạt mốc 95 trong lịch này nếu giữ nguyên mọi giới hạn.\n\nGiờ giả sử một chuyến có thể chở tám kiện nhẹ hoặc sáu kiện nặng. Nếu cả 95 kiện đều thuộc loại nặng, 15 chuyến chỉ giao được 90. Câu hỏi đáng hỏi người lập kế hoạch là họ đã dùng cơ cấu hàng thực tế hay chỉ lấy sức chở cao nhất ghi trên giấy."
+      "Nếu đã phóng mỗi giờ một chuyến mà vẫn thiếu",
+      "Cũng trong thông báo ấy, SpaceX hình dung nhịp phóng mỗi giờ một chuyến. Duy trì liên tục suốt 365 ngày sẽ có 8.760 lượt. Đặt giới hạn đó vào phép tính ban đầu và đảo chiều câu hỏi. Mỗi lượt, kể cả những lượt không giao được hàng, phải đưa trung bình bao nhiêu tấn vệ tinh đến nơi?\n\nLấy một triệu chia cho 8.760, ta được khoảng 114,16 tấn. Đây là con số để so với dữ liệu vận chuyển thực tế nếu có. Bảng dưới do Experz tính lại, giữ nguyên 100 kW mỗi tấn và nhịp một chuyến mỗi giờ. Hai mức tải thấp hơn là giả định để thử độ nhạy của kết quả."
     ],
     [
-      "Đã giao khác với đã dùng được",
-      "Kể cả khi đủ kiện, hệ thống vẫn có thể thiếu một thành phần để vận hành. [Ví dụ về chip đã nhận và máy có thể bật](#read/musk-moonshots-chips) cho thấy vì sao cần thêm một dòng theo dõi năng lực đã chạy thử. Muốn áp dụng cho dự án thật còn cần khối lượng, thể tích, lịch bay và điều kiện vận hành cụ thể. Phép chia trên chỉ giúp phát hiện một kế hoạch vốn đã thiếu chuyến ngay trong trường hợp thuận lợi nhất."
+      "Khối lượng giao được thay đổi kết quả ra sao?",
+      "Tấn vệ tinh thực giao mỗi lượt / Công suất bổ sung sau 8.760 lượt / Số lượt cần để đạt 100 GW\n200 / 175,2 GW / 5.000\n125 / 109,5 GW / 8.000\n100 / 87,6 GW / 10.000"
+    ],
+    [
+      "Vì sao không thể đổi thẳng GW thành câu trả lời mỗi giây?",
+      "Giả sử cả hai cụm máy đều nhận được 20 MW. Một cụm phải dành nhiều thời gian chờ dữ liệu đi từ máy này sang máy khác. Cụm còn lại thực hiện được nhiều phép tính hơn trong cùng thời gian. [Bài thử với hai GPU](#read/musk-tomorrowx-training) cho thấy sự khác biệt này ngay trên mặt đất.\n\nTrong [bản cáo bạch của SpaceX, trang 83](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf#page=83), hãng còn mô tả việc thải nhiệt qua bức xạ và kết nối các vệ tinh bằng laser. Muốn đánh giá một dịch vụ AI chạy trên đó, hãy yêu cầu đo cùng một mô hình, cùng loại yêu cầu, số câu trả lời đạt chuẩn mỗi giây và độ trễ người dùng phải chịu. Phép tính 5.000 chuyến chỉ trả lời được phần vận chuyển của đề xuất."
     ]
   ],
   "musk-moonshots-chips": [
@@ -577,16 +585,20 @@
   ],
   "musk-tesla-first-market": [
     [
-      "Khách hàng đầu tiên có cần giống người mua sau cùng?",
-      "Nếu mục tiêu là bán xe với giá nhiều người mua được, tại sao lại khởi đầu bằng một chiếc xe thể thao? Trong [kế hoạch Tesla công bố năm 2006](@source), Musk trình bày một trình tự. Bắt đầu ở phân khúc có khách sẵn lòng trả giá cao, rồi dùng nguồn lực thu được để phát triển những mẫu xe có giá dễ tiếp cận hơn.\n\nĐiểm cần giữ lại khi đọc kế hoạch này là khoảng cách giữa hai nhóm khách. Người mua sớm có thể thích một sản phẩm hiếm, chấp nhận chờ lâu và trả thêm cho dịch vụ cá nhân. Người mua sau lại cần giá ổn định và thời gian giao hàng ngắn. Bán tốt cho nhóm đầu chỉ giúp ích cho nhóm sau nếu công ty tích lũy được thứ cần cho bước chuyển."
+      "Khách đầu tiên mua chiếc xe nào?",
+      "Nếu muốn làm một chiếc xe điện vừa túi tiền cho gia đình, việc đầu tiên bạn làm có phải là thiết kế một chiếc xe thể thao giá 89.000 USD? Đó là mức giá Roadster mà Musk dùng để giải thích [kế hoạch của Tesla năm 2006](@source). Ông hình dung chiếc xe gia đình bốn cửa tiếp theo sẽ có giá khoảng một nửa mức ấy.\n\nThử đứng ở vị trí của người mua chiếc xe đầu tiên. Họ có thể sẵn lòng trả tiền cho khả năng tăng tốc và cảm giác lái của một mẫu xe thể thao. Họ có lý do để đặt mua ngay cả khi pin và hệ truyền động còn đắt. Với Tesla, điều đó tạo cơ hội bán xe trong lúc đội kỹ thuật vẫn tìm cách hạ chi phí chế tạo."
     ],
     [
-      "Đóng vai một xưởng làm bàn phím",
-      "Giả sử bạn bán 100 bộ bàn phím đặt riêng. Sau khi trừ chi phí trực tiếp, mỗi bộ còn lại 30 đơn vị tiền. Cả đợt đem lại 3.000 tiền lãi gộp. Để sản xuất dòng phổ thông, xưởng cần một bộ khuôn giá 5.000. Ngay cả khi dành hết lãi gộp cho bộ khuôn, xưởng vẫn thiếu 2.000 trước khi trả các chi phí khác.\n\nNếu bộ khuôn giúp giảm chi phí mỗi bộ phổ thông 10 đơn vị, phải làm 500 bộ mới bù được riêng giá khuôn. Vậy câu hỏi tiếp theo là có đủ người muốn mua 500 bộ ở giá đó không. Danh sách 100 người thích đặt riêng chưa trả lời được."
+      "Từ một chiếc xe đã bán đến tiền làm xe tiếp theo",
+      "Có một chi tiết rất dễ bỏ qua trong [bản kế hoạch gốc](https://www.tesla.com/de_ch/secret-master-plan). Khoản Musk muốn tái đầu tư vào nghiên cứu là dòng tiền tự do. Nếu bạn lấy giá bán một chiếc Roadster nhân với số xe đã giao, kết quả còn bao gồm cả phần tiền phải trả cho linh kiện, nhân công và nhiều khoản khác.\n\nHãy hình dung một xưởng xe nhỏ trong ví dụ của Experz. Một quý, xưởng thu về 10 triệu USD từ khách và chi 8 triệu cho hoạt động. Xưởng còn phải trả 1,5 triệu cho thiết bị. Nếu không có khoản nào khác, số tiền còn lại là 500.000 USD. Lúc đó nhà cung cấp yêu cầu đặt cọc 2 triệu cho bộ khuôn của mẫu xe mới. Đơn hàng cũ đã đem tiền về nhưng xưởng vẫn thiếu 1,5 triệu vào đúng ngày phải trả."
     ],
     [
-      "Điều gì nên được kiểm tra ngay trong đợt bán đầu?",
-      "Ghi lại phần nào của bàn phím có thể dùng chung, phần nào khách luôn yêu cầu làm riêng. Thử đưa bản ít tùy chọn cho một nhóm khách mới và ghi nhận số người thực sự đặt mua. [Cách Tibo so lượt dùng thử với lượt thanh toán](#read/tibo-distribution) giúp phân biệt tò mò và nhu cầu trả tiền.\n\nĐây là bài tập đọc một kế hoạch kinh doanh. Muốn kết luận Tesla đã tài trợ từng giai đoạn bằng nguồn nào, cần đối chiếu thêm dòng tiền thực tế của công ty."
+      "Đến lúc làm Model S, tiền đến từ đâu?",
+      "Tháng 6/2009, [Tesla thông báo được Bộ Năng lượng Mỹ phê duyệt khoản vay](https://ir.tesla.com/press-release/tesla-gets-loan-approval-us-department-energy) khoảng 465 triệu USD. Công ty dự kiến dùng 365 triệu trong số đó cho kỹ thuật sản xuất và lắp ráp Model S. Cũng trong thông báo, Tesla cho biết sẽ dùng vốn tư nhân cho bán hàng và tiếp thị mẫu xe này.\n\nĐây là lúc nên tách hai câu hỏi khi đọc kế hoạch năm 2006. Bán xe thể thao có thể hỗ trợ việc phát triển mẫu tiếp theo bằng cách nào? Và ai sẽ trả chi phí đưa mẫu đó vào sản xuất đúng lúc? Khoản vay cho thấy Tesla đã tính đến một nguồn vốn khác cho câu hỏi thứ hai. Để biết chính xác bao nhiêu tiền từ Roadster đi vào Model S, ta còn cần số liệu dòng tiền chi tiết hơn."
+    ],
+    [
+      "?Nếu đã mua được thiết bị, điều gì còn có thể giữ giá thành ở mức cao?",
+      "Nếu thiết bị chỉ chạy được ít giờ hoặc khâu kiểm tra quá chậm, cùng khoản đầu tư phải chia cho ít xe đạt chuẩn hơn. Thử [thay đổi tốc độ lắp ráp và kiểm tra trong ví dụ về nhà máy](#read/musk-tesla-factory) để xem vì sao một công đoạn chạy nhanh hơn vẫn có thể không làm tăng số xe xuất xưởng."
     ]
   ],
   "karpathy-hackertube": [

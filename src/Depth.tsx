@@ -1,3 +1,4 @@
+import { MediaFrame } from "./MediaFrame";
 import { profileReturn } from "./visit";
 import { Inline, Contents } from "./StudyReading";
 import { GpuExperiment } from "./GpuExperiment";
@@ -322,7 +323,9 @@ export function Player({
   auto?: boolean;
 }) {
   return (
-    <iframe
+    <MediaFrame
+      lang={lang}
+      url={"https://www.youtube.com/watch?v=" + id + "&t=" + time + "s"}
       className="video"
       key={id + ":" + time}
       src={
@@ -337,9 +340,6 @@ export function Player({
         (auto ? "&autoplay=1" : "")
       }
       title={title}
-      referrerPolicy="strict-origin-when-cross-origin"
-      allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-      allowFullScreen
     />
   );
 }

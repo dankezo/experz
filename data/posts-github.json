@@ -1,0 +1,200 @@
+[
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/oxc-project/oxc/pull/31662",
+    "date": "2026-12-19",
+    "title": "perf(react-compiler): avoid repeated work in type inference and validation",
+    "lang": "en",
+    "authorLogin": "poteto",
+    "translations": {
+      "vi": "Tránh lặp công việc khi suy luận và kiểm tra kiểu trong React Compiler"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/oxc-project/oxc/pull/31661",
+    "date": "2026-12-19",
+    "title": "perf(react-compiler,linter): exit early on files without React code",
+    "lang": "en",
+    "authorLogin": "poteto",
+    "translations": {
+      "vi": "Dừng xử lý sớm với tệp không chứa mã React"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/oxc-project/oxc/pull/31658",
+    "date": "2026-12-19",
+    "title": "perf(react-compiler): remove per-function whole-file scans from lowering",
+    "lang": "en",
+    "authorLogin": "poteto",
+    "translations": {
+      "vi": "Bỏ bước quét lại toàn bộ tệp cho từng hàm khi hạ cấp mã"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/oxc-project/oxc/pull/31652",
+    "date": "2026-12-19",
+    "title": "perf(react-compiler): fix exponential variable renaming and speed up SSA",
+    "lang": "en",
+    "authorLogin": "poteto",
+    "translations": {
+      "vi": "Sửa lỗi đổi tên biến tăng theo cấp số nhân và tăng tốc SSA"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/x18n-dev/x18n/pull/235",
+    "date": "2026-12-18",
+    "title": "feat(cli): add opt-in background daemon and zero-dep IPC fast path",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Thêm tùy chọn chạy nền cho CLI và đường truyền liên tiến trình không cần thư viện ngoài"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/x18n-dev/x18n/pull/234",
+    "date": "2026-12-18",
+    "title": "perf: speed up CLI cold startup, lazy imports and parseLocaleInfo",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Tăng tốc khởi động CLI, nạp mô-đun theo nhu cầu và xử lý thông tin ngôn ngữ"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://github.com/oxc-project/oxc/pull/31541",
+    "date": "2026-12-17",
+    "title": "fix(react-compiler): outline captured closures across reactive scopes to prevent V8 context leaks",
+    "lang": "en",
+    "authorLogin": "poteto",
+    "translations": {
+      "vi": "Tách các hàm giữ biến qua nhiều phạm vi phản ứng để tránh rò rỉ ngữ cảnh V8"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://github.com/anthropics/sandbox-runtime/pull/910",
+    "date": "2026-12-15",
+    "title": "Add default allow or deny, and rules on network requests",
+    "lang": "en",
+    "authorLogin": "bcherny",
+    "translations": {
+      "vi": "Thêm quy tắc cho từng yêu cầu mạng và lựa chọn mặc định cho phép hoặc từ chối"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://github.com/anthropics/sandbox-runtime/pull/906",
+    "date": "2026-12-15",
+    "title": "Add network.allowLocalPorts for macOS",
+    "lang": "en",
+    "authorLogin": "bcherny",
+    "translations": {
+      "vi": "Thêm network.allowLocalPorts cho macOS"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/vercel-labs/skills/pull/3140",
+    "date": "2026-12-15",
+    "title": "feat(dev): add in-house CLI preview snapshots and screenshot export",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Xem trước giao diện dòng lệnh và xuất ảnh chụp màn hình"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/slidevjs/slidev/pull/2984",
+    "date": "2026-12-15",
+    "title": "feat(addons): extract recording and camera into built-in @slidev/addon-recording",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Tách tính năng ghi hình và camera thành tiện ích riêng của Slidev"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/slidevjs/slidev/pull/2956",
+    "date": "2026-12-14",
+    "title": "fix(client): prevent mermaid container scroll and stabilize CI tests",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Sửa lỗi cuộn khung sơ đồ Mermaid và ổn định kiểm thử CI"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/slidevjs/slidev/pull/2955",
+    "date": "2026-12-14",
+    "title": "feat(client): improve responsive web design across client UI",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Điều chỉnh giao diện Slidev theo kích thước màn hình"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/slidevjs/slidev/pull/2931",
+    "date": "2026-12-13",
+    "title": "fix(parser): strip indented fenced code blocks in metadata extraction",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Bỏ qua khối mã có thụt lề khi trích thông tin đầu bài"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "url": "https://github.com/tinygrad/tinygrad/pull/19650",
+    "date": "2026-11-29",
+    "title": "add more benchmarks to slopkernels CI",
+    "lang": "en",
+    "authorLogin": "geohot",
+    "translations": {
+      "vi": "Bổ sung phép đo hiệu năng vào quy trình CI của slopkernels"
+    }
+  },
+  {
+    "person": "linus-torvalds",
+    "url": "https://github.com/sthamann/makera-pcb/pull/3",
+    "date": "2026-11-27",
+    "title": "Upstream fixes for Makera Z1 and some minor other issues",
+    "lang": "en",
+    "authorLogin": "torvalds",
+    "translations": {
+      "vi": "Các bản sửa cho máy Makera Z1 và một số lỗi nhỏ khác"
+    }
+  },
+  {
+    "person": "julia-evans",
+    "url": "https://github.com/gitgitgadget/git/pull/2334",
+    "date": "2026-11-25",
+    "title": "doc: mention the tutorial in `man git`",
+    "lang": "en",
+    "authorLogin": "jvns",
+    "translations": {
+      "vi": "Dẫn đến bài hướng dẫn ngay trong trang trợ giúp của Git"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://github.com/SolidOS/solid-panes/pull/840",
+    "date": "2026-11-24",
+    "title": "Timbl play with Claude and Figma",
+    "lang": "en",
+    "authorLogin": "timbl",
+    "translations": {
+      "vi": "Thử nghiệm với Claude và Figma trong Solid Panes"
+    }
+  }
+]

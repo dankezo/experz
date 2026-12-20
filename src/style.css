@@ -1505,7 +1505,7 @@ form p {
   grid-template-columns: none;
   grid-auto-columns: 100%;
   grid-auto-flow: column;
-  grid-template-rows: repeat(3, auto);
+  grid-template-rows: repeat(2, auto);
   row-gap: 0;
 }
 .shelf .compact .invite {
@@ -1574,19 +1574,19 @@ form p {
   grid-auto-flow: var(--flow, row);
   grid-template-rows: var(--shelf-rows, none);
 }
-.shelf .people:has(.persona:nth-child(16)) {
+.shelf .people:has(> :nth-child(11)) {
   --flow: column;
-  --shelf-rows: repeat(3, auto);
+  --shelf-rows: repeat(2, auto);
 }
 @media (max-width: 990px) {
-  .shelf .people:has(.persona:nth-child(10)) {
+  .shelf .people:has(> :nth-child(7)) {
     --flow: column;
-    --shelf-rows: repeat(3, auto);
+    --shelf-rows: repeat(2, auto);
   }
 }
 @media (max-width: 760px) {
-  .shelf .people:has(.persona:nth-child(7)) {
+  .shelf .people:has(> :nth-child(5)) {
     --flow: column;
-    --shelf-rows: repeat(3, auto);
+    --shelf-rows: repeat(2, auto);
   }
 }

@@ -4,6 +4,7 @@ import {
   useListPosition,
   noteParent,
 } from "./visit";
+import { useBulletin } from "./bulletin";
 import { Posts } from "./Posts";
 import { PeopleShelf } from "./PeopleShelf";
 import { EventSpotlight } from "./EventCalendar";
@@ -202,6 +203,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         return;
       }
       reset();
+      if (
+        event &&
+        next.startsWith("person/") &&
+        new URL(event.oldURL).hash.split("/").slice(0, 2).join("/") ===
+          "#" + next.split("/").slice(0, 2).join("/")
+      )
+        return;
       if (next.startsWith("person/") && next.split("/").length > 2) {
         requestAnimationFrame(() =>
           document
@@ -693,9 +701,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               </div>
             </div>
 
-            {tab !== "9" && (
-              <EventSpotlight lang={lang} experts={[p]} person={p.id} />
-            )}
+            <EventSpotlight lang={lang} experts={[p]} person={p.id} />
           </div>
           <div className="profileBody">
             <div className="tabs">
@@ -737,6 +743,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               <Journey full expert={p} items={items} lang={lang} />
             ) : (
               <Library
+                key={tab}
                 p={p}
                 lang={lang}
                 base={base}
@@ -846,7 +853,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         c.id !== lesson.id &&
         !done.includes(c.id),
     )?.id;
-  const newsProps = { items, lang, base, experts };
+  const bulletin = useBulletin(
+    page === "news" ? "bulletin" : page === "discover" ? "headlines" : "",
+    base,
+  );
+  const newsProps = { items, lang, base, experts, bulletin };
   return (
     <>
       <div className="nightScene" aria-hidden="true">
@@ -879,7 +890,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         </section>
       )}
       <main
-        key={page === "read" ? id : route}
+        key={page === "read" || page === "person" ? page + id : route}
         className={"wrap " + page}
         onClick={(e) => {
           if (
@@ -1064,9 +1075,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             )}
           </>
         )}
-        {page === "news" && (
-          <News key={id} {...newsProps} fresh={id === "new"} />
-        )}
+        {page === "news" && <News key={id} {...newsProps} focus={id} />}
         {page === "compare" && (
           <>
             {back("techniques", t.techniques)}

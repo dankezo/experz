@@ -11,6 +11,12 @@ Tra ID trong data/activity, data/library.json và hàng chờ cục bộ .experz
 
 Đọc bản gốc. Với bài dài dùng tools/read_archive.py và đọc các đoạn liên tiếp trong .experz/articles theo chỉ số. So tiêu đề, mã, bảng và đoạn cuối với trang gốc để phát hiện lỗi bóc tách. Với video làm theo tools/TRANSCRIPTS.md, đối chiếu đúng người nói ở từng mốc. Nếu chỉ có phần mô tả, để mục đó ở thư viện nguồn. Giữ nguyên câu hỏi còn bỏ ngỏ.
 
+## Khi nào một bài đăng đáng thành bài Learn
+
+Với một công bố ngắn, giữ liên kết gốc trong Posts và Bản tin. Để viết bài Learn, tìm một chi tiết giúp giải thích chính công việc của tác giả như thay đổi trong mã, phép đo, thiết kế hay quyết định có tài liệu gốc. Nếu thay tên người và dự án mà bài học vẫn y nguyên, kiểm tra lại xem có đang dạy mẹo đọc tin lạc đề hay không. Khi chưa tìm được chi tiết đủ sức giải thích, để bài ở Posts.
+
+Mở bài bằng câu hỏi cụ thể trong lĩnh vực của người đó. Theo một tình huống thật từ điều kiện ban đầu đến cơ chế và kết quả. Tách ý kiến của người đăng khỏi kết luận của nhóm và phép tính của Experz. Giữ nguyên ngày đăng khi cập nhật nội dung, ghi nguồn và ngày cho diễn biến mới. Với bài trích dẫn hoặc chia sẻ lại, chỉ gán cho người đăng phần họ thực sự viết. So chữ ký hoặc tài khoản với hồ sơ trước khi nhập vào Posts.
+
 ## Quyết định người đọc cần tự làm được gì
 
 Chọn một quyết định mà người đọc có thể đưa ra sau khi đọc. Tìm một tình huống mà lời khuyên đó sẽ sai. Dùng chi tiết của chính bài để giải thích sự khác biệt. Chỉ dùng thuật ngữ sau khi giải thích nó bằng hành động quan sát được.

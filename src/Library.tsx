@@ -494,7 +494,15 @@ export function Library({
       entry: <ArchiveRow a={a} lang={lang} />,
     });
   }
+  // Keep announcements and forecasts accessible in their original collections.
+  const contextOnly = new Set([
+    "tan-mts-demo",
+    "zuck-letter",
+    "musk-economist-forecast",
+    "tan-engineering-bot",
+  ]);
   const selected = results
+    .filter((r) => filter !== "all" || query.trim() || !contextOnly.has(r.id))
     .filter((r) => filter === "all" || r.types.includes(filter))
     .sort(
       (a, b) =>
@@ -511,8 +519,10 @@ export function Library({
           onChange={(e) => set(e.target.value)}
         >
           {Object.entries(types).map(([id, label]) => {
-            const size = results.filter(
-              (r) => id === "all" || r.types.includes(id),
+            const size = results.filter((r) =>
+              id === "all"
+                ? query.trim() || !contextOnly.has(r.id)
+                : r.types.includes(id),
             ).length;
             return size || filter === id || id === "all" ? (
               <option key={id} value={id}>

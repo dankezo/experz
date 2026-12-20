@@ -40,7 +40,10 @@ try {
   const page = await browser.newPage({ reducedMotion: "reduce" });
   // Keep CI deterministic and verify the iframe destination independently of YouTube availability.
   await page.route("https://www.youtube-nocookie.com/embed/**", (r) =>
-    r.fulfill({ contentType: "text/html", body: "<body>player</body>" }),
+    r.fulfill({
+      contentType: "text/html",
+      body: `<script>addEventListener("message",e=>{if(e.data==="simulate-owner-block")parent.postMessage(JSON.stringify({event:"onError",info:101}),"*");else if(JSON.parse(e.data).event==="listening")parent.postMessage(JSON.stringify({event:"onReady"}),"*")})</script>`,
+    }),
   );
   await page.route("https://karpathy.bearblog.dev/**", (r) =>
     r.fulfill({ contentType: "text/html", body: "<p>Blog</p>" }),
@@ -49,6 +52,13 @@ try {
     r.fulfill({
       contentType: "image/svg+xml",
       body: '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180"/>',
+    }),
+  );
+  // Exercise the actual resize message format without contacting X in CI.
+  await page.route("https://platform.twitter.com/embed/**", (route) =>
+    route.fulfill({
+      contentType: "text/html",
+      body: `<script>parent.postMessage({"twttr.embed":{method:"twttr.private.resize",params:[{height:656}]}}, "*")</script>`,
     }),
   );
   const errors = [];
@@ -75,7 +85,7 @@ try {
         first: e.querySelector(".persona").clientWidth,
       }));
       assert.ok(
-        shelf.rows === 3 && shelf.overflow && shelf.first > 130,
+        shelf.rows === 2 && shelf.overflow && shelf.first > 130,
         JSON.stringify({ width, locale, shelf }),
       );
       const overlapping = await page
@@ -114,7 +124,7 @@ try {
     await page.keyboard.press("Escape");
     await tip.waitFor({ state: "hidden" });
     for (const [hash, selector] of [
-      ["news", ".news .story"],
+      ["news", ".news .rankFilters"],
       ["person/lauren-tan", ".profile"],
       ["person/lauren-tan/8", ".history article"],
       ["person/lauren-tan/9", ".eventRow"],
@@ -207,16 +217,9 @@ try {
   await card.locator(".postActions button").first().click();
   assert.equal(await text.textContent(), sample.text);
   assert.equal(await text.locator("a").getAttribute("href"), target);
-  // Exercise the actual resize message format without contacting X in CI.
-  await page.route("https://platform.twitter.com/embed/**", (route) =>
-    route.fulfill({
-      contentType: "text/html",
-      body: `<script>parent.postMessage({"twttr.embed":{method:"twttr.private.resize",params:[{height:656}]}}, "*")</script>`,
-    }),
-  );
-  await page.locator(".postCard button[aria-expanded]").first().click();
+  await page.locator(".postCard button[aria-expanded]").nth(1).click();
   await page.waitForFunction(
-    () => document.querySelector(".nativeX")?.clientHeight === 656,
+    () => document.querySelectorAll(".nativeX")[1]?.clientHeight === 656,
   );
   await page.evaluate(() =>
     window.postMessage(
@@ -234,10 +237,13 @@ try {
       new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
   );
   assert.equal(
-    await page.locator(".nativeX").evaluate((el) => el.clientHeight),
+    await page
+      .locator(".nativeX")
+      .nth(1)
+      .evaluate((el) => el.clientHeight),
     656,
   );
-  await page.locator(".postCard button[aria-expanded]").first().click();
+  await page.locator(".postCard button[aria-expanded]").nth(1).click();
   assert.deepEqual(requests, ["index.json"]);
   await page.locator(".olderPosts select").selectOption("2021");
   await card.locator('time[datetime="2021-04-04"]').waitFor();
@@ -313,6 +319,23 @@ try {
   );
   await chapterLink.click();
   await page.waitForSelector('iframe[src*="start=299&"]');
+  const player = page.locator('iframe[src*="start=299&"]').first();
+  await page.waitForFunction(
+    () => document.querySelector("iframe.video")?.style.opacity === "1",
+  );
+  await player.evaluate((e) =>
+    e.contentWindow.postMessage(
+      "simulate-owner-block",
+      "https://www.youtube-nocookie.com",
+    ),
+  );
+  await page.locator(".mediaFailure").first().waitFor();
+  assert.match(
+    await page.locator(".mediaFailure a").first().getAttribute("href"),
+    /t=299s/,
+  );
+  await page.locator(".mediaFailure button").first().click();
+  await player.waitFor();
   await page.goBack();
   await chapterLink.waitFor();
   assert.equal(await queryBox.inputValue(), phrase);
@@ -355,11 +378,6 @@ try {
     ),
     /still\/sky\.svg/,
   );
-  await page.waitForFunction(() =>
-    document
-      .querySelector(".story picture img")
-      ?.currentSrc.includes("/still/stories/"),
-  );
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.waitForFunction(() => {
     const hero = getComputedStyle(
@@ -386,7 +404,32 @@ try {
   await el(".saved .persona a").click();
   await el(".profile").waitFor();
 
+  await page.waitForFunction(() =>
+    document
+      .querySelector(".story picture img")
+      ?.currentSrc.includes("/still/stories/"),
+  );
+
   assert.equal(await page.locator(".tabs a").count(), 4);
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 860 });
+    await page.evaluate(() => window.scrollTo(0, 85));
+    for (const tab of [10, 8, 9, 1]) {
+      const y = await page.evaluate(() => window.scrollY);
+      await el('.tabs a[href$="/' + tab + '"]').click();
+      await el('.tabs a.active[href$="/' + tab + '"]').waitFor();
+      await page.evaluate(
+        () =>
+          new Promise((r) =>
+            requestAnimationFrame(() => requestAnimationFrame(r)),
+          ),
+      );
+      assert.ok(
+        Math.abs((await page.evaluate(() => window.scrollY)) - y) < 2,
+        "profile tab moved page " + width + " " + tab,
+      );
+    }
+  }
   await el('.tabs a[href$="/9"]').click();
   await el('.eventRow[href="#read/tan-judges"] .youtubeThumb').waitFor();
   assert.ok((await page.locator(".eventRow").count()) >= 16);
@@ -555,6 +598,14 @@ try {
     ),
   );
   await el('a[href="#news"]').click();
+  await el(".news .rankFilters .scope select:nth-child(2)").selectOption("365");
+  await el(".dailyFeed .postCard").waitFor();
+  const dates = await page
+    .locator(".dailyFeed .postCard time")
+    .evaluateAll((els) => els.map((e) => e.dateTime));
+  assert.deepEqual(dates, [...dates].sort().reverse());
+  await page.locator(".rankFilters .pills button").nth(3).click();
+  await page.locator(".scope select").nth(1).selectOption("0");
   await el(".news .story .agentCopy").click();
   await el(".news .story .agentCopy.success").waitFor();
   assert.ok(
@@ -570,7 +621,10 @@ try {
     [1, "views"],
     [2, "date"],
   ]) {
-    await page.locator(".rankFilters .pills button").nth(index).click();
+    await page
+      .locator(".rankFilters .pills button")
+      .nth(index + 1)
+      .click();
     await page.locator(".scope select").nth(1).selectOption("0");
     const meta = await (await page.request.get(base + "activity.json")).json();
     const value = (entry) =>
