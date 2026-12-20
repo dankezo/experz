@@ -157,7 +157,11 @@ if __name__ == "__main__":
     parser.add_argument("--person")
     parser.add_argument("--channels", action="store_true", help="Check the multi-person channel watchlist")
     parser.add_argument("--third-party", action="store_true", help="Queue independent video leads from public HN submissions")
+    parser.add_argument("--metadata-limit", type=int, default=0,
+                        help="Maximum number of public watch pages to check (0-100)")
     args = parser.parse_args()
+    if not 0 <= args.metadata_limit <= 100:
+        parser.error("--metadata-limit must be between 0 and 100")
     state = read_json(args.state) if args.state.exists() else {}
     archives = args.state.parent / "archives.json"
     if archives.exists():
@@ -183,6 +187,9 @@ if __name__ == "__main__":
             errors.extend({"channel": h, "error": str(x["warnings"])} for h, x in stats.items() if not x["videos"])
         except (OSError, ValueError) as exc:
             errors.append({"channel": "watchlist", "error": str(exc)})
+    if args.metadata_limit:
+        from video_metadata import inspect_leads
+        errors.extend(inspect_leads(rows, args.state.parent / "video-metadata.json", args.metadata_limit))
     save(args.out, {"items": rows, "errors": errors})
     if errors:
         print("::warning::Video discovery incomplete. See errors in video-queue.json")

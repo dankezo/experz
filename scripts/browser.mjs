@@ -204,7 +204,7 @@ try {
     await page.locator(".videoDetail .studyLabel").innerText(),
     /Phim về nhân vật/,
   );
-  await page.locator(".videoDetail .playBar button").nth(1).click();
+  await page.locator('.videoDetail .playBar a[href$="/222"]').click();
   await page.locator('iframe[src*="u24r4tkr4Zg?start=222&"]').waitFor();
   await page.locator(".videoDetail .studyTop a").click();
   await profileVideo.waitFor();
@@ -655,6 +655,35 @@ try {
       body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
     }),
   );
+  await page.goto(base + "#original/tan-palmer-factory");
+  const beforeChapters = page.viewportSize();
+  await page.setViewportSize({ width: 390, height: 844 });
+  const chapterNav = page.locator(".channelChapters");
+  await chapterNav.waitFor();
+  assert.notEqual(
+    await chapterNav.evaluate((el) => getComputedStyle(el).position),
+    "fixed",
+  );
+  assert.ok(
+    await chapterNav.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  );
+  await page.setViewportSize(beforeChapters);
+  const stamp = page.locator('.channelChapters a[href$="/1944"]');
+  await stamp.click();
+  await el('iframe.video[src*="start=1944&"]').waitFor({ state: "attached" });
+  assert.equal(await stamp.getAttribute("aria-current"), "true");
+  assert.match(
+    await el('.videoDetail .playBar a[href^="https:"]').getAttribute("href"),
+    /t=1944s/,
+  );
+  await page.goto(base + "#original/tan-palmer-factory/999999");
+  await el('iframe.video[src*="start=0&"]').waitFor({ state: "attached" });
+  await page.goto(base + "#original/tan-forget-memo");
+  await el(".studyPage .studyText").waitFor();
+  await page.goto(base + "#person/lauren-tan/4");
+  await el(".libraryTools select").selectOption("timed");
+  await el(".libraryTools input").fill("fuzzing");
+  await el('.filmLink[href="#original/tan-palmer-factory/1944"]').waitFor();
   await page.goto(base + "#lesson/anchor-large-diffs");
   await el(".lessonColumns .studyText section").waitFor();
   assert.match(await el(".lessonColumns .studyText").innerText(), /4.262/);

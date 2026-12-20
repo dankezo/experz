@@ -340,5 +340,33 @@
       "es": "Tan explica cómo los tipos hacen cumplir una regla que el agente podría pasar por alto en las notas.",
       "ru": "Тан объясняет, как проверка типов помогает соблюдать правило, которое агент может пропустить в документации."
     }
+  },
+  {
+    "id": "tan-forget-memo",
+    "person": "lauren-tan",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=lvhPq5chokM",
+    "title": "Forget About Memo | Lauren Tan",
+    "date": "2024-07-25",
+    "locator": "React Conf 2024 · Forget About Memo · React Compiler documentation",
+    "lesson": null,
+    "notes": {
+      "vi": "Hiểu cách React Compiler dùng lại kết quả và cách đo xem thao tác nào vẫn làm ứng dụng tính thừa.",
+      "en": "Find out why a theme switch can rerun a filter and what React Compiler can reuse.",
+      "zh": "切换主题为何触发重新筛选？了解 React Compiler 可以复用哪些结果。",
+      "ru": "Почему смена темы запускает фильтрацию заново и что может переиспользовать React Compiler?",
+      "fr": "Pourquoi un changement de thème relance le filtre et que peut réutiliser React Compiler ?",
+      "es": "Por qué cambiar el tema vuelve a ejecutar un filtro y qué puede reutilizar React Compiler."
+    },
+    "resources": [
+      {
+        "label": "React Conf 2024",
+        "url": "https://conf2024.react.dev/talks/5"
+      },
+      {
+        "label": "React Compiler",
+        "url": "https://react.dev/learn/react-compiler/introduction"
+      }
+    ]
   }
 ]

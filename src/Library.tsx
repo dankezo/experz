@@ -1,5 +1,5 @@
 import { useListField, useResultLimit, profileReturn } from "./visit";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -16,12 +16,30 @@ import { strings, clock } from "./ui";
 import { words, Story, type Activity } from "./News";
 import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
+import markers from "../data/video-markers.json";
 import recordings from "../data/recordings.json";
 import appearances from "../data/appearances.json";
 import { Calendar } from "./EventCalendar";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
 export const archive = library;
+const videoMarkers = (id: string) => markers[id as keyof typeof markers] ?? [];
+const chapterLabel = {
+  vi: "Mốc từ kênh đăng",
+  en: "Publisher chapters",
+  ru: "Главы от канала",
+  zh: "发布频道的章节",
+  fr: "Chapitres de la chaîne",
+  es: "Capítulos del canal",
+};
+const jumpLabel = {
+  vi: "Có mốc video",
+  en: "With timestamps",
+  ru: "С таймкодами",
+  zh: "有时间标记",
+  fr: "Avec repères",
+  es: "Con marcas de tiempo",
+};
 const videoLabels = {
   vi: [
     "Phỏng vấn",
@@ -90,6 +108,7 @@ function VideoListRow({
   duration,
   category,
   curated = false,
+  count,
 }: {
   href: string;
   video?: string;
@@ -100,6 +119,7 @@ function VideoListRow({
   duration?: number;
   category: string;
   curated?: boolean;
+  count?: number;
 }) {
   return (
     <article className={curated ? "filmRow story" : "filmRow"}>
@@ -118,6 +138,12 @@ function VideoListRow({
           <div className="filmCredit">
             <b>{category}</b>
             {date && <time>{date}</time>}
+            {!!count && (
+              <span className="chapterCount">
+                <Play size={11} />
+                {count}
+              </span>
+            )}
           </div>
           <h3>{title}</h3>
           {channel && <div className="publisher">{channel}</div>}
@@ -141,6 +167,7 @@ export const archiveTerms = (a: (typeof library)[number]) => [
   a.brief.tag,
   a.brief.short,
   a.brief.detail,
+  ...videoMarkers(a.id).map((m) => m.title),
 ];
 
 const labels = {
@@ -255,15 +282,25 @@ export function ArchiveReader({
   entry,
   p,
   lang,
+  offset,
 }: {
   entry: (typeof library)[number];
+  offset?: string;
   p: Person;
   lang: Lang;
 }) {
   const video = videoFrom(entry.url);
   const info = entry.recording,
     labelsVideo = videoLabels[lang];
-  const [seek, jump] = useState<number>();
+  const chapters = videoMarkers(entry.id);
+  const seek =
+    offset &&
+    [0, info?.start, ...chapters.map((c) => c.time)].includes(Number(offset))
+      ? Number(offset)
+      : undefined;
+  const route = "#original/" + entry.id + "/";
+  const link = new URL(entry.url);
+  if (seek !== undefined && video) link.searchParams.set("t", seek + "s");
   const next = library
     .filter((a) => a.person === p.id && a.kind === "video" && a.id !== entry.id)
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
@@ -271,6 +308,26 @@ export function ArchiveReader({
   return (
     <article
       className={"studyPage archiveDetail" + (video ? " videoDetail" : "")}
+      onClick={(event) => {
+        if (
+          event.defaultPrevented ||
+          event.button !== 0 ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.ctrlKey ||
+          event.altKey
+        )
+          return;
+        const hash = (event.target as Element).closest("a")?.hash;
+        if (!hash?.startsWith(route)) return;
+        // Seeking changes the shareable timestamp, not the parent list in history.
+        event.preventDefault();
+        const oldURL = location.href;
+        history.replaceState(history.state, "", hash);
+        window.dispatchEvent(
+          new HashChangeEvent("hashchange", { oldURL, newURL: location.href }),
+        );
+      }}
     >
       <div className="studyTop">
         <a {...profileReturn(p.id, entry.kind === "video" ? "4" : "7")}>
@@ -322,19 +379,21 @@ export function ArchiveReader({
                 />
               )}
               <div className="playBar">
-                {!!info?.start && (
+                {(!!info?.start || !!chapters.length) && (
                   <>
-                    <button onClick={() => jump(0)}>
+                    <a href={route + 0}>
                       <Play size={14} />
                       {labelsVideo[2]}
-                    </button>
-                    <button onClick={() => jump(info.start)}>
-                      <Play size={14} />
-                      {clock(info.start)}
-                    </button>
+                    </a>
+                    {!!info?.start && (
+                      <a href={route + info.start}>
+                        <Play size={14} />
+                        {clock(info.start)}
+                      </a>
+                    )}
                   </>
                 )}
-                <a href={entry.url} target="_blank" rel="noreferrer">
+                <a href={link.href} target="_blank" rel="noreferrer">
                   {labelsVideo[5]} <ArrowUpRight size={15} />
                 </a>
               </div>
@@ -375,9 +434,28 @@ export function ArchiveReader({
             </div>
           )}
         </section>
-        {video && next.length > 0 && (
+        {video && (next.length > 0 || chapters.length > 0) && (
           <aside className="nextFilms">
-            <h2>{labelsVideo[4]}</h2>
+            {chapters.length > 0 && (
+              <div
+                role="navigation"
+                className="channelChapters"
+                aria-label={chapterLabel[lang]}
+              >
+                <h2>{chapterLabel[lang]} · VI</h2>
+                {chapters.map((ch) => (
+                  <a
+                    key={ch.time}
+                    href={route + ch.time}
+                    aria-current={ch.time === seek ? "true" : undefined}
+                  >
+                    <time>{clock(ch.time)}</time>
+                    <span lang="vi">{ch.title}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+            {!!next.length && <h2>{labelsVideo[4]}</h2>}
             {next.map((a) => (
               <a key={a.id} href={"#original/" + a.id}>
                 <Thumbnail
@@ -555,6 +633,7 @@ export function Library({
   const types: Record<string, string> = {
     all: l[0],
     video: w.video,
+    timed: jumpLabel[lang],
     post: w.post,
     talk: w.talk,
     slides: l[5],
@@ -613,6 +692,7 @@ export function Library({
         item.study.video && !hits.length ? (
           <VideoListRow
             curated
+            count={item.study.chapters.length}
             href={"#read/" + item.id}
             video={item.study.video}
             title={lang === "vi" ? item.headline : item.title}
@@ -628,6 +708,7 @@ export function Library({
         item.kind,
         "notes",
         ...(item.study.video ? ["video"] : []),
+        ...(item.study.chapters.length ? ["timed"] : []),
         ...(bound.length ? ["tech"] : []),
       ],
       entry: (
@@ -670,12 +751,17 @@ export function Library({
   for (const a of collection) {
     if (!match(query, [...archiveTerms(a), a.url])) continue;
     const kind = formatOf(a);
+    const chapters = videoMarkers(a.id);
+    const hits = query.trim()
+      ? chapters.filter((ch) => match(query, [ch.title]))
+      : [];
     results.push({
       id: a.id,
       date: a.date || "",
       types: [
         "source",
         kind,
+        ...(chapters.length ? ["timed"] : []),
         ...(a.kind === "video" && a.recording?.role !== "subject"
           ? ["talk"]
           : []),
@@ -683,17 +769,36 @@ export function Library({
       film:
         a.kind === "video" ? (
           <VideoListRow
-            href={"#original/" + a.id}
+            href={"#original/" + a.id + (hits.length ? "/" + hits[0].time : "")}
+            count={chapters.length}
             video={videoFrom(a.url)?.id}
             title={a.title}
             channel={a.recording?.channel}
             category={videoType(a, lang)}
             date={a.date || ""}
             duration={a.recording?.duration}
-            detail={a.brief.short}
+            detail={
+              hits.length
+                ? clock(hits[0].time) + " · " + hits[0].title
+                : a.brief.short
+            }
           />
         ) : undefined,
-      entry: <ArchiveRow a={a} lang={lang} />,
+      entry: (
+        <>
+          <ArchiveRow a={a} lang={lang} />
+          {hits.length > 0 && (
+            <div className="bound">
+              {hits.map((ch) => (
+                <a key={ch.time} href={"#original/" + a.id + "/" + ch.time}>
+                  <Play size={14} />
+                  {clock(ch.time)} · {ch.title}
+                </a>
+              ))}
+            </div>
+          )}
+        </>
+      ),
     });
   }
   // Keep announcements and forecasts accessible in their original collections.
@@ -709,7 +814,7 @@ export function Library({
     .filter((r) => filter === "all" || r.types.includes(filter))
     .sort(
       (a, b) =>
-        (filter === "video"
+        (filter === "video" || filter === "timed"
           ? 0
           : Number(a.types.includes("source")) -
             Number(b.types.includes("source"))) || b.date.localeCompare(a.date),
@@ -760,11 +865,14 @@ export function Library({
       {selected.slice(0, limit).map((r, i) => (
         <div className="libraryEntry" key={r.id}>
           {filter !== "video" &&
+            filter !== "timed" &&
             r.types.includes("source") &&
             !selected[i - 1]?.types.includes("source") && (
               <h2 className="sourceDivider">{l[2]}</h2>
             )}
-          {filter === "video" && r.film ? r.film : r.entry}
+          {(filter === "video" || filter === "timed") && r.film
+            ? r.film
+            : r.entry}
         </div>
       ))}
       {selected.length > limit && (

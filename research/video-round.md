@@ -28,3 +28,30 @@ Thêm 22 [mục thư viện](../data/library.json) có ghi kênh, vai trò, th�
 Lần thử bộ quét định kỳ đọc 964 mục gần đây trên 33 kênh. Có 45 cặp trùng tên hoặc bí danh trước khi đối chiếu với các nguồn khác. Kết hợp kho cũ và các đường dẫn được chia sẻ trên Hacker News cho ra 122 mục chờ xác minh, 134 mục cần tìm bản chép lời và 40 mục mới có ghi chú một phần. Các nhóm này mô tả công việc còn lại tại thời điểm chạy. Tìm theo tên thủ công và quét kênh định kỳ có thể tìm thấy cùng một bản ghi.
 
 Xem [quy trình](../tools/README.md) và [danh sách kênh](../tools/video_channels.json). Duyệt thủ công các bản ghi từ kênh khác, nhất là khi tên chỉ xuất hiện trong mô tả. Tách phần người dẫn bình luận khỏi lời nhân vật. Chỉ cập nhật ghi chú khi có bằng chứng cho từng mốc.
+
+## Đợt kiểm tra tiếp theo
+
+Từ 122 đầu mối chờ xác minh, đọc được thông tin nhà phát hành của 118 mã video. Chọn 20 bản ghi bổ sung, trong đó 18 có mô tả và hai có bài phân tích mới. Chuyển thêm hai mục cũ thành bài phân tích và giữ ID. Đã thử phát 20 bản ghi bổ sung trên Chrome. Ba bản cần thử lại. Thử phát chỉ xác nhận có hình chạy tại thời điểm kiểm tra.
+
+Các mục trong [danh sách mốc](../data/video-markers.json) là chủ đề tiếng Việt do Experz biên tập từ mục lục trong phần mô tả của nhà phát hành. Đã đối chiếu 156 mốc trên 44 video. Một bản ghi có thể thuộc nhiều hồ sơ. Cột video tính theo từng hồ sơ. Mốc điều hướng và ghi chú phân tích được tính riêng.
+
+| Hồ sơ | Video | Mốc của kênh | Ghi chú theo mốc | Chờ xác minh | Cần tìm bản chép lời |
+|---|---:|---:|---:|---:|---:|
+| Elon Musk | 18 | 18 | 39 | 2 | 11 |
+| Lauren Tan | 27 | 8 | 41 | 0 | 21 |
+| Andrej Karpathy | 26 | 12 | 106 | 26 | 10 |
+| Ryan Lopopolo | 7 | 0 | 42 | 0 | 2 |
+| Boris Cherny | 12 | 17 | 32 | 1 | 6 |
+| Bill Gates | 15 | 11 | 0 | 3 | 14 |
+| Mark Zuckerberg | 12 | 18 | 0 | 2 | 12 |
+| Alexandr Wang | 6 | 11 | 0 | 2 | 6 |
+| Matt Deitke | 2 | 6 | 0 | 0 | 2 |
+| Tibo Louis-Lucas | 6 | 17 | 0 | 0 | 6 |
+| Linus Torvalds | 7 | 0 | 4 | 3 | 6 |
+| Tim Berners-Lee | 6 | 4 | 0 | 0 | 6 |
+| Jacky Zhao | 4 | 3 | 0 | 0 | 4 |
+| Anthony Fu | 20 | 3 | 0 | 1 | 20 |
+| Julia Evans | 15 | 0 | 0 | 1 | 15 |
+| George Hotz | 11 | 28 | 0 | 61 | 11 |
+
+Sau cập nhật còn 102 đầu mối chờ xác minh, 152 mục cần tìm bản chép lời và 42 mục mới đối chiếu một phần. Với [bài của Julia Evans](https://softwaremisadventures.com/p/julia-evans-on-kubernetes-scheduler), bài phân tích dựa trên hai bài viết của khách mời mà chương trình giới thiệu. Với [bài của Lauren Tan](https://conf2024.react.dev/talks/5), phần thực hành đối chiếu [tài liệu React](https://react.dev/learn/react-compiler/introduction). Hai bài này chưa có transcript đối chiếu. [Bản chép bài của Boris Cherny](https://github.com/Aliantom/Research/blob/main/mastering-claude-code-talk/transcript.md) do bên thứ ba tạo bằng máy. [Bản chép và bảng chủ đề State of GPT](https://blumify.io/t/youtube/bZQun8Y4L2A/state-of-gpt-brk216hfs) là nguồn tra đoạn bổ sung cho video Microsoft Build.

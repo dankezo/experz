@@ -8730,27 +8730,6 @@
     }
   },
   {
-    "id": "tan-forget-memo",
-    "person": "lauren-tan",
-    "kind": "video",
-    "title": "Forget About Memo | Lauren Tan",
-    "date": "2024-07-25",
-    "url": "https://www.youtube.com/watch?v=lvhPq5chokM",
-    "via": "https://conf2024.react.dev/talks/5",
-    "brief": {
-      "lang": "vi",
-      "basis": "description",
-      "tag": "React Compiler",
-      "short": "Tại React Conf, Tan trình bày bài toán tối ưu kết xuất giao diện mà lập trình viên thường giải bằng cách tự ghi nhớ kết quả tính toán.",
-      "detail": "Đặt một bộ lọc sản phẩm cạnh ô đổi màu nền. Gõ tên sản phẩm phải lọc lại danh sách, đổi màu thì không cần. Khi xem trình diễn, hãy theo dõi dữ liệu nào quyết định kết quả và lúc nào React có thể dùng lại giá trị trước."
-    },
-    "recording": {
-      "channel": "React Conf",
-      "duration": 2001,
-      "role": "speaker"
-    }
-  },
-  {
     "id": "tan-mts-agents",
     "person": "lauren-tan",
     "kind": "video",
@@ -9109,27 +9088,6 @@
     }
   },
   {
-    "id": "evans-misadventures",
-    "person": "julia-evans",
-    "kind": "video",
-    "title": "Julia Evans - On kubernetes scheduler bugs, TCP performance regressions and debugging tips - #2",
-    "date": "2021-01-05",
-    "url": "https://www.youtube.com/watch?v=fuQhh8hMd2s",
-    "via": "https://www.youtube.com/watch?v=fuQhh8hMd2s",
-    "brief": {
-      "lang": "vi",
-      "basis": "description",
-      "tag": "Gỡ lỗi hệ thống",
-      "short": "Julia Evans kể lại những lần điều tra lỗi bộ lập lịch Kubernetes và hiệu năng TCP.",
-      "detail": "Một dịch vụ phản hồi chậm có thể đang chờ được cấp tài nguyên hoặc đã chạy nhưng mất thời gian truyền dữ liệu. Khi nghe hai câu chuyện, tìm phép đo đầu tiên giúp Evans phân biệt những giả thuyết đó."
-    },
-    "recording": {
-      "channel": "Software Misadventures Podcast",
-      "duration": 2789,
-      "role": "interview"
-    }
-  },
-  {
     "id": "hotz-matmul",
     "person": "george-hotz",
     "kind": "video",
@@ -9148,6 +9106,384 @@
       "channel": "George Hotz Clips",
       "duration": 567,
       "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-cuda",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "CUDA Mode Keynote | Andrej Karpathy | Eureka Labs",
+    "date": "2024-10-03",
+    "url": "https://www.youtube.com/watch?v=aR6CzM0x-g0",
+    "via": "https://www.youtube.com/watch?v=aR6CzM0x-g0",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "llm.c",
+      "short": "Karpathy kể cách xây llm.c và lý do anh muốn có thêm các bản cài đặt tham chiếu.",
+      "detail": "Khi đổi một phép tính CPU sang CUDA, hãy giữ bản chậm để đối chiếu trên cùng đầu vào. So cả kết quả trung gian sẽ giúp khoanh vùng sai lệch trước khi đo tốc độ."
+    },
+    "recording": {
+      "channel": "Accel",
+      "duration": 1401,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-autopilot",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "PyTorch at Tesla - Andrej Karpathy, Tesla",
+    "date": "2019-11-06",
+    "url": "https://www.youtube.com/watch?v=oBklltKXtDE",
+    "via": "https://www.youtube.com/watch?v=oBklltKXtDE",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "PyTorch",
+      "short": "Karpathy giới thiệu cách Tesla dùng PyTorch cho Autopilot và Smart Summon vào năm 2019.",
+      "detail": "So hai môi trường đường lớn và bãi đỗ. Chỗ nào có vạch kẻ rõ, chỗ nào cần nhận ra khoảng trống? Dùng câu hỏi đó để tìm những tình huống phải bổ sung cho tập đánh giá."
+    },
+    "recording": {
+      "channel": "PyTorch Foundation",
+      "duration": 671,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-wad",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "[CVPR'21 WAD] Keynote - Andrej Karpathy, Tesla",
+    "date": "2021-06-24",
+    "url": "https://www.youtube.com/watch?v=g6bOwQdCJrc",
+    "via": "https://www.youtube.com/watch?v=g6bOwQdCJrc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Thị giác máy tính",
+      "short": "Bài nói tại workshop xe tự hành của CVPR 2021 cho thấy góc nhìn của đội mạng nơ-ron Tesla lúc đó.",
+      "detail": "Khi xem một cảnh xe rẽ, theo dõi vật thể đi qua vùng giao nhau của hai camera. Đặt câu hỏi hệ thống có nhận ra đó vẫn là cùng một vật thể qua thời gian hay không."
+    },
+    "recording": {
+      "channel": "WAD at CVPR",
+      "duration": 1891,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-scaledml",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "Andrej Karpathy - AI for Full-Self Driving at Tesla",
+    "date": "2020-04-20",
+    "url": "https://www.youtube.com/watch?v=hx7BXih7zx8",
+    "via": "https://www.youtube.com/watch?v=hx7BXih7zx8",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Dữ liệu hình ảnh",
+      "short": "Trong hội nghị Scaled ML 2020, Karpathy nói về công việc xây AI cho xe tại Tesla.",
+      "detail": "Chọn một trường hợp mô hình bỏ sót. Hãy viết ra cần tìm thêm cảnh nào và dùng những cảnh độc lập nào để kiểm tra bản sửa."
+    },
+    "recording": {
+      "channel": "Matroid",
+      "duration": 1808,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "karpathy-np-loops",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "title": "Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, and the Loopy Era of AI",
+    "date": "2026-03-20",
+    "url": "https://www.youtube.com/watch?v=kwSVtQ7dziU",
+    "via": "https://www.youtube.com/watch?v=kwSVtQ7dziU",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "AutoResearch",
+      "short": "Sarah Guo hỏi Karpathy về lúc agent tự thiết kế thí nghiệm, lấy kết quả và chọn lần thử tiếp theo.",
+      "detail": "Thử mô tả một vòng thí nghiệm mà chỉ số tự động có thể tăng dù sản phẩm tệ hơn. Khi đó cần giữ riêng phép kiểm tra nào để người làm dự án còn phát hiện được sai lệch?"
+    },
+    "recording": {
+      "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+      "duration": 3991,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "evans-vim",
+    "person": "julia-evans",
+    "kind": "video",
+    "title": "Vim with me: Julia Evans",
+    "date": "2021-07-21",
+    "url": "https://www.youtube.com/watch?v=mFKrw_zTbpc",
+    "via": "https://www.youtube.com/watch?v=mFKrw_zTbpc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Vim",
+      "short": "Sau hơn 17 năm dùng Vim, Julia Evans mở trình soạn thảo của mình để cùng Jerod Santo xem cách cô làm việc.",
+      "detail": "Chọn đúng một lần di chuyển hoặc sửa văn bản mà bạn thường làm bằng chuột. Thử lại trên tệp của mình để phân biệt thao tác Vim có sẵn với phím tắt do người dùng cài."
+    },
+    "recording": {
+      "channel": "Changelog",
+      "duration": 263,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "evans-net",
+    "person": "julia-evans",
+    "kind": "video",
+    "title": "!!Con 2016 - How to trick a neural network! By Julia Evans",
+    "date": "2016-06-02",
+    "url": "https://www.youtube.com/watch?v=7_DX1EGKZXY",
+    "via": "https://www.youtube.com/watch?v=7_DX1EGKZXY",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Mạng nơ-ron",
+      "short": "Ở !!Con 2016, Evans đặt câu hỏi vì sao một thay đổi khó nhận ra bằng mắt lại khiến bộ phân loại ảnh đổi đáp án.",
+      "detail": "Ghi lại hai dự đoán cho cùng một hình trước và sau biến đổi. Khi đọc kết quả, tách mức tự tin của mô hình khỏi việc con người có còn nhận ra đối tượng trong ảnh hay không."
+    },
+    "recording": {
+      "channel": "Confreaks",
+      "duration": 773,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "boris-origin",
+    "person": "boris-cherny",
+    "kind": "video",
+    "title": "A conversation on Claude Code",
+    "date": "2025-06-04",
+    "url": "https://www.youtube.com/watch?v=Yf_1w00qIKc",
+    "via": "https://www.youtube.com/watch?v=Yf_1w00qIKc",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Claude Code",
+      "short": "Boris Cherny và Alex Albert nhìn lại lúc Claude Code còn là công cụ nội bộ của Anthropic.",
+      "detail": "Hãy phân biệt thao tác dễ với đội đã quen kho mã và thao tác một người dùng mới có thể tự tìm thấy. Khoảng cách đó là nơi cần bổ sung hướng dẫn hoặc đổi thiết kế mặc định."
+    },
+    "recording": {
+      "channel": "Anthropic",
+      "duration": 1244,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "boris-sequoia",
+    "person": "boris-cherny",
+    "kind": "video",
+    "title": "Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next",
+    "date": "2026-05-04",
+    "url": "https://www.youtube.com/watch?v=SlGRN8jh2RI",
+    "via": "https://www.youtube.com/watch?v=SlGRN8jh2RI",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Kỹ thuật phần mềm",
+      "short": "Lauren Reeder hỏi Cherny phát biểu “đã giải xong chuyện viết mã” bao hàm những phần nào của công việc kỹ sư.",
+      "detail": "Lấy một thay đổi gần đây và tách thời gian viết hàm khỏi thời gian hiểu yêu cầu, kiểm tra lỗi và theo dõi sau phát hành. Phần nào được rút ngắn trong từng ví dụ của diễn giả?"
+    },
+    "recording": {
+      "channel": "Sequoia Capital",
+      "duration": 1476,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "boris-career",
+    "person": "boris-cherny",
+    "kind": "video",
+    "title": "Boris Cherny (Creator of Claude Code) On What Grew His Career And Building at Anthropic",
+    "date": "2025-12-15",
+    "url": "https://www.youtube.com/watch?v=AmdLVWMdjOk",
+    "via": "https://www.youtube.com/watch?v=AmdLVWMdjOk",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Nghề kỹ sư",
+      "short": "Ryan Peterman hỏi Cherny về các dự án ngoài giờ, cách được đánh giá ở Facebook và bước chuyển lên Staff Engineer.",
+      "detail": "Tìm một quyết định kỹ thuật đã giúp đồng nghiệp xử lý việc nhanh hơn. Đối chiếu ảnh hưởng đó với số tính năng cá nhân hoàn thành khi xem đoạn nói về thăng cấp."
+    },
+    "recording": {
+      "channel": "Ryan Peterman",
+      "duration": 5072,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "gates-ezra",
+    "person": "bill-gates",
+    "kind": "video",
+    "title": "Bill Gates: A.I. ‘Makes Nuclear Weapons Look Like Nothing’ | The Ezra Klein Show",
+    "date": "2026-09-29",
+    "url": "https://www.youtube.com/watch?v=A_156w0aYtU",
+    "via": "https://www.youtube.com/watch?v=A_156w0aYtU",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chính sách AI",
+      "short": "Ezra Klein hỏi Bill Gates vì sao ông thay đổi đánh giá về tốc độ phát triển và ảnh hưởng của AI lên công việc.",
+      "detail": "Ghi riêng những gì Gates kể đã quan sát được và những gì ông dự báo. Với mỗi dự báo, tìm mốc thời gian và dữ kiện nào có thể khiến ông thay đổi đánh giá."
+    },
+    "recording": {
+      "channel": "The Ezra Klein Show",
+      "duration": 4430,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "zuck-yc-future",
+    "person": "mark-zuckerberg",
+    "kind": "video",
+    "title": "Mark Zuckerberg : How to Build the Future",
+    "date": "2016-08-16",
+    "url": "https://www.youtube.com/watch?v=Lb4IcGF5iTQ",
+    "via": "https://www.ycombinator.com/blog/mark-zuckerberg-future-interview",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Sản phẩm",
+      "short": "Sam Altman hỏi Zuckerberg dự án sinh viên đã trở thành công ty ra sao và ai quyết định tính năng nào được xây tiếp.",
+      "detail": "Đối chiếu cách đội chọn một thay đổi nhỏ với quyết định đưa News Feed vào sản phẩm. Những tín hiệu nào có thể đo trong vài ngày và những gì buộc đội phải đặt cược lâu hơn?"
+    },
+    "recording": {
+      "channel": "Y Combinator",
+      "duration": 1526,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "wang-bartlett",
+    "person": "alexandr-wang",
+    "kind": "video",
+    "title": "Alexandr Wang: 26-Year-Old Billionaire Powering the AI Industry",
+    "date": "2023-11-03",
+    "url": "https://www.youtube.com/watch?v=gDMemWgEJak",
+    "via": "https://www.youtube.com/watch?v=gDMemWgEJak",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chất lượng dữ liệu",
+      "short": "Alexandr Wang bàn với Logan Bartlett về việc giao người khác chuẩn bị dữ liệu và lý do cách mô tả công việc ảnh hưởng đến kết quả.",
+      "detail": "Thử giao cùng một ảnh cho hai người gắn nhãn theo một câu hướng dẫn. Nếu họ đánh dấu khác nhau ở chỗ vật thể bị che, cần sửa tiêu chí trước khi tăng số người tham gia."
+    },
+    "recording": {
+      "channel": "The Logan Bartlett Show",
+      "duration": 5513,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tim-bloomberg",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "title": "Why Tim Berners-Lee Wants to Rethink the Internet | Emma Barnett Meets",
+    "date": "2022-05-12",
+    "url": "https://www.youtube.com/watch?v=_0GWG0yCu-w",
+    "via": "https://www.youtube.com/watch?v=_0GWG0yCu-w",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Dữ liệu cá nhân",
+      "short": "Emma Barnett hỏi Tim Berners-Lee về quyền kiểm soát dữ liệu trên Web và vai trò của nền tảng.",
+      "detail": "Dùng ví dụ chuyển ứng dụng lịch. Bạn có thể tải dữ liệu về, giữ được quyền chia sẻ và thu hồi quyền của ứng dụng cũ hay chỉ làm được một trong ba việc?"
+    },
+    "recording": {
+      "channel": "Bloomberg Talk",
+      "duration": 1412,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "tim-leading",
+    "person": "tim-berners-lee",
+    "kind": "video",
+    "title": "The Inventor of the Web Issues a Warning on AI | Sir Tim Berners-Lee",
+    "date": "2025-09-15",
+    "url": "https://www.youtube.com/watch?v=3dWBeOoLZ38",
+    "via": "https://www.youtube.com/watch?v=3dWBeOoLZ38",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Web mở",
+      "short": "Berners-Lee kể về thời học vật lý, những ngày đầu của Internet và quyết định mở công nghệ Web cho mọi người.",
+      "detail": "Đặt cạnh nhau hai chi phí của một nhóm muốn xây trình duyệt mới, phí được phép thực hiện chuẩn và công sức để hoạt động tương thích. Việc mở chuẩn tác động trực tiếp đến phần nào?"
+    },
+    "recording": {
+      "channel": "The Rest Is Politics: Leading",
+      "duration": 3493,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-drive",
+    "person": "george-hotz",
+    "kind": "video",
+    "title": "Comma.ai Drive and Tour with George Hotz and Lex Fridman",
+    "date": "2020-11-23",
+    "url": "https://www.youtube.com/watch?v=Lks97-GLElk",
+    "via": "https://www.youtube.com/watch?v=Lks97-GLElk",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "comma.ai",
+      "short": "George Hotz đưa Lex Fridman đi xem văn phòng comma.ai và trình diễn sản phẩm trong một chuyến đi.",
+      "detail": "Theo dõi đoạn chuyển từ lời giải thích sang trình diễn. Điều kiện ánh sáng, tuyến đường và thao tác của người lái giới hạn những gì có thể kết luận từ một chuyến đi."
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 1055,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "hotz-debate",
+    "person": "george-hotz",
+    "kind": "video",
+    "title": "George Hotz vs Eliezer Yudkowsky",
+    "date": "2023-08-15",
+    "url": "https://www.youtube.com/watch?v=6yQEA18C-XI",
+    "via": "https://www.youtube.com/watch?v=6yQEA18C-XI",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Tranh luận AI",
+      "short": "Dwarkesh Patel mời George Hotz và Eliezer Yudkowsky tranh luận về tốc độ phát triển AI và các rủi ro đi kèm.",
+      "detail": "Viết lại một dự báo của mỗi bên cùng điều kiện mà họ cho là cần để dự báo xảy ra. So các tiền đề ấy trước khi so kết luận. Giữ rõ tên người phát biểu khi trích dẫn."
+    },
+    "recording": {
+      "channel": "Dwarkesh Patel",
+      "duration": 5669,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "hotz-value",
+    "person": "george-hotz",
+    "kind": "video",
+    "title": "What Happens When AI Is More Valuable Than Humans?",
+    "date": "2025-05-07",
+    "url": "https://www.youtube.com/watch?v=mFE-Frsi6Uw",
+    "via": "https://www.youtube.com/watch?v=mFE-Frsi6Uw",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Kinh tế AI",
+      "short": "Amanda Cassatt và George Hotz thảo luận chuyện máy làm được nhiều việc hơn sẽ thay đổi giá trị lao động ra sao.",
+      "detail": "Hãy chọn hai việc có thể giao cho cùng một máy nhưng cạnh tranh thời gian tính toán. Xem lại lập luận về lợi thế so sánh khi mỗi giờ máy dành cho việc này đều lấy mất một giờ của việc kia."
+    },
+    "recording": {
+      "channel": "Endgame with Amanda Cassatt",
+      "duration": 4189,
+      "role": "interview"
     }
   }
 ]

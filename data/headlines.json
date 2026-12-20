@@ -92,5 +92,9 @@
   "evans-git-objects": "Đổi tên một tệp, Git có phải lưu lại cả nội dung?",
   "hotz-scheduling": "Hai GPU, bốn phép tính. Chia đều việc đã đủ nhanh chưa?",
   "hotz-dependencies": "Một lớp chuyển đổi dữ liệu có đáng giữ lại?",
-  "tan-code-memory": "Để lần sau agent không thể viết lại cùng một lỗi"
+  "tan-code-memory": "Để lần sau agent không thể viết lại cùng một lỗi",
+  "evans-misadventures": "Vì sao gửi một tin nhắn cứ mất thêm đúng 40 mili giây?",
+  "tan-forget-memo": "Đổi màu giao diện, vì sao danh sách hàng nghìn sản phẩm lại bị lọc từ đầu?",
+  "boris-mastering": "Agent đã sửa giao diện. Làm sao để nó tự thấy nút vẫn bị che?",
+  "karpathy-state-gpt": "Vì sao mô hình viết tiếp rất giỏi lại trả lời bằng một câu hỏi khác?"
 }

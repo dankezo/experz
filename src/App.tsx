@@ -211,7 +211,10 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           "#" + next.split("/").slice(0, 2).join("/")
       )
         return;
-      if (next.startsWith("read/") && next.split("/").length > 2) {
+      if (
+        (next.startsWith("read/") || next.startsWith("original/")) &&
+        next.split("/").length > 2
+      ) {
         requestAnimationFrame(() =>
           document.querySelector(".video")?.scrollIntoView({ block: "start" }),
         );
@@ -902,7 +905,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         </section>
       )}
       <main
-        key={page === "read" || page === "person" ? page + id : route}
+        key={
+          page === "read" || page === "person" || page === "original"
+            ? page + id
+            : route
+        }
         className={"wrap " + page}
         onClick={(e) => {
           if (
@@ -1111,6 +1118,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             <ArchiveReader
               key={original.id}
               entry={original}
+              offset={route.split("/")[2]}
               p={experts.find((p) => p.id === original.person)!}
               lang={lang}
             />

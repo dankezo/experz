@@ -438,5 +438,23 @@
         "label": "run.c"
       }
     ]
+  },
+  {
+    "id": "karpathy-state-gpt",
+    "person": "andrej-karpathy",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=bZQun8Y4L2A",
+    "title": "State of GPT | BRK216HFS",
+    "date": "2023-05-25",
+    "locator": "Microsoft Build 2023 · BRK216HFS · 01:01, 11:12, 13:25, 30:02",
+    "lesson": null,
+    "notes": {
+      "vi": "Từ dự đoán đoạn tiếp theo đến lựa chọn câu trả lời hữu ích, mỗi giai đoạn huấn luyện cần một tín hiệu khác. Thử phân loại ba lỗi trên cùng một câu hỏi về đơn hàng.",
+      "en": "Trace the difference between continuing a document and answering a customer with the right evidence.",
+      "zh": "从续写文档到正确回答订单问题，各个训练阶段提供了什么信号？",
+      "ru": "Как обучение продолжению текста отличается от обучения ответам на вопросы о заказе?",
+      "fr": "Distinguer la suite plausible d’un texte d’une réponse fondée sur le bon dossier client.",
+      "es": "Distingue una continuación plausible de una respuesta basada en los datos correctos del pedido."
+    }
   }
 ]

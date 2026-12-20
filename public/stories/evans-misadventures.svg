@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" shape-rendering="crispEdges">
+<title>Waiting for an ACK</title>
+<style>@media(prefers-reduced-motion: no-preference){.move{animation:step 2.5s steps(9) infinite alternate}@keyframes step{65%,100%{transform:translateX(49px)}}}</style>
+<path fill="#122e4a" d="M0 0h144v96H0z"/><path fill="#fcd979" d="M8 9h3v3H8zM128 85h3v3h-3z"/>
+<path fill="#55e4d4" d="M9 38h28v27H9zm98 0h28v27h-28z"/><path fill="#102638" d="M14 42h18v13H14zm98 0h18v13h-18z"/><path stroke="#718eae" stroke-dasharray="5 4" stroke-width="2" d="M41 44h63M41 58h63"/><path class="move" fill="#ffce72" d="M42 39h12v10H42z"/><path fill="#ef8ca6" d="M89 54h12v9H89z"/><circle cx="72" cy="21" r="12" fill="#112039" stroke="#fcd979" stroke-width="3"/><path stroke="white" fill="none" stroke-width="3" d="M72 13v9h6"/>
+</svg>

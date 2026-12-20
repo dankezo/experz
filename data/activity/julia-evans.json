@@ -62,5 +62,37 @@
     "title": "In a git repository, where do your files live?",
     "date": "2023-09-14",
     "locator": "commit step 1–5 · this tree traversal is how git log works"
+  },
+  {
+    "id": "evans-misadventures",
+    "person": "julia-evans",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=fuQhh8hMd2s",
+    "title": "Julia Evans - On kubernetes scheduler bugs, TCP performance regressions and debugging tips - #2",
+    "date": "2021-01-05",
+    "locator": "Software Misadventures #2 · show notes · TCP và Kubernetes",
+    "lesson": "trace-first-mismatch",
+    "notes": {
+      "vi": "Một hàng đợi gửi tin bị chậm và một tác vụ Kubernetes nằm chờ vô hạn. Julia Evans lần theo hai kiểu chờ rất khác nhau bằng cách hỏi ai sẽ đánh thức tiến trình tiếp theo.",
+      "en": "Julia Evans investigates a 40 ms delay and a Kubernetes job that never gets another turn.",
+      "zh": "一次发送为何总慢 40 毫秒？Julia Evans 追查 TCP 延迟和调度队列中的重试。",
+      "ru": "Джулия Эванс разбирает задержку в 40 мс и задачу, не вернувшуюся в очередь Kubernetes.",
+      "fr": "Julia Evans enquête sur un délai de 40 ms et une tâche Kubernetes qui ne revient jamais dans la file.",
+      "es": "Julia Evans investiga una demora de 40 ms y una tarea de Kubernetes que nunca vuelve a la cola."
+    },
+    "resources": [
+      {
+        "label": "Software Misadventures · Show notes",
+        "url": "https://softwaremisadventures.com/p/julia-evans-on-kubernetes-scheduler"
+      },
+      {
+        "label": "Julia Evans · TCP",
+        "url": "https://jvns.ca/blog/2015/11/21/why-you-should-understand-a-little-about-tcp/"
+      },
+      {
+        "label": "Julia Evans · Kubernetes",
+        "url": "https://jvns.ca/blog/2017/07/27/how-does-the-kubernetes-scheduler-work/"
+      }
+    ]
   }
 ]

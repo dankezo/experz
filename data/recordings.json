@@ -76,5 +76,29 @@
     "channel": "Syntax",
     "title": "Poteto's secret to quality AI Code",
     "start": 0
+  },
+  "evans-misadventures": {
+    "video": "fuQhh8hMd2s",
+    "channel": "Software Misadventures Podcast",
+    "title": "Julia Evans - On kubernetes scheduler bugs, TCP performance regressions and debugging tips - #2",
+    "start": 0
+  },
+  "tan-forget-memo": {
+    "video": "lvhPq5chokM",
+    "channel": "React Conf",
+    "title": "Forget About Memo | Lauren Tan",
+    "start": 0
+  },
+  "boris-mastering": {
+    "video": "6eBSHbLKuN0",
+    "channel": "Anthropic",
+    "title": "Mastering Claude Code in 30 minutes",
+    "start": 0
+  },
+  "karpathy-state-gpt": {
+    "video": "bZQun8Y4L2A",
+    "channel": "Microsoft Developer",
+    "title": "State of GPT | BRK216HFS",
+    "start": 0
   }
 }

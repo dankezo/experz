@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" shape-rendering="crispEdges">
+<title>Reuse an unchanged result</title>
+<style>@media(prefers-reduced-motion: no-preference){.move{animation:step 2.5s steps(9) infinite alternate}@keyframes step{65%,100%{transform:translateY(12px)}}}</style>
+<path fill="#153e41" d="M0 0h144v96H0z"/><path fill="#fcb7aa" d="M8 9h3v3H8zM128 85h3v3h-3z"/>
+<path fill="#263058" stroke="#86f5e3" stroke-width="2" d="M14 15h57v66H14zM90 28h40v39H90z"/><path fill="#83f7e0" d="M20 22h43v7H20zm0 13h11v9H20zm0 13h11v9H20zm0 13h11v9H20z"/><path stroke="#faadbf" stroke-width="3" d="M36 39h25M36 52h23M36 65h17"/><path fill="#1d3445" stroke="#99eccd" stroke-width="3" d="M98 55V38h24v17z"/><path class="move" fill="#fee28e" d="M73 35h9v-5l7 8-7 8v-5h-9z"/>
+</svg>

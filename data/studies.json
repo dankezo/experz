@@ -468,5 +468,25 @@
     "analysis": "Chọn một điều kiện nghiệp vụ mà trình kiểm tra kiểu hoặc kiểm thử có thể bác bỏ bằng một ví dụ cụ thể.",
     "example": "Đơn đã gửi phải có mã vận chuyển. Chia trạng thái thành các kiểu riêng, rồi thử tạo đơn đã gửi mà thiếu mã.",
     "limit": "Kiểu dữ liệu không tự xác nhận nội dung nhận qua mạng. Phải kiểm tra dữ liệu tại điểm tiếp nhận."
+  },
+  "evans-misadventures": {
+    "analysis": "Vẽ đường đi của tín hiệu đánh thức. Kiểm tra cả bộ hẹn giờ lẫn lối đưa công việc trở lại hàng đợi.",
+    "example": "So thời gian gửi tin với cùng tải và chỉ thay đổi tùy chọn TCP_NODELAY ở phía gửi.",
+    "limit": "Một con số lặp lại là đầu mối. Nhiều cơ chế khác cũng tạo ra độ trễ đều."
+  },
+  "tan-forget-memo": {
+    "analysis": "Theo dõi đầu vào thực sự của một phép tính trong quá trình render rồi đo số lần nó chạy.",
+    "example": "Đổi màu nền khi danh sách sản phẩm và từ khóa giữ nguyên, sau đó nhập một ký tự để có ca đối chứng.",
+    "limit": "Kết quả được ghi nhớ trong từng ngữ cảnh React. Hai nơi gọi độc lập vẫn có thể tính hai lần."
+  },
+  "boris-mastering": {
+    "analysis": "Sau khi sửa mã, cho agent chạy lại chính thao tác từng thất bại và quan sát đầu ra.",
+    "example": "Dùng một trang thử nghiệm để kiểm tra khả năng bấm nút khi bàn phím đang mở, sau đó tải lại để xác nhận đơn đã lưu.",
+    "limit": "Trình duyệt giả lập kích thước nhỏ có thể không tái hiện hành vi của bàn phím hệ điều hành."
+  },
+  "karpathy-state-gpt": {
+    "analysis": "Tách lỗi bắt chước dạng văn bản, lỗi làm theo hướng dẫn và lỗi không có dữ liệu để trả lời.",
+    "example": "Cố định một câu hỏi về đơn hàng. Thay phiên đưa vào ví dụ hỏi đáp và bản ghi mới nhất của đơn để quan sát hai thay đổi khác nhau.",
+    "limit": "Bài nói mô tả một quy trình năm 2023. Các hệ thống khác có thể chọn giai đoạn và mục tiêu huấn luyện khác."
   }
 }

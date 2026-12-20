@@ -178,5 +178,23 @@
       "fr": "Surveillez la CI en boucle. Pour optimiser, choisissez la suite selon chaque mesure.",
       "es": "Supervisa la CI en bucle. Para optimizar, decide el siguiente paso tras cada medición."
     }
+  },
+  {
+    "id": "boris-mastering",
+    "person": "boris-cherny",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=6eBSHbLKuN0",
+    "title": "Mastering Claude Code in 30 minutes",
+    "date": "2025-05-22",
+    "locator": "Anthropic · Code with Claude 2025 · Puppeteer, iOS Simulator, feedback",
+    "lesson": "verify-code",
+    "notes": {
+      "vi": "Cho agent một cách nhìn kết quả sau mỗi lần sửa. Bài thực hành dùng trang thanh toán trên điện thoại để phân biệt ảnh chụp, thao tác thật và dữ liệu đã lưu.",
+      "en": "Use screenshots, real clicks and saved data to give a coding agent feedback on a mobile checkout.",
+      "zh": "用截图、真实点击和保存的数据来检验智能体修复的移动结账页。",
+      "ru": "Скриншоты, клики и сохранённые данные помогают агенту проверить мобильную форму заказа.",
+      "fr": "Captures, clics et données enregistrées permettent de vérifier la correction proposée par un agent.",
+      "es": "Capturas, clics y datos guardados permiten comprobar el arreglo de un agente en una pantalla móvil."
+    }
   }
 ]

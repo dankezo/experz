@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" shape-rendering="crispEdges">
+<title>Choosing a response</title>
+<style>@media(prefers-reduced-motion: no-preference){.move{animation:step 2.5s steps(9) infinite alternate}@keyframes step{65%,100%{transform:translateX(14px)}}}</style>
+<path fill="#232541" d="M0 0h144v96H0z"/><path fill="#d9b9ff" d="M8 9h3v3H8zM128 85h3v3h-3z"/>
+<path d="M14 39h34v22H14zM88 12h43v22H88zM88 61h43v22H88z" stroke="#cab4f5" stroke-width="2" fill="#524685"/><path fill="none" stroke="#82abd9" stroke-width="3" d="M48 50h20V23h19M68 50v22h19"/><path fill="#f8c881" class="move" d="M51 45h8v9h-8z"/><path stroke="#c1eaff" stroke-width="3" d="M19 46h21M19 54h15M95 19h27M95 26h15M95 69h27M95 76h19"/><path fill="none" stroke="#89fcad" stroke-width="4" d="m112 38 6 6 16-17"/>
+</svg>

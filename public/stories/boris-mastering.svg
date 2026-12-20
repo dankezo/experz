@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" shape-rendering="crispEdges">
+<title>Mobile checkout</title>
+<style>@media(prefers-reduced-motion: no-preference){.move{animation:step 2.5s steps(9) infinite alternate}@keyframes step{65%,100%{transform:translateY(-13px)}}}</style>
+<path fill="#3b2d62" d="M0 0h144v96H0z"/><path fill="#ef9ecb" d="M8 9h3v3H8zM128 85h3v3h-3z"/>
+<path d="M46 7h52v82H46z" fill="#110f27" stroke="#beaff5" stroke-width="3"/><path d="M52 17h40v54H52z" fill="#7766be"/><path d="M57 24h29v5H57zm0 10h20v3H57zM68 80h8v3h-8" fill="#efdbff"/><path class="move" fill="#9dfaa8" d="M56 54h32v9H56z"/><path fill="#21193e" d="M52 54h40v19H52z"/><path stroke="#cfc2fc" stroke-width="3" stroke-dasharray="4 2" d="M55 58h34m-34 5h34m-27 5h20"/><path fill="#fcb0dd" d="M29 24h9v4h-9zm74 35h11v4h-11z"/>
+</svg>

@@ -241,3 +241,26 @@ test("each technique opens a distinct case and a full study by the same person",
     assert.ok(article.study.guide.length >= 2, card.id);
   }
 });
+
+test("publisher timestamps stay distinct from editorial notes and point inside videos", () => {
+  const sources = JSON.parse(readFileSync("data/library.json", "utf8"));
+  const markers = JSON.parse(readFileSync("data/video-markers.json", "utf8"));
+  for (const [id, segments] of Object.entries(markers)) {
+    const clip = sources.find((x) => x.id === id);
+    assert.ok(
+      clip?.kind === "video" &&
+        clip.url.startsWith("https://www.youtube.com/watch?v="),
+      id,
+    );
+    assert.ok(segments.length, id);
+    for (const [i, seg] of segments.entries()) {
+      assert.ok(
+        Number.isInteger(seg.time) &&
+          seg.time > (segments[i - 1]?.time ?? -1) &&
+          seg.time < clip.recording.duration,
+        id,
+      );
+      assert.ok(seg.title.trim(), id);
+    }
+  }
+});
