@@ -1,3 +1,12 @@
+import {
+  type Bulletin,
+  digest,
+  newsWords,
+  recentDate,
+  description,
+} from "./bulletin";
+import { useListField, useResultLimit, usePostPosition } from "./visit";
+import { PostCard, Brand, ink } from "./Posts";
 import { useState, useEffect, type CSSProperties } from "react";
 import { Thumbnail } from "./Sprite";
 import {
@@ -431,6 +440,7 @@ export function CopyAgent({
   );
 }
 type FeedProps = {
+  bulletin: Bulletin;
   lang: Lang;
   base: string;
   experts: Person[];
@@ -564,72 +574,150 @@ export function Story({
     </article>
   );
 }
-export function ranked(items: Activity[], channel: string, days: number) {
-  const cutoff = Date.now() - days * 86400000;
+export function ranked(
+  items: Activity[],
+  channel: string,
+  days: number,
+  today: string,
+) {
   const score = (x: Activity) => x.metrics?.points ?? x.metrics?.views ?? 0;
   const results = items.filter(
     (a) =>
-      (!days || (a.date && Date.parse(a.date) >= cutoff)) &&
+      (a.date ? recentDate(a.date, days, today) : !days) &&
       (channel === "all" || a.metrics?.site === channel),
   );
   return channel === "all"
     ? results
     : results.sort((a, b) => score(b) - score(a));
 }
+function highlights(bulletin: Bulletin, items: Activity[]) {
+  if (bulletin.pending) return [];
+  const authors = new Set<string>();
+  return digest(bulletin, items)
+    .filter(
+      (a) =>
+        recentDate(a.date, 30, bulletin.today) &&
+        !authors.has(a.person) &&
+        authors.add(a.person),
+    )
+    .slice(0, 8);
+}
 export function News({
   lang,
   items,
   base,
   experts,
+  bulletin,
   preview = false,
-  fresh = false,
-}: { preview?: boolean; fresh?: boolean } & FeedProps) {
+  focus,
+}: { preview?: boolean; focus?: string } & FeedProps) {
   const w = words(lang),
-    t = strings(lang);
-  const [channel, setChannel] = useState(fresh ? "all" : "HN"),
-    [days, setDays] = useState(fresh ? 0 : 365),
-    [pid, setPid] = useState("");
-  const visible = items.filter((x) => !pid || pid === x.person);
-  const list = ranked(visible, channel, days);
-  const find = (item: Activity) => experts.find((x) => x.id === item.person)!;
+    t = strings(lang),
+    copy = newsWords[lang];
+  const [channel, setChannel] = useListField("channel", "feed");
+  const [days, setDays] = useListField("days", 30);
+  const [pid, setPid] = useListField("author", "");
+  const [network, setNetwork] = useListField("platform", "");
+  const [limit, show] = useResultLimit(
+    12,
+    JSON.stringify([days, channel, pid, network]),
+  );
+  const find = (item: { person: string }) =>
+    experts.find((p) => p.id === item.person)!;
+  const feed = channel === "feed";
+  const all = digest(bulletin, items).filter((a) => find(a));
+  const featured = all.find((a) => a.href === "#news/" + focus);
+  const rows = all.filter(
+    (a) =>
+      (!pid || pid === a.person) && (!network || a.post?.platform === network),
+  );
+  const stream = rows.filter((a) => recentDate(a.date, days, bulletin.today));
+  const list = ranked(
+    items.filter((x) => !pid || pid === x.person),
+    channel,
+    days,
+    bulletin.today,
+  );
+  const platforms = [
+    ...new Set(all.flatMap((a) => (a.post ? [a.post.platform] : []))),
+  ].sort();
+  usePostPosition(!preview && !bulletin.pending);
   if (preview) {
-    const picks = [
-      ranked(items, "HN", 365)[0],
-      ranked(items, "YouTube", 90)[0],
-      ...items,
-    ];
-    const seen = new Set<string>(),
-      top = picks
-        .filter((a) => {
-          if (!a || seen.has(a.person)) return false;
-          seen.add(a.person);
-          return true;
-        })
-        .slice(0, 3);
+    const top = highlights(bulletin, items).slice(0, 3);
+    if (!top.length) return null;
     return (
       <section className="frontNews">
         <div className="sectionTitle">
           <h2>
-            <Flame size={22} />
-            {t.news}
+            <Newspaper size={22} />
+            {t.feed}
           </h2>
           <a href="#news">
             {t.seeAll}
             <ArrowRight size={16} />
           </a>
         </div>
-        <div className="frontGrid">
-          {top.map((item) => (
-            <Story
-              key={item.id}
-              item={item}
-              lang={lang}
-              base={base}
-              expert={find(item)}
-              feature
-            />
+        <div className="dispatchGrid">
+          {top.map((a) => (
+            <a
+              key={a.href}
+              className="dispatchCard"
+              href={a.href}
+              style={ink(a.post?.platform || "Blog")}
+            >
+              <div>
+                <img
+                  src={base + "art/" + a.person + ".webp"}
+                  alt=""
+                  width="38"
+                  height="38"
+                />
+                <b>{find(a).name}</b>
+                <Brand name={a.post?.platform || "Blog"} />
+              </div>
+              <strong>{description(a, lang)}</strong>
+              <small>
+                {a.post?.platform || w[a.story!.kind]} ·{" "}
+                <time>{dateText(a.date, lang)}</time>
+                <ArrowRight size={15} />
+              </small>
+            </a>
           ))}
         </div>
+      </section>
+    );
+  }
+  function choose(name: string) {
+    setChannel(name);
+    setDays(name === "feed" ? 30 : 90);
+    setNetwork("");
+  }
+  const fallback = bulletin.error ? (
+    <div className="postMessage" role="alert">
+      {copy[6]}
+      <button onClick={bulletin.reload}>{copy[5]}</button>
+    </div>
+  ) : bulletin.pending ? (
+    <div className="postLoading" aria-busy="true" />
+  ) : null;
+  if (focus && /^[0-9a-f]{12}$/.test(focus)) {
+    return (
+      <section className="singlePost">
+        <a className="back" href="#news">
+          <ChevronLeft size={18} />
+          {t.feed}
+        </a>
+        {fallback ??
+          (featured?.post ? (
+            <PostCard
+              p={featured.post}
+              lang={lang}
+              person={find(featured)}
+              autoEmbed
+            />
+          ) : (
+            <div className="nothing">{t.noResults}</div>
+          ))}
       </section>
     );
   }
@@ -637,26 +725,31 @@ export function News({
     <section>
       <div className="sectionTitle">
         <h1>{t.news}</h1>
-        <a href={base + "activity.xml"}>
+        <a href={base + (feed ? "bulletin.xml" : "activity.xml")}>
           RSS <ArrowUpRight size={16} />
         </a>
       </div>
       <div className="rankFilters">
         <div className="pills">
           {[
-            ["HN", w.hn],
-            ["YouTube", w.yt],
-            ["all", w.fresh],
+            ["feed", t.feed],
+            ["HN", "Hacker News"],
+            ["YouTube", "YouTube"],
+            ["all", copy[8]],
           ].map(([k, v]) => (
             <button
               key={k}
+              aria-pressed={k === channel}
               className={channel === k ? "selected" : ""}
-              onClick={() => {
-                setChannel(k);
-                setDays(k === "all" ? 0 : 365);
-              }}
+              onClick={() => choose(k)}
             >
-              {k === "all" ? <CalendarDays size={16} /> : <Flame size={16} />}
+              {k === "feed" ? (
+                <Newspaper size={16} />
+              ) : k === "all" ? (
+                <CalendarDays size={16} />
+              ) : (
+                <Flame size={16} />
+              )}
               {v}
             </button>
           ))}
@@ -669,7 +762,7 @@ export function News({
           >
             <option value="">{t.people}</option>
             {experts.map((p) => (
-              <option value={p.id} key={p.id}>
+              <option key={p.id} value={p.id}>
                 {p.name}
               </option>
             ))}
@@ -679,51 +772,151 @@ export function News({
             value={days}
             onChange={(e) => setDays(+e.target.value)}
           >
-            <option value={90}>{w.month}</option>
+            {[7, 30, 90].map((n) => (
+              <option key={n} value={n}>
+                {n} {copy[7]}
+              </option>
+            ))}
             <option value={365}>{w.year}</option>
-            <option value={0}>{w.ever}</option>
+            {!feed && <option value={0}>{w.ever}</option>}
           </select>
+          {feed && (
+            <select
+              value={network}
+              aria-label={copy[0]}
+              onChange={(e) => setNetwork(e.target.value)}
+            >
+              <option value="">{copy[0]}</option>
+              {platforms.map((v) => (
+                <option key={v}>{v}</option>
+              ))}
+            </select>
+          )}
         </div>
       </div>
-      <details className="method">
-        <summary>{w.how}</summary>
-        <p>{w.method}</p>
-      </details>
-      {list.length === 0 && (
-        <div className="nothing">
-          {w.empty}
-          <button
-            onClick={() => {
-              setChannel("all");
-              setDays(0);
-            }}
-          >
-            {w.fresh}
-          </button>
-        </div>
+      {feed ? (
+        (fallback ?? (
+          <div className="newsroom">
+            <div className="dailyFeed">
+              <div className="feedSummary" role="status">
+                {rows[0] && (
+                  <span>
+                    {copy[1]} · <b>{dateText(rows[0].date, lang)}</b>
+                  </span>
+                )}
+                <span>{copy[4]}</span>
+              </div>
+              {!stream.length && (
+                <div className="nothing">
+                  {copy[2]}
+                  <button
+                    onClick={() => {
+                      setPid("");
+                      setNetwork("");
+                      setDays(365);
+                    }}
+                  >
+                    {t.reset}
+                  </button>
+                </div>
+              )}
+              {stream.slice(0, limit).map((a, i) => (
+                <div key={network + pid + a.href}>
+                  {stream[i - 1]?.date !== a.date && (
+                    <h2 className="dayLabel">
+                      <time dateTime={a.date}>{dateText(a.date, lang)}</time>
+                    </h2>
+                  )}
+                  {a.post ? (
+                    <PostCard
+                      p={a.post}
+                      lang={lang}
+                      person={find(a)}
+                      autoEmbed={i === 0}
+                    />
+                  ) : (
+                    <Story
+                      item={a.story!}
+                      lang={lang}
+                      base={base}
+                      expert={find(a)}
+                    />
+                  )}
+                </div>
+              ))}
+              {stream.length > limit && (
+                <button className="loadMore" onClick={() => show(limit + 12)}>
+                  {copy[3]} · {stream.length - limit}
+                </button>
+              )}
+            </div>
+            <aside className="latestByAuthor">
+              <h2>{copy[1]}</h2>
+              {experts
+                .map((p) => ({ p, last: all.find((a) => a.person === p.id) }))
+                .sort((a, b) =>
+                  (b.last?.date || "").localeCompare(a.last?.date || ""),
+                )
+                .map(({ p, last }) => (
+                  <button
+                    key={p.id}
+                    aria-pressed={pid === p.id}
+                    onClick={() => {
+                      setPid(pid === p.id ? "" : p.id);
+                      setDays(365);
+                      setNetwork("");
+                    }}
+                  >
+                    <img
+                      loading="lazy"
+                      width="32"
+                      height="32"
+                      alt=""
+                      src={base + "art/" + p.id + ".webp"}
+                    />
+                    <b>{p.name}</b>
+                    <time>{last ? dateText(last.date, lang) : "—"}</time>
+                  </button>
+                ))}
+            </aside>
+          </div>
+        ))
+      ) : (
+        <>
+          {channel !== "all" && (
+            <details className="method">
+              <summary>{w.how}</summary>
+              <p>{w.method}</p>
+            </details>
+          )}
+          {!list.length && (
+            <div className="nothing">
+              {w.empty}
+              <button onClick={() => setDays(0)}>{w.ever}</button>
+            </div>
+          )}
+          <div key={channel + pid + days} className="stream">
+            {list.map((item, i) => (
+              <Story
+                key={item.id}
+                item={item}
+                rank={channel === "all" ? undefined : i + 1}
+                lang={lang}
+                base={base}
+                expert={find(item)}
+              />
+            ))}
+          </div>
+        </>
       )}
-      <div key={channel + pid + days} className="stream">
-        {list.map((item, i) => (
-          <Story
-            key={item.id}
-            item={item}
-            rank={channel === "all" ? undefined : i + 1}
-            lang={lang}
-            base={base}
-            expert={find(item)}
-          />
-        ))}
-      </div>
     </section>
   );
 }
-
-export function Ticker({ items, experts, lang }: FeedProps) {
+export function Ticker({ items, experts, lang, bulletin }: FeedProps) {
   const [i, change] = useState(0),
     [paused, pause] = useState(false),
     [reading, hold] = useState(false);
-  const rows = items.filter((a) => a.date).slice(0, 8);
-  const w = words(lang);
+  const rows = highlights(bulletin, items);
   useEffect(() => {
     if (!rows.length || paused || reading) return;
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -743,7 +936,7 @@ export function Ticker({ items, experts, lang }: FeedProps) {
       media.removeEventListener("change", refresh);
     };
   }, [paused, reading, rows.length]);
-  const item = rows[i];
+  const item = rows[i] || rows[0];
   if (!item) return null;
   const author = experts.find((p) => p.id === item.person)!;
   return (
@@ -754,18 +947,18 @@ export function Ticker({ items, experts, lang }: FeedProps) {
       onFocus={() => hold(true)}
       onBlur={() => hold(false)}
     >
-      <a href="#news/new" className="badge">
+      <a href="#news" className="badge">
         <i />
-        {w.fresh}
+        {strings(lang).feed}
       </a>
       <a
         className="dispatch"
-        key={item.id}
+        key={item.href}
         style={{ "--accent": accent[item.person] } as CSSProperties}
-        href={"#read/" + item.id}
+        href={item.href}
       >
         <b>{author.name}</b>
-        <span>{lang === "vi" ? item.headline : item.title}</span>
+        <span>{description(item, lang)}</span>
         <ChevronRight size={14} />
       </a>
       <button

@@ -797,10 +797,8 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
 .profileLayout .profileLinks summary {
   height: 100%;
 }
-@media (max-width: 979px) {
-  .profileBody:has(.postFeed) {
-    min-height: calc(100svh - 12px);
-  }
+.profileBody {
+  min-height: 100svh;
 }
 @media (max-width: 380px) {
   .person .profileLayout .tabs {
@@ -857,4 +855,279 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
   display: block;
   margin: 0;
   min-width: 350px;
+}
+
+.postByline a.postAuthor {
+  margin: 0;
+  color: #f5f6ff;
+  font-size: inherit;
+  font-weight: 700;
+  min-height: 0;
+  line-height: 1.35;
+}
+.postByline a.postAuthor:hover {
+  color: var(--brand);
+}
+.postByline div {
+  overflow-wrap: anywhere;
+}
+.postCard .postActions button[aria-expanded] {
+  color: var(--brand);
+}
+.nativeX {
+  display: block;
+  background: #141728;
+  width: 100%;
+  max-width: 550px;
+  height: 370px;
+  border: 0;
+  border-radius: 14px;
+}
+.dispatchGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.dispatchCard {
+  display: flex;
+  align-items: stretch;
+  text-align: left;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #ffffff20;
+  background: linear-gradient(
+    130deg,
+    color-mix(in srgb, var(--brand) 8%, #191b33),
+    #181a30
+  );
+  min-width: 0;
+}
+.dispatchCard:hover {
+  border-color: var(--brand);
+}
+.dispatchCard div,
+.dispatchCard small,
+.dayLabel,
+.latestByAuthor button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dispatchCard img,
+.latestByAuthor img {
+  object-fit: cover;
+  border-radius: 10px;
+  image-rendering: pixelated;
+}
+.dispatchCard div svg,
+.dispatchCard small svg {
+  margin-left: auto;
+  color: var(--brand);
+}
+.dispatchCard div {
+  font-size: 14px;
+}
+.dispatchCard small {
+  color: #c1c6df;
+  margin-top: auto;
+}
+.dispatchCard strong {
+  font-size: 18px;
+  line-height: 1.44;
+  font-weight: 610;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.newsroom {
+  display: grid;
+  grid-template-columns: minmax(0, 780px) minmax(320px, 1fr);
+  gap: clamp(24px, 4vw, 72px);
+  margin-top: 24px;
+  align-items: start;
+}
+.latestByAuthor {
+  padding: 20px;
+  border-radius: 18px;
+  background: #17192dd9;
+  border: 1px solid #ffffff1a;
+}
+.latestByAuthor h2 {
+  font-size: 17px;
+  margin-bottom: 13px;
+}
+.latestByAuthor button {
+  text-align: left;
+  font-size: 14px;
+  width: 100%;
+  padding: 7px 0;
+  min-height: 45px;
+}
+.latestByAuthor time {
+  margin-left: auto;
+  color: #b7c0dd;
+  font-size: 12px;
+}
+.latestByAuthor button:hover,
+.latestByAuthor button[aria-pressed="true"] {
+  color: var(--lime);
+}
+.singlePost {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.singlePost .back {
+  margin-bottom: 16px;
+}
+.feedSummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #bbc1dd;
+}
+.feedSummary b,
+.dayLabel time {
+  color: var(--lime);
+}
+.dayLabel {
+  font-size: 15px;
+  margin: 24px 0 14px;
+  font-weight: 650;
+  gap: 16px;
+}
+.dayLabel:after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ffffff26;
+}
+.dailyFeed .story {
+  margin: 12px 0;
+}
+.dailyFeed .postCard,
+.dailyFeed .story,
+.singlePost .postCard {
+  --accent: var(--lime);
+}
+.news .rankFilters {
+  gap: 12px;
+}
+.news .rankFilters .pills {
+  mask-image: none;
+  gap: 6px;
+}
+.news .scope {
+  gap: 8px;
+}
+.news .scope select {
+  max-width: 180px;
+}
+@media (max-width: 940px) {
+  .newsroom {
+    display: block;
+  }
+  .latestByAuthor {
+    margin-top: 22px;
+  }
+  .dispatchGrid {
+    gap: 10px;
+  }
+  .dispatchCard {
+    padding: 14px;
+    gap: 12px;
+  }
+  .dispatchCard strong {
+    font-size: 16px;
+  }
+}
+@media (max-width: 760px) {
+  .dispatchGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dispatchCard strong {
+    -webkit-line-clamp: 2;
+  }
+  .news .rankFilters .pills {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .news .scope {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .news .scope select {
+    flex: 1 1 105px;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 12px;
+    padding: 9px 6px;
+  }
+  .newsroom {
+    margin-top: 15px;
+  }
+  .latestByAuthor {
+    padding: 12px;
+  }
+  .latestByAuthor button {
+    font-size: 13px;
+    gap: 7px;
+  }
+  .latestByAuthor time {
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}
+
+.nativePost.nativeVideo {
+  width: 100%;
+  height: auto;
+  max-width: none;
+  aspect-ratio: 16/9;
+}
+.postCard .nativeX,
+.sourceReader .nativeX {
+  margin-inline: auto;
+}
+.newsroom .postCard .nativeX {
+  background: transparent;
+}
+
+.mediaFailure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 16px;
+  color: #c8cfe2;
+  background: #181b33;
+  border-radius: 14px;
+  border: 1px solid #ffffff18;
+  font-size: 14px;
+}
+.mediaFailure span {
+  width: 100%;
+}
+.mediaFailure button,
+.mediaFailure a {
+  min-height: 40px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--lime);
+}
+.mediaLoading:not([hidden]) {
+  width: 100%;
+  margin: 10px 0 -12px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--lime), transparent);
 }

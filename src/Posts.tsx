@@ -74,7 +74,7 @@ const colors: Record<string, string> = {
   LinkedIn: "#82c6ff",
   Blog: "#ffc683",
 };
-function Brand({ name }: { name: string }) {
+export function Brand({ name }: { name: string }) {
   const paths: Record<string, ReactNode> = {
     X: (
       <path
@@ -123,7 +123,7 @@ function Brand({ name }: { name: string }) {
     <Newspaper size={17} />
   );
 }
-const ink = (platform: string) =>
+export const ink = (platform: string) =>
   ({ "--brand": colors[platform] ?? "#abc3ef" }) as CSSProperties;
 type Feed = {
   person: string;
@@ -341,45 +341,14 @@ export function Posts({
         </div>
       ) : (
         <>
-          {hits.slice(0, limit).map((p) => (
-            <article
-              className="postCard"
-              data-platform={p.platform}
-              data-version={p.version}
-              style={ink(p.platform)}
-              key={p.url}
-            >
-              <div className="postByline">
-                <span className="brandIcon">
-                  <Brand name={p.platform} />
-                </span>
-                <div>
-                  <b>{person.name}</b>
-                  <span>
-                    {p.platform === "Blog"
-                      ? new URL(p.url).hostname.replace(/^www\./, "")
-                      : p.platform}
-                  </span>
-                </div>
-                <a
-                  href={p.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={t.original + " · " + p.platform + " · " + p.date}
-                >
-                  <time dateTime={p.date}>
-                    {new Date(p.date).toLocaleDateString(lang, {
-                      day: "numeric",
-                      month: "short",
-                      year: "numeric",
-                      timeZone: "UTC",
-                    })}
-                  </time>
-                  <ArrowUpRight size={16} />
-                </a>
-              </div>
-              <Body p={p} lang={lang} />
-            </article>
+          {hits.slice(0, limit).map((p, i) => (
+            <PostCard
+              key={network + p.url}
+              p={p}
+              lang={lang}
+              person={person}
+              autoEmbed={i === 0}
+            />
           ))}
           {hits.length > limit ? (
             <button className="loadMore" onClick={() => show(limit + 20)}>
@@ -390,5 +359,65 @@ export function Posts({
         </>
       )}
     </div>
+  );
+}
+
+export function PostCard({
+  p,
+  lang,
+  person,
+  autoEmbed = false,
+}: {
+  p: Post;
+  lang: Lang;
+  person: Person;
+  autoEmbed?: boolean;
+}) {
+  const t = strings(lang);
+  return (
+    <article
+      className="postCard"
+      data-platform={p.platform}
+      data-version={p.version}
+      style={ink(p.platform)}
+      key={p.url}
+    >
+      <div className="postByline">
+        <span className="brandIcon">
+          <Brand name={p.platform} />
+        </span>
+        <div>
+          <a className="postAuthor" href={"#person/" + person.id + "/10"}>
+            {person.name}
+          </a>
+          <span>
+            {p.platform === "Blog"
+              ? new URL(p.url).hostname.replace(/^www\./, "")
+              : p.platform === "GitHub" && p.url.includes("/pull/")
+                ? new URL(p.url).pathname.split("/").slice(1, 3).join("/") +
+                  " #" +
+                  p.url.split("/").at(-1)
+                : p.platform}
+          </span>
+        </div>
+        <a
+          href={p.url}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={t.original + " · " + p.platform + " · " + p.date}
+        >
+          <time dateTime={p.date}>
+            {new Date(p.date).toLocaleDateString(lang, {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+              timeZone: "UTC",
+            })}
+          </time>
+          <ArrowUpRight size={16} />
+        </a>
+      </div>
+      <Body p={p} lang={lang} autoEmbed={autoEmbed} />
+    </article>
   );
 }
