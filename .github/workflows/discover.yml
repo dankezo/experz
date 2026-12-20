@@ -40,6 +40,11 @@ jobs:
       - name: Discover public social posts for review
         if: always()
         run: python tools/post_feeds.py
+      - name: Queue public GitHub PRs by verified author
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/post_github.py
       - name: Verify newly indexed X permalinks
         if: always()
         run: python tools/post_x.py --new
@@ -52,6 +57,9 @@ jobs:
       - name: Check published source health
         if: always()
         run: python tools/health.py
+      - name: Summarize source freshness for review
+        if: always()
+        run: node scripts/freshness.mjs >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -60,6 +68,7 @@ jobs:
             .experz/candidates.json
             .experz/archives.json
             .experz/post-candidates.json
+            .experz/github-review.json
             .experz/x-review.json
             .experz/post-index-review.json
             .experz/video-queue.json

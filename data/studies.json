@@ -105,9 +105,9 @@
     "limit": "Chỉ so các việc tương đương về độ khó và tiêu chí chất lượng."
   },
   "musk-two-catches": {
-    "analysis": "Mục tiêu gồm hai kết quả phụ thuộc nhau dễ bị báo cáo chung là thành công. Tách từng phần giúp giữ đúng trạng thái khi mới có kế hoạch hoặc chỉ đạt một nửa.",
-    "example": "Tạo hai dòng, mỗi dòng có mục tiêu, ngày thử, kết quả và nguồn xác nhận. Để trống kết quả cho đến khi có báo cáo sau thử nghiệm.",
-    "limit": "Bài đăng trước sự kiện không xác nhận chuyến bay đã diễn ra hay thành công."
+    "analysis": "Chuyến 15 có hai lần đánh giá khả năng trở về. Theo SpaceX, tầng đẩy Super Heavy kết thúc sớm lần đốt động cơ để quay lại vì thiếu nhiên liệu, rồi tự hủy phương án về tháp. Tầng trên Starship vẫn trở về và được bắt thành công.",
+    "example": "Phân biệt ba việc trên báo cáo bay. Tầng nào còn đủ điều kiện về bãi? Tầng nào phải chuyển hướng? Nếu một tầng đã chuyển hướng từ trước, cơ cấu bắt trên tháp chưa hề được thử với tầng đó.",
+    "limit": "SpaceX mô tả thay đổi dự kiến cho chuyến 16. Hãng không công bố ở đây lượng nhiên liệu dự trữ cụ thể hay kết quả thực hiện của chuyến 16."
   },
   "musk-tomorrowx-training": {
     "analysis": "Huấn luyện phân tán cần trao đổi kết quả trung gian. Khi một máy đến điểm đồng bộ muộn, các máy khác có thể phải đợi thay vì tiếp tục tính.",
@@ -125,9 +125,9 @@
     "limit": "Dùng chung phần cứng không bảo đảm phần mềm, khả năng chịu lỗi hay điều kiện vận hành giống nhau."
   },
   "musk-orbital-data-centers": {
-    "analysis": "Một mục tiêu công suất phải đi qua nhiều bước vận chuyển và lắp đặt. Đổi đại lượng tổng thành số lần giao giúp thấy ngay kế hoạch có khớp năng lực hiện có không.",
-    "example": "Ví dụ giả định cần giao 95 kiện, mỗi chuyến chở tối đa 8 kiện. Cần ít nhất 12 chuyến, sau đó mới tính dự phòng chậm lịch.",
-    "limit": "Phép tính là cận dưới. Đề xuất của doanh nghiệp chưa chứng minh tính khả thi của toàn dự án."
+    "analysis": "SpaceX minh họa quy mô bằng giả định một triệu tấn vệ tinh mỗi năm và 100 kW mỗi tấn. Muốn kiểm tra lịch bay, cần biết mỗi chuyến thực sự đưa được bao nhiêu tấn vệ tinh đến đúng quỹ đạo.",
+    "example": "Một triệu tấn chia cho 200 tấn mỗi chuyến bằng 5.000 chuyến. Với 8.760 chuyến mỗi năm, mỗi chuyến cần giao trung bình khoảng 114,16 tấn để đạt cùng khối lượng.",
+    "limit": "Đây là phép tính theo kịch bản công bố. Công suất tính bằng watt chưa cho biết số tác vụ AI hoàn thành, chi phí mỗi tác vụ hay tỷ lệ thiết bị sẵn sàng."
   },
   "musk-moonshots-chips": {
     "analysis": "Năng lực triển khai thực tế bị giới hạn bởi linh kiện cuối cùng đến nơi. Đặt mua và sẵn sàng vận hành là hai mốc khác nhau.",
@@ -150,9 +150,9 @@
     "limit": "Đổi cả thiết bị, nhân lực và mẫu sản phẩm cùng lúc khiến kết quả khó quy cho thay đổi cụ thể."
   },
   "musk-tesla-first-market": {
-    "analysis": "Một thị trường nhỏ sẵn lòng trả giá cao tạo cơ hội học cách sản xuất khi chi phí còn lớn. Cần chứng minh kinh nghiệm hoặc tiền thu được có ích cho sản phẩm tiếp theo.",
-    "example": "Giả sử bán 100 bộ, lãi gộp 30 mỗi bộ. So 3.000 thu được với chi phí làm lại khuôn để hạ giá. Ghi rõ phần còn thiếu.",
-    "limit": "Nhu cầu của nhóm mua sớm không dự báo chắc chắn nhu cầu thị trường phổ thông."
+    "analysis": "Tesla đặt cược rằng khách hàng đầu tiên chấp nhận giá cao trong lúc chi phí chế tạo từng xe còn lớn. Kế hoạch năm 2006 đề xuất tái đầu tư dòng tiền tự do vào nghiên cứu. Đưa một thiết kế vào sản xuất hàng loạt còn cần vốn cho công cụ và lắp ráp.",
+    "example": "Trong thông báo năm 2009, Tesla dự kiến dùng 365 triệu USD từ khoản vay được duyệt cho kỹ thuật sản xuất và lắp ráp Model S. Đó là một nguồn vốn ngoài việc bán xe.",
+    "limit": "Hai thông báo không đủ để xác định chính xác mỗi chiếc Roadster đã góp bao nhiêu tiền cho Model S. Các con số giá năm 2006 là mục tiêu khi lập kế hoạch."
   },
   "tan-blind-controls": {
     "analysis": "Nếu người chấm thiên về phương án đầu tiên, kết quả có thể đảo khi đổi thứ tự dù nội dung giữ nguyên. Ghi danh tính phương án tách khỏi vị trí hiển thị.",

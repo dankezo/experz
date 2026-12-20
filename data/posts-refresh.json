@@ -1,0 +1,429 @@
+[
+  {
+    "person": "elon-musk",
+    "url": "https://x.com/elonmusk/status/2134430783687499789",
+    "date": "2026-12-19",
+    "lang": "en",
+    "translations": {
+      "vi": "Giới hạn sử dụng Grok Bot và dữ liệu huấn luyện",
+      "zh": "Grok Bot 使用限制与训练数据",
+      "es": "Límites de uso de Grok Bot y datos de entrenamiento",
+      "fr": "Limites d’utilisation de Grok Bot et données d’entraînement",
+      "ru": "Ограничения Grok Bot и данные для обучения"
+    },
+    "title": "Grok Bot usage limits and training data"
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+    "date": "2026-12-18",
+    "lang": "en",
+    "preview": "🚨 OPEN MODEL ALERT 🚨 \n\n1/ muse glimmer 1.5 is here as our next open model!…",
+    "translations": {
+      "vi": "🚨 MÔ HÌNH MỞ 🚨 \n\n1/ muse glimmer 1.5 là mô hình mở tiếp theo của chúng tôi!…",
+      "zh": "🚨 开放模型发布 🚨 \n\n1/ 我们的下一款开放模型 muse glimmer 1.5 来了！…",
+      "es": "🚨 MODELO ABIERTO 🚨 \n\n1/ ¡muse glimmer 1.5 es nuestro siguiente modelo abierto!…",
+      "fr": "🚨 MODÈLE OUVERT 🚨 \n\n1/ voici notre nouveau modèle ouvert, muse glimmer 1.5 !…",
+      "ru": "🚨 ОТКРЫТАЯ МОДЕЛЬ 🚨 \n\n1/ вышла наша следующая открытая модель muse glimmer 1.5!…"
+    }
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://x.com/elonmusk/status/2134042361693143042",
+    "date": "2026-12-18",
+    "lang": "en",
+    "preview": "Prices for used Teslas are rising fast.…",
+    "translations": {
+      "vi": "Giá xe Tesla đã qua sử dụng đang tăng nhanh.…",
+      "zh": "二手特斯拉价格正在快速上涨。…",
+      "es": "Los precios de los Tesla de segunda mano están subiendo rápidamente.…",
+      "fr": "Les prix des Tesla d’occasion augmentent rapidement.…",
+      "ru": "Цены на подержанные Tesla быстро растут.…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2133624759003001014",
+    "date": "2026-12-17",
+    "lang": "en",
+    "preview": "🚨 MODEL LAUNCH ALERT🚨 \n\n1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api!…",
+    "translations": {
+      "vi": "🚨 RA MẮT MÔ HÌNH 🚨 \n\n1/ chúng tôi đưa muse realtime voice, mô hình đứng sau tính năng giọng nói của muse, lên api!…",
+      "zh": "🚨 模型发布 🚨 \n\n1/ 我们将 muse 语音功能背后的模型 muse realtime voice 引入 api！…",
+      "es": "🚨 LANZAMIENTO DE MODELO 🚨 \n\n1/ ¡llevamos a la api muse realtime voice, el modelo que da voz a muse!…",
+      "fr": "🚨 LANCEMENT DE MODÈLE 🚨 \n\n1/ nous intégrons à l’api muse realtime voice, le modèle qui donne sa voix à muse !…",
+      "ru": "🚨 ЗАПУСК МОДЕЛИ 🚨 \n\n1/ мы добавляем в api модель muse realtime voice, на которой работает голос muse!…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2133593743634870667",
+    "date": "2026-12-17",
+    "lang": "en",
+    "preview": "🚨 MUSE LAUNCH ALERT🚨\n\nyou can now use uber eats in muse.…",
+    "translations": {
+      "vi": "🚨 MUSE RA MẮT 🚨\n\nbây giờ bạn có thể dùng uber eats ngay trong muse.…",
+      "zh": "🚨 MUSE 上线 🚨\n\n现在可以在 muse 里使用 uber eats 了。…",
+      "es": "🚨 LANZAMIENTO DE MUSE 🚨\n\nya puedes usar uber eats en muse.…",
+      "fr": "🚨 LANCEMENT DE MUSE 🚨\n\nvous pouvez désormais utiliser uber eats dans muse.…",
+      "ru": "🚨 ЗАПУСК MUSE 🚨\n\nтеперь в muse можно пользоваться uber eats.…"
+    }
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://x.com/elonmusk/status/2133699885652447513",
+    "date": "2026-12-17",
+    "lang": "en",
+    "text": "Congratulations, Tesla Megapack team! https://t.co/u4Oy9RkQLc",
+    "links": [
+      {
+        "label": "https://t.co/u4Oy9RkQLc",
+        "url": "https://t.co/u4Oy9RkQLc"
+      }
+    ],
+    "translations": {
+      "vi": "Chúc mừng đội Tesla Megapack! https://t.co/u4Oy9RkQLc",
+      "zh": "恭喜特斯拉 Megapack 团队！ https://t.co/u4Oy9RkQLc",
+      "es": "¡Felicidades al equipo de Tesla Megapack! https://t.co/u4Oy9RkQLc",
+      "fr": "Félicitations à l’équipe Tesla Megapack ! https://t.co/u4Oy9RkQLc",
+      "ru": "Поздравляю команду Tesla Megapack! https://t.co/u4Oy9RkQLc"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "date": "2026-12-17",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/17/coming-with-you.html",
+    "via": "https://geohot.github.io/blog/",
+    "lang": "en",
+    "title": "I'M COMING WITH YOU",
+    "translations": {
+      "vi": "TÔI SẼ ĐI CÙNG BẠN",
+      "zh": "我跟你一起去",
+      "es": "VOY CONTIGO",
+      "fr": "JE VIENS AVEC TOI",
+      "ru": "Я ИДУ С ТОБОЙ"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "date": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=8dbshqz1P1c",
+    "via": "https://www.gatesnotes.com/home/home-page-topic/reader/holiday-books-2026",
+    "lang": "en",
+    "title": "Books I couldn't put down this year",
+    "translations": {
+      "vi": "Những cuốn sách tôi không thể rời tay năm nay",
+      "zh": "今年令我爱不释手的书",
+      "es": "Los libros que no pude dejar de leer este año",
+      "fr": "Les livres que je n’ai pas pu lâcher cette année",
+      "ru": "Книги, от которых я не мог оторваться в этом году"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "date": "2026-12-17",
+    "url": "https://www.gatesnotes.com/home/home-page-topic/reader/holiday-books-2026",
+    "via": "https://www.gatesnotes.com/",
+    "lang": "en",
+    "title": "My end-of-year book list",
+    "translations": {
+      "vi": "Danh sách sách cuối năm của tôi",
+      "zh": "我的年终书单",
+      "es": "Mi lista de libros de fin de año",
+      "fr": "Ma liste de lectures de fin d’année",
+      "ru": "Мой список книг к концу года"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2133321672648524212",
+    "date": "2026-12-16",
+    "lang": "en",
+    "preview": "🚨 MODEL LAUNCH 🚨 \n\n1/ muse video 2 & muse image 2 are here!…",
+    "translations": {
+      "vi": "🚨 RA MẮT MÔ HÌNH 🚨 \n\n1/ muse video 2 và muse image 2 đã có mặt!…",
+      "zh": "🚨 模型发布 🚨 \n\n1/ muse video 2 和 muse image 2 来了！…",
+      "es": "🚨 LANZAMIENTO DE MODELO 🚨 \n\n1/ ¡ya están aquí muse video 2 y muse image 2!…",
+      "fr": "🚨 LANCEMENT DE MODÈLE 🚨 \n\n1/ muse video 2 et muse image 2 sont là !…",
+      "ru": "🚨 ЗАПУСК МОДЕЛИ 🚨 \n\n1/ muse video 2 и muse image 2 уже здесь!…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2132880362108051754",
+    "date": "2026-12-15",
+    "lang": "en",
+    "preview": "🚨 MUSE LAUNCH ALERT 🚨 \n\nmuse is now live on windows! your pc just got a personal agent…",
+    "translations": {
+      "vi": "🚨 MUSE RA MẮT 🚨 \n\nmuse đã có trên windows! máy tính của bạn vừa có một agent cá nhân…",
+      "zh": "🚨 MUSE 上线 🚨 \n\nmuse 已登陆 windows！你的电脑有了个人智能体…",
+      "es": "🚨 LANZAMIENTO DE MUSE 🚨 \n\n¡muse ya está en windows! tu pc acaba de recibir un agente personal…",
+      "fr": "🚨 LANCEMENT DE MUSE 🚨 \n\nmuse est disponible sur windows ! ton pc vient de recevoir un agent personnel…",
+      "ru": "🚨 ЗАПУСК MUSE 🚨 \n\nmuse уже на windows! теперь у вашего компьютера есть персональный агент…"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "date": "2026-12-15",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/15/technofeudalism.html",
+    "via": "https://geohot.github.io/blog/",
+    "lang": "en",
+    "title": "Technofeudalism",
+    "translations": {
+      "vi": "Chủ nghĩa phong kiến công nghệ",
+      "zh": "技术封建主义",
+      "es": "Tecnofeudalismo",
+      "fr": "Technoféodalisme",
+      "ru": "Технофеодализм"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "date": "2026-12-13",
+    "lang": "en",
+    "preview": "🔥 MUSE EMBER UPDATE 🔥\n\nwe listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues.…",
+    "translations": {
+      "vi": "🔥 CẬP NHẬT MUSE EMBER 🔥\n\nchúng tôi đã lắng nghe phản hồi từ lập trình viên và khắc phục lỗi dừng sớm cùng vấn đề về tỷ lệ truy vấn trúng bộ nhớ đệm của muse ember 1.1.…",
+      "zh": "🔥 MUSE EMBER 更新 🔥\n\n我们听取了开发者的反馈，现已修复 muse ember 1.1 过早停止和缓存命中率的问题。…",
+      "es": "🔥 ACTUALIZACIÓN DE MUSE EMBER 🔥\n\nescuchamos a los desarrolladores y hemos corregido los problemas de finalización prematura y de tasa de aciertos de caché de muse ember 1.1.…",
+      "fr": "🔥 MISE À JOUR DE MUSE EMBER 🔥\n\naprès les retours des développeurs, nous avons corrigé les problèmes d’arrêt prématuré et de taux de succès du cache de muse ember 1.1.…",
+      "ru": "🔥 ОБНОВЛЕНИЕ MUSE EMBER 🔥\n\nмы прислушались к отзывам разработчиков и исправили проблемы с преждевременной остановкой и долей попаданий в кеш у muse ember 1.1.…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2132162563165343992",
+    "date": "2026-12-13",
+    "lang": "en",
+    "preview": "muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!)…",
+    "translations": {
+      "vi": "muse ember 1.1 đã tạo trình biên dịch C cho ray tracing với giá $0.32 (nhưng miễn phí đến 15/12!)…",
+      "zh": "muse ember 1.1 花 $0.32 构建了一个光线追踪 C 编译器（不过 12 月 15 日前免费！）…",
+      "es": "muse ember 1.1 creó un compilador de C para trazado de rayos por $0.32 (¡pero es gratis hasta el 15/12!)…",
+      "fr": "muse ember 1.1 a créé un compilateur C pour le lancer de rayons pour 0,32 $ (mais c’est gratuit jusqu’au 15/12 !)…",
+      "ru": "muse ember 1.1 создала компилятор C для трассировки лучей за $0.32 (но до 15 декабря бесплатно!)…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2131062296722206797",
+    "date": "2026-12-10",
+    "lang": "en",
+    "preview": "muse ember 1.1 is up to the #2 model on openrouter, 2 days after launch 🔥…",
+    "translations": {
+      "vi": "muse ember 1.1 đã vươn lên vị trí thứ 2 trên openrouter sau 2 ngày ra mắt 🔥…",
+      "zh": "发布两天后，muse ember 1.1 已在 openrouter 升至第二名 🔥…",
+      "es": "muse ember 1.1 ya ocupa el segundo puesto en openrouter, 2 días después de su lanzamiento 🔥…",
+      "fr": "muse ember 1.1 se hisse au deuxième rang sur openrouter, 2 jours après son lancement 🔥…",
+      "ru": "через 2 дня после запуска muse ember 1.1 поднялась на 2-е место в openrouter 🔥…"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2129997081553371267",
+    "date": "2026-12-07",
+    "lang": "en",
+    "text": "🚨 MUSE LAUNCH ALERT 🚨\n\neu friends, your muse is officially here!!\ngo say hi 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai",
+    "links": [
+      {
+        "label": "https://t.co/weKKzfUBqj",
+        "url": "https://t.co/weKKzfUBqj"
+      },
+      {
+        "label": "pic.twitter.com/WzW6xPpqai",
+        "url": "https://t.co/WzW6xPpqai"
+      }
+    ],
+    "translations": {
+      "vi": "🚨 MUSE RA MẮT 🚨\n\ncác bạn EU ơi, muse chính thức đến rồi!!\nchào một tiếng nào 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai",
+      "zh": "🚨 MUSE 上线 🚨\n\n欧盟的朋友们，你们的 muse 正式来了！！\n打个招呼吧 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai",
+      "es": "🚨 LANZAMIENTO DE MUSE 🚨\n\n¡amigos de la UE, muse ya está aquí oficialmente!\nid a saludar 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai",
+      "fr": "🚨 LANCEMENT DE MUSE 🚨\n\namis de l’UE, votre muse est officiellement là !!\nallez lui dire bonjour 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai",
+      "ru": "🚨 ЗАПУСК MUSE 🚨\n\nдрузья из ЕС, ваш muse официально здесь!!\nпоздоровайтесь 🇪🇺 https://t.co/weKKzfUBqj pic.twitter.com/WzW6xPpqai"
+    }
+  },
+  {
+    "person": "alexandr-wang",
+    "url": "https://x.com/alexandr_wang/status/2129997830320509378",
+    "date": "2026-12-07",
+    "lang": "en",
+    "text": "🚨 MUSE FEATURE ALERT!!! 🚨\n\nmuse in carplay is live now. chat with muse voice on the go, just drive safe!!! pic.twitter.com/jBNDSlutAK",
+    "links": [
+      {
+        "label": "pic.twitter.com/jBNDSlutAK",
+        "url": "https://t.co/jBNDSlutAK"
+      }
+    ],
+    "translations": {
+      "vi": "🚨 TÍNH NĂNG MỚI CỦA MUSE!!! 🚨\n\nmuse đã có trên carplay. trò chuyện bằng giọng nói với muse khi di chuyển, nhớ lái xe an toàn nhé!!! pic.twitter.com/jBNDSlutAK",
+      "zh": "🚨 MUSE 新功能！！！🚨\n\nmuse 已登陆 carplay。路上也能和 muse 语音聊天，记得安全驾驶！！！ pic.twitter.com/jBNDSlutAK",
+      "es": "🚨 ¡NUEVA FUNCIÓN DE MUSE! 🚨\n\nmuse ya está en carplay. charla con muse por voz en el camino, ¡pero conduce con cuidado! pic.twitter.com/jBNDSlutAK",
+      "fr": "🚨 NOUVEAUTÉ MUSE !!! 🚨\n\nmuse est disponible sur carplay. discutez avec muse à la voix en route, mais conduisez prudemment !!! pic.twitter.com/jBNDSlutAK",
+      "ru": "🚨 НОВАЯ ФУНКЦИЯ MUSE!!! 🚨\n\nmuse уже в carplay. общайтесь с muse голосом в пути, только будьте осторожны за рулём!!! pic.twitter.com/jBNDSlutAK"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://x.com/poteto/status/2130046873268334977",
+    "date": "2026-12-07",
+    "lang": "en",
+    "preview": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless weasel word.…",
+    "translations": {
+      "vi": "đây là điều cuối cùng tôi muốn nói về “nhà máy phần mềm” — một thuật ngữ bị dùng tràn lan đến mức trở thành lời nói mơ hồ chẳng còn ý nghĩa.…",
+      "zh": "这是我最后一次谈“软件工厂”——这个词的含义被稀释得只剩毫无意义的含糊措辞。…",
+      "es": "esto es lo último que diré sobre «fábrica de software», un término cuyo significado se ha diluido tanto que se ha convertido en una expresión ambigua y vacía.…",
+      "fr": "voici ma dernière remarque sur « l’usine logicielle », un terme dont le sens s’est dilué au point de devenir une formule creuse et équivoque.…",
+      "ru": "вот что я в последний раз скажу о «фабрике программного обеспечения» — смысл этого термина настолько размыт, что он превратился в пустую отговорку.…"
+    }
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "url": "https://x.com/tibo_maker/status/2129161377818304937",
+    "date": "2026-12-05",
+    "lang": "en",
+    "preview": "if I had to start again from zero, with no distribution edge, here is exactly what I would do:…",
+    "translations": {
+      "vi": "nếu phải bắt đầu lại từ con số 0, không có lợi thế về phân phối, tôi sẽ làm chính xác như sau:…",
+      "zh": "如果要从零开始，没有任何分销优势，我会这样做：…",
+      "es": "si tuviera que empezar de cero sin ventajas de distribución, esto es exactamente lo que haría:…",
+      "fr": "si je devais repartir de zéro sans avantage de distribution, voici exactement ce que je ferais :…",
+      "ru": "если бы мне пришлось начать с нуля без преимуществ в распространении продукта, вот что именно я бы сделал:…"
+    }
+  },
+  {
+    "person": "elon-musk",
+    "url": "https://x.com/elonmusk/status/2129280423226380508",
+    "date": "2026-12-05",
+    "lang": "en",
+    "preview": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning.…",
+    "translations": {
+      "vi": "Tối qua tôi đi xem Colossus 1 và 2 của SpaceX, sáng nay lại ghé nhà máy điện Duke và Colossus 2.…",
+      "zh": "昨晚参观了 SpaceX 的 Colossus 1 和 2，今早又去了我们的 Duke 电厂和 Colossus 2。…",
+      "es": "Anoche recorrí Colossus 1 y 2 de SpaceX, y esta mañana nuestra central Duke y de nuevo Colossus 2.…",
+      "fr": "Hier soir, j’ai visité Colossus 1 et 2 de SpaceX, et ce matin notre centrale Duke et à nouveau Colossus 2.…",
+      "ru": "Вчера вечером осмотрел Colossus 1 и 2 компании SpaceX, а сегодня утром — нашу электростанцию Duke и снова Colossus 2.…"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://x.com/poteto/status/2128595523787431957",
+    "date": "2026-12-03",
+    "lang": "en",
+    "preview": "here's a prompt you can try\n\nAudit all unstructured agent-facing text in this repo…",
+    "translations": {
+      "vi": "đây là một câu lệnh bạn có thể thử\n\nRà soát toàn bộ văn bản phi cấu trúc dành cho agent trong kho mã này…",
+      "zh": "你可以试试这条提示词\n\n审查这个代码仓库中所有面向智能体的非结构化文本…",
+      "es": "aquí tienes un prompt para probar\n\nAudita todo el texto no estructurado dirigido a agentes en este repositorio…",
+      "fr": "voici un prompt à essayer\n\nPasse en revue tout le texte non structuré destiné aux agents dans ce dépôt…",
+      "ru": "вот промпт, который можно попробовать\n\nПроведи аудит всего неструктурированного текста для агентов в этом репозитории…"
+    }
+  },
+  {
+    "person": "lauren-tan",
+    "url": "https://x.com/poteto/status/2128593148456898836",
+    "date": "2026-12-03",
+    "lang": "en",
+    "preview": "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability…",
+    "translations": {
+      "vi": "tôi ngày càng thấy hầu hết, nếu không phải tất cả, văn bản phi cấu trúc trong kho mã là gánh nặng…",
+      "zh": "我越来越觉得代码库里大部分甚至全部非结构化文本都是负担…",
+      "es": "cada vez me parece más que casi todo el texto no estructurado de tu código, si no todo, es un lastre…",
+      "fr": "je pense de plus en plus que la plupart, voire la totalité, du texte non structuré d’une base de code est un fardeau…",
+      "ru": "я всё больше склоняюсь к тому, что большая часть неструктурированного текста в кодовой базе, если не весь он, становится обузой…"
+    }
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "url": "https://x.com/tibo_maker/status/2127753359369162965",
+    "date": "2026-12-01",
+    "lang": "en",
+    "text": "2 former YC managing partners on how to actually talk to customers pic.twitter.com/re4lOUNQB0",
+    "links": [
+      {
+        "label": "pic.twitter.com/re4lOUNQB0",
+        "url": "https://t.co/re4lOUNQB0"
+      }
+    ],
+    "translations": {
+      "vi": "2 cựu đối tác điều hành YC chia sẻ cách thực sự trò chuyện với khách hàng pic.twitter.com/re4lOUNQB0",
+      "zh": "两名前 YC 管理合伙人谈如何真正与客户交流 pic.twitter.com/re4lOUNQB0",
+      "es": "2 exsocios directores de YC explican cómo hablar de verdad con los clientes pic.twitter.com/re4lOUNQB0",
+      "fr": "2 anciens associés dirigeants de YC expliquent comment vraiment parler aux clients pic.twitter.com/re4lOUNQB0",
+      "ru": "2 бывших управляющих партнёра YC о том, как на самом деле разговаривать с клиентами pic.twitter.com/re4lOUNQB0"
+    }
+  },
+  {
+    "person": "tibo-louis-lucas",
+    "url": "https://x.com/tibo_maker/status/2127390951232467236",
+    "date": "2026-11-30",
+    "lang": "en",
+    "preview": "just ran the numbers \n\n74% of sites connected to Outrank got more traffic after the last Google core updates…",
+    "translations": {
+      "vi": "vừa tính xong \n\n74% trang web kết nối với Outrank có thêm lượt truy cập sau các đợt cập nhật cốt lõi gần đây của Google…",
+      "zh": "刚算了一下 \n\n最近几次 Google 核心更新后，连接 Outrank 的网站中有 74% 流量增加…",
+      "es": "acabo de hacer los cálculos \n\nel 74% de los sitios conectados a Outrank ganó tráfico tras las últimas actualizaciones principales de Google…",
+      "fr": "je viens de faire le calcul \n\n74% des sites connectés à Outrank ont gagné du trafic après les dernières mises à jour majeures de Google…",
+      "ru": "только что подсчитал \n\nпосле последних обновлений ядра Google трафик вырос у 74% сайтов, подключённых к Outrank…"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "date": "2026-11-30",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "via": "https://geohot.github.io/blog/",
+    "lang": "en",
+    "title": "AI is Now Smarter than Me",
+    "translations": {
+      "vi": "Giờ AI đã thông minh hơn tôi",
+      "zh": "AI 现在比我更聪明了",
+      "es": "La IA ya es más inteligente que yo",
+      "fr": "L’IA est désormais plus intelligente que moi",
+      "ru": "ИИ теперь умнее меня"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "date": "2026-11-29",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/11/29/dario-amodei.html",
+    "via": "https://geohot.github.io/blog/",
+    "lang": "en",
+    "title": "Dario Amodei",
+    "translations": {
+      "vi": "Dario Amodei",
+      "zh": "达里奥·阿莫代伊",
+      "es": "Dario Amodei",
+      "fr": "Dario Amodei",
+      "ru": "Дарио Амодеи"
+    }
+  },
+  {
+    "person": "andrej-karpathy",
+    "url": "https://x.com/karpathy/status/2125779541952246039",
+    "date": "2026-11-26",
+    "lang": "en",
+    "preview": "I asked Claude to populate a Civilization-style game map with real data from the US.…",
+    "translations": {
+      "vi": "Tôi nhờ Claude đưa dữ liệu thực của Mỹ vào bản đồ trò chơi kiểu Civilization.…",
+      "zh": "我让 Claude 将美国真实数据填入《文明》风格的游戏地图。…",
+      "es": "Le pedí a Claude que llenara un mapa de juego al estilo Civilization con datos reales de EE. UU.…",
+      "fr": "J’ai demandé à Claude de remplir une carte de jeu de style Civilization avec des données réelles des États-Unis.…",
+      "ru": "Я попросил Claude заполнить игровую карту в стиле Civilization реальными данными США.…"
+    }
+  },
+  {
+    "person": "george-hotz",
+    "date": "2026-11-23",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/11/23/slopcore.html",
+    "via": "https://geohot.github.io/blog/",
+    "lang": "en",
+    "title": "slopcore",
+    "translations": {
+      "vi": "slopcore",
+      "zh": "slopcore",
+      "es": "slopcore",
+      "fr": "slopcore",
+      "ru": "slopcore"
+    }
+  }
+]

@@ -6,16 +6,26 @@
     "url": "https://x.com/elonmusk/status/2132602904376680898",
     "title": "Next flight will aim to catch both booster & ship",
     "date": "2026-12-14",
-    "locator": "@elonmusk · Flight 16",
-    "lesson": "shorten-cycle-time",
+    "locator": "@elonmusk · 14 Dec 2026 · “both booster & ship”",
+    "lesson": null,
     "notes": {
-      "vi": "Tách mục tiêu thu hồi thành hai kết quả cần kiểm tra riêng. Musk mới nêu kế hoạch cho cả hai tầng.",
-      "en": "Track booster and ship recovery separately. Musk stated a goal for the next flight.",
-      "zh": "分别记录助推器和飞船的回收结果。马斯克说的是下次飞行的目标。",
-      "ru": "Проверяйте возврат ускорителя и корабля отдельно. Маск обозначил цель следующего полёта.",
-      "fr": "Suivez séparément la récupération du propulseur et du vaisseau. Musk a annoncé un objectif.",
-      "es": "Mide por separado la recuperación del propulsor y de la nave. Musk anunció un objetivo."
-    }
+      "vi": "Ở chuyến 15, Super Heavy đã bỏ phương án trở về từ trước khi tới tháp. Vì sao SpaceX định mang thêm nhiên liệu dự trữ cho lần thử tiếp theo, còn với tầng trên lại cần ảnh chụp từ vệ tinh?",
+      "en": "On Flight 15, Super Heavy diverted before reaching the tower. Why did SpaceX plan extra propellant reserves for the next attempt and satellite images for the upper stage?",
+      "zh": "第 15 次飞行中，超级重型助推器还没到塔架就已改道。为什么下一次试飞要增加推进剂储备，而上面级还需要卫星拍摄的照片？",
+      "fr": "Au vol 15, Super Heavy a dévié sa trajectoire avant d’atteindre la tour. Pourquoi prévoir davantage d’ergols pour le prochain essai et des photos satellites pour l’étage supérieur ?",
+      "es": "En el vuelo 15, Super Heavy se desvió antes de llegar a la torre. ¿Por qué reservar más propelente para el siguiente intento y obtener imágenes por satélite de la etapa superior?",
+      "ru": "В полёте № 15 Super Heavy сменил курс ещё до подхода к башне. Зачем к следующему пуску увеличивать резерв топлива, а для верхней ступени получать снимки со спутников?"
+    },
+    "resources": [
+      {
+        "label": "SpaceX · Flight 15",
+        "url": "https://www.spacex.com/launches/starship-flight-15/"
+      },
+      {
+        "label": "SpaceX · Flight 16",
+        "url": "https://www.spacex.com/launches/starship-flight-16/"
+      }
+    ]
   },
   {
     "id": "musk-tomorrowx-training",
@@ -92,16 +102,26 @@
     "url": "https://www.spacex.com/updates#xai-joins-spacex",
     "title": "xAI joins SpaceX to Accelerate Humanity’s Future",
     "date": "2026-02-02",
-    "locator": "Orbital Data Centers · Falcon",
-    "lesson": "factory-as-product",
+    "locator": "Orbital Data Centers · 200 tons per flight · 100 kW per ton",
+    "lesson": null,
     "notes": {
-      "vi": "Đổi nhu cầu của khách thành số lượt giao mỗi năm. Dùng con số đó để tìm giới hạn công suất.",
-      "en": "Translate demand into deliveries per year. Use that target to spot capacity limits.",
-      "zh": "将需求换算为每年交付次数，再用这个目标查找产能瓶颈。",
-      "ru": "Переведите спрос в число поставок за год и найдите ограничения мощности.",
-      "fr": "Convertissez la demande en livraisons annuelles pour identifier les limites de capacité.",
-      "es": "Convierte la demanda en entregas anuales para detectar límites de capacidad."
-    }
+      "vi": "Nếu mỗi chuyến chở trọn 200 tấn vệ tinh, phép tính của SpaceX đòi hỏi gần 14 chuyến mỗi ngày. Nếu chỉ giao được 100 tấn, ngay cả phóng mỗi giờ một chuyến cũng chưa đủ.",
+      "en": "At 200 tons of satellites per launch, SpaceX’s scenario needs nearly 14 flights a day. At 100 tons, even hourly launches fall short.",
+      "zh": "按 SpaceX 的设想，每次发射 200 吨卫星，每天需要近 14 次发射。若每次只运送 100 吨，即使每小时发射一次也不够。",
+      "es": "Con 200 toneladas de satélites por lanzamiento, el escenario de SpaceX exige casi 14 vuelos al día. Con 100, ni uno por hora bastaría.",
+      "fr": "Avec 200 tonnes de satellites par lancement, le scénario de SpaceX exige près de 14 vols par jour. À 100 tonnes, même un vol par heure ne suffit pas.",
+      "ru": "При 200 тоннах спутников за запуск сценарий SpaceX требует почти 14 рейсов в сутки. При 100 тоннах не хватит даже ежечасных стартов."
+    },
+    "resources": [
+      {
+        "label": "SpaceX · Orbital Data Centers",
+        "url": "https://new.spacex.com/updates#xai-joins-spacex"
+      },
+      {
+        "label": "SpaceX · EU Prospectus · p. 83",
+        "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf#page=83"
+      }
+    ]
   },
   {
     "id": "musk-moonshots-chips",
@@ -182,16 +202,26 @@
     "url": "https://www.tesla.com/secret-master-plan",
     "title": "The Secret Tesla Motors Master Plan (just between you and me)",
     "date": "2006-08-02",
-    "locator": "Tesla · The strategy of Tesla",
+    "locator": "2 Aug 2006 · Roadster pricing, free cash flow and R&D",
     "lesson": "premium-first",
     "notes": {
-      "vi": "Nếu mẫu đầu còn đắt, chỉ rõ khoản thu nào sẽ giúp hạ giá mẫu tiếp theo.",
-      "en": "If the first model is expensive, specify which proceeds will help lower the cost of the next one.",
-      "zh": "如果首款产品价格高，明确哪些收入将用于降低下一款产品的成本。",
-      "ru": "Если первая модель дорога, уточните, какую часть выручки направите на удешевление следующей.",
-      "fr": "Si le premier modèle est cher, précisez quelles recettes réduiront le coût du suivant.",
-      "es": "Si el primer modelo es caro, indica qué ingresos ayudarán a abaratar el siguiente."
-    }
+      "vi": "Tesla muốn dùng tiền còn lại từ xe thể thao để phát triển xe gia đình. Ba năm sau, riêng phần kỹ thuật sản xuất và lắp ráp Model S đã có kế hoạch vay 365 triệu USD. Hai khoản tiền giải quyết hai việc khác nhau.",
+      "en": "Tesla planned to reinvest cash from its sports car in a family car. Three years later it earmarked $365 million in loan funding for Model S production engineering and assembly.",
+      "zh": "特斯拉计划将跑车带来的现金再投入家用车研发。三年后，它计划动用 3.65 亿美元贷款用于 Model S 生产工程和组装。",
+      "fr": "Tesla prévoyait de réinvestir la trésorerie de sa voiture de sport dans une familiale. Trois ans plus tard, elle comptait consacrer 365 millions de dollars de prêts à l’industrialisation et à l’assemblage de la Model S.",
+      "es": "Tesla quería reinvertir el efectivo de su deportivo en un coche familiar. Tres años después, destinaba 365 millones de dólares en préstamos a la ingeniería de producción y el montaje del Model S.",
+      "ru": "Tesla планировала вложить свободные средства от продажи спорткара в семейный автомобиль. Три года спустя компания намеревалась направить 365 млн долларов заёмных средств на подготовку производства и сборку Model S."
+    },
+    "resources": [
+      {
+        "label": "Tesla · The Secret Tesla Motors Master Plan (2006)",
+        "url": "https://www.tesla.com/de_ch/secret-master-plan"
+      },
+      {
+        "label": "Tesla · Model S production engineering and assembly (2009)",
+        "url": "https://ir.tesla.com/press-release/tesla-gets-loan-approval-us-department-energy"
+      }
+    ]
   },
   {
     "id": "musk-starbase-process",

@@ -1,0 +1,144 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { collectPosts, matchesAuthor, validatePost } from "./posts.mjs";
+
+const read = (file) =>
+  JSON.parse(readFileSync("data/" + file + ".json", "utf8"));
+const posts = collectPosts();
+const byUrl = new Map(posts.map((p) => [p.url, p]));
+const social = read("posts-social");
+
+test("a social post must match its owner, host and post route", () => {
+  const lauren = social.find(
+    (p) => p.person === "lauren-tan" && p.url.startsWith("https://x.com/"),
+  );
+  validatePost(lauren);
+  validatePost({
+    ...lauren,
+    url: lauren.url.replace("x.com/poteto", "twitter.com/Poteto"),
+  });
+  for (const url of [
+    lauren.url.replace("poteto", "karpathy"),
+    lauren.url.replace("poteto", "poteto_team"),
+    lauren.url.replace("x.com", "x.com.example.org"),
+    lauren.url.replace("x.com", "x.com@wrong.example"),
+    "https://x.com/poteto",
+    "https://x.com/i/status/12345",
+    "https://x.com/poteto/status/12345/photos/1",
+  ])
+    assert.throws(() => validatePost({ ...lauren, url }), /Invalid post/);
+  for (const p of social.filter((p) =>
+    /instagram|facebook|threads/.test(p.url),
+  ))
+    assert.throws(
+      () => validatePost({ ...p, person: "lauren-tan" }),
+      /Invalid post/,
+    );
+});
+
+test("Bluesky identity uses the account DID and handle, not just a matching record key", () => {
+  const row = read("posts-open")[0];
+  validatePost(row);
+  assert.throws(() =>
+    validatePost({
+      ...row,
+      uri: row.uri.replace(/did:plc:\w+/, "did:plc:wrong"),
+    }),
+  );
+  assert.throws(() =>
+    validatePost({
+      ...row,
+      url: row.url.replace(/profile\/[^/]+/, "profile/another.example"),
+    }),
+  );
+});
+
+test("shared repositories use the PR author, not the repository owner", () => {
+  const batch = read("posts-github");
+  assert.ok(batch.length);
+  for (const p of batch) {
+    const published = byUrl.get(p.url);
+    assert.equal(published?.person, p.person, p.url);
+    assert.equal(published.authorLogin, p.authorLogin, p.url);
+    assert.throws(
+      () => validatePost({ ...p, authorLogin: "repository-owner" }),
+      /Invalid post/,
+    );
+    assert.throws(
+      () => validatePost({ ...p, authorLogin: undefined }),
+      /Invalid post/,
+    );
+  }
+  const cursor = byUrl.get("https://github.com/cursor/plugins/pull/1422");
+  assert.equal(cursor.person, "lauren-tan");
+  assert.equal(cursor.reader, "#read/tan-blind-controls");
+  assert.ok(
+    !matchesAuthor({
+      ...cursor,
+      person: "boris-cherny",
+      authorLogin: "bcherny",
+    }),
+  );
+  assert.ok(
+    !matchesAuthor({
+      ...cursor,
+      url: "https://github.com/cursor/plugins/pull/9999999",
+    }),
+  );
+});
+
+test("Learn-only references stay outside Posts even when they are dated writings", () => {
+  assert.ok(read("library").some((row) => row.id === "zhao-cc6f19e94042"));
+  for (const url of [
+    "https://campfire.we-b.site/",
+    "https://reflect.app/blog/tool_sheds_tibo_louis-lucas",
+    "https://github.com/karpathy/autoresearch",
+    "https://github.com/karpathy/nanochat",
+    "https://arxiv.org/html/2409.17146v1",
+    "https://arxiv.org/abs/2206.06994",
+    "https://github.com/git/git/commit/e83c5163316f89bfbde7d9ab23ca2e25604af290",
+  ])
+    assert.ok(!byUrl.has(url), url);
+  const fake = {
+    id: "other",
+    title: "About an engineer",
+    kind: "post",
+    person: "ryan-lopopolo",
+    date: "2026-01-01",
+    study: {},
+  };
+  const imported = collectPosts(
+    [
+      "https://openai.com/news/other",
+      "https://x.com/karpathy/status/12345",
+      "https://hyperbo.la/about/",
+      "https://antfu.me/posts/example",
+    ].map((url) => ({ ...fake, url })),
+  );
+  assert.ok(!imported.some((p) => p.reader === "#read/other"));
+});
+
+test("shared publishers require the exact reviewed path and credited author", () => {
+  for (const [person, url] of [
+    ["jacky-zhao", "https://frontier.replit.com/free-the-models/"],
+    ["lauren-tan", "https://react.dev/blog/2025/10/07/react-compiler-1"],
+    ["anthony-fu", "https://nuxt.com/blog/shiki-v1"],
+    ["alexandr-wang", "https://scale.com/blog/point-cloud-segmentation"],
+    ["elon-musk", "https://www.spacex.com/updates#xai-joins-spacex"],
+    ["ryan-lopopolo", "https://openai.com/index/harness-engineering/"],
+  ]) {
+    assert.equal(byUrl.get(url)?.person, person, url);
+    assert.ok(!matchesAuthor({ person, url: url + "-other" }), url);
+    assert.ok(!matchesAuthor({ person: "bill-gates", url }), url);
+  }
+});
+
+test("the reviewed refresh is present exactly once per source", () => {
+  const additions = read("posts-refresh");
+  assert.ok(additions.length);
+  for (const p of additions) {
+    assert.equal(posts.filter((row) => row.url === p.url).length, 1, p.url);
+    assert.equal(byUrl.get(p.url).person, p.person, p.url);
+  }
+});
