@@ -1,0 +1,2524 @@
+[
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n4o7umbty22c",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n4o7umbty22c",
+    "cid": "bafyreiayh6kpk2qv37d36b6kmwzrwcjehmdasr5nqvn6matwacnuudsqhq",
+    "date": "2026-12-15",
+    "lang": "en",
+    "title": "Faster installs and YAML configuration in skills 1.11",
+    "translations": {
+      "vi": "skills 1.11 hỗ trợ cấu hình YAML và cài đặt nhanh hơn",
+      "zh": "skills 1.11 加快安装并支持 YAML 配置",
+      "fr": "Installation accélérée et configuration YAML dans skills 1.11",
+      "es": "Instalación más rápida y configuración YAML en skills 1.11",
+      "ru": "Быстрая установка и настройка YAML в skills 1.11"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n4bphi5a2c2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n4bphi5a2c2y",
+    "cid": "bafyreih2mgrsxhpk74nqw3t3ues3z3id4lxami3pdjbrt2et5w2xm7gbxa",
+    "date": "2026-12-10",
+    "lang": "en",
+    "title": "Finding SVG icons by sketch in JavaScript",
+    "translations": {
+      "vi": "Tìm biểu tượng SVG bằng nét phác thảo với JavaScript",
+      "zh": "用 JavaScript 根据草图查找 SVG 图标",
+      "fr": "Rechercher des icônes SVG par croquis en JavaScript",
+      "es": "Buscar iconos SVG mediante bocetos en JavaScript",
+      "ru": "Поиск значков SVG по эскизу в JavaScript"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n3nzgcsavs24",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n3nzgcsavs24",
+    "cid": "bafyreid7xxq4w6burxqzpmkplpzrmh2wj6rnnb23dmmrisbqrletto7k2q",
+    "date": "2026-12-02",
+    "lang": "en",
+    "title": "Security checks and package synchronization in skills 1.10",
+    "translations": {
+      "vi": "Kiểm tra bảo mật và đồng bộ gói trong skills 1.10",
+      "zh": "skills 1.10 的安全检查和包同步",
+      "fr": "Sécurité et synchronisation des paquets dans skills 1.10",
+      "es": "Comprobaciones de seguridad y sincronización de paquetes en skills 1.10",
+      "ru": "Проверки безопасности и синхронизация пакетов в skills 1.10"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n3l35fzxm22z",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n3l35fzxm22z",
+    "cid": "bafyreidikvye64cw7auoo6ovzhjucv6sy7iuv6klapqp27bwdi52owx6j4",
+    "date": "2026-12-01",
+    "lang": "en",
+    "text": "A <img> drop-in WebComponent that brings any photo to life, right on the device\n\nPowered by ▲ vgpu",
+    "translations": {
+      "vi": "Một WebComponent thay trực tiếp cho <img>, làm mọi bức ảnh sống động ngay trên thiết bị\n\nChạy bằng ▲ vgpu",
+      "zh": "可直接替换 <img> 的 WebComponent，让任何照片在本机动起来\n\n由 ▲ vgpu 驱动",
+      "fr": "Un WebComponent qui remplace <img> et anime toute photo directement sur l’appareil\n\nPropulsé par ▲ vgpu",
+      "es": "Un WebComponent que sustituye a <img> y da vida a cualquier foto en el propio dispositivo\n\nFunciona con ▲ vgpu",
+      "ru": "WebComponent на замену <img>, который оживляет любые фотографии прямо на устройстве\n\nНа базе ▲ vgpu"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n3kukqy3u227",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n3kukqy3u227",
+    "cid": "bafyreige6zmq3epdmrejaibg6ih64t3zkdqhqvpgxjr4ot6pdnnwo7au2q",
+    "date": "2026-11-30",
+    "lang": "en",
+    "text": "got lost in the sea of notifications\n\npaste me the link of prs if I could help unblocking:",
+    "translations": {
+      "vi": "mình ngập trong biển thông báo rồi\n\ngửi mình liên kết tới các PR nếu mình có thể giúp gỡ vướng nhé:",
+      "zh": "我淹没在通知的海洋里了\n\n如果有 PR 需要我帮忙推进，请把链接发来：",
+      "fr": "je me suis perdu dans les notifications\n\nenvoyez-moi les liens des PR que je peux aider à débloquer :",
+      "es": "me perdí en un mar de notificaciones\n\npasadme los enlaces de las PR que pueda ayudar a desbloquear:",
+      "ru": "я потерялся в море уведомлений\n\nпришлите ссылки на PR, если я могу помочь их продвинуть:"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n2zk4ekrk22p",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n2zk4ekrk22p",
+    "cid": "bafyreiapdeon2j7fjra5o5p3tkybfjpc2gxnxq6pkcp36q4wozkuqm4hni",
+    "date": "2026-11-24",
+    "lang": "en",
+    "title": "Using WebGPU to find icons with different names",
+    "translations": {
+      "vi": "WebGPU tìm các biểu tượng cùng nghĩa nhưng khác tên",
+      "zh": "用 WebGPU 查找异名同义图标",
+      "fr": "Trouver avec WebGPU des icônes aux noms différents",
+      "es": "Buscar iconos con nombres distintos mediante WebGPU",
+      "ru": "Поиск значков с разными названиями через WebGPU"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3n2hubda7hc2k",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n2hubda7hc2k",
+    "cid": "bafyreieljlyymzhbsg6mjwg2xes5vogrlwwgtf7bjtfqyqp7ziuiq4vwfq",
+    "date": "2026-11-17",
+    "lang": "en",
+    "title": "Why Fu now prefers explicit imports in Nuxt",
+    "translations": {
+      "vi": "Vì sao Fu chuyển sang khai báo import tường minh trong Nuxt",
+      "zh": "为什么 Fu 现在更喜欢在 Nuxt 中显式导入",
+      "fr": "Pourquoi Fu préfère maintenant les imports explicites dans Nuxt",
+      "es": "Por qué Fu ahora prefiere importaciones explícitas en Nuxt",
+      "ru": "Почему Фу теперь предпочитает явный импорт в Nuxt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3myvwx4sycs25",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3myvwx4sycs25",
+    "cid": "bafyreidq6rfmciflcqjk54arbeklnssuwb2p3smuwve2n5ye6rx3g6qqxu",
+    "date": "2026-10-28",
+    "lang": "en",
+    "title": "Migrating from i18n-ally",
+    "translations": {
+      "vi": "Cách chuyển từ i18n-ally sang công cụ kế nhiệm",
+      "zh": "从 i18n-ally 迁移",
+      "fr": "Migrer depuis i18n-ally",
+      "es": "Migrar desde i18n-ally",
+      "ru": "Миграция с i18n-ally"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3myvwbqvfh22t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3myvwbqvfh22t",
+    "cid": "bafyreifvcn7uwvmhk2i4h6tvhfhsl7mrmfqyfvbi62eiqhgqkkw55osrmm",
+    "date": "2026-10-28",
+    "lang": "en",
+    "title": "Managing locale files with x18n",
+    "translations": {
+      "vi": "Quản lý tệp ngôn ngữ bằng x18n",
+      "zh": "用 x18n 管理本地化文件",
+      "fr": "Gérer les fichiers de traduction avec x18n",
+      "es": "Gestionar archivos de traducción con x18n",
+      "ru": "Управление файлами локализации в x18n"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mxv6xaxpwc2c",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mxv6xaxpwc2c",
+    "cid": "bafyreihqcb6a2uetmd72wt37kyicsqdkxmvjxaebpqhsk74lj2hiv3qqva",
+    "date": "2026-10-15",
+    "lang": "en",
+    "title": "A font that adds readings to Japanese characters",
+    "translations": {
+      "vi": "Phông chữ ghi cách đọc ngay trên chữ Kanji",
+      "zh": "为日语汉字标注读音的字体",
+      "fr": "Une police qui affiche la lecture des kanjis",
+      "es": "Una tipografía que añade la lectura a los kanji",
+      "ru": "Шрифт с подсказками для чтения кандзи"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mxgexspw4s2t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mxgexspw4s2t",
+    "cid": "bafyreifkgc6tqxsodupqe6mni32e5tcdbqokoc34pb4pxuqodh55dipvly",
+    "date": "2026-10-09",
+    "lang": "en",
+    "title": "Sharing an agent setup through @antfu/skills",
+    "translations": {
+      "vi": "Chia sẻ cấu hình agent qua @antfu/skills",
+      "zh": "通过 @antfu/skills 分享智能体配置",
+      "fr": "Partager sa configuration d’agent avec @antfu/skills",
+      "es": "Compartir la configuración del agente con @antfu/skills",
+      "ru": "Обмен настройками агента через @antfu/skills"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mx6pgnzjts2u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mx6pgnzjts2u",
+    "cid": "bafyreihaq56layrdfsgiuqp5ilt566hcyuwnpe7qkpbj3dkkmrhm57fkve",
+    "date": "2026-10-06",
+    "lang": "en",
+    "text": "Just updated!\n\npulls.review now lets you use local agents for analysis when you run it from the CLI!",
+    "translations": {
+      "vi": "Vừa cập nhật!\n\nGiờ khi chạy pulls.review từ dòng lệnh, bạn có thể dùng agent trên máy để phân tích!",
+      "zh": "刚更新！\n\n现在从命令行运行 pulls.review 时，可以使用本地智能体进行分析了！",
+      "fr": "Mise à jour !\n\nVous pouvez désormais utiliser des agents locaux pour l’analyse en lançant pulls.review en ligne de commande !",
+      "es": "¡Recién actualizado!\n\n¡Ahora puedes usar agentes locales para analizar cambios al ejecutar pulls.review desde la línea de comandos!",
+      "ru": "Обновление!\n\nТеперь при запуске pulls.review из командной строки можно использовать локальных агентов для анализа!"
+    },
+    "links": [
+      {
+        "label": "pulls.review",
+        "url": "https://pulls.review"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mx6cthwfsc2a",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mx6cthwfsc2a",
+    "cid": "bafyreigltm4muoivwin536lrqz6uk5d3nxs5a36vtu3rjkqn4puubk5hza",
+    "date": "2026-10-06",
+    "lang": "en",
+    "title": "Browsing the Devframe ecosystem",
+    "translations": {
+      "vi": "Khám phá các công cụ trong hệ sinh thái Devframe",
+      "zh": "探索 Devframe 生态系统",
+      "fr": "Explorer l’écosystème Devframe",
+      "es": "Explorar el ecosistema Devframe",
+      "ru": "Обзор экосистемы Devframe"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mx4os3qscc2g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mx4os3qscc2g",
+    "cid": "bafyreihseqdzrciilm6slpbl63dhl3mko6kqrzixqhg5p2oixaoyy67mqq",
+    "date": "2026-10-05",
+    "lang": "en",
+    "title": "Grouping pull request changes with pulls.review",
+    "translations": {
+      "vi": "Nhóm các thay đổi trong pull request bằng pulls.review",
+      "zh": "用 pulls.review 对拉取请求中的改动分组",
+      "fr": "Regrouper les modifications d’une pull request avec pulls.review",
+      "es": "Agrupar cambios de una pull request con pulls.review",
+      "ru": "Группировка изменений в пул-реквестах через pulls.review"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mwcpmbujd22s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mwcpmbujd22s",
+    "cid": "bafyreigtradyayifyodophv7q3byx77jfjk74nrp45hvkdbchhrmt62fpy",
+    "date": "2026-09-25",
+    "lang": "en",
+    "title": "DevTools integration in Nuxt",
+    "translations": {
+      "vi": "Tích hợp DevTools trong Nuxt",
+      "zh": "在 Nuxt 中集成 DevTools",
+      "fr": "Intégration des DevTools dans Nuxt",
+      "es": "Integración de DevTools en Nuxt",
+      "ru": "Интеграция DevTools в Nuxt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mvomg6lbl226",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mvomg6lbl226",
+    "cid": "bafyreid4pzk33ook34vw3lpth27xk3wpado5edzm2s6a43hxpaq3haxhaa",
+    "date": "2026-09-17",
+    "lang": "en",
+    "title": "The first major VueUse release led by the team",
+    "translations": {
+      "vi": "Bản phát hành lớn đầu tiên do nhóm VueUse chủ trì",
+      "zh": "由团队主导的首个 VueUse 大版本",
+      "fr": "Première version majeure de VueUse pilotée par l’équipe",
+      "es": "Primera versión principal de VueUse dirigida por el equipo",
+      "ru": "Первый крупный выпуск VueUse под руководством команды"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mvmhfzhn422f",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mvmhfzhn422f",
+    "cid": "bafyreic62wjdzpft7igfaqgjbysxxibx54e63xjoams4x4b676tmodze4e",
+    "date": "2026-09-16",
+    "lang": "en",
+    "title": "Building developer tools with Devframe 1.0",
+    "translations": {
+      "vi": "Xây công cụ lập trình với Devframe 1.0",
+      "zh": "用 Devframe 1.0 构建开发工具",
+      "fr": "Créer des outils de développement avec Devframe 1.0",
+      "es": "Crear herramientas de desarrollo con Devframe 1.0",
+      "ru": "Разработка инструментов на Devframe 1.0"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mvlremgqtc2g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mvlremgqtc2g",
+    "cid": "bafyreihxnvupxlr5akxndsco5jpawdzlrfehdso4gjoniebgy22ioft4ze",
+    "date": "2026-09-15",
+    "lang": "en",
+    "title": "Detecting module types in Node Modules Inspector",
+    "translations": {
+      "vi": "Nhận diện loại mô-đun trong Node Modules Inspector",
+      "zh": "在 Node Modules Inspector 中检测模块类型",
+      "fr": "Détecter les types de modules avec Node Modules Inspector",
+      "es": "Detectar tipos de módulos en Node Modules Inspector",
+      "ru": "Определение типов модулей в Node Modules Inspector"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mvhkz3nvck2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mvhkz3nvck2y",
+    "cid": "bafyreidczb64ud32vjt4g77tekfckq6baycxxplkxlxel4tqzixiy5u66a",
+    "date": "2026-09-14",
+    "lang": "en",
+    "title": "Designing tools for people and agents",
+    "translations": {
+      "vi": "Thiết kế công cụ cho người dùng và agent",
+      "zh": "为人和智能体设计工具",
+      "fr": "Concevoir des outils pour les humains et les agents",
+      "es": "Diseñar herramientas para personas y agentes",
+      "ru": "Проектирование инструментов для людей и агентов"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mvh4q3lvbc2v",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mvh4q3lvbc2v",
+    "cid": "bafyreibego7x6hjefdnqmsobkzjzq4pzcy27xypjxf56efj5onzvts2x5y",
+    "date": "2026-09-14",
+    "lang": "en",
+    "title": "Using Storybook to check agent-generated components",
+    "translations": {
+      "vi": "Dùng Storybook kiểm tra thành phần giao diện do agent viết",
+      "zh": "用 Storybook 检查智能体生成的组件",
+      "fr": "Vérifier avec Storybook les composants générés par des agents",
+      "es": "Revisar con Storybook los componentes generados por agentes",
+      "ru": "Проверка созданных агентами компонентов через Storybook"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mujca6zmyk2t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mujca6zmyk2t",
+    "cid": "bafyreibz3radgctahvgn2cjicb456shh6axbk6iicwdcavcymaps7mp22q",
+    "date": "2026-09-02",
+    "lang": "en",
+    "text": "ESLint Config Inspector v3.4.0 now supports visualizing the ESLint stats, showing which rules or files are slowing you down!\n\ngithub.com/eslint/confi...",
+    "translations": {
+      "vi": "ESLint Config Inspector v3.4.0 đã có thể vẽ biểu đồ thống kê ESLint để bạn biết quy tắc hoặc tệp nào đang làm chậm quá trình kiểm tra!\n\ngithub.com/eslint/confi...",
+      "zh": "ESLint Config Inspector v3.4.0 现在可以将 ESLint 统计数据可视化，找出拖慢速度的规则或文件！\n\ngithub.com/eslint/confi...",
+      "fr": "ESLint Config Inspector v3.4.0 permet de visualiser les statistiques ESLint pour trouver les règles ou fichiers qui vous ralentissent !\n\ngithub.com/eslint/confi...",
+      "es": "¡ESLint Config Inspector v3.4.0 ya permite visualizar estadísticas de ESLint para identificar qué reglas o archivos te ralentizan!\n\ngithub.com/eslint/confi...",
+      "ru": "ESLint Config Inspector v3.4.0 теперь визуализирует статистику ESLint и показывает, какие правила и файлы замедляют работу!\n\ngithub.com/eslint/confi..."
+    },
+    "links": [
+      {
+        "label": "github.com/eslint/confi...",
+        "url": "https://github.com/eslint/config-inspector"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mtle7mkhfs2g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mtle7mkhfs2g",
+    "cid": "bafyreiexe56wfxzmgvpuik3qy675sdd2pxaxi5vbjocpgeeyzkfcnxkluy",
+    "date": "2026-08-21",
+    "lang": "en",
+    "title": "Faster package queries in Node Modules Inspector",
+    "translations": {
+      "vi": "Tra cứu gói nhanh hơn trong Node Modules Inspector",
+      "zh": "在 Node Modules Inspector 中加快包查询",
+      "fr": "Accélérer la recherche de paquets dans Node Modules Inspector",
+      "es": "Consultas más rápidas de paquetes en Node Modules Inspector",
+      "ru": "Быстрый поиск пакетов в Node Modules Inspector"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mqqzb6ql3s2u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mqqzb6ql3s2u",
+    "cid": "bafyreibfld7jxk7lznzggjdyemwu5u4pcvmrqqgjsp4wvtocbyotf2hgrm",
+    "date": "2026-07-16",
+    "lang": "en",
+    "text": "magic-string v1.0.0 gets released with pure-ESM, thanks to @sxzz.dev!",
+    "translations": {
+      "vi": "magic-string v1.0.0 đã ra mắt, chỉ dùng ESM, cảm ơn @sxzz.dev!",
+      "zh": "magic-string v1.0.0 发布了，完全采用 ESM，感谢 @sxzz.dev！",
+      "fr": "magic-string v1.0.0 sort en ESM pur, merci @sxzz.dev !",
+      "es": "¡Ya salió magic-string v1.0.0 con ESM puro, gracias a @sxzz.dev!",
+      "ru": "Вышла magic-string v1.0.0 с чистым ESM, спасибо @sxzz.dev!"
+    },
+    "links": [
+      {
+        "label": "@sxzz.dev",
+        "url": "https://bsky.app/profile/did:plc:llafowfaldxtb7w7p4oca337"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mp62qi4tx226",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mp62qi4tx226",
+    "cid": "bafyreiertovuzaqfrsqqjewzufg3xrxydrqw37oycpcm5wh5mmenean26u",
+    "date": "2026-06-26",
+    "lang": "en",
+    "title": "How agents changed Fu’s role and time budget",
+    "translations": {
+      "vi": "Agent thay đổi công việc và thời gian của Fu ra sao",
+      "zh": "智能体如何改变 Fu 的角色与时间安排",
+      "fr": "Comment les agents ont changé le rôle et l’emploi du temps de Fu",
+      "es": "Cómo los agentes cambiaron el papel y el horario de Fu",
+      "ru": "Как агенты изменили роль Фу и распределение времени"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mp5ph3jbtk2q",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mp5ph3jbtk2q",
+    "cid": "bafyreidwt3wi2ijjpgl2pwbetozyldfkvqk7mcjat6huvysqayesr3dmpu",
+    "date": "2026-06-26",
+    "lang": "en",
+    "title": "Sponsoring agent access for open-source contributors",
+    "translations": {
+      "vi": "Tài trợ chi phí dùng agent cho người đóng góp mã nguồn mở",
+      "zh": "资助开源贡献者使用智能体",
+      "fr": "Financer l’accès aux agents des contributeurs open source",
+      "es": "Financiar agentes para quienes contribuyen al código abierto",
+      "ru": "Оплата агентов для участников открытых проектов"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mp5p2j3uos2w",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mp5p2j3uos2w",
+    "cid": "bafyreiguwxrfv6r7qq7yz45pomexclznkdjbbx5yvqpzi5hcg7hbhkc7ty",
+    "date": "2026-06-26",
+    "lang": "en",
+    "title": "How a $100 sponsorship changed a workflow",
+    "translations": {
+      "vi": "Khoản tài trợ 100 USD đã thay đổi cách làm việc thế nào",
+      "zh": "100 美元的赞助如何改变工作方式",
+      "fr": "Comment un don de 100 $ a changé une méthode de travail",
+      "es": "Cómo una aportación de 100 dólares cambió la forma de trabajar",
+      "ru": "Как поддержка в 100 долларов изменила рабочий процесс"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mm7x4ltqds2w",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mm7x4ltqds2w",
+    "cid": "bafyreihxgehgqae6zj5h4mugpn74xtg6yma5k5goro65vlgrxwsioahfxq",
+    "date": "2026-05-19",
+    "lang": "en",
+    "title": "Fu recommends a long read by Mark",
+    "translations": {
+      "vi": "Fu gợi ý đọc bài viết dài của Mark",
+      "zh": "推荐马克的长文",
+      "fr": "Un article de fond recommandé par Fu",
+      "es": "Fu recomienda un artículo extenso de Mark",
+      "ru": "Фу рекомендует большую статью Марка"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mm73535n6c27",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mm73535n6c27",
+    "cid": "bafyreifedyugfdosdwhu3kamxowkvfmhaqm7dkgcsvek7tee6gw5ga4qpu",
+    "date": "2026-05-19",
+    "lang": "en",
+    "title": "Maintainer Actions in Node Modules Inspector 2.1",
+    "translations": {
+      "vi": "Báo cáo Maintainer Actions trong Node Modules Inspector 2.1",
+      "zh": "Node Modules Inspector 2.1 中的 Maintainer Actions",
+      "fr": "Maintainer Actions dans Node Modules Inspector 2.1",
+      "es": "Maintainer Actions en Node Modules Inspector 2.1",
+      "ru": "Maintainer Actions в Node Modules Inspector 2.1"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mlwdmmd4g22s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mlwdmmd4g22s",
+    "cid": "bafyreidgljk3lijzalqe4xo6ojyvtz5rfykg2cyayprpiigvrceim3dm6u",
+    "date": "2026-05-15",
+    "lang": "en",
+    "text": "code is also cheap.",
+    "translations": {
+      "vi": "viết mã cũng rẻ.",
+      "zh": "写代码也很便宜。",
+      "fr": "le code aussi est bon marché.",
+      "es": "el código también es barato.",
+      "ru": "код тоже стоит дёшево."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mj4vtt5fzk2x",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mj4vtt5fzk2x",
+    "cid": "bafyreiaf5swjfxhbvowfytifvmdvdyfpkescwqlq5qsp67jj63kbdkyqza",
+    "date": "2026-04-10",
+    "lang": "en",
+    "title": "Snapshot testing public APIs with tsnapi",
+    "translations": {
+      "vi": "Kiểm thử thay đổi API công khai bằng tsnapi",
+      "zh": "通过 tsnapi 对公共 API 进行快照测试",
+      "fr": "Tester les API publiques par instantanés avec tsnapi",
+      "es": "Probar API públicas mediante instantáneas con tsnapi",
+      "ru": "Тестирование публичных API по снимкам в tsnapi"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mj25up57ks2q",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mj25up57ks2q",
+    "cid": "bafyreigr4qcthffq25dddcr3yd3mnsgws6ojhqrxlqq36sb5eoklswvwsi",
+    "date": "2026-04-09",
+    "lang": "en",
+    "title": "Returning to posting on social media",
+    "translations": {
+      "vi": "Trở lại chia sẻ trên mạng xã hội",
+      "zh": "重新开始在社交媒体上分享",
+      "fr": "Reprendre la publication sur les réseaux sociaux",
+      "es": "Volver a publicar en redes sociales",
+      "ru": "Возвращение к публикациям в социальных сетях"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3meupr6m3pc2g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3meupr6m3pc2g",
+    "cid": "bafyreih7e5jn7krl5zbkckrqrkajif72vizjjaibarswfp6jjmuu4r6snm",
+    "date": "2026-02-15",
+    "lang": "en",
+    "title": "Sustaining open-source work over time",
+    "translations": {
+      "vi": "Giữ sức để làm mã nguồn mở lâu dài",
+      "zh": "长期维持开源工作",
+      "fr": "Faire durer son travail open source",
+      "es": "Mantener el trabajo de código abierto a largo plazo",
+      "ru": "Как долго поддерживать открытые проекты"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mdhoqd7hds2u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mdhoqd7hds2u",
+    "cid": "bafyreidosttrkexpdttdrdwopdlw4qijzhgxtgg5da75bafafjftnpfxdy",
+    "date": "2026-01-28",
+    "lang": "en",
+    "text": "late to the party. I have finally been convinced by multiple awesome developers to give agents another try. \n\nthis is my first premature contribution:\ngithub.com/antfu/skills",
+    "translations": {
+      "vi": "hơi muộn một chút. cuối cùng nhiều lập trình viên tuyệt vời đã thuyết phục mình thử dùng lại agent.\n\nđây là đóng góp đầu tiên có phần vội vàng của mình:\ngithub.com/antfu/skills",
+      "zh": "我来晚了。好几位优秀的开发者终于说服我再试试智能体。\n\n这是我的第一份尚不成熟的贡献：\ngithub.com/antfu/skills",
+      "fr": "j’arrive un peu tard. plusieurs excellents développeurs ont fini par me convaincre de redonner une chance aux agents.\n\nvoici ma première contribution encore un peu prématurée :\ngithub.com/antfu/skills",
+      "es": "llego un poco tarde. varios desarrolladores increíbles por fin me convencieron de volver a probar los agentes.\n\nesta es mi primera contribución, todavía algo prematura:\ngithub.com/antfu/skills",
+      "ru": "я немного опоздал. несколько замечательных разработчиков наконец убедили меня ещё раз попробовать агентов.\n\nвот мой первый, пока ещё сырой вклад:\ngithub.com/antfu/skills"
+    },
+    "links": [
+      {
+        "label": "github.com/antfu/skills",
+        "url": "https://github.com/antfu/skills"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3mcc3zjb5xk2t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3mcc3zjb5xk2t",
+    "cid": "bafyreiha5ec4iog6isv5afpsa6fdjed5x4jopzuid7ov4kzk62l4dlvcgy",
+    "date": "2026-01-13",
+    "lang": "en",
+    "title": "Building tools for developers",
+    "translations": {
+      "vi": "Làm công cụ cho lập trình viên",
+      "zh": "为开发者构建工具",
+      "fr": "Créer des outils pour les développeurs",
+      "es": "Crear herramientas para desarrolladores",
+      "ru": "Создание инструментов для разработчиков"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m77qrlghdc2p",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m77qrlghdc2p",
+    "cid": "bafyreigiqwe22qmsdwc7xzdkfhke73kqkepzx7ddvrzmmwgqlchrwxltsy",
+    "date": "2025-12-05",
+    "lang": "en",
+    "title": "Managing automated contributions with language models",
+    "translations": {
+      "vi": "Dùng mô hình ngôn ngữ quản lý đóng góp tự động"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m77pn6cx2s2l",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m77pn6cx2s2l",
+    "cid": "bafyreihdtq6sg4vbn6w5kmgq5o3prpny7zayfwzzskjfyhnilu3uwtfcka",
+    "date": "2025-12-05",
+    "lang": "en",
+    "title": "Welcoming new contributors as a maintainer",
+    "translations": {
+      "vi": "Đón nhận người đóng góp mới từ góc nhìn người bảo trì"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m72vgwptbc2k",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m72vgwptbc2k",
+    "cid": "bafyreigzudb3xxsemayzm3vgm5gix2t2dah2a4xp3n27ymeqicueqf4qpa",
+    "date": "2025-12-03",
+    "lang": "en",
+    "title": "Duplicate pull requests from bots",
+    "translations": {
+      "vi": "Pull request trùng nhau do bot gửi"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m5dg3cjptc2j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m5dg3cjptc2j",
+    "cid": "bafyreif3oyec643kym3zqjgqnjofaa2f6hmhpl66wfgeasn55xqqxwlqqm",
+    "date": "2025-11-11",
+    "lang": "en",
+    "text": "Didn't even think that my personal ESLint config deserves so many downloads, 1M/mo 🫨. Thank you all!",
+    "translations": {
+      "vi": "Mình chẳng ngờ cấu hình ESLint cá nhân lại đáng được tải nhiều thế, một triệu lượt mỗi tháng 🫨. Cảm ơn mọi người!",
+      "zh": "没想到我的个人 ESLint 配置值得这么多下载，每月一百万次 🫨。谢谢大家！",
+      "fr": "Je n’imaginais pas que ma configuration ESLint personnelle méritait autant de téléchargements, un million par mois 🫨. Merci à tous !",
+      "es": "No imaginaba que mi configuración personal de ESLint mereciera tantas descargas, un millón al mes 🫨. ¡Gracias a todos!",
+      "ru": "Не думал, что моя личная конфигурация ESLint заслуживает столько скачиваний, миллион в месяц 🫨. Спасибо всем!"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m5atspappk2x",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m5atspappk2x",
+    "cid": "bafyreiereeylaxzfjqpnyrexzmf2slffgfjhixqvickmknwdt2ua7sphti",
+    "date": "2025-11-10",
+    "lang": "en",
+    "text": "Vibe coding PRs - STOP please...",
+    "translations": {
+      "vi": "Làm ơn DỪNG gửi PR kiểu vibe coding...",
+      "zh": "请别再提交 vibe coding 的 PR 了……",
+      "fr": "Les PR en vibe coding, ARRÊTEZ s’il vous plaît…",
+      "es": "Por favor, BASTA de PR hechas con vibe coding...",
+      "ru": "Пожалуйста, ХВАТИТ присылать PR с вайб-кодингом…"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m4u44l3tn22o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m4u44l3tn22o",
+    "cid": "bafyreib4jjvoch3rzzezujbinb7taki3fvxarhabobvhiwkd2eb6ewj4zq",
+    "date": "2025-11-05",
+    "lang": "en",
+    "title": "Support for maintainers in September and October",
+    "translations": {
+      "vi": "Tài trợ cho người bảo trì trong tháng 9 và 10"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m4rxveo4ok2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m4rxveo4ok2h",
+    "cid": "bafyreieuwmf2ubxk6dw2ezzptvia4llp2yofcas2ppycnlmp2nko5cb7gu",
+    "date": "2025-11-04",
+    "lang": "en",
+    "title": "Using Slidev in a monorepo",
+    "translations": {
+      "vi": "Dùng Slidev trong một monorepo"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3m3dpodfu5k2o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3m3dpodfu5k2o",
+    "cid": "bafyreiagenn3y2fvmmy7cgieq5h5bm2cvgu75m73uav46sxpnpf4irs3mu",
+    "date": "2025-10-16",
+    "lang": "en",
+    "title": "Trying oxlint alongside ESLint",
+    "translations": {
+      "vi": "Thử oxlint song song với ESLint"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lzhq3ac66c2f",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lzhq3ac66c2f",
+    "cid": "bafyreicz5rifbwowblnb5ni73bfj4fpvr7hejloodsnqq26pwcitxaa7l4",
+    "date": "2025-09-23",
+    "lang": "en",
+    "title": "Configuring npm Trusted Publishing in a large monorepo",
+    "translations": {
+      "vi": "Thiết lập npm Trusted Publishing trong monorepo lớn"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lxriscostk2d",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lxriscostk2d",
+    "cid": "bafyreigphdo7j5gq4ylvo7dgwehvjot5w6cwgmaafigtu2sa4z3utfrh4a",
+    "date": "2025-09-01",
+    "lang": "en",
+    "title": "Open-source funding in July and August",
+    "translations": {
+      "vi": "Tài trợ mã nguồn mở tháng 7 và 8"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lw6hg3c3gc24",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lw6hg3c3gc24",
+    "cid": "bafyreifonaaym4ek5fke677ite3h45myrxheeffiygtagq632jykpyepx4",
+    "date": "2025-08-12",
+    "lang": "en",
+    "text": "Vibe coding keeps wasting my time, no matter how many times I try it.",
+    "translations": {
+      "vi": "Thử bao nhiêu lần thì vibe coding vẫn cứ làm mình tốn thời gian.",
+      "zh": "不管试多少次，vibe coding 都在浪费我的时间。",
+      "fr": "J’ai beau réessayer, le vibe coding me fait toujours perdre du temps.",
+      "es": "Por más que lo intente, el vibe coding me sigue haciendo perder tiempo.",
+      "ru": "Сколько ни пробую, вайб-кодинг всё равно отнимает у меня время."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lvuc7xj2r22t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lvuc7xj2r22t",
+    "cid": "bafyreig4unvuvznpupevwdscmbjmn4iz7ydxo5hp3tsuzemk32uavfl2wi",
+    "date": "2025-08-08",
+    "lang": "en",
+    "title": "Adding async support and TypeScript to markdown-it",
+    "translations": {
+      "vi": "Ý tưởng thêm xử lý bất đồng bộ và TypeScript vào markdown-it"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lvgmhdvl4s2o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lvgmhdvl4s2o",
+    "cid": "bafyreighntmv72mxl6p7ljo4tci5mu3bhcanej77lo5hzpbetoxfulovuy",
+    "date": "2025-08-02",
+    "lang": "en",
+    "title": "Shiki’s JavaScript engine compatibility",
+    "translations": {
+      "vi": "Khả năng tương thích của bộ máy JavaScript trong Shiki"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lthreyzq7223",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lthreyzq7223",
+    "cid": "bafyreidnyjqrzaxdr6u67insydsdhwy7xp3nxasne2zjwdegod55yta7cm",
+    "date": "2025-07-08",
+    "lang": "en",
+    "title": "Sharing resources between framework communities",
+    "translations": {
+      "vi": "Chia sẻ tài nguyên giữa các cộng đồng framework"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lsvdrtiyi226",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lsvdrtiyi226",
+    "cid": "bafyreiglskwzi56qcylbxbyxdjuocabdoqxp6gvntn7dfinp7tf3voqeqa",
+    "date": "2025-07-01",
+    "lang": "en",
+    "text": "Make your core features plugins, to validate that you have a powerful and well designed plugin API.",
+    "translations": {
+      "vi": "Hãy biến các tính năng cốt lõi thành plugin để kiểm tra xem API plugin của bạn có đủ mạnh và được thiết kế tốt hay chưa.",
+      "zh": "把核心功能做成插件，验证插件 API 是否强大且设计合理。",
+      "fr": "Transformez les fonctions clés en plugins pour vérifier la puissance et la conception de votre API de plugins.",
+      "es": "Convierte las funciones principales en plugins para comprobar la potencia y el diseño de tu API de plugins.",
+      "ru": "Реализуйте основные функции как плагины, чтобы проверить возможности и продуманность API плагинов."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lsuwyamigc2t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lsuwyamigc2t",
+    "cid": "bafyreibukttlaj5w5enypsjz2uutbm7vilkskp4qxhdqcyknvtgyz7oy7y",
+    "date": "2025-07-01",
+    "lang": "en",
+    "title": "Funding maintainers in May and June",
+    "translations": {
+      "vi": "Tài trợ người bảo trì tháng 5 và 6"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lqvwt6gfls27",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lqvwt6gfls27",
+    "cid": "bafyreiepvu4d3i3h36xbeg5ehgp4kmtzdvdl7jqfffagqz4lmeeh2obbzq",
+    "date": "2025-06-06",
+    "lang": "en",
+    "text": "One @unocss.dev trick - use shortcuts to assign meaningful names to your z-index and have a centralized place to manage the orders",
+    "translations": {
+      "vi": "Một mẹo @unocss.dev là dùng shortcut để đặt tên dễ hiểu cho z-index và quản lý thứ tự tại một chỗ",
+      "zh": "一个 @unocss.dev 小技巧，用快捷方式为 z-index 起有意义的名字并集中管理层级",
+      "fr": "Une astuce @unocss.dev consiste à utiliser des raccourcis pour donner des noms clairs aux z-index et centraliser la gestion de leur ordre",
+      "es": "Un truco de @unocss.dev es usar atajos para dar nombres claros a los z-index y gestionar el orden en un solo lugar",
+      "ru": "Совет для @unocss.dev — используйте сокращения, чтобы давать z-index понятные имена и управлять порядком в одном месте"
+    },
+    "links": [
+      {
+        "label": "@unocss.dev",
+        "url": "https://bsky.app/profile/did:plc:yvvkhbyhl2d6fk6iyzwpsufp"
+      }
+    ]
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lqedey2svs2l",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lqedey2svs2l",
+    "cid": "bafyreib3wksa6ldfmsrtsub66hcltaqdruxooi3kemxyq57r7xln4fsiza",
+    "date": "2025-05-30",
+    "lang": "en",
+    "title": "Sponsoring open-source dependencies",
+    "translations": {
+      "vi": "Tài trợ cho các thư viện mã nguồn mở đang dùng"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lq2et6zqj22o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lq2et6zqj22o",
+    "cid": "bafyreihsiqhhltknxpbsduhaqvyhyiy4rqrhfbpet36lqgvimemrrtyjmi",
+    "date": "2025-05-26",
+    "lang": "en",
+    "text": "Why would people use CRLF?",
+    "translations": {
+      "vi": "Tại sao mọi người lại dùng CRLF?",
+      "zh": "为什么有人用 CRLF？",
+      "fr": "Pourquoi utiliser CRLF ?",
+      "es": "¿Por qué usar CRLF?",
+      "ru": "Зачем люди используют CRLF?"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lpxzltyuds2q",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lpxzltyuds2q",
+    "cid": "bafyreigpymkdwa5khwag2n3hnwuid72yu3tsag7q37nntadwozcneblsoa",
+    "date": "2025-05-25",
+    "lang": "en",
+    "title": "Open source and markets",
+    "translations": {
+      "vi": "Mã nguồn mở và thị trường"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lpxccuem6225",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lpxccuem6225",
+    "cid": "bafyreift2ygfl2xkqt47uv4by2uhr2cvwtudwhrqb762r2tss4muwb7azi",
+    "date": "2025-05-24",
+    "lang": "en",
+    "title": "Discovering pncat",
+    "translations": {
+      "vi": "Khám phá pncat"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3loza3btu4c2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3loza3btu4c2y",
+    "cid": "bafyreibszudey4ml5skvfg545mw2vsqy274gpendso2n2ehyl2lshgwcie",
+    "date": "2025-05-13",
+    "lang": "en",
+    "title": "Quoting messages when replying in Slack",
+    "translations": {
+      "vi": "Trích dẫn khi trả lời trên Slack"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3loj6irjyfc2d",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3loj6irjyfc2d",
+    "cid": "bafyreiepecgp2szdow5j43hs7voay6kpovkimeb7vtq2vsdvlyvfbikkeq",
+    "date": "2025-05-06",
+    "lang": "en",
+    "title": "April maintainer funding",
+    "translations": {
+      "vi": "Tài trợ người bảo trì tháng 4"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lnv5x2gync2l",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lnv5x2gync2l",
+    "cid": "bafyreidvgcmcndrxzruvdsvskh3frz7oq3qm2mhhyykgxdo2m7caqpm5re",
+    "date": "2025-04-28",
+    "lang": "en",
+    "title": "Organizing dependencies with pnpm catalogs",
+    "translations": {
+      "vi": "Phân nhóm thư viện phụ thuộc bằng pnpm catalogs"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lmhoxjjzls2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lmhoxjjzls2y",
+    "cid": "bafyreiemwdesmprzqlrp7wabxt35psmaerahduhpf6lb5ty7r6wcme3i5e",
+    "date": "2025-04-10",
+    "lang": "en",
+    "title": "Ubiquiti products from a developer’s perspective",
+    "translations": {
+      "vi": "Sản phẩm Ubiquiti dưới góc nhìn lập trình viên"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3llxwyzc3ds2u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3llxwyzc3ds2u",
+    "cid": "bafyreied62cxc523vz66uv4umhuftoahg3jcbbp4k25yrdydxbyomsul6a",
+    "date": "2025-04-04",
+    "lang": "en",
+    "title": "March maintainer funding",
+    "translations": {
+      "vi": "Tài trợ người bảo trì tháng 3"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3llv3ztebo223",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3llv3ztebo223",
+    "cid": "bafyreidr3sgq5liwsyxgkhlvgkat4cceeuz3oor3n2ouxntwr3fapiqnz4",
+    "date": "2025-04-03",
+    "lang": "en",
+    "title": "Working with NuxtLabs and VoidZero",
+    "translations": {
+      "vi": "Hợp tác với NuxtLabs và VoidZero"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3llqbdflcq227",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3llqbdflcq227",
+    "cid": "bafyreidp7qx56mde6mscda3suy6ji4tduwbcvpuzd5y4pstmjbum2ez7n4",
+    "date": "2025-04-01",
+    "lang": "en",
+    "title": "Returning to YouTube livestreams",
+    "translations": {
+      "vi": "Trở lại phát trực tiếp trên YouTube"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ll6ni5ntxk24",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ll6ni5ntxk24",
+    "cid": "bafyreih3x5kxggotvzvmvj7jzi2ufpfbkhogfhtd6miw5yyukoadrt56xi",
+    "date": "2025-03-25",
+    "lang": "en",
+    "title": "What Cursor stability says about AI tooling",
+    "translations": {
+      "vi": "Độ ổn định của Cursor nói gì về công cụ AI"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lki3ezcxts2v",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lki3ezcxts2v",
+    "cid": "bafyreih7f6uvo7ssarhqp7yoja2lyn4tyfzvrd46732neroqncyd2nk5uq",
+    "date": "2025-03-16",
+    "lang": "en",
+    "title": "Three principles behind Fu’s coding style",
+    "translations": {
+      "vi": "Ba nguyên tắc trong phong cách viết mã của Fu"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lkacyacsvk2a",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lkacyacsvk2a",
+    "cid": "bafyreid7bh6ub7octb4qynra6w47q5zw4l3t4grohvc27ibhzx5liex3li",
+    "date": "2025-03-13",
+    "lang": "en",
+    "title": "Building the esbuild site with standard web tools",
+    "translations": {
+      "vi": "Cách trang esbuild dùng các công cụ web cơ bản"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lkac6xiz4s2a",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lkac6xiz4s2a",
+    "cid": "bafyreifco5li4lvp7kxnwjyuydjjqkixhdtjazvbw4dyebao6icju3ue4i",
+    "date": "2025-03-13",
+    "lang": "en",
+    "title": "The esbuild bundle analyzer",
+    "translations": {
+      "vi": "Công cụ phân tích gói của esbuild"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lk6icpa7kk2d",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lk6icpa7kk2d",
+    "cid": "bafyreicj5sz4iqbmjxvj64g5fr4kfqj3vmwd6zb5m7eh6wt6c5wkrleteq",
+    "date": "2025-03-12",
+    "lang": "en",
+    "title": "Vue Amsterdam",
+    "translations": {
+      "vi": "Hội nghị Vue Amsterdam"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lk5uhjwxu22o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lk5uhjwxu22o",
+    "cid": "bafyreid5c2a2yu3qxczpmkayvst2xjcz3mugb5jv5u5botsfdrfur63oce",
+    "date": "2025-03-12",
+    "lang": "en",
+    "title": "MCP and Cursor agents for Nuxt and Vite",
+    "translations": {
+      "vi": "MCP và Cursor Agent cho Nuxt và Vite"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljzdd74oys23",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljzdd74oys23",
+    "cid": "bafyreih25h7qj5gg3r3ut2mf4ikiyagckxybuqusf34lcztp5dpfedzelu",
+    "date": "2025-03-10",
+    "lang": "en",
+    "title": "GitHub contribution streaks",
+    "translations": {
+      "vi": "Chuỗi ngày đóng góp GitHub"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljubvzvwec2w",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljubvzvwec2w",
+    "cid": "bafyreibm5piyeszb7bz3fdtif46gom5l4l6vtvrhw57z5sbro5bufss7fi",
+    "date": "2025-03-08",
+    "lang": "en",
+    "title": "Deprecated packages in node-modules.dev 0.4",
+    "translations": {
+      "vi": "Nhận diện gói lỗi thời trong node-modules.dev 0.4"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljq56hg3ls2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljq56hg3ls2h",
+    "cid": "bafyreic2evqrdsqkamryjapflwtdsignzsslxageazij4gkcarxqzewx4u",
+    "date": "2025-03-06",
+    "lang": "en",
+    "title": "Managing many projects",
+    "translations": {
+      "vi": "Quản lý nhiều dự án"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljkj4jzcuc22",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljkj4jzcuc22",
+    "cid": "bafyreigoq3urwt35nsnwqyhi4ciqgrj7eu7t3cga7nqevo3cknhbr2z27u",
+    "date": "2025-03-04",
+    "lang": "en",
+    "title": "Tracking exposed APIs in libraries",
+    "translations": {
+      "vi": "Theo dõi API được công khai trong thư viện"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljhizbeul22g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljhizbeul22g",
+    "cid": "bafyreiea2yry2azqjvey7zeopux5u6rpy5xfw2qws7fpb5hxgajdj7scmy",
+    "date": "2025-03-03",
+    "lang": "en",
+    "title": "Synchronous and asynchronous code",
+    "translations": {
+      "vi": "Mã đồng bộ và bất đồng bộ"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljfbcbnggs23",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljfbcbnggs23",
+    "cid": "bafyreiax4mrhlnov5h5wznrtsllzsfhl67p6fdyqj63rngkragum2msl34",
+    "date": "2025-03-02",
+    "lang": "en",
+    "title": "Package funding views in node-modules.dev",
+    "translations": {
+      "vi": "Xem tài trợ của gói qua node-modules.dev"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ljertrpx4s2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ljertrpx4s2y",
+    "cid": "bafyreiexotpi6ear2b5nv2xoz5e7z37iadv7lhpv5t6nhg3fbr5nziz75q",
+    "date": "2025-03-02",
+    "lang": "en",
+    "title": "January and February maintainer funding",
+    "translations": {
+      "vi": "Tài trợ cho người bảo trì tháng 1 và 2"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lj57mgmikc2k",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lj57mgmikc2k",
+    "cid": "bafyreifjnarnxuhun22teh5lfcbq4miibhnt64qqel7md4by7xclglsc3y",
+    "date": "2025-02-27",
+    "lang": "en",
+    "title": "Sharing maintenance among users",
+    "translations": {
+      "vi": "Người dùng cùng chia sẻ công sức bảo trì"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3liru3eug322z",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3liru3eug322z",
+    "cid": "bafyreihpmaxgtbqwsq5rdjnquzlz5kuthxcrgzup4cmggyrv2x6app72ge",
+    "date": "2025-02-22",
+    "lang": "en",
+    "title": "Testing Die in the Dungeon",
+    "translations": {
+      "vi": "Tham gia kiểm thử Die in the Dungeon"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lijajbpprs2d",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lijajbpprs2d",
+    "cid": "bafyreihno7apmudw6ezneeqyurjsakxdbtoevncgnwmga2ggxj5yr7gqty",
+    "date": "2025-02-19",
+    "lang": "en",
+    "title": "Key-value storage with unstorage",
+    "translations": {
+      "vi": "Lưu trữ khóa và giá trị bằng unstorage"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lihqqo36ls2j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lihqqo36ls2j",
+    "cid": "bafyreicrx6yr56pievra5ubfszqffikzxe3y6evhes3f65zdmpk4rl5hdu",
+    "date": "2025-02-18",
+    "lang": "en",
+    "title": "Exploring transitive dependencies",
+    "translations": {
+      "vi": "Khám phá các phụ thuộc gián tiếp"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lieorvi2yc2i",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lieorvi2yc2i",
+    "cid": "bafyreiecfwxbci4sj6pjkccmn5cnw6z6dujkajrxz27cp7zikemuvcasai",
+    "date": "2025-02-17",
+    "lang": "en",
+    "title": "Streaming integration in Shiki",
+    "translations": {
+      "vi": "Tích hợp xử lý luồng trong Shiki"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lidxiflfic2e",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lidxiflfic2e",
+    "cid": "bafyreifuteh7jdconzelenizx3kgzhy6eemqb3ed65ok3e54klacp5cmba",
+    "date": "2025-02-17",
+    "lang": "en",
+    "title": "Choosing a multiplier for Epoch versioning",
+    "translations": {
+      "vi": "Chọn hệ số nhân cho cách đánh phiên bản Epoch"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3liaez4gxik2r",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3liaez4gxik2r",
+    "cid": "bafyreigj76udkht6jzsbtsn74jloxghgwff4ssfwemz6irk5l6yqae3dme",
+    "date": "2025-02-15",
+    "lang": "en",
+    "title": "Balancing coding and social interaction",
+    "translations": {
+      "vi": "Cân bằng viết mã và giao tiếp"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhzwwfer222k",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhzwwfer222k",
+    "cid": "bafyreibbaswxdrzm3tjmkh4gn7tw5vlb4ar4s3do4zxx227eatvgb5e3zu",
+    "date": "2025-02-13",
+    "lang": "en",
+    "title": "Aliasing shallowRef in Vue",
+    "translations": {
+      "vi": "Đặt bí danh cho shallowRef trong Vue"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhpnkavgfk2g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhpnkavgfk2g",
+    "cid": "bafyreid5pqvzvnrr53qv4papfxwxnqaeunscnc5ufcs57tvzanprgcunga",
+    "date": "2025-02-09",
+    "lang": "en",
+    "title": "Trying WebContainer in the browser",
+    "translations": {
+      "vi": "Thử WebContainer trên trình duyệt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhg4rv3v7k2c",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhg4rv3v7k2c",
+    "cid": "bafyreiaaxdcht7cqlnkgvr6svaatfx2cetcsc25ttliumms5wxwqmpopou",
+    "date": "2025-02-05",
+    "lang": "en",
+    "title": "Migrating to ES modules",
+    "translations": {
+      "vi": "Chuyển sang mô-đun ES"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhfqrho64s2i",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhfqrho64s2i",
+    "cid": "bafyreidro3etrl7pbxc7zegklh3zofgmttbdrcklv6xfva6cvmst7mjhne",
+    "date": "2025-02-05",
+    "lang": "en",
+    "title": "Vercel’s Corepack guide",
+    "translations": {
+      "vi": "Hướng dẫn Corepack của Vercel"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhbjxdpnwk22",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhbjxdpnwk22",
+    "cid": "bafyreibihi4zwixmzgctisjsjmuy67nhdbtqyvtc7yqjoeyn2aqdjoanhu",
+    "date": "2025-02-03",
+    "lang": "en",
+    "title": "Trying Node Modules Inspector with pnpm",
+    "translations": {
+      "vi": "Thử Node Modules Inspector với pnpm"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lhb4rltsh223",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lhb4rltsh223",
+    "cid": "bafyreigjacko4d6xzz5nvldskugw72lryijbosh7ww3d5y5ibxgqytgkri",
+    "date": "2025-02-03",
+    "lang": "en",
+    "title": "Testing a tool before npm publication",
+    "translations": {
+      "vi": "Thử công cụ trước khi phát hành trên npm"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lh2yqckris2l",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lh2yqckris2l",
+    "cid": "bafyreiffkebqf4gwvmwitv6pgkfsjogoxd5crkb4ucj2okasv4s57gqxhq",
+    "date": "2025-01-31",
+    "lang": "en",
+    "title": "File watcher problems in VS Code",
+    "translations": {
+      "vi": "Sự cố theo dõi tệp của VS Code"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lgwsxoslxs2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lgwsxoslxs2y",
+    "cid": "bafyreih7iloazrysuemodesofoa3646uifosjtoaknm4aefxrpaevyunrm",
+    "date": "2025-01-30",
+    "lang": "en",
+    "title": "Appointing a successor on GitHub",
+    "translations": {
+      "vi": "Chỉ định người kế nhiệm trên GitHub"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lgazvettxk27",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lgazvettxk27",
+    "cid": "bafyreib6n3sqnarjgjqyb33mrjqgmu3cniif3ecfpxis5ogfdgayxcuwvq",
+    "date": "2025-01-21",
+    "lang": "en",
+    "title": "Working around synchronous markdown-it APIs",
+    "translations": {
+      "vi": "Xử lý giới hạn API đồng bộ của markdown-it"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lg5no4e2pk2v",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lg5no4e2pk2v",
+    "cid": "bafyreigajwrczl6g2ay4wjo2jejm5vba3plagyfqntr2rziwroqunu5ocm",
+    "date": "2025-01-20",
+    "lang": "en",
+    "title": "Reporting test results in Vitest 3",
+    "translations": {
+      "vi": "Báo cáo kết quả kiểm thử trong Vitest 3"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lfyzqx2gnc2f",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lfyzqx2gnc2f",
+    "cid": "bafyreigzwlkm3emtpxpgbnsrc2m34efo42zkxvxkgbjfndbxb3n6mkmvei",
+    "date": "2025-01-18",
+    "lang": "en",
+    "title": "Running typed functions in a worker",
+    "translations": {
+      "vi": "Chạy hàm có kiểu dữ liệu trong worker"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lfyvgv6icc2t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lfyvgv6icc2t",
+    "cid": "bafyreia7ye6hh6pc6dvmmk5x2udo3xx5ue63m3vknuyaablqylacml7kmm",
+    "date": "2025-01-18",
+    "lang": "en",
+    "title": "Shiki performance tips",
+    "translations": {
+      "vi": "Mẹo tăng hiệu năng Shiki"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lfrd55yhhs2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lfrd55yhhs2h",
+    "cid": "bafyreiegl7hxzmvifz25iqcifz6cozplzrniisynwtllcn2asdfofk5t2q",
+    "date": "2025-01-15",
+    "lang": "en",
+    "title": "Checking ES module adoption",
+    "translations": {
+      "vi": "Kiểm tra mức sử dụng mô-đun ES"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lfovdpfu322s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lfovdpfu322s",
+    "cid": "bafyreiduyr3v3tphltfdytpojm5dfw5y5562nhiwktjinccqdccslfqx4e",
+    "date": "2025-01-14",
+    "lang": "en",
+    "title": "Comparing minor and major releases",
+    "translations": {
+      "vi": "So sánh bản cập nhật nhỏ và bản phát hành lớn"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lfc5doaqr22a",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lfc5doaqr22a",
+    "cid": "bafyreibktoekkr4v7kwh5qsmhpqzwwafyx2dnyx3rnx23cxfbkdzqtebu4",
+    "date": "2025-01-09",
+    "lang": "en",
+    "title": "Requests for Nuxt DevTools 2",
+    "translations": {
+      "vi": "Góp ý cho Nuxt DevTools 2"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lf5msrem322f",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lf5msrem322f",
+    "cid": "bafyreidnl2ux5d3j2l5hosca3njvivvfuczgmndgtjpo3r3dlm5hkktl6i",
+    "date": "2025-01-07",
+    "lang": "en",
+    "title": "Proposing Epoch Semantic Versioning",
+    "translations": {
+      "vi": "Đề xuất đánh phiên bản theo Epoch"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lf3fbboaq22h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lf3fbboaq22h",
+    "cid": "bafyreie2xwhqdwghnmeuvkf3hhdqopaaevjul23pq4dpfzr5fk2mx6e52i",
+    "date": "2025-01-06",
+    "lang": "en",
+    "title": "A WebAssembly course",
+    "translations": {
+      "vi": "Khóa học WebAssembly"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lf2bdxbnjs2i",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lf2bdxbnjs2i",
+    "cid": "bafyreiezodbup4jepcszobhalqnxttnv5h6zlkqkuels2nm3c4losnhtvy",
+    "date": "2025-01-06",
+    "lang": "en",
+    "title": "Reading Working in Public",
+    "translations": {
+      "vi": "Đọc sách Working in Public"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lelhm5hesc2q",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lelhm5hesc2q",
+    "cid": "bafyreiecs4qr366y7pvejql3ned7eyry6rigvhhri3hab2tj37imkhly2i",
+    "date": "2024-12-31",
+    "lang": "en",
+    "title": "Open-source funding in 2024",
+    "translations": {
+      "vi": "Tài trợ mã nguồn mở năm 2024"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lelfiuwffc2i",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lelfiuwffc2i",
+    "cid": "bafyreihvv6ve2ekn44g3fi2b7ksf5aqns3jnvjrsh5a27o27uojs55nlna",
+    "date": "2024-12-31",
+    "lang": "en",
+    "title": "Conference talks and sponsorships in 2024",
+    "translations": {
+      "vi": "Nhìn lại diễn thuyết và tài trợ năm 2024"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ldzrzgluwc2b",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ldzrzgluwc2b",
+    "cid": "bafyreibf5avbunalt2iykwqpcgvoelqqjzm23wb6yxgecwrlwnnavbqh2i",
+    "date": "2024-12-24",
+    "lang": "en",
+    "title": "TypeScript 5.7 support in vue-tsc 2.2",
+    "translations": {
+      "vi": "vue-tsc 2.2 hỗ trợ TypeScript 5.7"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ldzpp4c73k2x",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ldzpp4c73k2x",
+    "cid": "bafyreigun7zaag6rnhblglh46binq3gkcn7z4db6celqrf3qsupbsrl7mu",
+    "date": "2024-12-24",
+    "lang": "en",
+    "title": "A new VueUse contributor",
+    "translations": {
+      "vi": "Thành viên mới của VueUse"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ldkz3h2bqs2o",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ldkz3h2bqs2o",
+    "cid": "bafyreif4xwg52jqx4lnymecn577zay4s3csbay4hrct7bkukk7wo7k2euq",
+    "date": "2024-12-18",
+    "lang": "en",
+    "title": "Handling VueUse’s pull request backlog",
+    "translations": {
+      "vi": "Xử lý pull request tồn đọng của VueUse"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3ld3tgyufmc23",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3ld3tgyufmc23",
+    "cid": "bafyreidhxsnnqigc3w6pzjgngf3hr7gigjwnsw64wzxzqidaohmeup2z54",
+    "date": "2024-12-12",
+    "lang": "en",
+    "text": "For a Linter, making a rule looser is much more breaking than stricter.",
+    "translations": {
+      "vi": "Với linter, nới lỏng một quy tắc dễ gây mất tương thích hơn nhiều so với siết chặt nó.",
+      "zh": "对代码检查工具来说，放宽规则比收紧规则更容易破坏兼容性。",
+      "fr": "Pour un linter, assouplir une règle casse bien plus la compatibilité que la durcir.",
+      "es": "En un linter, relajar una regla rompe mucho más la compatibilidad que endurecerla.",
+      "ru": "Для линтера смягчение правила гораздо чаще нарушает совместимость, чем его ужесточение."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lczk3nuxgc22",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lczk3nuxgc22",
+    "cid": "bafyreicifqfvaqpgxjl7kct5cxp2zztuo4qb7ytbm3xwrxezracwbd5kha",
+    "date": "2024-12-11",
+    "lang": "en",
+    "title": "Lockfiles for reproducible builds",
+    "translations": {
+      "vi": "Dùng tệp khóa để tái tạo bản dựng"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcwwqffmx22s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcwwqffmx22s",
+    "cid": "bafyreic57urypc2h6gvptazaiqxz2rw4hklvhacovgekumjgqpcl46gfnu",
+    "date": "2024-12-10",
+    "lang": "en",
+    "title": "Experiencing sponsorship from the other side",
+    "translations": {
+      "vi": "Trải nghiệm ở phía bên kia của việc tài trợ"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcvcmus3d22j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcvcmus3d22j",
+    "cid": "bafyreih4kb72tym4vcvn2topinz3vnjnpftiudecprnljwo7kq2zxow75q",
+    "date": "2024-12-09",
+    "lang": "en",
+    "title": "Distinguishing fixes from breaking changes",
+    "translations": {
+      "vi": "Phân biệt bản sửa lỗi với thay đổi mất tương thích"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcv657h3n22y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcv657h3n22y",
+    "cid": "bafyreihqqssnywz4mnkzrfwv7ritdwrv73mgnqwasr5ewbt2pryhdsw54a",
+    "date": "2024-12-09",
+    "lang": "en",
+    "title": "Compatibility in ESLint Stylistic",
+    "translations": {
+      "vi": "Tương thích trong ESLint Stylistic"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcstypi4r22m",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcstypi4r22m",
+    "cid": "bafyreidxng3e465flnmeeziyugn2wbz6qd26c6ioemlpxygk4mv55aqigm",
+    "date": "2024-12-08",
+    "lang": "en",
+    "title": "npm downtime during a release",
+    "translations": {
+      "vi": "npm gián đoạn giữa lúc phát hành"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcmz5plbbk2u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcmz5plbbk2u",
+    "cid": "bafyreibq2mu6wcctifdnqw64xqygzlgaeztcpq6y6eco4rhfiwv2dbnr5y",
+    "date": "2024-12-06",
+    "lang": "en",
+    "title": "Trying bolt.new",
+    "translations": {
+      "vi": "Trải nghiệm bolt.new"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcjjpy44ak2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcjjpy44ak2h",
+    "cid": "bafyreichfbqk3fpgiif3sfsqpknbpvjixy6jkzpad4kcnbjirl4a6txb34",
+    "date": "2024-12-05",
+    "lang": "en",
+    "title": "Popularity as a reason to adopt a tool",
+    "translations": {
+      "vi": "Chọn công cụ dựa vào độ phổ biến"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lccaltdvu22s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lccaltdvu22s",
+    "cid": "bafyreigsvbpznmdys7377z2xnytq4ipocr3ig26pf7jowrob634isjvdqy",
+    "date": "2024-12-02",
+    "lang": "en",
+    "title": "Defining REST API endpoints",
+    "translations": {
+      "vi": "Định nghĩa các endpoint của REST API"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcbpzdwbw22t",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcbpzdwbw22t",
+    "cid": "bafyreibjj6fij55z65sddsqcdurbsic62tyehjj3mf3cjo57hpd4w6d4z4",
+    "date": "2024-12-01",
+    "lang": "en",
+    "title": "November open-source funding",
+    "translations": {
+      "vi": "Tài trợ mã nguồn mở tháng 11"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lcblv5756c2x",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lcblv5756c2x",
+    "cid": "bafyreif2cs5h75alotbieib54posi6jc7jk7uhoc5teue4mjzxjh7om7oy",
+    "date": "2024-12-01",
+    "lang": "en",
+    "title": "Trying Git Receipt",
+    "translations": {
+      "vi": "Thử Git Receipt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbzk6cz7xk2b",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbzk6cz7xk2b",
+    "cid": "bafyreiagrktz2ol64woku5s4vsujwekzxzyg2pwcyojo56vfsim4jfaymm",
+    "date": "2024-11-28",
+    "lang": "en",
+    "title": "Unplugin 2 requires Node 18",
+    "translations": {
+      "vi": "Unplugin 2 yêu cầu Node 18"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbyegnrhh22j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbyegnrhh22j",
+    "cid": "bafyreicsz23ua5kf7tnwa2nhq3hrc55qg5c4efgjrrt3svuortcn2vg6hi",
+    "date": "2024-11-28",
+    "lang": "en",
+    "title": "The ua-parser-js 2.0 license change",
+    "translations": {
+      "vi": "Thay đổi giấy phép ua-parser-js 2.0"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbwmpmksfc2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbwmpmksfc2h",
+    "cid": "bafyreiaidesovu2hst5jwiuas6i3ckcdolzol2xfuvwc52ezqifjog24ni",
+    "date": "2024-11-27",
+    "lang": "en",
+    "title": "A GitHub userscript for scrolling",
+    "translations": {
+      "vi": "Tự cuộn trên GitHub bằng userscript"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbwg4lnmx22z",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbwg4lnmx22z",
+    "cid": "bafyreicgdfgraoc5parwefqcbdepagms43t72ephxsz3zo52ik6lzvtxhq",
+    "date": "2024-11-27",
+    "lang": "en",
+    "title": "vite-plugin-inspect 0.10 and Vite 6",
+    "translations": {
+      "vi": "vite-plugin-inspect 0.10 và Vite 6"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbwfbgsmns2e",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbwfbgsmns2e",
+    "cid": "bafyreid5azybvzbgvvg4232ro4pnniwkdvxzhp4jhdxow23clu3tyadgge",
+    "date": "2024-11-27",
+    "lang": "en",
+    "title": "Using Vite 6 with Nuxt",
+    "translations": {
+      "vi": "Dùng Vite 6 với Nuxt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lbtgbnoca22u",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lbtgbnoca22u",
+    "cid": "bafyreicihxfskkqs6vwv6amd2yhacyqw6nfzsuzon5xphkazln357i6awa",
+    "date": "2024-11-26",
+    "lang": "en",
+    "title": "Are Web Components vanilla JavaScript?",
+    "translations": {
+      "vi": "Web Components có phải JavaScript thuần?"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3layp3yilfc2j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3layp3yilfc2j",
+    "cid": "bafyreidb5gssmfw7i63khi3zu2zran3w2rcqcdpdpy2usgykxsnn25cw4i",
+    "date": "2024-11-15",
+    "lang": "en",
+    "title": "How people perceive open source",
+    "translations": {
+      "vi": "Cách mọi người nhìn nhận mã nguồn mở"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lav43vn5es2e",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lav43vn5es2e",
+    "cid": "bafyreif5cy62wahlpneuscoefahf7bk3wg3ica5bgkh3j4etd5o76ks4v4",
+    "date": "2024-11-14",
+    "lang": "en",
+    "title": "Managing a backlog of issues",
+    "translations": {
+      "vi": "Quản lý các issue tồn đọng"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lam3fp72hs25",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lam3fp72hs25",
+    "cid": "bafyreie2rsziwga27txb74k2qykzobca3ggrse2xkjr6vxkkalr5d5ai64",
+    "date": "2024-11-10",
+    "lang": "en",
+    "title": "Regular expressions in Shiki",
+    "translations": {
+      "vi": "Biểu thức chính quy trong Shiki"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3lahfl5a5g722",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3lahfl5a5g722",
+    "cid": "bafyreigeexbg5afejlgddd6y4ar75p7h5e66aqwajriwdjgfqvspj35agu",
+    "date": "2024-11-08",
+    "lang": "en",
+    "title": "Runtime versus build time in JavaScript",
+    "translations": {
+      "vi": "Lúc chạy và lúc dựng trong JavaScript"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la7xsa2du32g",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la7xsa2du32g",
+    "cid": "bafyreicsbzhusjqkxyspgllcvazc3om5oxwla42r67nofypffnxpdmmpea",
+    "date": "2024-11-05",
+    "lang": "en",
+    "title": "Switching Bluesky accounts",
+    "translations": {
+      "vi": "Chuyển tài khoản Bluesky"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la7gjebmc42j",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la7gjebmc42j",
+    "cid": "bafyreifty2lfreyxhyadlzrwdjrtggvbsumlt4lxnchnjn7apn7r3dwqqm",
+    "date": "2024-11-05",
+    "lang": "en",
+    "title": "UnoCSS, Slidev and VueUse on Bluesky",
+    "translations": {
+      "vi": "UnoCSS, Slidev và VueUse trên Bluesky"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la6qqybtni2h",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la6qqybtni2h",
+    "cid": "bafyreifwzyxupswmj6dsz3gwrvzae3usrxwunyzx5oxdylmkok6x2uqhdm",
+    "date": "2024-11-05",
+    "lang": "en",
+    "title": "Compiling Vue and Svelte files on esm.sh",
+    "translations": {
+      "vi": "Biên dịch tệp Vue và Svelte trên esm.sh"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la6i2cwfn72z",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la6i2cwfn72z",
+    "cid": "bafyreic7z3cyxnomsxp3lhmzshypljra7yzsdtezpbafgppiwds5m34jcu",
+    "date": "2024-11-05",
+    "lang": "en",
+    "title": "Exploring the AT Protocol",
+    "translations": {
+      "vi": "Khám phá giao thức AT"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la5hrcvtnb2f",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la5hrcvtnb2f",
+    "cid": "bafyreigzscgl63yliprwptu4orkg36xuttn3vkf6youjz2f7j7smvlm3py",
+    "date": "2024-11-04",
+    "lang": "en",
+    "title": "Tools that make software easier to build",
+    "translations": {
+      "vi": "Công cụ giúp xây dựng phần mềm dễ hơn"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la5f4i4znh2c",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la5f4i4znh2c",
+    "cid": "bafyreiajdssexar7ntejuntjba6pnot4exsp6vc6hdauig73l6vohqkpne",
+    "date": "2024-11-04",
+    "lang": "en",
+    "title": "Why good software is hard to build",
+    "translations": {
+      "vi": "Vì sao khó làm phần mềm tốt"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3la54ozgxlq2s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3la54ozgxlq2s",
+    "cid": "bafyreigfrlhdnowy7qefns6uw3u5ssljfmt7zl3ambkxjmr2nevlpbrnbu",
+    "date": "2024-11-04",
+    "lang": "en",
+    "title": "Converting inline styles to classes in Shiki",
+    "translations": {
+      "vi": "Đổi style nội tuyến thành lớp CSS trong Shiki"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3l7yegjnmx72y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3l7yegjnmx72y",
+    "cid": "bafyreihnb6axv2twciavs2n5mba43o74m44mpyui6j6l3zsyj5lvsbn574",
+    "date": "2024-11-02",
+    "lang": "en",
+    "title": "Mastodon and Bluesky communities",
+    "translations": {
+      "vi": "Cộng đồng Mastodon và Bluesky"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3l7wuk35kqi2y",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3l7wuk35kqi2y",
+    "cid": "bafyreibylhasnd4baax2ld2ljfjnvk7xcfm4i3wuo5o2kycyaawiwptu2q",
+    "date": "2024-11-02",
+    "lang": "en",
+    "title": "Moving from Twitter to Bluesky",
+    "translations": {
+      "vi": "Chuyển từ Twitter sang Bluesky"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3l7us34erll2s",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3l7us34erll2s",
+    "cid": "bafyreiecvtzhy4f6thpasc5mhxev55jflmqimiaeb26mng57johyse6uiy",
+    "date": "2024-11-01",
+    "lang": "en",
+    "title": "Redistributing sponsorship funds",
+    "translations": {
+      "vi": "Phân bổ lại quỹ tài trợ"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3l7ugmj2ucb2k",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3l7ugmj2ucb2k",
+    "cid": "bafyreiaxhtvyvd3lujsr23i4f2muwnwmrq4hjtarxtwcak3njj2xzo5jd4",
+    "date": "2024-11-01",
+    "lang": "en",
+    "title": "A domain name idea for ant.fu",
+    "translations": {
+      "vi": "Ý tưởng tên miền ant.fu"
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://bsky.app/profile/antfu.me/post/3l7u7oopoi42a",
+    "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3l7u7oopoi42a",
+    "cid": "bafyreiat66mdabrnbnt75xz6dyye3e2ovubm5ecplfssi2eoubn7xcrlw4",
+    "date": "2024-11-01",
+    "lang": "en",
+    "title": "Bluesky Starter Packs",
+    "translations": {
+      "vi": "Bộ tài khoản gợi ý của Bluesky"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3jwnhajcvhw2l",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3jwnhajcvhw2l",
+    "cid": "bafyreicz2w4jcjbd3eiqv4gvue2xf3mzunoqdcbm7gyyu5n53dbdx63bzy",
+    "date": "2023-05-26",
+    "lang": "en",
+    "title": "An nginx joke",
+    "translations": {
+      "vi": "Chuyện vui về nginx"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3jvrzao66ur2b",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3jvrzao66ur2b",
+    "cid": "bafyreif4wkny3vgjerwsku7vfifk22jmny3ypv7liujxwosgdk3unywmnq",
+    "date": "2023-05-15",
+    "lang": "en",
+    "title": "Internationalized domain names",
+    "translations": {
+      "vi": "Tên miền đa ngôn ngữ"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3jttoaf4g6l2e",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3jttoaf4g6l2e",
+    "cid": "bafyreibfyxg4dsm7xlkd5dfqyfgalarb4cgcyr3zbsgzc55o7ejt6i6ip4",
+    "date": "2023-04-20",
+    "lang": "en",
+    "title": "Completing undergraduate exams",
+    "translations": {
+      "vi": "Hoàn thành kỳ thi đại học cuối cùng"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3jtlim2t6ud2z",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3jtlim2t6ud2z",
+    "cid": "bafyreihqofuj4vgl3qrqp2r52iuuc7prm2pt5agkyjiprxqxtfmz7vzlbi",
+    "date": "2023-04-17",
+    "lang": "en",
+    "text": "everytime i think i understand markdown i come across stuff like this",
+    "translations": {
+      "vi": "mỗi lần nghĩ mình hiểu markdown là mình lại gặp mấy thứ như thế này",
+      "zh": "每次以为自己懂 markdown 了，就会碰到这种东西",
+      "fr": "chaque fois que je crois comprendre markdown, je tombe sur ce genre de choses",
+      "es": "cada vez que creo entender markdown, me encuentro con cosas así",
+      "ru": "каждый раз, когда я думаю, что понял markdown, я натыкаюсь на что-то подобное"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3js32itlg5k2e",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3js32itlg5k2e",
+    "cid": "bafyreiegqgm5qdy5qjenkdyvy4yjknl7657rihlcu3p4hl5prkcrt7omzi",
+    "date": "2023-03-29",
+    "lang": "en",
+    "title": "Video support on Bluesky",
+    "translations": {
+      "vi": "Hỗ trợ video trên Bluesky"
+    }
+  },
+  {
+    "person": "jacky-zhao",
+    "url": "https://bsky.app/profile/jzhao.xyz/post/3jqfdbmjadk2r",
+    "uri": "at://did:plc:2jpflw6cyk27tp34il2tud7o/app.bsky.feed.post/3jqfdbmjadk2r",
+    "cid": "bafyreieshyffachoczs4l2fgs7tza6pwvjixg553c6a7vb36vrewue5vxy",
+    "date": "2023-03-08",
+    "lang": "en",
+    "text": "do people ever \"listen\" to blog posts when the author chooses to include a voice over version? thinking about recording a bunch of my posts",
+    "translations": {
+      "vi": "có ai từng “nghe” bài blog khi tác giả có thu âm giọng đọc không? mình đang tính thu âm một loạt bài viết",
+      "zh": "有人会“听”作者配了朗读版的博客吗？我在考虑给自己的一批文章录音",
+      "fr": "est-ce que des gens « écoutent » les billets quand l’auteur propose une version audio ? je pense enregistrer plusieurs des miens",
+      "es": "¿alguien «escucha» las entradas de blog cuando el autor incluye una narración? estoy pensando en grabar varias de las mías",
+      "ru": "кто-нибудь «слушает» статьи в блоге, когда автор озвучивает их? думаю записать несколько своих статей"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3muyqbmvdqc2t",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3muyqbmvdqc2t",
+    "cid": "bafyreiew2xkqw7gmnlaikr32k7axydyadpx75drz2bxda5kgz7ipg73xdm",
+    "date": "2026-09-08",
+    "lang": "en",
+    "text": "The applications of Solid are endless. If your project uses personal data then check out this open call from the @odihq.bsky.social \n\nKUTGW",
+    "translations": {
+      "vi": "Solid có vô vàn ứng dụng. Nếu dự án của bạn dùng dữ liệu cá nhân, hãy xem lời mời tham gia này từ @odihq.bsky.social\n\nTiếp tục phát huy nhé",
+      "zh": "Solid 的应用无穷无尽。如果你的项目使用个人数据，请看看 @odihq.bsky.social 发布的公开征集\n\n再接再厉",
+      "fr": "Les applications de Solid sont infinies. Si votre projet utilise des données personnelles, regardez cet appel ouvert de @odihq.bsky.social\n\nContinuez ainsi",
+      "es": "Las aplicaciones de Solid son infinitas. Si tu proyecto usa datos personales, consulta esta convocatoria abierta de @odihq.bsky.social\n\nSeguid así",
+      "ru": "Возможности применения Solid безграничны. Если ваш проект использует персональные данные, обратите внимание на открытый конкурс @odihq.bsky.social\n\nТак держать"
+    },
+    "links": [
+      {
+        "label": "@odihq.bsky.social",
+        "url": "https://bsky.app/profile/did:plc:hqm3jlfbmpjexsnh6z7ewlrd"
+      }
+    ]
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3mun7ahcjkk2x",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3mun7ahcjkk2x",
+    "cid": "bafyreiggxl2hkkzffuyepc7dovn2zk4j3h7a7ukwhvfxbfhjse33w67key",
+    "date": "2026-09-03",
+    "lang": "en",
+    "title": "This Is For Everyone in paperback",
+    "translations": {
+      "vi": "Bản bìa mềm của This Is For Everyone",
+      "zh": "《This Is For Everyone》平装版",
+      "fr": "This Is For Everyone en édition de poche",
+      "es": "This Is For Everyone en tapa blanda",
+      "ru": "This Is For Everyone в мягкой обложке"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3mgvb45zpj22h",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3mgvb45zpj22h",
+    "cid": "bafyreiavg4ikish5vb54f3gb6ks63yqh7c3kmnh5dwjuch74c7x2tdqnb4",
+    "date": "2026-03-12",
+    "lang": "en",
+    "title": "Reflecting on the Web’s 37th anniversary at Tulane",
+    "translations": {
+      "vi": "Kỷ niệm 37 năm đề xuất World Wide Web tại Tulane",
+      "zh": "在杜兰大学回顾万维网诞生 37 周年",
+      "fr": "Les 37 ans du Web à Tulane",
+      "es": "El 37.º aniversario de la Web en Tulane",
+      "ru": "37-летие Всемирной паутины в Тулейне"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3mdm5sqtjqk2i",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3mdm5sqtjqk2i",
+    "cid": "bafyreifozacjurrimgqs4yem5g3hysrqu74ogwmdidocbzv7e376ti2iue",
+    "date": "2026-01-30",
+    "lang": "en",
+    "title": "Sydney closes the Australian book tour",
+    "translations": {
+      "vi": "Sydney khép lại chuyến giới thiệu sách tại Úc",
+      "zh": "悉尼是澳大利亚新书巡回活动的最后一站",
+      "fr": "Fin de tournée du livre à Sydney",
+      "es": "Sídney cierra la gira australiana del libro",
+      "ru": "Завершение австралийского книжного тура в Сиднее"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3m5wc7rv4ys2g",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3m5wc7rv4ys2g",
+    "cid": "bafyreicedm3njntf3rljq26nopy6jbkkiiw7hvfqov652p5w45x5sa7dm4",
+    "date": "2025-11-18",
+    "lang": "en",
+    "title": "This Is For Everyone in the Financial Times book selection",
+    "translations": {
+      "vi": "This Is For Everyone được Financial Times chọn vào danh sách sách hay"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3m2u3gninp22d",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3m2u3gninp22d",
+    "cid": "bafyreibetkgqpc3wgtlyfggo2i2ymvca72eyxrk7el4yredq2gwnjtzrry",
+    "date": "2025-10-10",
+    "lang": "en",
+    "title": "A conversation with Juan Enriquez in Boston",
+    "translations": {
+      "vi": "Trò chuyện cùng Juan Enriquez tại Boston"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3m2sczatepk2y",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3m2sczatepk2y",
+    "cid": "bafyreig5sbrteqo4lztggs7f6hy3ygs5jnqnxr4t7npm32vioxuuthheom",
+    "date": "2025-10-09",
+    "lang": "en",
+    "title": "A conversation with Camille François",
+    "translations": {
+      "vi": "Trò chuyện cùng Camille François"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3m2rszdhfek2t",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3m2rszdhfek2t",
+    "cid": "bafyreicirvd6xrmfldgqoygssr24enzkhnwebgbpf4nluuuna7suoq5a7a",
+    "date": "2025-10-09",
+    "lang": "en",
+    "title": "Speaking at Kepler’s in Menlo Park",
+    "translations": {
+      "vi": "Gặp độc giả tại Kepler’s ở Menlo Park"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lze7svnog22v",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lze7svnog22v",
+    "cid": "bafyreifglbjgkoccdbf2ghmusfp2h2uosflbauqescni53d42ye5r2ucaa",
+    "date": "2025-09-21",
+    "lang": "en",
+    "title": "The memoir reaches the Sunday Times bestseller list",
+    "translations": {
+      "vi": "Hồi ký lọt danh sách bán chạy của Sunday Times"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lyzve62bjs2b",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lyzve62bjs2b",
+    "cid": "bafyreievakhmq7oxfrqx5eb4h63ce2zmzpmcz6k6ycawoq5apncmd74te4",
+    "date": "2025-09-17",
+    "lang": "en",
+    "title": "How open communications emerged",
+    "translations": {
+      "vi": "Sự hình thành của truyền thông mở"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lywvy6ywhc2y",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lywvy6ywhc2y",
+    "cid": "bafyreihbhjgasqlsfiblgwotq626mnikivcasgslxafmktikfbrc2nh2hy",
+    "date": "2025-09-16",
+    "lang": "en",
+    "title": "Compassion online",
+    "translations": {
+      "vi": "Lòng trắc ẩn trên mạng"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lylb34c2ac2d",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lylb34c2ac2d",
+    "cid": "bafyreia2n7jngmgtjjifpjv2v3uap6egckbxmiujfpde7w2jba5tygjcf4",
+    "date": "2025-09-11",
+    "lang": "en",
+    "title": "Launching This Is for Everyone",
+    "translations": {
+      "vi": "Ra mắt hồi ký This Is for Everyone"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lyax3oseb22z",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lyax3oseb22z",
+    "cid": "bafyreigaxayvoelmkelq7bf6jlbxr5pumhqncd6w6iqcm2c37uucjjn2iy",
+    "date": "2025-09-07",
+    "lang": "en",
+    "title": "The Observer reviews the memoir",
+    "translations": {
+      "vi": "The Observer nhận xét về cuốn hồi ký"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3ly44uaryjk2v",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3ly44uaryjk2v",
+    "cid": "bafyreigr762f7fiir4g5elpzomk3ouibkbapz7b5geg673c2epd45lwcgy",
+    "date": "2025-09-05",
+    "lang": "en",
+    "title": "Countdown to publication",
+    "translations": {
+      "vi": "Đếm ngược đến ngày phát hành sách"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lw7zxi6ccc23",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lw7zxi6ccc23",
+    "cid": "bafyreiar34j47jyvcxf7p2sm3ci52pnzi6veh6umspm5pwmtx7ziqcwmq4",
+    "date": "2025-08-12",
+    "lang": "en",
+    "title": "Stephen Fry reads the memoir",
+    "translations": {
+      "vi": "Stephen Fry đọc hồi ký"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lqcefrv57c2y",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lqcefrv57c2y",
+    "cid": "bafyreibqxaij5nsus6y6yflhjzhdbo2c5jg62n6hnkgpp7dw2xrad2rwey",
+    "date": "2025-05-29",
+    "lang": "en",
+    "title": "Book tour dates",
+    "translations": {
+      "vi": "Lịch giới thiệu sách"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lniav76kgc2w",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lniav76kgc2w",
+    "cid": "bafyreigi3dcwtbd6dogf6ghz64cux3hkklnlneya7g4i36i3xt62lypz4y",
+    "date": "2025-04-23",
+    "lang": "en",
+    "title": "The personal story behind the Web",
+    "translations": {
+      "vi": "Câu chuyện phía sau sự ra đời của Web"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3llw44djk6c22",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3llw44djk6c22",
+    "cid": "bafyreibdn3pfjviclzaxc775eo6w4hft3ygoj4ldsfwxdo3omntjqrhj24",
+    "date": "2025-04-03",
+    "lang": "en",
+    "title": "Participating in Solid",
+    "translations": {
+      "vi": "Tham gia dự án Solid"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lkj3dlhx5k2x",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lkj3dlhx5k2x",
+    "cid": "bafyreihy6xs7656kxl6fzzuysqzt532rhs4l6lb7m2g7e6mr4exsfp6f2u",
+    "date": "2025-03-16",
+    "lang": "en",
+    "title": "Charlie, a personal AI assistant",
+    "translations": {
+      "vi": "Charlie, trợ lý AI cá nhân"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lipaemqdw22g",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lipaemqdw22g",
+    "cid": "bafyreictwycwradjvnlvnpwpgyxtjml7b4fk3sugzwvkdaziprxucny2qu",
+    "date": "2025-02-21",
+    "lang": "en",
+    "title": "The Open Data Institute hosts Solid World",
+    "translations": {
+      "vi": "Open Data Institute đăng cai Solid World"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3lh2mjewsz22m",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3lh2mjewsz22m",
+    "cid": "bafyreicctcnjxqwl7gaw5hkdulfv7b4ho4pzmgknz4vfisgkh5o5l27dky",
+    "date": "2025-01-31",
+    "lang": "en",
+    "title": "Pedro Sánchez on social media at the World Economic Forum",
+    "translations": {
+      "vi": "Pedro Sánchez bàn về mạng xã hội tại Diễn đàn Kinh tế Thế giới"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3l6pqdstkxe2x",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3l6pqdstkxe2x",
+    "cid": "bafyreie2ejxucbpmtpxwbvcsiskdd67wamw64mioizenya7c3fxsbn7zdm",
+    "date": "2024-10-17",
+    "lang": "en",
+    "title": "The Open Data Institute becomes Solid’s new home",
+    "translations": {
+      "vi": "Solid chuyển về Open Data Institute"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3l5e4smvrrd2x",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3l5e4smvrrd2x",
+    "cid": "bafyreihie3pdkop3b32wfuox3sswip75hqarqtoztxrjloujprn6kgpa5i",
+    "date": "2024-09-30",
+    "lang": "en",
+    "title": "Fifteen years of work with Rosemary Leith",
+    "translations": {
+      "vi": "Nhìn lại 15 năm làm việc cùng Rosemary Leith"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3l3drzkjnjy2q",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3l3drzkjnjy2q",
+    "cid": "bafyreid5kq2frb4ijblfnhknavmlvwivglkawn2nlvqdkejx2fxw2teefq",
+    "date": "2024-09-04",
+    "lang": "en",
+    "title": "Problems in social networks",
+    "translations": {
+      "vi": "Các vấn đề của mạng xã hội"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3ky4qlazbfy2y",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3ky4qlazbfy2y",
+    "cid": "bafyreicrp3xnjs2dflgeutyn6c2mxk3kdx3mln2lkjkmwzjvuanfptrz3i",
+    "date": "2024-07-25",
+    "lang": "en",
+    "title": "Personal data and Solid Pods",
+    "translations": {
+      "vi": "Dữ liệu cá nhân và Solid Pods"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3kxzzafuya52p",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3kxzzafuya52p",
+    "cid": "bafyreiaifyt7oodv5ufxt44rv6zoj4ncaachxxvjtkj45qsvmmpj3rhati",
+    "date": "2024-07-24",
+    "lang": "en",
+    "title": "User control of data with Inrupt",
+    "translations": {
+      "vi": "Quyền kiểm soát dữ liệu của người dùng với Inrupt"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3kwag2tq22r2u",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3kwag2tq22r2u",
+    "cid": "bafyreigvrht36xweclmzberjdzalg57sgche2tq43wirbs6erquc3sur3i",
+    "date": "2024-07-01",
+    "lang": "en",
+    "title": "Decentralized control of the Web",
+    "translations": {
+      "vi": "Quyền kiểm soát phi tập trung trên Web"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3krg6wgmbkw2u",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3krg6wgmbkw2u",
+    "cid": "bafyreife7i5a7rc2bmel2j3bxwfss6knagu6p6c6hnharz3csumhz5atke",
+    "date": "2024-05-01",
+    "lang": "en",
+    "title": "The FCC vote on net neutrality",
+    "translations": {
+      "vi": "FCC bỏ phiếu về tính trung lập của mạng"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3kni6uofubv2k",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3kni6uofubv2k",
+    "cid": "bafyreib5vz47vdq27drod2ht2hgz3wc3vadqvly637fir7cocyjiqgfao4",
+    "date": "2024-03-12",
+    "lang": "en",
+    "title": "Open letter on the Web’s 35th anniversary",
+    "translations": {
+      "vi": "Thư ngỏ kỷ niệm 35 năm Web"
+    }
+  },
+  {
+    "person": "tim-berners-lee",
+    "url": "https://bsky.app/profile/timbl.bsky.social/post/3kmdgtetp3v2k",
+    "uri": "at://did:plc:jkmcb2wiljucyjjjzwhfuyb3/app.bsky.feed.post/3kmdgtetp3v2k",
+    "cid": "bafyreia4ul52grxvazp3qheuvf6batuag4uvwous45ylts2ohpqgxjoduq",
+    "date": "2024-02-26",
+    "lang": "en",
+    "title": "Data ownership in the age of AI",
+    "translations": {
+      "vi": "Quyền sở hữu dữ liệu trong thời đại AI"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3m4ch4hbpy223",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3m4ch4hbpy223",
+    "cid": "bafyreiezlah3nai25lgneunypczgq6npgsbzpspn5mronmbrx4zslkd4iu",
+    "date": "2025-10-29",
+    "lang": "en",
+    "title": "Priorities in climate policy",
+    "translations": {
+      "vi": "Các ưu tiên trong chính sách khí hậu"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3m2zee5tysk23",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3m2zee5tysk23",
+    "cid": "bafyreifeale3y7zvp4oxjc3pj7oynvhkkf2d66lo6szturhztkr7toihle",
+    "date": "2025-10-12",
+    "lang": "en",
+    "title": "U.S. funding for global health",
+    "translations": {
+      "vi": "Tài trợ y tế toàn cầu của Mỹ"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3ly6yppcoyc2w",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3ly6yppcoyc2w",
+    "cid": "bafyreieisywvcth5unn77jqfl5hqfolavelcdvihwpbtqbfk4jvbopghie",
+    "date": "2025-09-06",
+    "lang": "en",
+    "text": "Affordable, reliable energy has often come at the cost of higher emissions. But geothermal can change that—delivering around-the-clock, low-cost electricity without contributing to climate change.",
+    "translations": {
+      "vi": "Năng lượng ổn định, giá phải chăng thường đi kèm mức phát thải cao hơn. Nhưng địa nhiệt có thể thay đổi điều đó, cung cấp điện giá rẻ suốt ngày đêm mà không góp phần vào biến đổi khí hậu.",
+      "zh": "可靠且负担得起的能源往往以更高的排放为代价。但地热能可以改变这一点，全天候提供低成本电力，而不加剧气候变化。",
+      "fr": "Une énergie abordable et fiable a souvent entraîné davantage d’émissions. La géothermie peut changer la donne en fournissant une électricité peu coûteuse en continu sans contribuer au changement climatique.",
+      "es": "La energía asequible y fiable a menudo ha conllevado mayores emisiones. Pero la geotermia puede cambiar eso y ofrecer electricidad barata las 24 horas sin contribuir al cambio climático.",
+      "ru": "Доступная и надёжная энергия часто означала рост выбросов. Геотермальная энергия может изменить это, обеспечивая недорогую электроэнергию круглосуточно без вклада в изменение климата."
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lvw4mdhxpk2e",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lvw4mdhxpk2e",
+    "cid": "bafyreifpf2nqmyfgbq4fbnu5lxodhhhsftg2bhc5waeh3e7ondi6wsks5i",
+    "date": "2025-08-08",
+    "lang": "en",
+    "title": "Differences in tuberculosis mortality",
+    "translations": {
+      "vi": "Chênh lệch về tỷ lệ tử vong do bệnh lao"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3luo6zkkm4c2i",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3luo6zkkm4c2i",
+    "cid": "bafyreigmhx5ienrg4jddjpb23trem4vdp7d3tn4jplvkdg6boaloi62qgq",
+    "date": "2025-07-23",
+    "lang": "en",
+    "title": "Child health and the origins of Gates’ philanthropy",
+    "translations": {
+      "vi": "Sức khỏe trẻ em và khởi đầu hoạt động thiện nguyện của Gates"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lt3ukxeejs2c",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lt3ukxeejs2c",
+    "cid": "bafyreidhw4jm4rwb5ehmvzugnxc4wfwiea6us742236a2v2ijnvhk4ep7y",
+    "date": "2025-07-03",
+    "lang": "en",
+    "title": "Evidence on the impact of aid cuts",
+    "translations": {
+      "vi": "Dữ liệu về tác động của cắt giảm viện trợ"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lswq4gakgs2o",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lswq4gakgs2o",
+    "cid": "bafyreigud6qaciqtcf6kzxyh2twluk3ghaxgtittz5q5edhqzwadtbqzzy",
+    "date": "2025-07-01",
+    "lang": "en",
+    "title": "Measuring the effects of development aid",
+    "translations": {
+      "vi": "Đo tác động của viện trợ phát triển"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lskhxxbtt22x",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lskhxxbtt22x",
+    "cid": "bafyreid2mxmxj75ntvjgl7eauoej65s2bo5mem4hegxl5ofqw7uuwuxega",
+    "date": "2025-06-27",
+    "lang": "en",
+    "text": "There’s never been a point in the past 25 years when more lives hung in the balance. gatesnot.es/4loJLJM",
+    "translations": {
+      "vi": "Trong 25 năm qua, chưa khi nào nhiều sinh mạng đứng bên bờ vực như lúc này. gatesnot.es/4loJLJM",
+      "zh": "过去 25 年里，从未有这么多人的生命悬于一线。 gatesnot.es/4loJLJM",
+      "fr": "Jamais en 25 ans autant de vies n’ont été en jeu. gatesnot.es/4loJLJM",
+      "es": "Nunca en los últimos 25 años ha habido tantas vidas en juego. gatesnot.es/4loJLJM",
+      "ru": "За последние 25 лет ещё никогда столько жизней не висело на волоске. gatesnot.es/4loJLJM"
+    },
+    "links": [
+      {
+        "label": "gatesnot.es/4loJLJM",
+        "url": "https://gatesnot.es/4loJLJM"
+      }
+    ]
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lshankfctk2w",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lshankfctk2w",
+    "cid": "bafyreiazspuvysjfbp6i35zfgsidt2x7ck5vxdruef4w3zdvkfqjhtpbpq",
+    "date": "2025-06-25",
+    "lang": "en",
+    "title": "The consequences of sudden aid cuts",
+    "translations": {
+      "vi": "Hệ quả khi đột ngột cắt giảm viện trợ"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lpmq442ex22l",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lpmq442ex22l",
+    "cid": "bafyreih5agbgufh6yw7dkj5co4wzia7th6quckkqnclbqccshdkqimamt4",
+    "date": "2025-05-20",
+    "lang": "en",
+    "title": "FDA approval of a blood test for Alzheimer’s",
+    "translations": {
+      "vi": "FDA phê duyệt xét nghiệm máu hỗ trợ chẩn đoán Alzheimer"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3lpa4hncwq22y",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3lpa4hncwq22y",
+    "cid": "bafyreig6czu2cqfjo57drngu3in7nzj7mgj5dzvtfwjld5mkwnfcocdcuu",
+    "date": "2025-05-15",
+    "lang": "en",
+    "title": "The next 25 years of global health",
+    "translations": {
+      "vi": "25 năm tới của y tế toàn cầu"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "url": "https://bsky.app/profile/billgates.bsky.social/post/3loo5wqezpk2k",
+    "uri": "at://did:plc:mi6ksagk5h63opm4caifofuf/app.bsky.feed.post/3loo5wqezpk2k",
+    "cid": "bafyreifhcdirwrnfnpaq24uwdkvdffwuirajokalzjplz4cjfgo32em23e",
+    "date": "2025-05-08",
+    "lang": "en",
+    "title": "Preventing maternal and childhood deaths",
+    "translations": {
+      "vi": "Ngăn ngừa tử vong ở bà mẹ và trẻ em"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://bsky.app/profile/bcherny.bsky.social/post/3lrvgctjyik2h",
+    "uri": "at://did:plc:pnadan6drac5qlqsmwl7b6ef/app.bsky.feed.post/3lrvgctjyik2h",
+    "cid": "bafyreiasjugy5ra7q2ykaevt6rtbt2spkl2fyxmwybe32nfdaknmdi5t6y",
+    "date": "2025-06-18",
+    "lang": "en",
+    "title": "Remote MCP servers in Claude Code",
+    "translations": {
+      "vi": "Máy chủ MCP từ xa trong Claude Code"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://bsky.app/profile/bcherny.bsky.social/post/3lrgffa4mqs2l",
+    "uri": "at://did:plc:pnadan6drac5qlqsmwl7b6ef/app.bsky.feed.post/3lrgffa4mqs2l",
+    "cid": "bafyreic3lkzybcgoidg7xm4n3l5dhz3fcr6uq7xu654jfgpaa4rzvpzsgi",
+    "date": "2025-06-12",
+    "lang": "en",
+    "title": "TypeScript and Python SDKs for Claude Code",
+    "translations": {
+      "vi": "SDK TypeScript và Python cho Claude Code"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://bsky.app/profile/bcherny.bsky.social/post/3lr6uktqrqs2t",
+    "uri": "at://did:plc:pnadan6drac5qlqsmwl7b6ef/app.bsky.feed.post/3lr6uktqrqs2t",
+    "cid": "bafyreib6hvg7witaxeqvecr6rmol4zsrx72tk532vqqib4oaqqgb4vvjhq",
+    "date": "2025-06-09",
+    "lang": "en",
+    "title": "Integrating Claude Code with editors and IDEs",
+    "translations": {
+      "vi": "Tích hợp Claude Code với trình soạn thảo và IDE"
+    }
+  },
+  {
+    "person": "boris-cherny",
+    "url": "https://bsky.app/profile/bcherny.bsky.social/post/3lqsbkeiaz22b",
+    "uri": "at://did:plc:pnadan6drac5qlqsmwl7b6ef/app.bsky.feed.post/3lqsbkeiaz22b",
+    "cid": "bafyreiejrqezrofe757n3kpl5d4t2wi5nxfgdbnfm5fbz2ovszb36i4fmu",
+    "date": "2025-06-04",
+    "lang": "en",
+    "text": "Claude users with a Pro plan: You can now try Claude Code!",
+    "translations": {
+      "vi": "Người dùng Claude gói Pro giờ có thể thử Claude Code!",
+      "zh": "Claude Pro 用户现在可以试用 Claude Code 了！",
+      "fr": "Les utilisateurs de Claude Pro peuvent désormais essayer Claude Code !",
+      "es": "¡Los usuarios de Claude con el plan Pro ya pueden probar Claude Code!",
+      "ru": "Пользователи Claude с тарифом Pro теперь могут попробовать Claude Code!"
+    }
+  }
+]

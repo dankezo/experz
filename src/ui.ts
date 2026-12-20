@@ -483,3 +483,10 @@ export const accent: Record<string, string> = {
   "ryan-lopopolo": "#ffd074",
   "boris-cherny": "#8bbafc",
 };
+
+export function clock(s: number) {
+  return [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60]
+    .slice(s >= 3600 ? 0 : 1)
+    .map((n) => String(n).padStart(2, "0"))
+    .join(":");
+}

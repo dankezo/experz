@@ -1,3 +1,10 @@
+import {
+  rememberListClick,
+  snapshot,
+  useListPosition,
+  noteParent,
+} from "./visit";
+import { Posts } from "./Posts";
 import { PeopleShelf } from "./PeopleShelf";
 import { EventSpotlight } from "./EventCalendar";
 import {
@@ -14,7 +21,7 @@ import {
 import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
-import { depth, Study, Journey, LessonVideo, videoFrom, clock } from "./Depth";
+import { depth, Study, Journey, LessonVideo, videoFrom } from "./Depth";
 import {
   useEffect,
   useRef,
@@ -35,6 +42,9 @@ import {
   Compass,
   Globe2,
   Layers3,
+  MessagesSquare,
+  CalendarDays,
+  UserRound,
   LayoutGrid,
   List,
   Plus,
@@ -99,6 +109,7 @@ const match = (q: string, items: string[]) => {
   if (!q.trim()) return true;
   const content = clean(items.join(" "));
   const terms = clean(q).match(/[\p{L}\p{N}]+/gu) || [];
+  if (!terms.length) return content.includes(clean(q.trim()));
   if (terms.length <= 3) return terms.every((term) => content.includes(term));
   const core = terms.filter(
     (term) =>
@@ -120,10 +131,12 @@ const match = (q: string, items: string[]) => {
         "an",
       ].includes(term),
   );
+  const words = new Set(content.match(/[\p{L}\p{N}]+/gu));
   return (
     core.length > 0 &&
-    core.filter((term) => content.includes(term)).length >=
-      Math.ceil(core.length * 0.7)
+    core.filter(
+      (term) => words.has(term) || (term.length >= 4 && content.includes(term)),
+    ).length >= Math.ceil(core.length * 0.7)
   );
 };
 const styleFor = (id: string) =>
@@ -156,6 +169,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   const search = useRef<HTMLInputElement>(null);
   const modal = useRef<HTMLDialogElement>(null);
   const [page, id, tab = "0"] = route.split("/");
+  useListPosition(route);
   const original = archive.find((a) => a.id === id);
   const person = experts.find((p) => p.id === id);
   const lesson = cards.find((c) => c.id === id);
@@ -172,14 +186,31 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     order(0);
   }
   useEffect(() => {
-    const go = () => {
+    const go = (event?: HashChangeEvent) => {
+      noteParent(event);
       const next = location.hash.slice(1) || "discover";
       setRoute(next === "paths" ? "news" : next);
-      reset();
       copy(false);
+      const saved = snapshot();
+      if (saved.filters && saved.position) {
+        const { query, topic, sort, level, tool } = saved.filters;
+        setQuery(query);
+        filter(topic);
+        order(sort);
+        setLevel(level);
+        setTool(tool);
+        return;
+      }
+      reset();
       if (next.startsWith("person/") && next.split("/").length > 2) {
         requestAnimationFrame(() =>
-          document.querySelector(".tabs")?.scrollIntoView({ block: "start" }),
+          document
+            .querySelector(
+              matchMedia("(min-width: 980px)").matches
+                ? ".profileLayout"
+                : ".tabs",
+            )
+            ?.scrollIntoView({ block: "start" }),
         );
       } else if (next.startsWith("read/") && next.split("/").length > 2) {
         requestAnimationFrame(() =>
@@ -341,9 +372,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         ref={search}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder={
-          page === "person" ? t.search + " · " + person?.name : t.query
-        }
+        placeholder={page === "person" ? t.search : t.query}
         aria-label={t.search}
         onKeyDown={(e) => {
           if (e.key === "Escape") reset();
@@ -631,75 +660,98 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
       feed = items.filter((a) => a.person === p.id);
-    const names = ["Learn", depth(lang)[0], eventLabels[lang][0]];
+    const names = ["Learn", "Posts", depth(lang)[0], eventLabels[lang][0]];
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
-        <div className="profile">
-          <div className="portrait">
-            {art(p)}
-            <span className="scan" aria-hidden="true" />
-          </div>
-          <div>
-            <small>{p.topics.join(" / ")}</small>
-            <h1>
-              {p.name} {bookmark(p.id)}
-            </h1>
-            <b>{p.role}</b>
-            <p>{p.bio}</p>
+        <div className="profileLayout">
+          <div className="profileSide">
+            <div className="profile">
+              <div className="portrait">
+                {art(p)}
+                <span className="scan" aria-hidden="true" />
+              </div>
+              <div>
+                <small>{p.topics.join(" / ")}</small>
+                <h1>
+                  {p.name} {bookmark(p.id)}
+                </h1>
+                <b>{p.role}</b>
+                <p>{p.bio}</p>
 
-            <div className="bioLinks">
-              <CopyAgent lang={lang} base={base} person={p} lessons={all} />
-              <ProfileLinks
-                list={[
-                  ...p.links,
-                  ...all.flatMap((c) => c.tools),
-                  ...feed.flatMap((a) => a.resources || []),
-                ]}
-                lang={lang}
-              />
+                <div className="bioLinks">
+                  <CopyAgent lang={lang} base={base} person={p} lessons={all} />
+                  <ProfileLinks
+                    list={[
+                      ...p.links,
+                      ...all.flatMap((c) => c.tools),
+                      ...feed.flatMap((a) => a.resources || []),
+                    ]}
+                    lang={lang}
+                  />
+                </div>
+              </div>
             </div>
+
+            {tab !== "9" && (
+              <EventSpotlight lang={lang} experts={[p]} person={p.id} />
+            )}
+          </div>
+          <div className="profileBody">
+            <div className="tabs">
+              {[1, 10, 8, 9].map((n, i) => {
+                const Icon = [
+                  BookOpen,
+                  MessagesSquare,
+                  UserRound,
+                  CalendarDays,
+                ][i];
+                const current =
+                  n === 1 ? !["10", "8", "9"].includes(tab) : tab === String(n);
+                return (
+                  <a
+                    key={n}
+                    href={"#person/" + p.id + "/" + n}
+                    aria-current={current ? "page" : undefined}
+                    className={current ? "active" : ""}
+                  >
+                    <Icon size={16} />
+                    {names[i]}
+                  </a>
+                );
+              })}
+            </div>
+            {tab === "10" ? (
+              <Posts
+                key={p.id}
+                person={p}
+                lang={lang}
+                base={base}
+                query={query}
+                search={searchBox}
+                match={match}
+              />
+            ) : tab === "9" ? (
+              <Events p={p} feed={feed} base={base} lang={lang} />
+            ) : tab === "8" ? (
+              <Journey full expert={p} items={items} lang={lang} />
+            ) : (
+              <Library
+                p={p}
+                lang={lang}
+                base={base}
+                query={query}
+                search={searchBox}
+                match={match}
+                cards={all}
+                feed={feed}
+                rows={lessonRows}
+                tab={tab}
+                empty={nothing}
+              />
+            )}
           </div>
         </div>
-
-        {tab !== "9" && (
-          <EventSpotlight lang={lang} experts={[p]} person={p.id} />
-        )}
-        <div className="tabs">
-          {[1, 8, 9].map((n, i) => {
-            const current =
-              n === 1 ? !["8", "9"].includes(tab) : tab === String(n);
-            return (
-              <a
-                key={n}
-                href={"#person/" + p.id + "/" + n}
-                aria-current={current ? "page" : undefined}
-                className={current ? "active" : ""}
-              >
-                {names[i]}
-              </a>
-            );
-          })}
-        </div>
-        {tab === "9" ? (
-          <Events p={p} feed={feed} base={base} lang={lang} />
-        ) : tab === "8" ? (
-          <Journey full expert={p} items={items} lang={lang} />
-        ) : (
-          <Library
-            p={p}
-            lang={lang}
-            base={base}
-            query={query}
-            search={searchBox}
-            match={match}
-            cards={all}
-            feed={feed}
-            rows={lessonRows}
-            tab={tab}
-            empty={nothing}
-          />
-        )}
       </section>
     );
   }
@@ -797,6 +849,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   const newsProps = { items, lang, base, experts };
   return (
     <>
+      <div className="nightScene" aria-hidden="true">
+        <div className="skyLights" />
+        <div className="skyPixels" />
+        <div className="skyline" />
+      </div>
       {header}
       {page === "discover" && (
         <section
@@ -821,12 +878,30 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           <SkyBot base={base} lang={lang} />
         </section>
       )}
-      <main key={page === "read" ? id : route} className={"wrap " + page}>
+      <main
+        key={page === "read" ? id : route}
+        className={"wrap " + page}
+        onClick={(e) => {
+          if (
+            [
+              "discover",
+              "person",
+              "techniques",
+              "saved",
+              "news",
+              "latest",
+            ].includes(page)
+          )
+            rememberListClick(e, { query, topic, sort, level, tool });
+        }}
+      >
         {page === "discover" && (
           <>
-            {!query && !topic && <Ticker {...newsProps} />}
             {!query && !topic && (
-              <EventSpotlight lang={lang} experts={experts} />
+              <div className="bulletins">
+                <Ticker {...newsProps} />
+                <EventSpotlight lang={lang} experts={experts} />
+              </div>
             )}
             <PeopleShelf
               lang={lang}
@@ -878,6 +953,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                       {results.map((item) => (
                         <Story
                           key={item.id}
+                          hits={
+                            query.trim()
+                              ? item.study.chapters.filter((c) =>
+                                  match(query, [c.title, c.note]),
+                                )
+                              : []
+                          }
                           item={item}
                           lang={lang}
                           base={base}

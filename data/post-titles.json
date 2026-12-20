@@ -1,0 +1,1032 @@
+{
+  "#original/tibo-f50b9aba6db3": {
+    "title": "My biggest product lost 19% of its revenue",
+    "translations": {
+      "vi": "Sản phẩm lớn nhất của tôi mất 19% doanh thu",
+      "zh": "我最大的产品收入下降了 19%",
+      "es": "Mi producto más grande perdió el 19% de sus ingresos",
+      "fr": "Mon plus gros produit a perdu 19% de son chiffre d’affaires",
+      "ru": "Мой крупнейший продукт потерял 19% выручки"
+    }
+  },
+  "#read/boris-split-ci": {
+    "title": "ci: run the Windows and Linux tests in parts, side by side",
+    "translations": {
+      "vi": "ci: chia các bài kiểm thử Windows và Linux thành từng phần để chạy song song",
+      "zh": "ci: 将 Windows 和 Linux 测试分组并行运行",
+      "es": "ci: dividir las pruebas de Windows y Linux y ejecutarlas en paralelo",
+      "fr": "ci: répartir les tests Windows et Linux en lots et les exécuter en parallèle",
+      "ru": "ci: разбить тесты Windows и Linux на части и запускать параллельно"
+    }
+  },
+  "#original/tibo-ed5ddc2f00fb": {
+    "title": "I compiled my best stuff from 2026.",
+    "translations": {
+      "vi": "Tôi đã tổng hợp những nội dung hay nhất của mình trong năm 2026.",
+      "zh": "我整理了自己在 2026 年最精彩的内容。",
+      "es": "He reunido lo mejor de mi trabajo de 2026.",
+      "fr": "J’ai rassemblé le meilleur de mon travail de 2026.",
+      "ru": "Я собрал свои лучшие материалы за 2026 год."
+    }
+  },
+  "#original/tibo-f6df5f66acdb": {
+    "title": "How to do a complete AI visibility audit for your brand (all 29 prompts included)",
+    "translations": {
+      "vi": "Cách kiểm tra toàn diện mức độ xuất hiện của thương hiệu trong câu trả lời của AI (kèm đủ 29 câu lệnh)",
+      "zh": "如何全面审查品牌在 AI 回答中的可见度（附全部 29 条提示词）",
+      "es": "Cómo auditar a fondo la visibilidad de tu marca en la IA (incluye los 29 prompts)",
+      "fr": "Comment réaliser un audit complet de la visibilité de votre marque dans les réponses de l’IA (les 29 prompts inclus)",
+      "ru": "Как провести полный аудит видимости бренда в ответах ИИ (все 29 промптов прилагаются)"
+    }
+  },
+  "#original/tibo-e25d88c00af4": {
+    "title": "13 AI automations that grew our AI traffic by 473% in 6 months",
+    "translations": {
+      "vi": "13 cách tự động hóa bằng AI giúp chúng tôi tăng 473% lượt truy cập từ AI trong 6 tháng",
+      "zh": "13 项 AI 自动化措施让我们来自 AI 的流量在 6 个月内增长了 473%",
+      "es": "13 automatizaciones con IA que aumentaron nuestro tráfico procedente de la IA un 473% en 6 meses",
+      "fr": "13 automatisations par IA qui ont accru notre trafic provenant de l’IA de 473% en 6 mois",
+      "ru": "13 автоматизаций с ИИ, которые увеличили наш трафик из ИИ на 473% за 6 месяцев"
+    }
+  },
+  "#read/tan-blind-controls": {
+    "title": "feat(pstack): add /no-prose skill, eval playbook controls, and /reframe recipe",
+    "translations": {
+      "vi": "feat(pstack): thêm skill /no-prose, các phép đối chứng trong quy trình đánh giá và công thức /reframe",
+      "zh": "feat(pstack): 新增 /no-prose 技能、评估手册中的对照项和 /reframe 配方",
+      "es": "feat(pstack): añadir la habilidad /no-prose, controles en la guía de evaluación y la receta /reframe",
+      "fr": "feat(pstack): ajouter la compétence /no-prose, des contrôles au guide d’évaluation et la recette /reframe",
+      "ru": "feat(pstack): добавить навык /no-prose, контрольные проверки в руководство по оценке и рецепт /reframe"
+    }
+  },
+  "#original/tibo-cb14e44e6e30": {
+    "title": "my wins from 2026",
+    "translations": {
+      "vi": "những thành công của tôi năm 2026",
+      "zh": "我在 2026 年取得的成绩",
+      "es": "mis logros de 2026",
+      "fr": "mes réussites de 2026",
+      "ru": "мои успехи за 2026 год"
+    }
+  },
+  "#original/hotz-60d13be11322": {
+    "title": "Get in losers, we're building AI",
+    "translations": {
+      "vi": "Lên xe đi, lũ gà, chúng ta đi làm AI",
+      "zh": "上车吧，菜鸟们，我们要造 AI 了",
+      "es": "Subid, perdedores, vamos a crear IA",
+      "fr": "Montez, les nazes, on va créer de l’IA",
+      "ru": "Садитесь, неудачники, мы создаём ИИ"
+    }
+  },
+  "#original/tibo-680d723d7278": {
+    "title": "Okay, I’ll stop.",
+    "translations": {
+      "vi": "Được rồi, tôi sẽ dừng lại.",
+      "zh": "好吧，我会停下来。",
+      "es": "Vale, pararé.",
+      "fr": "D’accord, je vais arrêter.",
+      "ru": "Ладно, я остановлюсь."
+    }
+  },
+  "#read/tan-reframe": {
+    "title": "feat(pstack): have /reframe list the problems a vague description could be",
+    "translations": {
+      "vi": "feat(pstack): để /reframe liệt kê những vấn đề có thể ẩn sau một mô tả mơ hồ",
+      "zh": "feat(pstack): 让 /reframe 列出模糊描述可能指向的问题",
+      "es": "feat(pstack): hacer que /reframe enumere los posibles problemas tras una descripción imprecisa",
+      "fr": "feat(pstack): faire énumérer par /reframe les problèmes que pourrait désigner une description vague",
+      "ru": "feat(pstack): научить /reframe перечислять проблемы, которые могут стоять за расплывчатым описанием"
+    }
+  },
+  "#read/tan-verdict": {
+    "title": "chore(pstack): fail a verifier verdict that names a medium or high defect",
+    "translations": {
+      "vi": "chore(pstack): đánh dấu không đạt nếu kết luận của trình kiểm tra nêu lỗi mức trung bình hoặc cao",
+      "zh": "chore(pstack): 验证器的结论若指出中等或高严重性缺陷，则判为不通过",
+      "es": "chore(pstack): marcar como fallido el veredicto del verificador que indique un defecto de gravedad media o alta",
+      "fr": "chore(pstack): marquer comme échec tout verdict du vérificateur signalant un défaut de gravité moyenne ou élevée",
+      "ru": "chore(pstack): считать проверку неудачной, если в вердикте указан дефект средней или высокой степени серьёзности"
+    }
+  },
+  "#original/tibo-c4bfa5fead73": {
+    "title": "I failed.",
+    "translations": {
+      "vi": "Tôi đã thất bại.",
+      "zh": "我失败了。",
+      "es": "He fracasado.",
+      "fr": "J’ai échoué.",
+      "ru": "Я потерпел неудачу."
+    }
+  },
+  "#original/tibo-1c9be6bb0b80": {
+    "title": "This can 2x your business",
+    "translations": {
+      "vi": "Điều này có thể giúp doanh nghiệp của bạn tăng gấp đôi quy mô",
+      "zh": "这能让你的业务规模翻倍",
+      "es": "Esto puede duplicar tu negocio",
+      "fr": "Ceci peut doubler la taille de votre entreprise",
+      "ru": "Это может удвоить масштаб вашего бизнеса"
+    }
+  },
+  "#original/tibo-0bb618d7f5ac": {
+    "title": "Life update",
+    "translations": {
+      "vi": "Dạo này tôi thế nào",
+      "zh": "近况更新",
+      "es": "Novedades de mi vida",
+      "fr": "Des nouvelles de ma vie",
+      "ru": "Новости из моей жизни"
+    }
+  },
+  "#read/karpathy-hackertube": {
+    "title": "HackerTube",
+    "translations": {
+      "vi": "HackerTube",
+      "zh": "HackerTube",
+      "es": "HackerTube",
+      "fr": "HackerTube",
+      "ru": "HackerTube"
+    }
+  },
+  "#original/tibo-4ff5a3671f4d": {
+    "title": "How to use AI in marketing (no slop)",
+    "translations": {
+      "vi": "Cách dùng AI trong marketing (không tạo nội dung rác)",
+      "zh": "如何将 AI 用于营销（拒绝垃圾内容）",
+      "es": "Cómo usar la IA en marketing (sin contenido basura)",
+      "fr": "Comment utiliser l’IA en marketing (sans contenu au rabais)",
+      "ru": "Как использовать ИИ в маркетинге (без мусорного контента)"
+    }
+  },
+  "#original/zhao-e0cf9d2101f7": {
+    "title": "Making Eg-walker even faster",
+    "translations": {
+      "vi": "Tăng tốc Eg-walker hơn nữa",
+      "zh": "让 Eg-walker 跑得更快",
+      "es": "Cómo acelerar aún más Eg-walker",
+      "fr": "Accélérer encore Eg-walker",
+      "ru": "Как ещё ускорить Eg-walker"
+    }
+  },
+  "#original/tibo-353a166dfbe9": {
+    "title": "How to get ChatGPT to cite your website",
+    "translations": {
+      "vi": "Cách để ChatGPT trích dẫn trang web của bạn",
+      "zh": "如何让 ChatGPT 引用你的网站",
+      "es": "Cómo conseguir que ChatGPT cite tu sitio web",
+      "fr": "Comment faire citer votre site web par ChatGPT",
+      "ru": "Как добиться, чтобы ChatGPT ссылался на ваш сайт"
+    }
+  },
+  "#original/tibo-9a21ff4bc129": {
+    "title": "I have 200k followers on X. This is how you can too.",
+    "translations": {
+      "vi": "Tôi có 200.000 người theo dõi trên X. Đây là cách bạn cũng có thể làm được.",
+      "zh": "我在 X 上有 20 万粉丝。你也可以这样做到。",
+      "es": "Tengo 200.000 seguidores en X. Así puedes conseguirlos tú también.",
+      "fr": "J’ai 200 000 abonnés sur X. Voici comment vous pouvez y arriver aussi.",
+      "ru": "У меня 200 000 подписчиков в X. Вот как вы тоже можете этого добиться."
+    }
+  },
+  "#original/tibo-7abde5223d86": {
+    "title": "$36,000 of coaching for $0",
+    "translations": {
+      "vi": "Chương trình huấn luyện trị giá $36,000 với giá $0",
+      "zh": "价值 $36,000 的辅导，只要 $0",
+      "es": "Formación valorada en $36,000 por $0",
+      "fr": "Un coaching d’une valeur de $36,000 pour $0",
+      "ru": "Коучинг стоимостью $36,000 за $0"
+    }
+  },
+  "#original/tibo-ddd810319e6e": {
+    "title": "Does running ads actually make money?",
+    "translations": {
+      "vi": "Chạy quảng cáo có thật sự kiếm được tiền?",
+      "zh": "投放广告真的能赚钱吗？",
+      "es": "¿De verdad se gana dinero con la publicidad?",
+      "fr": "Les campagnes publicitaires rapportent-elles vraiment de l’argent ?",
+      "ru": "Действительно ли запуск рекламы приносит деньги?"
+    }
+  },
+  "#original/zhao-16f145abe774": {
+    "title": "Free the models: Harness design at the frontier",
+    "translations": {
+      "vi": "Giải phóng mô hình: Thiết kế môi trường vận hành cho các mô hình tiên tiến",
+      "zh": "释放模型潜力：前沿模型的运行框架设计",
+      "es": "Liberar a los modelos: diseño de entornos de ejecución en la frontera de la IA",
+      "fr": "Libérer les modèles : concevoir des environnements d’exécution à la pointe de l’IA",
+      "ru": "Свободу моделям: проектирование среды выполнения для передовых моделей"
+    }
+  },
+  "#original/tibo-bb008fbb95fe": {
+    "title": "How to make the most of AI",
+    "translations": {
+      "vi": "Cách tận dụng tối đa AI",
+      "zh": "如何充分利用 AI",
+      "es": "Cómo sacar el máximo partido a la IA",
+      "fr": "Comment tirer le meilleur parti de l’IA",
+      "ru": "Как извлечь максимум пользы из ИИ"
+    }
+  },
+  "#read/boris-reconsider": {
+    "title": "I am often wrong",
+    "translations": {
+      "vi": "Tôi thường sai",
+      "zh": "我常常犯错",
+      "es": "A menudo me equivoco",
+      "fr": "Je me trompe souvent",
+      "ru": "Я часто ошибаюсь"
+    }
+  },
+  "#original/tibo-98b1b5239cbe": {
+    "title": "How to generate world class work with AI",
+    "translations": {
+      "vi": "Cách tạo ra tác phẩm đẳng cấp thế giới bằng AI",
+      "zh": "如何用 AI 创作世界级作品",
+      "es": "Cómo crear trabajos de primer nivel mundial con IA",
+      "fr": "Comment créer un travail de classe mondiale avec l’IA",
+      "ru": "Как создавать работы мирового уровня с помощью ИИ"
+    }
+  },
+  "#original/fu-11086f83a3f4": {
+    "title": "Pluggable, Extensible, and Playful DevTools",
+    "translations": {
+      "vi": "DevTools hỗ trợ plugin, dễ mở rộng và dùng rất vui",
+      "zh": "可插拔、可扩展又有趣的 DevTools",
+      "es": "DevTools modulares, extensibles y divertidas",
+      "fr": "Des DevTools modulaires, extensibles et ludiques",
+      "ru": "DevTools с поддержкой плагинов, расширяемые и увлекательные"
+    }
+  },
+  "#read/ryan-aligned": {
+    "title": "Aligned to whom?",
+    "translations": {
+      "vi": "Phù hợp với giá trị của ai?",
+      "zh": "与谁的价值观对齐？",
+      "es": "¿Alineado con quién?",
+      "fr": "Aligné sur qui ?",
+      "ru": "Согласовано с чьими ценностями?"
+    }
+  },
+  "#original/tibo-ed10c2befde6": {
+    "title": "This will be my first BILLION dollar product",
+    "translations": {
+      "vi": "Đây sẽ là sản phẩm TỶ đô đầu tiên của tôi",
+      "zh": "这将是我的首款十亿美元级产品",
+      "es": "Este será mi primer producto de MIL MILLONES de dólares",
+      "fr": "Ce sera mon premier produit à un MILLIARD de dollars",
+      "ru": "Это будет мой первый продукт стоимостью в МИЛЛИАРД долларов"
+    }
+  },
+  "#read/ryan-platform": {
+    "title": "Agent Platforms for Inventing Agents",
+    "translations": {
+      "vi": "Nền tảng agent để sáng tạo agent mới",
+      "zh": "用智能体平台创造新智能体",
+      "es": "Plataformas de agentes para inventar agentes",
+      "fr": "Des plateformes d’agents pour inventer des agents",
+      "ru": "Платформы агентов для создания новых агентов"
+    }
+  },
+  "#original/tibo-768991bb5530": {
+    "title": "How I keep my customers forever",
+    "translations": {
+      "vi": "Cách tôi giữ chân khách hàng mãi mãi",
+      "zh": "我如何永久留住客户",
+      "es": "Cómo conservo a mis clientes para siempre",
+      "fr": "Comment je fidélise mes clients pour toujours",
+      "ru": "Как я удерживаю клиентов навсегда"
+    }
+  },
+  "#original/ryan-6042c0538d8b": {
+    "title": "Tell the Model How to Work, Not What to Do",
+    "translations": {
+      "vi": "Hãy nói cho mô hình biết cách làm việc thay vì giao từng việc cụ thể",
+      "zh": "告诉模型如何工作，而不是该做什么",
+      "es": "Dile al modelo cómo trabajar, no qué hacer",
+      "fr": "Dites au modèle comment travailler, pas quoi faire",
+      "ru": "Объясните модели, как работать, а не что делать"
+    }
+  },
+  "#read/ryan-just-in-time": {
+    "title": "Harness Engineering Is Just-in-Time In-Context Learning",
+    "translations": {
+      "vi": "Thiết kế môi trường vận hành là cách học ngay trong ngữ cảnh đúng lúc cần",
+      "zh": "运行框架工程就是即时上下文学习",
+      "es": "La ingeniería del entorno de ejecución es aprendizaje en contexto justo a tiempo",
+      "fr": "L’ingénierie de l’environnement d’exécution est un apprentissage en contexte au moment opportun",
+      "ru": "Проектирование среды выполнения — это обучение в контексте в нужный момент"
+    }
+  },
+  "#original/ryan-50d3061c66b2": {
+    "title": "Harness Engineering the Homelab",
+    "translations": {
+      "vi": "Thiết kế môi trường vận hành agent cho phòng lab tại nhà",
+      "zh": "为家庭实验室设计智能体运行框架",
+      "es": "Diseñar el entorno de ejecución de agentes para el laboratorio doméstico",
+      "fr": "Concevoir l’environnement d’exécution des agents pour le labo à domicile",
+      "ru": "Проектирование среды выполнения агентов для домашней лаборатории"
+    }
+  },
+  "#original/tibo-a408750233a0": {
+    "title": "I spent $12,000 on a meme",
+    "translations": {
+      "vi": "Tôi đã chi $12,000 cho một meme",
+      "zh": "我花了 $12,000 买了一张梗图",
+      "es": "Me gasté $12,000 en un meme",
+      "fr": "J’ai dépensé $12,000 pour un mème",
+      "ru": "Я потратил $12,000 на мем"
+    }
+  },
+  "#original/ryan-2e0ad19cc1cc": {
+    "title": "Scaling Bespoke Work With Agents",
+    "translations": {
+      "vi": "Dùng agent để mở rộng quy mô công việc theo yêu cầu riêng",
+      "zh": "利用智能体扩大定制工作的规模",
+      "es": "Cómo ampliar el trabajo a medida con agentes",
+      "fr": "Réaliser des travaux sur mesure à grande échelle avec des agents",
+      "ru": "Масштабирование индивидуальной работы с помощью агентов"
+    }
+  },
+  "#original/fu-a6e129485948": {
+    "title": "Ecosystem Sponsorship Forwarding",
+    "translations": {
+      "vi": "Chuyển tiếp tiền tài trợ cho các dự án trong hệ sinh thái",
+      "zh": "向生态系统中的项目转拨赞助金",
+      "es": "Redistribución de patrocinios entre proyectos del ecosistema",
+      "fr": "Redistribution des fonds de parrainage aux projets de l’écosystème",
+      "ru": "Перераспределение спонсорских средств между проектами экосистемы"
+    }
+  },
+  "#original/tibo-7db5f8214133": {
+    "title": "How to get strangers to make you money",
+    "translations": {
+      "vi": "Làm sao để người lạ kiếm tiền cho bạn?",
+      "zh": "如何让陌生人帮你赚钱",
+      "es": "Cómo conseguir que desconocidos te hagan ganar dinero",
+      "fr": "Comment faire en sorte que des inconnus vous rapportent de l’argent",
+      "ru": "Как сделать так, чтобы незнакомцы приносили вам деньги"
+    }
+  },
+  "#read/tan-context-routines": {
+    "title": "this is a huge release! i shipped 1000 PRs last month",
+    "translations": {
+      "vi": "bản phát hành này lớn thật đấy! tháng trước mình đã đưa 1000 PR lên môi trường thật",
+      "zh": "这是一次重大发布！上个月我上线了 1000 个 PR",
+      "es": "¡qué gran lanzamiento! el mes pasado llevé 1000 PR a producción",
+      "fr": "c’est une énorme mise à jour ! le mois dernier, j’ai mis 1000 PR en production",
+      "ru": "вот это релиз! в прошлом месяце я отправила в продакшен 1000 PR"
+    }
+  },
+  "#original/tibo-fa37003dac60": {
+    "title": "I burned $500k of VC money",
+    "translations": {
+      "vi": "Tôi đã đốt $500k vốn đầu tư mạo hiểm",
+      "zh": "我烧掉了 50 万美元的风投资金",
+      "es": "Quemé 500.000 dólares de capital de riesgo",
+      "fr": "J’ai brûlé 500 000 $ de capital-risque",
+      "ru": "Я сжёг $500 тыс. венчурных инвестиций"
+    }
+  },
+  "#original/tibo-7897df4afb8f": {
+    "title": "AI just saved me $10,000",
+    "translations": {
+      "vi": "AI vừa giúp tôi tiết kiệm $10.000",
+      "zh": "AI 刚帮我省了 1 万美元",
+      "es": "La IA acaba de ahorrarme 10.000 dólares",
+      "fr": "L’IA vient de me faire économiser 10 000 $",
+      "ru": "ИИ только что сэкономил мне $10 000"
+    }
+  },
+  "#read/zhao-light": {
+    "title": "Experiments in procedural dappled light shaders",
+    "translations": {
+      "vi": "Thử nghiệm dùng shader tạo những đốm nắng bằng thuật toán",
+      "zh": "程序化生成斑驳光影的着色器实验",
+      "es": "Experimentos con shaders procedurales de luz moteada",
+      "fr": "Expériences avec des shaders procéduraux de lumière mouchetée",
+      "ru": "Эксперименты с процедурными шейдерами для пятнистого освещения"
+    }
+  },
+  "#original/tibo-1b8d86a96e20": {
+    "title": "Bad feedback should make you happy.",
+    "translations": {
+      "vi": "Bạn nên vui khi nhận phản hồi tiêu cực.",
+      "zh": "收到负面反馈，你应该高兴。",
+      "es": "Las críticas negativas deberían alegrarte.",
+      "fr": "Les retours négatifs devraient vous réjouir.",
+      "ru": "Негативные отзывы должны вас радовать."
+    }
+  },
+  "#original/tibo-6747580de9dc": {
+    "title": "Strangers made me $30,000 last month",
+    "translations": {
+      "vi": "Tháng trước, những người xa lạ đã giúp tôi kiếm $30.000",
+      "zh": "上个月，陌生人帮我赚了 3 万美元",
+      "es": "El mes pasado, unos desconocidos me hicieron ganar 30.000 dólares",
+      "fr": "Le mois dernier, des inconnus m’ont fait gagner 30 000 $",
+      "ru": "В прошлом месяце незнакомцы принесли мне $30 000"
+    }
+  },
+  "#read/zhao-diff": {
+    "title": "Beating Myers algorithm on large diffs",
+    "translations": {
+      "vi": "Vượt qua thuật toán Myers khi xử lý các bản diff lớn",
+      "zh": "在处理大型 diff 时超越 Myers 算法",
+      "es": "Cómo superar al algoritmo de Myers en diffs grandes",
+      "fr": "Faire mieux que l’algorithme de Myers sur les gros diffs",
+      "ru": "Как обойти алгоритм Майерса на больших diff"
+    }
+  },
+  "#original/evans-6f15f8e19411": {
+    "title": "Some more things about Django I've been enjoying",
+    "translations": {
+      "vi": "Thêm vài điều tôi thích ở Django",
+      "zh": "我喜欢 Django 的另外几个地方",
+      "es": "Más cosas que me han gustado de Django",
+      "fr": "Quelques autres aspects de Django que j’apprécie",
+      "ru": "Ещё несколько вещей, которые мне нравятся в Django"
+    }
+  },
+  "#original/evans-34111744bc3b": {
+    "title": "Learning a few things about running SQLite",
+    "translations": {
+      "vi": "Vài điều tôi học được khi vận hành SQLite",
+      "zh": "运行 SQLite 时学到的几件事",
+      "es": "Lo que he aprendido al ejecutar SQLite",
+      "fr": "Quelques leçons tirées de l’utilisation de SQLite",
+      "ru": "Чему я научилась, работая с SQLite"
+    }
+  },
+  "#original/ryan-5f3115598f74": {
+    "title": "Please Go Brr, on Token Mandates",
+    "translations": {
+      "vi": "Cứ chạy hết công suất đi! Bàn về chỉ tiêu dùng token",
+      "zh": "请开足马力，谈谈强制使用 token 的指标",
+      "es": "A toda máquina, por favor. Sobre las cuotas obligatorias de tokens",
+      "fr": "À plein régime, s’il vous plaît. À propos des quotas imposés de tokens",
+      "ru": "На полную мощность, пожалуйста. Об обязательных нормах расхода токенов"
+    }
+  },
+  "#original/ryan-6138c764925b": {
+    "title": "Code Reds Need Maintenance Loops",
+    "translations": {
+      "vi": "Sau báo động đỏ cần có chu kỳ bảo trì",
+      "zh": "红色警报之后需要持续维护机制",
+      "es": "Las alertas rojas requieren ciclos de mantenimiento",
+      "fr": "Les alertes rouges exigent des cycles de maintenance",
+      "ru": "После аврала нужны регулярные циклы обслуживания"
+    }
+  },
+  "#original/tibo-6708f37942e6": {
+    "title": "$0 to $15,000/mo in 36 hours",
+    "translations": {
+      "vi": "Từ $0 lên $15.000/tháng trong 36 giờ",
+      "zh": "36 小时内从零做到月入 1.5 万美元",
+      "es": "De 0 a 15.000 dólares al mes en 36 horas",
+      "fr": "De 0 à 15 000 $ par mois en 36 heures",
+      "ru": "От $0 до $15 000 в месяц за 36 часов"
+    }
+  },
+  "#original/hotz-539aea188642": {
+    "title": "I love LLMs, I hate hype",
+    "translations": {
+      "vi": "Tôi mê LLM, tôi ghét sự thổi phồng",
+      "zh": "我喜欢大语言模型，讨厌炒作",
+      "es": "Me encantan los LLM, odio el bombo publicitario",
+      "fr": "J’adore les LLM, je déteste le battage médiatique",
+      "ru": "Я люблю LLM и ненавижу шумиху"
+    }
+  },
+  "#original/hotz-55db3f7a0e2c": {
+    "title": "AI 2040 and the Cult of Intelligence",
+    "translations": {
+      "vi": "AI 2040 và sự sùng bái trí thông minh",
+      "zh": "AI 2040 与智能崇拜",
+      "es": "IA 2040 y el culto a la inteligencia",
+      "fr": "IA 2040 et le culte de l’intelligence",
+      "ru": "ИИ-2040 и культ интеллекта"
+    }
+  },
+  "#original/tibo-0159256135ce": {
+    "title": "You don’t need 10,000 followers to win",
+    "translations": {
+      "vi": "Bạn không cần 10.000 người theo dõi để thành công",
+      "zh": "你不需要 1 万名粉丝也能成功",
+      "es": "No necesitas 10.000 seguidores para triunfar",
+      "fr": "Pas besoin de 10 000 abonnés pour réussir",
+      "ru": "Для успеха не нужно 10 000 подписчиков"
+    }
+  },
+  "#original/tibo-87b812955580": {
+    "title": "SEO is NOT dead.",
+    "translations": {
+      "vi": "SEO CHƯA chết.",
+      "zh": "SEO 并没有消亡。",
+      "es": "El SEO NO ha muerto.",
+      "fr": "Le SEO n’est PAS mort.",
+      "ru": "SEO НЕ умерло."
+    }
+  },
+  "#original/tibo-334dbdd14b0d": {
+    "title": "How to copy your way to $1M",
+    "translations": {
+      "vi": "Cách kiếm $1 triệu nhờ sao chép",
+      "zh": "如何靠模仿赚到 100 万美元",
+      "es": "Cómo ganar un millón de dólares copiando",
+      "fr": "Comment gagner un million de dollars en copiant",
+      "ru": "Как заработать миллион долларов, копируя других"
+    }
+  },
+  "#original/tibo-d9e4ef7b74d8": {
+    "title": "How to find a $1M SaaS idea",
+    "translations": {
+      "vi": "Cách tìm ý tưởng SaaS trị giá $1 triệu",
+      "zh": "如何找到价值 100 万美元的 SaaS 创意",
+      "es": "Cómo encontrar una idea de SaaS de un millón de dólares",
+      "fr": "Comment trouver une idée de SaaS à un million de dollars",
+      "ru": "Как найти идею для SaaS на миллион долларов"
+    }
+  },
+  "#original/tibo-e51d657ef7fe": {
+    "title": "I’ll never raise VC money again.",
+    "translations": {
+      "vi": "Tôi sẽ không bao giờ gọi vốn đầu tư mạo hiểm nữa.",
+      "zh": "我再也不会募集风险投资了。",
+      "es": "Nunca volveré a captar capital de riesgo.",
+      "fr": "Je ne lèverai plus jamais de capital-risque.",
+      "ru": "Я больше никогда не буду привлекать венчурные инвестиции."
+    }
+  },
+  "#original/tibo-54ded4bd7d6e": {
+    "title": "I made $10m+ from software. Ask me Anything.",
+    "translations": {
+      "vi": "Tôi đã kiếm hơn $10 triệu từ phần mềm. Cứ hỏi tôi bất cứ điều gì.",
+      "zh": "我靠软件赚了 1000 多万美元。有问必答。",
+      "es": "Gané más de 10 millones de dólares con el software. Pregúntame lo que quieras.",
+      "fr": "J’ai gagné plus de 10 millions de dollars grâce aux logiciels. Posez-moi toutes vos questions.",
+      "ru": "Я заработал на ПО больше $10 млн. Задавайте любые вопросы."
+    }
+  },
+  "#original/tibo-59243dce4b3a": {
+    "title": "You spend more on AI than it makes you",
+    "translations": {
+      "vi": "Bạn chi cho AI nhiều hơn số tiền AI kiếm về cho bạn",
+      "zh": "你花在 AI 上的钱比它帮你赚的还多",
+      "es": "Gastas más en IA de lo que te hace ganar",
+      "fr": "L’IA vous coûte plus qu’elle ne vous rapporte",
+      "ru": "Вы тратите на ИИ больше, чем он вам приносит"
+    }
+  },
+  "#original/tibo-f50582fc959b": {
+    "title": "Internet money is lonely (Here’s the fix)",
+    "translations": {
+      "vi": "Kiếm tiền trên mạng thật cô đơn (Đây là cách khắc phục)",
+      "zh": "在网上赚钱很孤独（这里有解决办法）",
+      "es": "Ganar dinero en Internet es solitario (así se soluciona)",
+      "fr": "Gagner de l’argent sur Internet est une activité solitaire (voici la solution)",
+      "ru": "Зарабатывать в интернете одиноко (вот как это исправить)"
+    }
+  },
+  "#original/hotz-eaacf2573945": {
+    "title": "What will better AI mean?",
+    "translations": {
+      "vi": "AI tốt hơn sẽ có ý nghĩa gì?",
+      "zh": "更好的 AI 将意味着什么？",
+      "es": "¿Qué supondrá una IA mejor?",
+      "fr": "Que signifiera une IA plus performante ?",
+      "ru": "Что изменится, когда ИИ станет лучше?"
+    }
+  },
+  "#original/evans-17dceae0d030": {
+    "title": "Moving away from Tailwind, and learning to structure my CSS",
+    "translations": {
+      "vi": "Từ bỏ Tailwind và học cách tổ chức CSS của mình",
+      "zh": "离开 Tailwind，学习如何组织自己的 CSS",
+      "es": "Dejar atrás Tailwind y aprender a estructurar mi CSS",
+      "fr": "Abandonner Tailwind et apprendre à structurer mon CSS",
+      "ru": "Как я отказалась от Tailwind и училась структурировать свой CSS"
+    }
+  },
+  "#original/tibo-adef4fc3f6a9": {
+    "title": "This pricing advice will make you millions",
+    "translations": {
+      "vi": "Lời khuyên về định giá này sẽ giúp bạn kiếm hàng triệu đô",
+      "zh": "这条定价建议能帮你赚到数百万美元",
+      "es": "Este consejo sobre precios te hará ganar millones",
+      "fr": "Ce conseil sur les prix vous fera gagner des millions",
+      "ru": "Этот совет по ценообразованию принесёт вам миллионы"
+    }
+  },
+  "#original/tibo-2317ee49f6df": {
+    "title": "Why you can’t scale your software business",
+    "translations": {
+      "vi": "Vì sao bạn không thể mở rộng doanh nghiệp phần mềm của mình?",
+      "zh": "为什么你的软件业务无法扩大规模",
+      "es": "Por qué no consigues ampliar tu negocio de software",
+      "fr": "Pourquoi vous n’arrivez pas à faire grandir votre entreprise de logiciels",
+      "ru": "Почему вам не удаётся масштабировать свой софтверный бизнес"
+    }
+  },
+  "#original/evans-737867704797": {
+    "title": "Testing Vue components in the browser",
+    "translations": {
+      "vi": "Kiểm thử thành phần Vue trong trình duyệt",
+      "zh": "在浏览器中测试 Vue 组件",
+      "es": "Pruebas de componentes de Vue en el navegador",
+      "fr": "Tester des composants Vue dans le navigateur",
+      "ru": "Тестирование компонентов Vue в браузере"
+    }
+  },
+  "#original/tibo-d7cf3ec24b9e": {
+    "title": "The only tools I use to run a $1M per month business",
+    "translations": {
+      "vi": "Những công cụ duy nhất tôi dùng để vận hành doanh nghiệp đạt $1 triệu mỗi tháng",
+      "zh": "经营月入 100 万美元的公司，我只用这些工具",
+      "es": "Las únicas herramientas que uso para dirigir un negocio que factura un millón de dólares al mes",
+      "fr": "Les seuls outils que j’utilise pour gérer une entreprise qui réalise un million de dollars par mois",
+      "ru": "Все инструменты, которыми я управляю бизнесом с выручкой $1 млн в месяц"
+    }
+  },
+  "#original/tibo-69fb3478dbd7": {
+    "title": "How we turned $300 into $3 million",
+    "translations": {
+      "vi": "Cách chúng tôi biến $300 thành $3 triệu",
+      "zh": "我们如何把 300 美元变成 300 万美元",
+      "es": "Cómo convertimos 300 dólares en 3 millones",
+      "fr": "Comment nous avons transformé 300 $ en 3 millions de dollars",
+      "ru": "Как мы превратили $300 в $3 млн"
+    }
+  },
+  "#original/hotz-1d565232071b": {
+    "title": "AI has no moat",
+    "translations": {
+      "vi": "AI không có lợi thế cạnh tranh bền vững",
+      "zh": "AI 没有护城河",
+      "es": "La IA no tiene una ventaja competitiva duradera",
+      "fr": "L’IA n’a pas d’avantage concurrentiel durable",
+      "ru": "У ИИ нет устойчивого конкурентного преимущества"
+    }
+  },
+  "#original/ryan-9bcaba034bed": {
+    "title": "Enabling Codex to Upgrade My Robot Vacuum",
+    "translations": {
+      "vi": "Cho phép Codex nâng cấp robot hút bụi của tôi",
+      "zh": "让 Codex 升级我的扫地机器人",
+      "es": "Cómo permitir que Codex actualice mi robot aspirador",
+      "fr": "Permettre à Codex de mettre à niveau mon aspirateur robot",
+      "ru": "Как я дал Codex возможность обновить мой робот-пылесос"
+    }
+  },
+  "#original/tibo-32f3efd6dc60": {
+    "title": "I’ve killed more products than most people launch",
+    "translations": {
+      "vi": "Số sản phẩm tôi đã khai tử còn nhiều hơn số sản phẩm mà hầu hết mọi người ra mắt",
+      "zh": "我砍掉的产品比大多数人推出的还多",
+      "es": "He cerrado más productos de los que lanza la mayoría de la gente",
+      "fr": "J’ai arrêté plus de produits que la plupart des gens n’en lancent",
+      "ru": "Я закрыл больше продуктов, чем большинство людей запустили"
+    }
+  },
+  "#original/ryan-34362ce6a93b": {
+    "title": "What Does It Mean to Do a Good Job?",
+    "translations": {
+      "vi": "Làm tốt công việc nghĩa là gì?",
+      "zh": "怎样才算把工作做好？",
+      "es": "¿Qué significa hacer bien un trabajo?",
+      "fr": "Que signifie bien faire son travail ?",
+      "ru": "Что значит хорошо выполнять свою работу?"
+    }
+  },
+  "#original/tibo-06922e965df8": {
+    "title": "7 free tools to boost your marketing",
+    "translations": {
+      "vi": "7 công cụ miễn phí giúp tiếp thị hiệu quả hơn",
+      "zh": "提升营销效果的 7 款免费工具",
+      "es": "7 herramientas gratuitas para impulsar tu marketing",
+      "fr": "7 outils gratuits pour booster votre marketing",
+      "ru": "7 бесплатных инструментов для более эффективного маркетинга"
+    }
+  },
+  "#original/ryan-ef654a74cd7b": {
+    "title": "Coding Agents for Technical Non-Engineers",
+    "translations": {
+      "vi": "Agent lập trình cho người am hiểu kỹ thuật nhưng không làm kỹ sư",
+      "zh": "面向懂技术的非工程师的编程智能体",
+      "es": "Agentes de programación para personas con conocimientos técnicos que no son ingenieras",
+      "fr": "Des agents de programmation pour les profils techniques qui ne sont pas ingénieurs",
+      "ru": "Агенты-программисты для тех, кто разбирается в технике, но не работает инженером"
+    }
+  },
+  "#read/karpathy-llm-wiki": {
+    "title": "llm-wiki",
+    "translations": {
+      "vi": "llm-wiki",
+      "zh": "llm-wiki",
+      "es": "llm-wiki",
+      "fr": "llm-wiki",
+      "ru": "llm-wiki"
+    }
+  },
+  "#original/tibo-31e48506b93a": {
+    "title": "How to win at social media with 0 followers",
+    "translations": {
+      "vi": "Cách thành công trên mạng xã hội khi có 0 người theo dõi",
+      "zh": "如何从 0 粉丝起步，在社交媒体上取得成功",
+      "es": "Cómo triunfar en las redes sociales con 0 seguidores",
+      "fr": "Comment réussir sur les réseaux sociaux avec 0 abonné",
+      "ru": "Как добиться успеха в соцсетях с нулём подписчиков"
+    }
+  },
+  "#original/hotz-2c20246083ca": {
+    "title": "Closed Source AI = Neofeudalism",
+    "translations": {
+      "vi": "AI mã nguồn đóng = chủ nghĩa phong kiến mới",
+      "zh": "闭源 AI = 新封建主义",
+      "es": "IA de código cerrado = neofeudalismo",
+      "fr": "IA à code source fermé = néoféodalisme",
+      "ru": "ИИ с закрытым исходным кодом = неофеодализм"
+    }
+  },
+  "#original/ryan-22ba4e749c3d": {
+    "title": "A Lazy Prompt Turned Into a RustSec Advisory",
+    "translations": {
+      "vi": "Từ một câu lệnh viết qua loa đến cảnh báo bảo mật của RustSec",
+      "zh": "一条随手写的提示词如何引出一则 RustSec 安全公告",
+      "es": "Un prompt escrito sin mucho esfuerzo acabó en un aviso de seguridad de RustSec",
+      "fr": "Une consigne écrite à la va-vite a débouché sur un avis de sécurité RustSec",
+      "ru": "Как небрежно составленный промпт привёл к публикации бюллетеня RustSec"
+    }
+  },
+  "#original/tibo-5e51faabfb9b": {
+    "title": "If I had to start over…",
+    "translations": {
+      "vi": "Nếu phải bắt đầu lại từ đầu…",
+      "zh": "如果我必须从头再来…",
+      "es": "Si tuviera que empezar de cero…",
+      "fr": "Si je devais repartir de zéro…",
+      "ru": "Если бы мне пришлось начинать с нуля…"
+    }
+  },
+  "#original/zhao-5f7ed84b2df3": {
+    "title": "Building race telemetry for a '92 Honda Accord",
+    "translations": {
+      "vi": "Làm hệ thống đo từ xa cho xe đua Honda Accord đời 1992",
+      "zh": "为一辆 1992 年款本田雅阁搭建赛车遥测系统",
+      "es": "Cómo crear un sistema de telemetría de competición para un Honda Accord del 92",
+      "fr": "Créer un système de télémétrie de course pour une Honda Accord de 1992",
+      "ru": "Разработка гоночной телеметрии для Honda Accord 1992 года"
+    }
+  },
+  "#original/tibo-3a9792f446c1": {
+    "title": "How I handle legal structure without losing my mind",
+    "translations": {
+      "vi": "Cách tôi xử lý cơ cấu pháp lý của công ty mà không phát điên",
+      "zh": "我如何搞定公司的法律架构而不抓狂",
+      "es": "Cómo gestiono la estructura jurídica de mi empresa sin volverme loco",
+      "fr": "Comment je gère la structure juridique de mon entreprise sans devenir fou",
+      "ru": "Как я решаю вопросы юридической структуры бизнеса и не схожу с ума"
+    }
+  },
+  "#original/ryan-527f103c8173": {
+    "title": "Software Work Is No Longer Scheduled",
+    "translations": {
+      "vi": "Công việc phát triển phần mềm không còn theo lịch định sẵn",
+      "zh": "软件开发工作不再按预定日程进行",
+      "es": "El trabajo de desarrollo de software ya no sigue un calendario",
+      "fr": "Le développement logiciel ne suit plus un calendrier préétabli",
+      "ru": "Работа над ПО больше не идёт по расписанию"
+    }
+  },
+  "#original/ryan-9bdcb24e4fe0": {
+    "title": "The Production Function Changed",
+    "translations": {
+      "vi": "Hàm sản xuất đã thay đổi",
+      "zh": "生产函数变了",
+      "es": "La función de producción ha cambiado",
+      "fr": "La fonction de production a changé",
+      "ru": "Производственная функция изменилась"
+    }
+  },
+  "#original/ryan-b7b44781598a": {
+    "title": "Stop Treating Code as the Artifact",
+    "translations": {
+      "vi": "Đừng coi mã nguồn là sản phẩm cuối cùng",
+      "zh": "别再把代码当作最终交付物",
+      "es": "Deja de tratar el código como el producto final",
+      "fr": "Cessez de considérer le code comme le livrable final",
+      "ru": "Перестаньте считать код конечным результатом работы"
+    }
+  },
+  "#original/ryan-804937dabbbd": {
+    "title": "Agent Utilization Is the New Performance Ceiling",
+    "translations": {
+      "vi": "Mức độ tận dụng agent quyết định giới hạn hiệu năng mới",
+      "zh": "智能体利用率成为新的性能上限",
+      "es": "La utilización de los agentes marca el nuevo límite de rendimiento",
+      "fr": "Le taux d’utilisation des agents fixe la nouvelle limite des performances",
+      "ru": "Загрузка агентов задаёт новый предел производительности"
+    }
+  },
+  "#original/tibo-a16149456ecb": {
+    "title": "Why I'm Betting Against VC Money in 2026",
+    "translations": {
+      "vi": "Vì sao tôi chọn không nhận vốn đầu tư mạo hiểm trong năm 2026",
+      "zh": "为什么我在 2026 年选择不拿风投资金",
+      "es": "Por qué apuesto por prescindir del capital riesgo en 2026",
+      "fr": "Pourquoi je fais le pari de me passer du capital-risque en 2026",
+      "ru": "Почему в 2026 году я делаю ставку на отказ от венчурных денег"
+    }
+  },
+  "#original/hotz-218d59763fcf": {
+    "title": "Every minute you aren't running 69 agents, you are falling behind",
+    "translations": {
+      "vi": "Mỗi phút không chạy 69 agent, bạn lại tụt hậu thêm",
+      "zh": "每过一分钟不运行 69 个智能体，你就又落后了一点",
+      "es": "Cada minuto que pasas sin ejecutar 69 agentes te quedas más atrás",
+      "fr": "Chaque minute passée sans faire tourner 69 agents vous fait prendre du retard",
+      "ru": "С каждой минутой, когда у вас не работают 69 агентов, вы всё больше отстаёте"
+    }
+  },
+  "#read/karpathy-autoresearch": {
+    "title": "autoresearch",
+    "translations": {
+      "vi": "autoresearch",
+      "zh": "autoresearch",
+      "es": "autoresearch",
+      "fr": "autoresearch",
+      "ru": "autoresearch"
+    }
+  },
+  "#original/tibo-000c31e1e4b6": {
+    "title": "SEO isn’t dead. Here’s the proof.",
+    "translations": {
+      "vi": "SEO vẫn sống. Đây là bằng chứng.",
+      "zh": "SEO 没有消亡。证据就在这里。",
+      "es": "El SEO no ha muerto. Aquí está la prueba.",
+      "fr": "Le SEO n’est pas mort. En voici la preuve.",
+      "ru": "SEO живо. Вот доказательство."
+    }
+  },
+  "#original/tibo-3e2f068da896": {
+    "title": "Escape competition through authenticity",
+    "translations": {
+      "vi": "Thoát khỏi cuộc đua cạnh tranh bằng cách sống thật với mình",
+      "zh": "靠真实的自己摆脱竞争",
+      "es": "Escapa de la competencia siendo auténtico",
+      "fr": "Échapper à la concurrence en restant soi-même",
+      "ru": "Как выйти из конкурентной гонки, оставаясь собой"
+    }
+  },
+  "#original/evans-d55372f2afb3": {
+    "title": "Notes on clarifying man pages",
+    "translations": {
+      "vi": "Ghi chép về cách viết các trang man dễ hiểu hơn",
+      "zh": "让 man 手册页更易懂的一些笔记",
+      "es": "Notas para que las páginas de man sean más claras",
+      "fr": "Notes pour rendre les pages de manuel man plus claires",
+      "ru": "Заметки о том, как сделать страницы man понятнее"
+    }
+  },
+  "#original/ryan-09f298b07911": {
+    "title": "Harness Engineering the Blog Build (Again)",
+    "translations": {
+      "vi": "Lại thiết kế môi trường cho agent dựng blog",
+      "zh": "再次为博客构建设计智能体运行环境",
+      "es": "Diseñar el entorno de los agentes para compilar el blog (otra vez)",
+      "fr": "Concevoir l’environnement des agents pour générer le blog (encore une fois)",
+      "ru": "Снова проектирую среду для агентов, собирающих блог"
+    }
+  },
+  "#original/ryan-6dc1ecc55a87": {
+    "title": "Winding Down Artichoke Ruby",
+    "translations": {
+      "vi": "Từng bước khép lại dự án Artichoke Ruby",
+      "zh": "逐步结束 Artichoke Ruby 项目",
+      "es": "El cierre gradual de Artichoke Ruby",
+      "fr": "La fin progressive du projet Artichoke Ruby",
+      "ru": "Постепенное сворачивание проекта Artichoke Ruby"
+    }
+  },
+  "#original/hotz-e259be9c2bd6": {
+    "title": "tiny corp's product -- a training box",
+    "translations": {
+      "vi": "Sản phẩm của tiny corp -- một chiếc máy huấn luyện mô hình",
+      "zh": "tiny corp 的产品 -- 一台模型训练机",
+      "es": "El producto de tiny corp -- una máquina para entrenar modelos",
+      "fr": "Le produit de tiny corp -- une machine pour entraîner des modèles",
+      "ru": "Продукт tiny corp -- машина для обучения моделей"
+    }
+  },
+  "#original/andrej-af70afbbbbb0": {
+    "title": "microgpt",
+    "translations": {
+      "vi": "microgpt",
+      "zh": "microgpt",
+      "es": "microgpt",
+      "fr": "microgpt",
+      "ru": "microgpt"
+    }
+  },
+  "#read/ryan-harness": {
+    "title": "Harness engineering: leveraging Codex in an agent-first world",
+    "translations": {
+      "vi": "Harness engineering và cách dùng Codex khi agent đóng vai trò chính",
+      "zh": "智能体环境工程：在以智能体为先的世界里用好 Codex",
+      "es": "Ingeniería del entorno para aprovechar Codex en un mundo que da prioridad a los agentes",
+      "fr": "Concevoir un environnement pour tirer parti de Codex dans un monde qui donne la priorité aux agents",
+      "ru": "Проектирование среды для работы с Codex в мире, где агенты на первом месте"
+    }
+  },
+  "#read/karpathy-microgpt": {
+    "title": "microgpt",
+    "translations": {
+      "vi": "microgpt",
+      "zh": "microgpt",
+      "es": "microgpt",
+      "fr": "microgpt",
+      "ru": "microgpt"
+    }
+  },
+  "#read/musk-orbital-data-centers": {
+    "title": "xAI joins SpaceX to Accelerate Humanity’s Future",
+    "translations": {
+      "vi": "xAI gia nhập SpaceX để đưa nhân loại đến tương lai nhanh hơn",
+      "zh": "xAI 加入 SpaceX，加快人类迈向未来的步伐",
+      "es": "xAI se une a SpaceX para acelerar el avance de la humanidad hacia el futuro",
+      "fr": "xAI rejoint SpaceX pour accélérer la marche de l’humanité vers l’avenir",
+      "ru": "xAI присоединяется к SpaceX, чтобы приблизить будущее человечества"
+    }
+  },
+  "#original/evans-8f2e7ce9fe74": {
+    "title": "Some notes on starting to use Django",
+    "translations": {
+      "vi": "Vài ghi chép khi bắt đầu dùng Django",
+      "zh": "初次使用 Django 的一些笔记",
+      "es": "Algunas notas sobre mis primeros pasos con Django",
+      "fr": "Quelques notes sur mes débuts avec Django",
+      "ru": "Несколько заметок о первых шагах с Django"
+    }
+  },
+  "#original/hotz-54ead6b3c323": {
+    "title": "Will I ever own a zettaflop?",
+    "translations": {
+      "vi": "Liệu có ngày tôi sở hữu sức tính toán một zettaflop?",
+      "zh": "我有朝一日能拥有一 zettaflop 的算力吗？",
+      "es": "¿Llegaré a tener un zettaflop de potencia de cálculo?",
+      "fr": "Aurai-je un jour un zettaflop de puissance de calcul à moi ?",
+      "ru": "Будет ли у меня когда-нибудь собственный зеттафлопс вычислительной мощности?"
+    }
+  },
+  "#original/tibo-2d3232687924": {
+    "title": "Google will win the AI race",
+    "translations": {
+      "vi": "Google sẽ thắng cuộc đua AI",
+      "zh": "谷歌将赢得 AI 竞赛",
+      "es": "Google ganará la carrera de la IA",
+      "fr": "Google gagnera la course à l’IA",
+      "ru": "Google победит в гонке ИИ"
+    }
+  },
+  "#original/tibo-99ef78a3178d": {
+    "title": "My Goals For 2026",
+    "translations": {
+      "vi": "Các mục tiêu của tôi trong năm 2026",
+      "zh": "我的 2026 年目标",
+      "es": "Mis objetivos para 2026",
+      "fr": "Mes objectifs pour 2026",
+      "ru": "Мои цели на 2026 год"
+    }
+  },
+  "#original/tibo-cb7081018d88": {
+    "title": "5.6x Revenue Growth in 1 year (My 2025 Review)",
+    "translations": {
+      "vi": "Doanh thu tăng 5,6 lần trong 1 năm (Tổng kết năm 2025 của tôi)",
+      "zh": "1 年内营收增至 5.6 倍（我的 2025 年回顾）",
+      "es": "Los ingresos se multiplicaron por 5,6 en un año (mi balance de 2025)",
+      "fr": "Un chiffre d’affaires multiplié par 5,6 en un an (mon bilan de 2025)",
+      "ru": "Рост выручки в 5,6 раза за год (мои итоги 2025 года)"
+    }
+  },
+  "#original/evans-ab76e494f469": {
+    "title": "A data model for Git (and other docs updates)",
+    "translations": {
+      "vi": "Mô hình dữ liệu cho Git (và những cập nhật tài liệu khác)",
+      "zh": "Git 的数据模型（以及其他文档更新）",
+      "es": "Un modelo de datos para Git (y otras actualizaciones de la documentación)",
+      "fr": "Un modèle de données pour Git (et d’autres mises à jour de la documentation)",
+      "ru": "Модель данных Git (и другие обновления документации)"
+    }
+  },
+  "#read/hotz-dependencies": {
+    "title": "Five years of tinygrad",
+    "translations": {
+      "vi": "Năm năm của tinygrad",
+      "zh": "tinygrad 五周年",
+      "es": "Cinco años de tinygrad",
+      "fr": "Cinq ans de tinygrad",
+      "ru": "Пять лет tinygrad"
+    }
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "checked": "2026-12-20",
+  "status": "research",
+  "language": "vi",
+  "candidates": [
+    {
+      "name": "Mario Zechner",
+      "topic": "Agent",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/badlogic",
+        "X": "https://x.com/badlogicgames"
+      },
+      "sources": [
+        "https://mariozechner.at/posts/2025-11-30-pi-coding-agent/"
+      ],
+      "evidence": "Nhật ký xây Pi, từ cách chọn công cụ đến việc kiểm soát ngữ cảnh.",
+      "proposed_lesson": "Một agent sửa mã thật sự cần bao nhiêu công cụ? Thử bỏ từng công cụ và ghi chỗ nó mắc kẹt."
+    },
+    {
+      "name": "Daniel Stenberg",
+      "topic": "Bảo mật",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/bagder"
+      },
+      "sources": [
+        "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/"
+      ],
+      "evidence": "Tác giả curl kể lại quyết định dừng chương trình thưởng báo lỗi.",
+      "proposed_lesson": "Vì sao nhận nhiều báo cáo hơn lại làm đội bảo trì chậm hơn? Đếm giờ xác minh trên mỗi lỗi có thật."
+    },
+    {
+      "name": "Keller Jordan",
+      "topic": "AI",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/KellerJordan"
+      },
+      "sources": [
+        "https://github.com/KellerJordan/modded-nanogpt",
+        "https://kellerjordan.github.io/posts/muon/"
+      ],
+      "evidence": "Bảng kết quả huấn luyện của nhiều người, có phần cứng, mục tiêu và mã để đối chiếu.",
+      "proposed_lesson": "Kỷ lục huấn luyện nhanh hơn có so được với lượt chạy của bạn? Kiểm tra ngưỡng loss và số GPU trước khi so giây."
+    },
+    {
+      "name": "Huy (huytd)",
+      "topic": "Tiếng Việt",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/huytd"
+      },
+      "sources": [
+        "https://github.com/huytd/goxkey",
+        "https://huy.rocks/"
+      ],
+      "evidence": "GõKey là bộ gõ tiếng Việt cho macOS. Có thể lần từ một chữ đến mã xử lý phím.",
+      "proposed_lesson": "Sau khi gõ sai dấu rồi xóa một phím, bộ gõ cần khôi phục những gì?"
+    },
+    {
+      "name": "Emil Kowalski",
+      "topic": "Giao diện",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/emilkowalski",
+        "X": "https://x.com/emilkowalski"
+      },
+      "sources": [
+        "https://emilkowal.ski/ui/train-your-judgement",
+        "https://emilkowal.ski/ui/7-practical-animation-tips"
+      ],
+      "evidence": "Các cặp tương tác đặt cạnh nhau giúp người học tự thấy khác biệt.",
+      "proposed_lesson": "Vì sao cùng một menu mà một bản có vẻ phản hồi nhanh hơn? So điểm xuất phát, độ trễ và quãng di chuyển."
+    },
+    {
+      "name": "William Woodruff",
+      "topic": "Bảo mật",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/woodruffw"
+      },
+      "sources": [
+        "https://blog.pypi.org/posts/2023-04-20-introducing-trusted-publishers/"
+      ],
+      "evidence": "Bài giới thiệu Trusted Publishing của PyPI giải thích cách kho gói xác nhận danh tính dịch vụ phát hành.",
+      "proposed_lesson": "Làm sao cho phép một quy trình CI phát hành đúng gói mà không phải giữ mã truy cập dài hạn?"
+    },
+    {
+      "name": "Dhravya Shah",
+      "topic": "AI",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/Dhravya",
+        "X": "https://x.com/dhravyashah"
+      },
+      "sources": [
+        "https://supermemory.ai/about/",
+        "https://github.com/supermemoryai/memorybench"
+      ],
+      "evidence": "Từ Supermemory đến MemoryBench của nhóm. Cần phân biệt vai trò sáng lập với tác giả từng thử nghiệm.",
+      "proposed_lesson": "Nếu hôm qua người dùng đổi ý, hệ thống nhớ được sở thích mới hay chỉ lặp lại câu cũ?"
+    },
+    {
+      "name": "Tri Dao",
+      "topic": "AI",
+      "priority": "first",
+      "accounts": {
+        "GitHub": "https://github.com/tridao"
+      },
+      "sources": [
+        "https://tridao.me/blog/2024/flash3/"
+      ],
+      "evidence": "Bài của nhóm FlashAttention-3 cho thấy cách xếp chồng các công đoạn trên GPU Hopper.",
+      "proposed_lesson": "Một phép tính chưa xong thì có thể chuẩn bị dữ liệu cho phép kế tiếp ở đâu? Vẽ lại một vòng làm việc của GPU."
+    },
+    {
+      "name": "Simon Willison",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/simonw",
+        "X": "https://x.com/simonw"
+      },
+      "sources": [
+        "https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/"
+      ],
+      "evidence": "Hướng dẫn dùng chu trình kiểm thử đỏ rồi xanh khi giao việc cho agent.",
+      "proposed_lesson": "Làm sao biết bài kiểm thử vừa viết thật sự bắt được lỗi ban đầu?"
+    },
+    {
+      "name": "Hamel Husain",
+      "topic": "AI",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/hamelsmu",
+        "X": "https://x.com/HamelHusain"
+      },
+      "sources": [
+        "https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html"
+      ],
+      "evidence": "Bài xử lý bất đồng giữa người đánh giá và mô hình chấm điểm.",
+      "proposed_lesson": "Hai người chấm còn chưa đồng ý thì sửa lời nhắc của máy có ích gì? Thử phân loại một tập ca bất đồng."
+    },
+    {
+      "name": "Chip Huyen",
+      "topic": "AI",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/chiphuyen",
+        "X": "https://x.com/chipro"
+      },
+      "sources": [
+        "https://huyenchip.com/2022/02/07/data-distribution-shifts-and-monitoring.html"
+      ],
+      "evidence": "Bài phân biệt các dạng thay đổi dữ liệu sau triển khai.",
+      "proposed_lesson": "Đầu vào đổi theo mùa có đồng nghĩa dự đoán tệ đi? Chọn phép đo khi chưa có nhãn mới."
+    },
+    {
+      "name": "Shunyu Yao",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/ysymyth"
+      },
+      "sources": [
+        "https://ysymyth.github.io/papers/react_llm.pdf"
+      ],
+      "evidence": "Đồng tác giả ReAct, có ví dụ nối hành động với quan sát mới.",
+      "proposed_lesson": "Nếu một lượt tra cứu trả về kết quả trống, bước sau của agent phải thay đổi thế nào?"
+    },
+    {
+      "name": "Peter Steinberger",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/steipete",
+        "X": "https://x.com/steipete"
+      },
+      "sources": [
+        "https://steipete.me/posts/2025/shipping-at-inference-speed"
+      ],
+      "evidence": "Nhật ký cá nhân về cách làm việc với công cụ lập trình AI.",
+      "proposed_lesson": "Khi chạy nhiều việc song song, ở đâu người viết phần mềm phải tự đọc lại thay đổi?"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/mitchellh",
+        "X": "https://x.com/mitchellh"
+      },
+      "sources": [
+        "https://mitchellh.com/writing/my-ai-adoption-journey",
+        "https://mitchellh.com/writing/libghostty-1-0"
+      ],
+      "evidence": "Từng giai đoạn thử dùng AI trong công việc kỹ thuật và cách tạo vòng phản hồi.",
+      "proposed_lesson": "Nếu agent không tự chạy được ứng dụng, làm sao nó tự biết bản sửa có hiệu quả?"
+    },
+    {
+      "name": "Matt Pocock",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/mattpocock",
+        "X": "https://x.com/mattpocockuk"
+      },
+      "sources": [
+        "https://github.com/mattpocock/skills"
+      ],
+      "evidence": "Kho hướng dẫn tái sử dụng cho các công việc lập trình, có phần chất vấn yêu cầu.",
+      "proposed_lesson": "Yêu cầu “lưu bản nháp” đang bỏ ngỏ những quyết định nào về xung đột và mất dữ liệu?"
+    },
+    {
+      "name": "Jesse Vincent",
+      "topic": "Agent",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/obra"
+      },
+      "sources": [
+        "https://blog.fsck.com/2025/12/18/superpowers-4/"
+      ],
+      "evidence": "Bài giới thiệu Superpowers 4 và cách tách việc thực hiện khỏi việc kiểm tra.",
+      "proposed_lesson": "Một bản sửa có mã sạch nhưng sai yêu cầu sẽ bị phát hiện ở lượt duyệt nào?"
+    },
+    {
+      "name": "Georgi Gerganov",
+      "topic": "AI",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/ggerganov",
+        "X": "https://x.com/ggerganov"
+      },
+      "sources": [
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "evidence": "Kho chung llama.cpp có ví dụ chạy mô hình cục bộ và công cụ đo hiệu năng.",
+      "proposed_lesson": "Vì sao thời gian đợi từ đầu tiên và tốc độ sinh các từ sau lại khác nhau?"
+    },
+    {
+      "name": "Seth Larson",
+      "topic": "Bảo mật",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/sethmlarson"
+      },
+      "sources": [
+        "https://sethmlarson.dev/people-in-your-software-supply-chain"
+      ],
+      "evidence": "Góc nhìn về những người duy trì các gói phần mềm ta dùng hàng ngày.",
+      "proposed_lesson": "Nếu người duy nhất có quyền phát hành nghỉ dài ngày, dự án còn chuyển giao an toàn được không?"
+    },
+    {
+      "name": "Troy Hunt",
+      "topic": "Bảo mật",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/troyhunt"
+      },
+      "sources": [
+        "https://www.troyhunt.com/closer-to-the-edge-hyperscaling-have-i-been-pwned-with-cloudflare-workers-and-caching/"
+      ],
+      "evidence": "Bài kiến trúc Have I Been Pwned dùng bộ nhớ đệm và Cloudflare Workers.",
+      "proposed_lesson": "Một lượt truy vấn nào có thể được trả lời từ bộ nhớ đệm? Lần theo đường đi của yêu cầu."
+    },
+    {
+      "name": "Liz Rice",
+      "topic": "Bảo mật",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/lizrice"
+      },
+      "sources": [
+        "https://github.com/lizrice/containers-from-scratch"
+      ],
+      "evidence": "Minh họa container bằng một chương trình Go và các cơ chế của Linux.",
+      "proposed_lesson": "Vì sao hai tiến trình có thể cùng thấy mình mang số 1? Vẽ hai góc nhìn về danh sách tiến trình."
+    },
+    {
+      "name": "Feross Aboukhadijeh",
+      "topic": "Bảo mật",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/feross",
+        "X": "https://x.com/feross"
+      },
+      "sources": [
+        "https://feross.org/"
+      ],
+      "evidence": "Từ các dự án JavaScript cá nhân đến Socket, công cụ theo dõi rủi ro trong thư viện phụ thuộc.",
+      "proposed_lesson": "Khi một thư viện cập nhật, người duyệt cần xem quyền truy cập nào đã thay đổi?"
+    },
+    {
+      "name": "Katie Moussouris",
+      "topic": "Bảo mật",
+      "priority": "next",
+      "accounts": {},
+      "sources": [
+        "https://www.lutasecurity.com/post/php2shell-multiparty-disclosure-same-as-it-ever-was",
+        "https://www.lutasecurity.com/team/katie-moussouris"
+      ],
+      "evidence": "Bài của Katie về việc các nhóm phát hành bản sửa vào những thời điểm khác nhau.",
+      "proposed_lesson": "Ai có trách nhiệm phản hồi khi có báo cáo lỗi và khi nào nên thông báo cho người dùng?"
+    },
+    {
+      "name": "Russ Cox",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/rsc"
+      },
+      "sources": [
+        "https://research.swtch.com/vgo-mvs"
+      ],
+      "evidence": "Ví dụ đồ thị phụ thuộc trong bài về Minimal Version Selection.",
+      "proposed_lesson": "Hai thư viện yêu cầu hai phiên bản khác nhau của cùng một gói. Go chọn bản nào?"
+    },
+    {
+      "name": "Brendan Gregg",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/brendangregg"
+      },
+      "sources": [
+        "https://www.brendangregg.com/usemethod.html"
+      ],
+      "evidence": "Phương pháp USE để lần lượt kiểm tra mức sử dụng, hàng đợi và lỗi ở mỗi tài nguyên.",
+      "proposed_lesson": "CPU trung bình 40% nhưng máy vẫn chậm. Hàng đợi nào cần nhìn tiếp?"
+    },
+    {
+      "name": "Martin Kleppmann",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/ept"
+      },
+      "sources": [
+        "https://martin.kleppmann.com/2019/10/23/local-first-at-onward.html"
+      ],
+      "evidence": "Công trình đồng tác giả về phần mềm ưu tiên bản dữ liệu cục bộ.",
+      "proposed_lesson": "Hai người cùng sửa một ghi chú khi mất mạng. Dữ liệu nào cần giữ để ghép lại?"
+    },
+    {
+      "name": "D. Richard Hipp",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/drhsqlite"
+      },
+      "sources": [
+        "https://www.sqlite.org/testing.html",
+        "https://sqlite.org/crew.html"
+      ],
+      "evidence": "Tài liệu kiểm thử của nhóm SQLite mô tả cách mô phỏng sự cố lưu trữ.",
+      "proposed_lesson": "Nếu mất điện giữa lúc ghi, làm sao xác nhận cơ sở dữ liệu chỉ giữ trạng thái hợp lệ?"
+    },
+    {
+      "name": "Fabrice Bellard",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {},
+      "sources": [
+        "https://bellard.org/quickjs/quickjs.html"
+      ],
+      "evidence": "Tài liệu QuickJS về việc nhúng trình chạy JavaScript vào chương trình C.",
+      "proposed_lesson": "Một chương trình nhỏ cần thực thi đoạn JavaScript của người dùng. Ai giới hạn thời gian và bộ nhớ?"
+    },
+    {
+      "name": "Andreas Kling",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/awesomekling",
+        "X": "https://x.com/awesomekling"
+      },
+      "sources": [
+        "https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project/"
+      ],
+      "evidence": "Bài ra mắt Ladybird ghi lại quá trình đưa trình duyệt sang nhiều hệ điều hành.",
+      "proposed_lesson": "Bộ phận nào của trình duyệt phải tách khỏi hệ điều hành để chạy trên máy khác?"
+    },
+    {
+      "name": "Charlie Marsh",
+      "topic": "Công cụ",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/charliermarsh",
+        "X": "https://x.com/charliermarsh"
+      },
+      "sources": [
+        "https://astral.sh/blog/uv-unified-python-packaging"
+      ],
+      "evidence": "Bài của Astral về uv và cách quản lý dự án Python.",
+      "proposed_lesson": "Vì sao hai người cùng cài một dự án Python lại nhận hai bộ phụ thuộc khác nhau?"
+    },
+    {
+      "name": "Jarred Sumner",
+      "topic": "Công cụ",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/Jarred-Sumner",
+        "X": "https://x.com/jarredsumner"
+      },
+      "sources": [
+        "https://bun.com/blog/bun-in-rust"
+      ],
+      "evidence": "Nhật ký của đội Bun về quá trình chuyển mã sang Rust.",
+      "proposed_lesson": "Khi đổi ngôn ngữ của một dự án lớn, làm sao phát hiện hành vi cũ bị thay đổi?"
+    },
+    {
+      "name": "Ken Shirriff",
+      "topic": "Phần cứng",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/shirriff"
+      },
+      "sources": [
+        "https://www.righto.com/2023/03/8086-multiplication-microcode.html"
+      ],
+      "evidence": "Phân tích vi mã nhân số trên Intel 8086 bằng sơ đồ và thao tác từng bước.",
+      "proposed_lesson": "Một lệnh nhân biến thành những lượt cộng và dịch bit nào?"
+    },
+    {
+      "name": "Andrew “bunnie” Huang",
+      "topic": "Phần cứng",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/bunnie"
+      },
+      "sources": [
+        "https://www.bunniestudios.com/blog/2018/exclave-hardware-testing-in-mass-production-made-easier/"
+      ],
+      "evidence": "Exclave và câu chuyện làm đồ gá kiểm tra bo mạch trong sản xuất hàng loạt.",
+      "proposed_lesson": "Một bo mạch trượt kiểm thử. Làm sao phân biệt lỗi sản phẩm với lỗi tiếp xúc ở bộ gá?"
+    },
+    {
+      "name": "Ben Eater",
+      "topic": "Phần cứng",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/beneater"
+      },
+      "sources": [
+        "https://eater.net/8bit/registers"
+      ],
+      "evidence": "Chuỗi video dựng máy tính 8 bit, có bài riêng về thanh ghi.",
+      "proposed_lesson": "Giá trị đang nằm trên đường truyền được chốt vào thanh ghi đúng lúc nào?"
+    },
+    {
+      "name": "Aiden Bai",
+      "topic": "Giao diện",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/aidenybai",
+        "X": "https://x.com/aidenybai"
+      },
+      "sources": [
+        "https://github.com/aidenybai/react-scan"
+      ],
+      "evidence": "React Scan trực quan hóa vị trí React vẽ lại thành phần giao diện.",
+      "proposed_lesson": "Gõ một chữ mà cả danh sách sáng lên. Phần nào thực sự khiến thao tác bị chậm?"
+    },
+    {
+      "name": "Nic Barker",
+      "topic": "Giao diện",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/nicbarker",
+        "X": "https://x.com/nicbarkeragain"
+      },
+      "sources": [
+        "https://github.com/nicbarker/clay",
+        "https://www.youtube.com/watch?v=by9lQvpvMIc"
+      ],
+      "evidence": "Clay tính bố cục giao diện tách khỏi bước vẽ.",
+      "proposed_lesson": "Khi một dòng vừa có nhãn dài vừa có nút cố định, ai được nhường chỗ trước?"
+    },
+    {
+      "name": "Bartosz Ciechanowski",
+      "topic": "Giao diện",
+      "priority": "next",
+      "accounts": {},
+      "sources": [
+        "https://ciechanow.ski/gears/"
+      ],
+      "evidence": "Bài giảng cho phép điều khiển trực tiếp các bánh răng.",
+      "proposed_lesson": "Làm sao giúp người đọc tự nhận ra tỉ số truyền trước khi đưa công thức?"
+    },
+    {
+      "name": "Phạm Kim Long",
+      "topic": "Tiếng Việt",
+      "priority": "next",
+      "accounts": {},
+      "sources": [
+        "https://www.unikey.org/about.html"
+      ],
+      "evidence": "Trang tác giả và lịch sử UniKey, đầu mối đối chiếu với các bộ gõ hiện đại.",
+      "proposed_lesson": "Vì sao một đoạn văn tiếng Việt cũ vẫn sai chữ sau khi đổi phông? Cần phân biệt bảng mã với kiểu gõ."
+    },
+    {
+      "name": "Alex Kladov",
+      "topic": "Công cụ",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/matklad"
+      },
+      "sources": [
+        "https://matklad.github.io/2025/09/04/look-for-bugs.html"
+      ],
+      "evidence": "Bài viết về việc chủ động tìm lỗi trong mã.",
+      "proposed_lesson": "Một lượt đọc mã để tìm lỗi khác gì một lượt đọc để hiểu ý tác giả?"
+    },
+    {
+      "name": "Will McGugan",
+      "topic": "Công cụ",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/willmcgugan",
+        "X": "https://x.com/willmcgugan"
+      },
+      "sources": [
+        "https://github.com/Textualize/rich"
+      ],
+      "evidence": "Rich hỗ trợ bảng, tiến độ và thông báo lỗi ngay trong terminal.",
+      "proposed_lesson": "Khi cửa sổ thu hẹp còn 60 cột, bảng kết quả nên giữ lại những thông tin nào?"
+    },
+    {
+      "name": "Sam Rose",
+      "topic": "Hệ thống",
+      "priority": "next",
+      "accounts": {
+        "GitHub": "https://github.com/samwho",
+        "X": "https://x.com/samwhoo"
+      },
+      "sources": [
+        "https://samwho.dev/load-balancing/"
+      ],
+      "evidence": "Mô phỏng các thuật toán cân bằng tải, cho phép nhìn từng yêu cầu đến và rời máy chủ.",
+      "proposed_lesson": "Chia đều số lượt gửi đến từng máy có còn công bằng khi một máy chậm gấp đôi?"
+    }
+  ]
+}

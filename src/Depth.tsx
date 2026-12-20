@@ -1,3 +1,4 @@
+import { profileReturn } from "./visit";
 import { Inline, Contents } from "./StudyReading";
 import { GpuExperiment } from "./GpuExperiment";
 import { sourcePlan } from "./source";
@@ -15,7 +16,7 @@ import {
   Cpu,
 } from "lucide-react";
 import { CopyAgent, words, type Activity } from "./News";
-import { strings, type Lang, type Person, type Lesson } from "./ui";
+import { strings, clock, type Lang, type Person, type Lesson } from "./ui";
 import { Sprite, Thumbnail } from "./Sprite";
 const local = {
   vi: [
@@ -298,12 +299,6 @@ export function Journey({
     </div>
   );
 }
-export function clock(s: number) {
-  return [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60]
-    .slice(s >= 3600 ? 0 : 1)
-    .map((n) => String(n).padStart(2, "0"))
-    .join(":");
-}
 export function videoFrom(url: string) {
   const u = new URL(url);
   if (!["www.youtube.com", "youtube.com", "youtu.be"].includes(u.hostname))
@@ -433,7 +428,7 @@ export function Study({
   return (
     <article className="studyPage inDepth">
       <div className="studyTop">
-        <a href={by + "/1"}>
+        <a {...profileReturn(item.person, "1")}>
           <ArrowLeft size={17} />
           {expert.name}
         </a>
