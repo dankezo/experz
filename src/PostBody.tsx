@@ -612,10 +612,19 @@ export function Body({
       </div>
     );
   }
+  const targetLanguage = paper && active ? p.lang : lang;
+  const translationLabel =
+    paper && active
+      ? t.original + " · " + p.lang.toUpperCase()
+      : translation
+        ? (machine ? w[2] : t.translated) + " · " + lang.toUpperCase()
+        : w[1];
   const control =
     visibleText && (translation || (!linkOnly && canTranslate)) ? (
       <button
         className="readTranslation"
+        title={translationLabel}
+        aria-label={translationLabel}
         disabled={busy}
         onClick={() => {
           if (showNative && status !== "failed") {
@@ -626,11 +635,7 @@ export function Body({
         }}
       >
         <Languages size={16} />
-        {paper && active
-          ? t.original + " · " + p.lang.toUpperCase()
-          : translation
-            ? (machine ? w[2] : t.translated) + " · " + lang.toUpperCase()
-            : w[1]}
+        {translation && !full ? targetLanguage.toUpperCase() : translationLabel}
       </button>
     ) : null;
   const menu = (
@@ -657,7 +662,18 @@ export function Body({
       {!social && widget && (
         <button aria-expanded={opened} onClick={() => open(!opened)}>
           <BookOpen size={15} />
-          {opened ? closeLabel[lang] : w[0]}
+          {opened
+            ? closeLabel[lang]
+            : p.platform === "GitHub" && p.url.includes("/pull/")
+              ? {
+                  vi: "Đọc PR",
+                  en: "Read PR",
+                  es: "Leer PR",
+                  fr: "Lire la PR",
+                  zh: "阅读 PR",
+                  ru: "Читать PR",
+                }[lang]
+              : w[0]}
         </button>
       )}
       {full &&

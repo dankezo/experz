@@ -1,3 +1,4 @@
+import { collectPosts } from "./posts.mjs";
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
@@ -658,6 +659,21 @@ try {
   await el(".lessonColumns .studyText section").waitFor();
   assert.match(await el(".lessonColumns .studyText").innerText(), /4.262/);
   assert.equal(await page.locator(".lessonColumns .readingBar").count(), 0);
+  // Keep the sticky feed test independent of the rolling 12-month archive.
+  const profileIndex = base + "posts/andrej-karpathy/index.json";
+  const feedSample = collectPosts().filter(
+    (p) => p.person === "andrej-karpathy" && p.platform === "Blog",
+  );
+  assert.ok(feedSample.some((p) => p.title === "HackerTube"));
+  await page.route(profileIndex, (route) =>
+    route.fulfill({
+      json: {
+        version: "demo",
+        person: "andrej-karpathy",
+        items: feedSample.map((p) => ({ ...p, date: today })),
+      },
+    }),
+  );
   await page.goto(base + "#person/andrej-karpathy/10");
   await el(".postCard").waitFor();
   await page.evaluate(() => window.scrollTo(0, 1250));
@@ -675,6 +691,7 @@ try {
   await blog.waitFor();
   assert.match(await blog.innerText(), /Hacker News/);
   assert.equal(await blog.getAttribute("href"), "#read/karpathy-hackertube");
+  await page.unroute(profileIndex);
   await page.goto(base + "#lesson/inspect-training-data");
   await page.getByText("Last paragraph.").waitFor();
   assert.ok(
