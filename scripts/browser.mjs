@@ -344,11 +344,15 @@ try {
   await page.waitForFunction(
     () => document.querySelector(".shelf").scrollLeft === 0,
   );
-  await page.clock.setFixedTime(new Date("2027-01-20T08:00:00Z"));
-  await page.reload();
-  await page.locator('.eventSpot[data-status="ongoing"]').click();
-  await page.waitForURL("**/#person/tim-berners-lee/9");
-  await page.locator('.events [data-status="ongoing"]').waitFor();
+  // Scope the calendar clock to a separate context so media handshakes use real timers.
+  const calendar = await browser.newPage({ reducedMotion: "reduce" });
+  await calendar.route("https://**/*", (route) => route.abort());
+  await calendar.clock.setFixedTime(new Date("2027-01-20T08:00:00Z"));
+  await calendar.goto(base + "vi/#discover");
+  await calendar.locator('.eventSpot[data-status="ongoing"]').click();
+  await calendar.waitForURL("**/#person/tim-berners-lee/9");
+  await calendar.locator('.events [data-status="ongoing"]').waitFor();
+  await calendar.close();
   await page.goto(base + "vi/#read/musk-tomorrowx-training");
   const experiment = page.locator(".gpuExperiment");
   await experiment.locator("input").fill("50");
