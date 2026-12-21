@@ -18,7 +18,14 @@ import {
   Cpu,
 } from "lucide-react";
 import { CopyAgent, words, type Activity } from "./News";
-import { strings, clock, type Lang, type Person, type Lesson } from "./ui";
+import {
+  strings,
+  contentLanguage,
+  clock,
+  type Lang,
+  type Person,
+  type Lesson,
+} from "./ui";
 import { Sprite, Thumbnail } from "./Sprite";
 const local = {
   vi: [
@@ -37,6 +44,74 @@ const local = {
     "Đã đối chiếu một số đoạn",
     "Đọc tiểu sử",
     "Nguồn gốc",
+  ],
+  fil: [
+    "Talambuhay",
+    "Pag-aaral",
+    "Karera",
+    "Teknolohiya",
+    "Pagsusuri",
+    "Halimbawa",
+    "Tala sa bawat bahagi",
+    "Simula",
+    "Transkripsiyon",
+    "Panoorin dito",
+    "Iba pang gawa ng may-akda",
+    "Hindi pa nasusuri ang transkripsiyon",
+    "Nasuri ang piling bahagi",
+    "Basahin ang talambuhay",
+    "Orihinal na sanggunian",
+  ],
+  th: [
+    "ประวัติ",
+    "การศึกษา",
+    "อาชีพ",
+    "เทคโนโลยี",
+    "บทวิเคราะห์",
+    "ตัวอย่างพร้อมวิธีทำ",
+    "บันทึกตามเวลา",
+    "เริ่มตั้งแต่ต้น",
+    "บทถอดเสียง",
+    "ดูที่นี่",
+    "ผลงานอื่นของผู้เขียน",
+    "ยังไม่ได้ตรวจบทถอดเสียง",
+    "ตรวจแล้วบางช่วง",
+    "อ่านประวัติ",
+    "แหล่งต้นฉบับ",
+  ],
+  ja: [
+    "経歴",
+    "学び",
+    "仕事",
+    "技術",
+    "解説",
+    "実例",
+    "時間別メモ",
+    "最初から",
+    "文字起こし",
+    "ここで見る",
+    "この著者のほかの作品",
+    "文字起こし未確認",
+    "一部を確認済み",
+    "経歴を読む",
+    "元の資料",
+  ],
+  ko: [
+    "약력",
+    "학업",
+    "경력",
+    "기술",
+    "분석",
+    "실전 예시",
+    "구간별 노트",
+    "처음부터",
+    "녹취록",
+    "여기서 보기",
+    "이 저자의 다른 자료",
+    "녹취록 미검토",
+    "일부 구간 검토 완료",
+    "약력 읽기",
+    "원본 자료",
   ],
   en: [
     "Biography",
@@ -172,6 +247,10 @@ export function Journey({
     items.some((a) => a.id === id) ? "#read/" + id : "#lesson/" + id;
   const heading = {
     vi: "Các giai đoạn",
+    fil: "Mga yugto",
+    th: "ช่วงสำคัญ",
+    ja: "主な時期",
+    ko: "시기별 보기",
     en: "Chapters",
     fr: "Étapes",
     es: "Etapas",
@@ -378,7 +457,7 @@ export function LessonVideo({
     </div>
   );
 }
-export function Guide({ item }: { item: Activity }) {
+export function Guide({ item, lang }: { item: Activity; lang: Lang }) {
   const s = item.study;
   return (
     <div className="studyText" lang="vi">
@@ -457,7 +536,7 @@ export function Guide({ item }: { item: Activity }) {
               </p>
             )}
             {item.id === "musk-tomorrowx-training" && index === 1 && (
-              <GpuExperiment />
+              <GpuExperiment lang={lang} />
             )}
           </section>
         );
@@ -650,11 +729,14 @@ export function Study({
                   {lang !== "vi" && " · VI"}
                 </small>
                 {lang === "vi" && <h2>{item.headline}</h2>}
-                <p className="lead">{item.note}</p>
+                <p className="lead" lang={contentLanguage(lang)}>
+                  {lang !== contentLanguage(lang) && <span>EN · </span>}
+                  {item.note}
+                </p>
               </div>
             </div>
           </div>
-          <Guide item={item} />
+          <Guide item={item} lang={lang} />
           {item.resources?.length && (
             <div className="sourceTools">
               <h2>{t.tools}</h2>

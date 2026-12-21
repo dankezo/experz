@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rosling-income",
+    "person": "hans-rosling",
+    "kind": "talk",
+    "notes": {
+      "en": "Two places average 10 each. Count how many people fall below 5 in each one.",
+      "vi": "Hai nơi cùng có thu nhập bình quân 10. Hãy đếm số người có thu nhập dưới 5 ở từng nơi.",
+      "zh": "两地平均收入都是 10。分别数一数收入低于 5 的人数。",
+      "ru": "Средний доход в обоих местах равен 10. Сколько людей получают меньше 5 в каждом из них?",
+      "fr": "Le revenu moyen est de 10 dans les deux régions. Combien de personnes gagnent moins de 5 dans chacune ?",
+      "es": "Dos lugares tienen un ingreso medio de 10. Cuenta cuántas personas ganan menos de 5 en cada uno."
+    },
+    "resources": [
+      {
+        "label": "Gapminder · Income Mountains",
+        "url": "https://www.gapminder.org/fw/income-mountains/"
+      },
+      {
+        "label": "Gapminder · World Health Chart",
+        "url": "https://www.gapminder.org/fw/world-health-chart/"
+      }
+    ],
+    "lesson": "compare-income-distributions",
+    "title": "The best stats you've ever seen",
+    "url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen?view=transcript",
+    "date": null,
+    "locator": "TED2006 · world distribution of income of people · China in 1970"
+  }
+]

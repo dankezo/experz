@@ -181,7 +181,7 @@ test("each profile has localized facts and all appearances link to the same sour
   assert.equal(new Set(facts.map((f) => f.person)).size, people.length);
   for (const person of people) {
     const f = facts.find((x) => x.person === person.id);
-    for (const lang of ["vi", "en", "fr", "ru", "es", "zh"])
+    for (const lang of Object.keys(person.bio))
       assert.ok(f?.[lang]?.trim(), person.id + " " + lang);
     assert.ok(
       Object.keys(appearances).some(

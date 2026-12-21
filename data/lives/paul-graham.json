@@ -1,0 +1,153 @@
+{
+  "person": "paul-graham",
+  "intro": [
+    "Paul Graham viết về những vấn đề ông từng gặp ở hai phía bàn làm việc. Khi làm Viaweb, ông cần biết chủ cửa hàng có chịu dùng phần mềm bán hàng trên web không. Khi thành lập Y Combinator, ông phải nhận ra một nhóm sáng lập đáng hỗ trợ ngay cả khi sản phẩm đầu tay của họ chưa có khách."
+  ],
+  "early": {
+    "text": "Graham sinh tại Anh và lớn lên ở Mỹ. Gia đình chuyển tới vùng Pittsburgh khi ông còn nhỏ. Ông bắt đầu lập trình thời trung học, học triết ở Cornell, rồi theo khoa học máy tính tại Harvard. Ông còn học hội họa tại Rhode Island School of Design và Accademia di Belle Arti ở Florence. Việc liên tục chuyển từ viết chương trình sang vẽ tranh là một chủ đề trong các bài tự thuật của ông.",
+    "sources": [
+      {
+        "label": "Paul Graham",
+        "url": "https://www.paulgraham.com/bio.html"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Graham_(programmer)"
+      },
+      {
+        "label": "What I Worked On",
+        "url": "https://www.paulgraham.com/worked.html"
+      }
+    ],
+    "born": "1964-11-13",
+    "place": "Weymouth, Dorset, Anh"
+  },
+  "phases": [
+    {
+      "period": "1986–1993",
+      "title": "Từ triết học đến thiết kế ngôn ngữ",
+      "story": "Sau khi học về cách lập luận, Graham đi sâu vào khoa học máy tính. Lisp đem đến cho ông cách viết chương trình có thể mở rộng chính ngôn ngữ đang dùng.",
+      "from": 0
+    },
+    {
+      "period": "1995–2004",
+      "title": "Tự xây cửa hàng cho khách",
+      "story": "Qua Viaweb, ông có thể thay đổi chương trình trên máy chủ ngay khi gặp nhu cầu mới. Sau thương vụ Yahoo, ông bắt đầu viết lại những quyết định kỹ thuật đó thành tiểu luận.",
+      "from": 2
+    },
+    {
+      "period": "2005–2014",
+      "title": "Học từ nhiều nhóm sáng lập cùng lúc",
+      "story": "Y Combinator tập hợp nhiều công ty mới thành một đợt. Kinh nghiệm ở Viaweb có thêm những trường hợp đối chiếu từ các công ty rất khác nhau.",
+      "from": 5
+    },
+    {
+      "period": "2019–2026",
+      "title": "Quay lại Lisp và nhìn lại doanh nghiệp lớn",
+      "story": "Graham tiếp tục làm ngôn ngữ lập trình, đồng thời viết về những gì người sáng lập phải học lại khi công ty đã lớn.",
+      "from": 8
+    }
+  ],
+  "events": [
+    {
+      "date": "1986–1990",
+      "track": "study",
+      "title": "Từ Cornell tới Harvard",
+      "detail": "Ông nhận bằng cử nhân triết năm 1986 và tiến sĩ khoa học máy tính năm 1990.",
+      "impact": "Việc nghiên cứu ngôn ngữ lập trình sau đó đi vào cả sách giáo khoa và phần mềm thương mại.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paul_Graham_(programmer)"
+    },
+    {
+      "date": "1993",
+      "track": "tech",
+      "title": "Xuất bản On Lisp",
+      "detail": "Cuốn sách bàn về các kỹ thuật lập trình nâng cao với Lisp.",
+      "impact": "Người đọc có thể lần theo cách ông dùng macro để định nghĩa những cách biểu đạt mới trong chương trình.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "date": "1995",
+      "track": "career",
+      "title": "Đồng sáng lập Viaweb",
+      "detail": "Graham và Robert Morris xây công cụ tạo cửa hàng hoạt động trên máy chủ, sử dụng trình duyệt làm giao diện.",
+      "impact": "Nhóm phát hành thay đổi ngay trên dịch vụ, giảm nhu cầu cài bản phần mềm mới ở từng cửa hàng.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/avg.html"
+    },
+    {
+      "date": "1998",
+      "track": "career",
+      "title": "Viaweb trở thành Yahoo Store",
+      "detail": "Yahoo mua lại Viaweb và đổi tên dịch vụ.",
+      "impact": "Phần mềm tạo cửa hàng của hai nhà sáng lập được đưa vào danh mục sản phẩm của Yahoo.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "date": "04/2001",
+      "track": "tech",
+      "title": "Viết Beating the Averages",
+      "detail": "Từ bài nói tại Franz Developer Symposium, Graham kể vì sao nhóm chọn Lisp cho Viaweb.",
+      "impact": "Đây là một trường hợp có thể đối chiếu lựa chọn công cụ với tốc độ phát triển sản phẩm.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/avg.html"
+    },
+    {
+      "date": "03/2005",
+      "track": "career",
+      "title": "Khởi đầu Y Combinator",
+      "detail": "Graham cùng Jessica Livingston, Robert Morris và Trevor Blackwell lập Y Combinator.",
+      "impact": "Thay vì chờ từng thương vụ, họ có thể làm việc với nhiều công ty non trẻ trong cùng một đợt.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/ycstart.html"
+    },
+    {
+      "date": "07/2013",
+      "track": "tech",
+      "title": "Viết Do Things that Don’t Scale",
+      "detail": "Ông đối chiếu việc hỗ trợ khách ở Viaweb với cách Stripe tiếp cận người dùng đầu tiên.",
+      "impact": "Bài viết gợi ý cách biến một lần hướng dẫn trực tiếp thành thông tin để sửa sản phẩm.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/ds.html",
+      "related": "graham-manual"
+    },
+    {
+      "date": "02/2014",
+      "track": "career",
+      "title": "Thông báo chuyển giao quyền lãnh đạo YC",
+      "detail": "Ông công bố Sam Altman sẽ làm chủ tịch từ đợt tiếp theo.",
+      "impact": "Graham dự định tiếp tục tư vấn cho startup trong các buổi trao đổi riêng.",
+      "label": "Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "date": "2019",
+      "track": "tech",
+      "title": "Công bố Bel",
+      "detail": "Bel là một phương ngữ Lisp được viết bằng chính ngôn ngữ đó.",
+      "impact": "Sau thời gian dài làm việc với startup, Graham tiếp tục mạch nghiên cứu về ngôn ngữ lập trình.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "date": "09/2024",
+      "track": "career",
+      "title": "Đặt câu hỏi về vai trò nhà sáng lập",
+      "detail": "Bài Founder Mode bắt nguồn từ bài nói của Brian Chesky tại YC.",
+      "impact": "Graham nêu giả thuyết về những việc nhà sáng lập nên tiếp tục trực tiếp tham gia khi công ty tăng quy mô.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/foundermode.html"
+    },
+    {
+      "date": "09/2026",
+      "track": "tech",
+      "title": "Xem lại vị trí của công ty trong chuỗi giá trị",
+      "detail": "Trong Making Startups Powerful, ông đề xuất xét ai nắm quan hệ trực tiếp với khách hàng.",
+      "impact": "Câu hỏi này mở ra lựa chọn thay đổi vai trò của công ty thay vì chỉ cải thiện giá bán.",
+      "label": "Paul Graham",
+      "url": "https://www.paulgraham.com/powerful.html"
+    }
+  ]
+}

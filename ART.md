@@ -1,6 +1,8 @@
 # Tư liệu hình ảnh
 
-Mười sáu chân dung pixel là minh họa tĩnh được tạo riêng bằng ImageGen. Chân dung gốc của Lauren Tan được dùng để căn phong cách cho bảy hình mới. Danh sách dưới đây ghi nguồn các ảnh chân dung tham chiếu công khai. Ảnh tham chiếu không được đóng gói trong repo. Hình minh họa có thể khác ngoại hình thực tế.
+Đợt mở rộng sang tám lĩnh vực có 12 chân dung pixel tĩnh do ImageGen tạo riêng. Đây là tranh minh họa độc lập. Chạy `node scripts/art/fields.mjs` để dựng lại các vật dụng chuyển động, ảnh bài học và bìa bài viết dạng SVG.
+
+Các chân dung pixel trong đợt đầu là minh họa tĩnh được tạo riêng bằng ImageGen. Chân dung gốc của Lauren Tan được dùng để căn phong cách cho bảy hình mới. Danh sách dưới đây ghi nguồn các ảnh chân dung tham chiếu công khai. Ảnh tham chiếu không được đóng gói trong repo. Hình minh họa có thể khác ngoại hình thực tế.
 
 - [Elon Musk · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg)
 - [Lauren Tan · AI Engineer](https://ai.engineer/speakers/lauren-tan)

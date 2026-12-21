@@ -146,5 +146,53 @@
   "compare-execution-plans": {
     "read": "hotz-scheduling",
     "vi": "Một cách nhân ma trận mất 40 mili giây để tìm lịch chạy rồi tiết kiệm 2 mili giây mỗi lần. Phải chạy đến lần thứ 20 mới hòa vốn. Với kích thước thay đổi liên tục, phép đo ổn định trên một ma trận có thể hứa hẹn nhiều hơn thứ ứng dụng nhận được."
+  },
+  "measure-security-outcomes": {
+    "vi": "Giả sử giao diện cũ có 3 lần chọn nhầm trong 300 nhiệm vụ, giao diện mới có 4 lần trong 800 nhiệm vụ. Nếu chỉ đếm số lần gửi nhầm, nhóm sẽ loại ngay phương án có tỷ lệ sai thấp hơn.",
+    "read": "schneier-perception"
+  },
+  "compare-quantum-workloads": {
+    "vi": "Trong ví dụ giả định, mạch cần 8 qubit. Sau khi ánh xạ, máy A có 24 qubit cần 20 lớp, máy B có 16 qubit chỉ cần 12 lớp. Chênh lệch bắt nguồn từ những bước trung gian để các cặp có thể tương tác.",
+    "read": "preskill-depth"
+  },
+  "separate-migration-evidence": {
+    "vi": "Trong ví dụ giả định, nhà cung cấp trình diễn máy khách phiên bản 5 kết nối thành công với dịch vụ. Một nửa số thiết bị ngoài chi nhánh vẫn ở phiên bản 4. Biên bản cũng chưa nói thành phần kiểm tra chữ ký gói cập nhật chạy phiên bản nào.",
+    "read": "moody-transition"
+  },
+  "separate-reinvestment": {
+    "read": "buffett-sees",
+    "vi": "Giả sử một xưởng có 8 triệu USD vốn vận hành. Sau khi chủ mới mua xưởng với giá 25 triệu, nhu cầu vốn tăng lên 40 triệu. Phần vốn vận hành tăng thêm là 32 triệu. So với giá mua sẽ ra một con số khác, vì người mua trả tiền cho cả khả năng sinh lời trong tương lai."
+  },
+  "match-cash-flows": {
+    "read": "damodaran-hurdle",
+    "vi": "Một dự án có tỷ suất sinh lời trên vốn chủ sở hữu là 11%. So với chi phí vốn bình quân 9% thì tưởng như dư 2 điểm. Nếu người góp vốn cổ phần yêu cầu 13%, cùng một con số lại thiếu 2 điểm. Đọc tên dòng tiền trước khi chọn ngưỡng."
+  },
+  "test-reversibility": {
+    "read": "bezos-speed",
+    "vi": "Một cửa hàng có thể gỡ dòng chữ giao trong 24 giờ chỉ sau năm phút. Nhưng còn những đơn đã nhận theo lời hứa đó thì sao? Tách thao tác trên màn hình khỏi nghĩa vụ đã phát sinh trước khi giao quyền quyết định cho nhóm."
+  },
+  "choose-a-viable-audience": {
+    "vi": "Một lớp học có 14 ghế. Mỗi tối cần 600 nghìn đồng để thuê phòng và trả công người dạy. Sau tiền vật liệu, mỗi học viên đóng góp 50 nghìn. Hãy tính xem lớp còn chịu được bao nhiêu ghế trống.",
+    "read": "godin-viable-audience"
+  },
+  "identify-real-alternatives": {
+    "vi": "Một nhóm phần mềm theo dõi đơn hàng thắng toàn bộ bảng so tính năng nhưng không bán được. Khách tiếp tục nhập đơn bằng bảng tính. Họ đang trả tiền cho ai, mất công ở đâu và việc đổi công cụ có đáng không?",
+    "read": "dunford-alternatives"
+  },
+  "onboard-users-manually": {
+    "vi": "Một chủ cửa hàng nhận lời thử phần mềm. Họ có sẵn tệp bảng giá nhưng không biết vì sao hệ thống báo lỗi. Thử cùng họ đưa đúng một món hàng lên kệ và ghi lại những gì bạn đã phải làm thay.",
+    "read": "graham-manual"
+  },
+  "compare-income-distributions": {
+    "read": "rosling-income",
+    "vi": "Hai huyện cùng có thu nhập bình quân 10 đơn vị một ngày. Ở huyện thứ nhất, ba trong bốn người chỉ có 2 đơn vị. Ở huyện thứ hai, cả bốn đều có 10. Với ngưỡng 5, câu trả lời thay đổi từ 75% xuống 0%."
+  },
+  "check-before-after-evidence": {
+    "read": "gawande-checklists",
+    "vi": "Một nhóm phần mềm áp dụng bảng kiểm đúng lúc chuyển các lần phát hành lớn sang đầu tuần. Số sự cố cuối tuần giảm. Muốn đánh giá tác dụng riêng của bảng kiểm, hãy so các lần phát hành tương đương và ghi cả ngày triển khai."
+  },
+  "distinguish-detection-outcomes": {
+    "read": "topol-detection",
+    "vi": "Trong một ví dụ giả định của Experz, hai nhóm cùng có 20 người mắc một tình trạng. Một hệ thống ghi nhận được 15 người, hệ thống kia ghi nhận 5. Khoảng cách 10 ca nằm ở khả năng quan sát. Muốn biết tình trạng sau đó của họ phải đo thêm một kết quả khác."
   }
 }

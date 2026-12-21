@@ -4,6 +4,14 @@ import type { Lang } from "./ui";
 
 const labels = {
   vi: ["Chưa tải được nội dung nhúng.", "Thử lại", "Mở bản gốc"],
+  fil: [
+    "Hindi mai-load ang naka-embed na nilalaman.",
+    "Subukan muli",
+    "Buksan ang orihinal",
+  ],
+  th: ["เปิดสื่อที่ฝังไว้ไม่ได้", "ลองอีกครั้ง", "เปิดต้นฉบับ"],
+  ja: ["埋め込みを表示できません。", "再試行", "原文を開く"],
+  ko: ["임베드 콘텐츠를 불러올 수 없습니다.", "다시 시도", "원본 열기"],
   en: ["Embed unavailable.", "Retry", "Open original"],
   zh: ["无法加载嵌入内容。", "重试", "打开原文"],
   fr: ["Contenu intégré indisponible.", "Réessayer", "Voir la source"],

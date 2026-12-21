@@ -368,5 +368,125 @@
       "fr": "6b53f23b7cc3",
       "es": "6b53f23b7cc3"
     }
+  },
+  "measure-security-outcomes": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "f00342484d5f",
+      "zh": "f00342484d5f",
+      "ru": "f00342484d5f",
+      "fr": "f00342484d5f",
+      "es": "f00342484d5f"
+    }
+  },
+  "compare-quantum-workloads": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "f2fff4306d00",
+      "zh": "f2fff4306d00",
+      "ru": "f2fff4306d00",
+      "fr": "f2fff4306d00",
+      "es": "f2fff4306d00"
+    }
+  },
+  "separate-migration-evidence": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "916812b4e940",
+      "zh": "916812b4e940",
+      "ru": "916812b4e940",
+      "fr": "916812b4e940",
+      "es": "916812b4e940"
+    }
+  },
+  "separate-reinvestment": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "4dc4a57182f2",
+      "zh": "4dc4a57182f2",
+      "fr": "4dc4a57182f2",
+      "es": "4dc4a57182f2",
+      "ru": "4dc4a57182f2"
+    }
+  },
+  "match-cash-flows": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "ca58b3ffe58d",
+      "zh": "ca58b3ffe58d",
+      "fr": "ca58b3ffe58d",
+      "es": "ca58b3ffe58d",
+      "ru": "ca58b3ffe58d"
+    }
+  },
+  "test-reversibility": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "bd1cdc6bcebc",
+      "zh": "bd1cdc6bcebc",
+      "fr": "bd1cdc6bcebc",
+      "es": "bd1cdc6bcebc",
+      "ru": "bd1cdc6bcebc"
+    }
+  },
+  "choose-a-viable-audience": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "a93ca6cc1476",
+      "zh": "a93ca6cc1476",
+      "ru": "a93ca6cc1476",
+      "fr": "a93ca6cc1476",
+      "es": "a93ca6cc1476"
+    }
+  },
+  "identify-real-alternatives": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "fb561785512e",
+      "zh": "fb561785512e",
+      "ru": "fb561785512e",
+      "fr": "fb561785512e",
+      "es": "fb561785512e"
+    }
+  },
+  "onboard-users-manually": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "cefae2f53d11",
+      "zh": "cefae2f53d11",
+      "ru": "cefae2f53d11",
+      "fr": "cefae2f53d11",
+      "es": "cefae2f53d11"
+    }
+  },
+  "compare-income-distributions": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "c1439622fa95",
+      "zh": "c1439622fa95",
+      "ru": "c1439622fa95",
+      "fr": "c1439622fa95",
+      "es": "c1439622fa95"
+    }
+  },
+  "check-before-after-evidence": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "487ff8075e84",
+      "zh": "487ff8075e84",
+      "ru": "487ff8075e84",
+      "fr": "487ff8075e84",
+      "es": "487ff8075e84"
+    }
+  },
+  "distinguish-detection-outcomes": {
+    "updated": "2026-12-21",
+    "from": {
+      "vi": "afd2e9d3ee1a",
+      "zh": "afd2e9d3ee1a",
+      "ru": "afd2e9d3ee1a",
+      "fr": "afd2e9d3ee1a",
+      "es": "afd2e9d3ee1a"
+    }
   }
 }

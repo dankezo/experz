@@ -5,6 +5,10 @@ import facts from "../data/facts.json";
 import { Volume2 } from "lucide-react";
 const label = {
   vi: "Khám phá một điều bất ngờ",
+  fil: "Magpakita ng trivia",
+  th: "ดูเกร็ดน่ารู้",
+  ja: "意外な豆知識を見る",
+  ko: "흥미로운 사실 보기",
   en: "Show a surprising fact",
   zh: "看看趣闻",
   fr: "Découvrir une anecdote",
@@ -114,7 +118,7 @@ export function SkyBot({ base, lang }: { base: string; lang: Lang }) {
           ) : (
             <b lang="en">Wow!</b>
           )}{" "}
-          <a href={"#person/" + fact.person + "/8"}>
+          <a lang={lang} href={"#person/" + fact.person + "/8"}>
             {fact[lang]} <span aria-hidden="true">↗</span>
           </a>
         </div>

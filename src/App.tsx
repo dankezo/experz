@@ -63,6 +63,14 @@ import {
   Wrench,
   Bot,
   Cpu,
+  ShieldCheck,
+  Atom,
+  KeyRound,
+  ChartNoAxesCombined,
+  BriefcaseBusiness,
+  Megaphone,
+  HeartPulse,
+  Stethoscope,
   Share2,
   Rss,
   BookMarked,
@@ -70,6 +78,7 @@ import {
 } from "lucide-react";
 import {
   locales,
+  localePath,
   strings,
   accent,
   type Person,
@@ -77,6 +86,7 @@ import {
   type Lang,
   type Link,
 } from "./ui";
+import { fieldName, fieldTerms } from "./fields";
 import { submit } from "./send";
 
 import { Ticker, CopyAgent, News, Story, words, type Activity } from "./News";
@@ -146,8 +156,32 @@ const styleFor = (id: string) =>
 const uniq = <T,>(items: T[]) => [...new Set(items)];
 const nav = ["discover", "techniques", "news", "saved"];
 const icons = [Compass, Layers3, Flame, Bookmark];
-const topics = ["AI Agents", "Deep Learning", "Engineering"];
-const topicIcons = [LayoutGrid, Bot, BrainCircuit, Wrench];
+const topics = [
+  "AI Agents",
+  "Finance",
+  "Cybersecurity",
+  "Business",
+  "Medicine",
+  "Marketing",
+  "Quantum Computing",
+  "Cryptography",
+  "Public Health",
+  "Deep Learning",
+  "Engineering",
+];
+const topicIcons = [
+  Bot,
+  ChartNoAxesCombined,
+  ShieldCheck,
+  BriefcaseBusiness,
+  Stethoscope,
+  Megaphone,
+  Atom,
+  KeyRound,
+  HeartPulse,
+  BrainCircuit,
+  Wrench,
+];
 const external = { target: "_blank", rel: "noreferrer noopener" };
 export default function App({ experts, cards, lang, base, items }: Props) {
   const t = strings(lang),
@@ -156,6 +190,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     sortNames = [t.featured, t.byName, t.newest],
     levels = [t.easy, t.medium, t.advanced];
   const [route, setRoute] = useState("discover");
+  // The server sends the discovery form before the browser restores the route.
+  // Only accept input once the initial filter reset and React handlers are ready.
+  const [ready, setReady] = useState(false);
   const [query, setQuery] = useState("");
   const [topic, filter] = useState("");
   const [sort, order] = useState(0);
@@ -232,6 +269,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       }
     };
     go();
+    setReady(true);
     addEventListener("hashchange", go);
     addEventListener("keydown", key);
     return () => {
@@ -298,7 +336,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <h2>{p.name}</h2>
                 <p>{p.role}</p>
                 <div className="stat">
-                  <span className="tag">{p.topics[0]}</span>
+                  <span className="tag">{fieldName(p.topics[0], lang)}</span>
                   <span>
                     <BookOpen size={14} />
                     {libraryCount(p.id, items, cards)}
@@ -333,6 +371,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         : page === "read"
           ? 2
           : nav.indexOf(page);
+  const fields = uniq([...topics, ...experts.map((p) => p.topics[0])]);
   const toolbar = (
     <div className="view">
       <label>
@@ -340,6 +379,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {sortNames[sort]}
         <ChevronDown size={14} />
         <select
+          disabled={!ready}
           aria-label={t.featured}
           value={sort}
           onChange={(e) => order(+e.target.value)}
@@ -372,6 +412,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       <Search size={21} />
       <input
         ref={search}
+        disabled={!ready}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder={page === "person" ? t.search : t.query}
@@ -404,7 +445,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         author(c).name,
         c.title,
         c.summary,
-        c.topic,
+        ...fieldTerms(c.topic),
         c.id,
         ...c.tools.map((l) => l.label),
         ...c.steps,
@@ -443,7 +484,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       (match(query, [
         p.name,
         p.role,
-        ...p.topics,
+        ...p.topics.flatMap(fieldTerms),
         ...(p.life?.events.map((e) => e.title) ?? []),
       ]) ||
         filtered.some((c) => c.person === p.id) ||
@@ -452,7 +493,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   );
   if (sort === 0 && query.trim()) {
     const direct = (p: Person) =>
-      Number(match(query, [p.name, p.role, ...p.topics]));
+      Number(match(query, [p.name, p.role, ...p.topics.flatMap(fieldTerms)]));
     plist.sort((a, b) => direct(b) - direct(a));
   }
   if (sort === 1) plist.sort((a, b) => byName(a.name, b.name));
@@ -481,12 +522,12 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               <div>
                 <small>
                   {page === "person" ? levels[c.level - 1] : author(c).name}{" "}
-                  <i /> {c.topic}
+                  <i /> {fieldName(c.topic, lang)}
                 </small>
                 <h3>
                   {done.includes(c.id) && <CheckCircle2 size={15} />} {c.title}
                 </h3>
-                <p>{c.summary}</p>
+                <p lang={c.locale}>{c.summary}</p>
               </div>
               <span className="level">
                 <Level n={c.level} />
@@ -517,14 +558,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   ) {
     return (
       <select
+        disabled={!ready}
         aria-label={title}
         value={value}
         onChange={(e) => action(e.target.value)}
       >
-        <option value="">{title}</option>
+        <option value="">{page === "discover" ? t.all : title}</option>
         {values.map((v) => (
           <option key={v} value={v}>
-            {isLevel ? levels[Number(v) - 1] : v}
+            {isLevel
+              ? levels[Number(v) - 1]
+              : title === t.topic
+                ? fieldName(v, lang)
+                : v}
           </option>
         ))}
       </select>
@@ -597,17 +643,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         <h3>{t.steps}</h3>
         <ol>
           {c.steps.map((s, i) => (
-            <li key={i}>{s}</li>
+            <li lang={c.locale} key={i}>
+              {s}
+            </li>
           ))}
         </ol>
         <h3>{t.limits}</h3>
-        <p>{c.limit}</p>
+        <p lang={c.locale}>{c.limit}</p>
         <div className="exercise">
           <h3>
             <SquareDashedMousePointer size={18} />
             {t.exercise}
           </h3>
-          {c.exercise}
+          <span lang={c.locale}>{c.exercise}</span>
         </div>
         {links(c.tools)}
         <h3>{t.sources}</h3>
@@ -617,10 +665,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     return (
       <div className="content" style={styleFor(c.person)}>
         <small>
-          {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
-          {t.single}
+          {author(c).name} <i /> {fieldName(c.topic, lang)} <i />{" "}
+          {levels[c.level - 1]} <i /> {t.single}
+          {c.locale !== lang && " · " + c.locale.toUpperCase()}
         </small>
-        <h1>{c.title}</h1>
+        <h1 lang={c.locale}>{c.title}</h1>
         {comparing ? (
           <>
             <Sprite
@@ -631,7 +680,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               path={"lessons/" + c.id + ".svg"}
               alt=""
             />
-            <p>{c.summary}</p>
+            <p lang={c.locale}>{c.summary}</p>
             <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
             {practice}
           </>
@@ -660,7 +709,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                       </span>
                       <ArrowRight size={16} />
                     </a>
-                    <Guide item={related} />
+                    <Guide item={related} lang={lang} />
                   </>
                 )}
               </section>
@@ -679,7 +728,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
       feed = items.filter((a) => a.person === p.id);
-    const names = ["Learn", "Posts", depth(lang)[0], eventLabels[lang][0]];
+    const names = [
+      ...(lang === "fil"
+        ? ["Aral", "Post"]
+        : lang === "th"
+          ? ["เรียนรู้", "โพสต์"]
+          : lang === "ja"
+            ? ["学び", "投稿"]
+            : lang === "ko"
+              ? ["학습", "게시물"]
+              : ["Learn", "Posts"]),
+      depth(lang)[0],
+      eventLabels[lang][0],
+    ];
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
@@ -693,14 +754,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <span className="scan" aria-hidden="true" />
               </div>
               <div>
-                <small>{p.topics.join(" / ")}</small>
+                <small>
+                  {p.topics.map((key) => fieldName(key, lang)).join(" / ")}
+                </small>
                 <h1>
                   {p.name} {bookmark(p.id)}
                 </h1>
                 <b>{p.role}</b>
               </div>
               <div className="profileIntro">
-                <p>{p.bio}</p>
+                <p lang={p.bioLang}>
+                  {p.bioLang !== lang && <span>EN · </span>}
+                  {p.bio}
+                </p>
 
                 <div className="bioLinks">
                   <CopyAgent lang={lang} base={base} person={p} lessons={all} />
@@ -806,12 +872,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             {lang.toUpperCase()}
             <ChevronDown size={14} />
             <select
-              aria-label="Language"
+              disabled={!ready}
+              aria-label={locales[lang]}
               value={lang}
               onChange={(e) => {
-                let l = e.target.value;
+                const l = e.target.value as Lang;
                 location.assign(
-                  base + (l === "vi" ? "" : l + "/") + location.hash,
+                  base + localePath(l) + location.search + location.hash,
                 );
               }}
             >
@@ -894,7 +961,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         >
           <div className="wrap">
             <h1>
-              {t.verb} <em>{t.experts}</em>
+              {t.verb}
+              {lang === "th" || lang === "zh" || lang === "ja" ? "" : " "}
+              <em>{t.experts}</em>
               <span className="sparkle" aria-hidden="true">
                 ✦
               </span>
@@ -938,24 +1007,36 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               viewKey={JSON.stringify([grid, sort, query, topic])}
               filters={
                 <>
+                  <div className="fieldPicker">
+                    <label>
+                      <LayoutGrid size={16} />
+                      <span>{topic ? fieldName(topic, lang) : t.all}</span>
+                      <small>{plist.length}</small>
+                      <ChevronDown size={14} />
+                      {selection(t.topic, fields, topic, filter)}
+                    </label>
+                    {topic && (
+                      <button
+                        type="button"
+                        aria-label={t.clear}
+                        onClick={() => filter("")}
+                      >
+                        <X size={16} />
+                      </button>
+                    )}
+                  </div>
                   <div className="pills">
-                    {[
-                      "",
-                      ...topics,
-                      ...uniq(experts.map((p) => p.topics[0])).filter(
-                        (a) => !topics.includes(a),
-                      ),
-                    ].map((x, i) => {
+                    {fields.map((x, i) => {
                       const Icon = topicIcons[i] || Cpu;
                       return (
                         <button
                           key={x}
+                          aria-pressed={topic === x}
                           className={topic === x ? "selected" : ""}
-                          onClick={() => filter(x)}
+                          onClick={() => filter(topic === x ? "" : x)}
                         >
                           <Icon size={16} />
-                          {x || t.all}
-                          {i === 0 && <small>{experts.length}</small>}
+                          {fieldName(x, lang)}
                         </button>
                       );
                     })}
@@ -972,6 +1053,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                   <ArchiveMatches
                     key={query + ":" + topic}
                     results={archiveHits}
+                    query={query}
+                    match={match}
                     lang={lang}
                     experts={experts}
                   />
@@ -1118,6 +1201,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             <ArchiveReader
               key={original.id}
               entry={original}
+              base={base}
               offset={route.split("/")[2]}
               p={experts.find((p) => p.id === original.person)!}
               lang={lang}

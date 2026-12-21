@@ -27,6 +27,7 @@ import {
 } from "lucide-react";
 import {
   clock,
+  contentLanguage,
   strings,
   accent,
   type Person,
@@ -93,6 +94,110 @@ const wording = {
     "Toàn bộ",
     "Chọn nội dung bên dưới để sao chép",
     "Mở hồ sơ",
+  ],
+  fil: [
+    "Mga post",
+    "Mga pahayag",
+    "Mga video",
+    "Pinakabago",
+    "Kopyahin para sa agent",
+    "Nakopya",
+    "Puntos sa Hacker News",
+    "Panonood sa YouTube",
+    "puntos",
+    "panonood",
+    "Buksan ang sanggunian",
+    "Gamitin ang paraan",
+    "Walang petsa",
+    "Paano niraranggo",
+    "Magkahiwalay ang ranggo ng mga piling sanggunian ayon sa pinakamataas na puntos sa Hacker News at dami ng panonood sa YouTube. Nasa tabi ng bilang ang petsa ng pagsukat.",
+    "Magsimula rito",
+    "Kaugnay na aral",
+    "Walang sukat para sa panahong ito.",
+    "Gamitin ang mga paraang ito sa aking gawain. Tukuyin ang eksaktong sipi, ipaliwanag ang mga limitasyon at sabihin kapag kulang ang ebidensiya. Huwag magpanggap na ikaw ang may-akda.",
+    "90 araw",
+    "1 taon",
+    "Lahat ng panahon",
+    "Piliin ang teksto para kopyahin",
+    "Profile",
+  ],
+  th: [
+    "โพสต์",
+    "คำกล่าว",
+    "วิดีโอ",
+    "ใหม่ล่าสุด",
+    "คัดลอกให้เอเจนต์",
+    "คัดลอกแล้ว",
+    "คะแนน Hacker News",
+    "ยอดดู YouTube",
+    "คะแนน",
+    "ครั้ง",
+    "เปิดแหล่งข้อมูล",
+    "นำวิธีนี้ไปใช้",
+    "ไม่ระบุวันที่",
+    "วิธีจัดอันดับ",
+    "จัดอันดับแหล่งข้อมูลที่คัดมาแยกตามคะแนนสูงสุดของโพสต์ใน Hacker News หรือยอดดูใน YouTube วันที่เก็บข้อมูลแสดงข้างตัวเลข",
+    "เริ่มที่นี่",
+    "บทเรียนที่เกี่ยวข้อง",
+    "ยังไม่มีข้อมูลสถิติในช่วงนี้",
+    "ใช้วิธีต่อไปนี้กับงานของฉัน อ้างอิงข้อความให้ตรงจุด อธิบายข้อจำกัดและแจ้งเมื่อหลักฐานไม่เพียงพอ ห้ามสวมบทบาทเป็นผู้เขียน",
+    "90 วัน",
+    "1 ปี",
+    "ทั้งหมด",
+    "เลือกข้อความนี้เพื่อคัดลอก",
+    "โปรไฟล์",
+  ],
+  ja: [
+    "投稿",
+    "発言",
+    "動画",
+    "新着順",
+    "エージェント用にコピー",
+    "コピー済み",
+    "Hacker News の得点",
+    "YouTube の再生数",
+    "ポイント",
+    "回再生",
+    "出典を開く",
+    "この方法を試す",
+    "日付不明",
+    "ランキングについて",
+    "選んだ資料を Hacker News の最高得点と YouTube の再生数で別々に順位付けしています。計測日は各数値の横に表示されます。",
+    "ここから始める",
+    "関連する学び",
+    "この期間の計測データはありません。",
+    "以下の方法を私の課題に当てはめてください。該当箇所を正確に示し、限界を説明し、根拠が不足している場合はそう伝えてください。著者になりすまさないでください。",
+    "90日間",
+    "1年間",
+    "全期間",
+    "選択してコピー",
+    "プロフィール",
+  ],
+  ko: [
+    "게시물",
+    "발언",
+    "동영상",
+    "최신순",
+    "에이전트용 복사",
+    "복사 완료",
+    "Hacker News 점수",
+    "YouTube 조회수",
+    "점",
+    "회",
+    "출처 열기",
+    "이 방법 적용하기",
+    "날짜 미상",
+    "순위 산정 방법",
+    "선별한 자료를 Hacker News 게시물의 최고 점수와 YouTube 조회수로 나눠 순위를 매깁니다. 수치 옆에 집계일이 표시됩니다.",
+    "여기서 시작",
+    "관련 학습",
+    "이 기간에는 집계된 항목이 없습니다.",
+    "다음 방법을 내 작업에 적용하세요. 정확한 출처와 해당 구간을 인용하고 한계를 설명하세요. 근거가 부족하면 그렇게 말하세요. 저자를 사칭하지 마세요.",
+    "90일",
+    "1년",
+    "전체 기간",
+    "이 문구를 선택해 복사",
+    "프로필",
   ],
   en: [
     "Posts",
@@ -286,6 +391,7 @@ export function CopyAgent({
   card,
   activity,
   chapter,
+  original,
   lessons = [],
   compact = false,
 }: {
@@ -295,6 +401,7 @@ export function CopyAgent({
   card?: Lesson;
   activity?: Activity;
   chapter?: Activity["study"]["chapters"][number];
+  original?: { title: string; lines: string[]; route: string };
   lessons?: Lesson[];
   compact?: boolean;
 }) {
@@ -310,14 +417,16 @@ export function CopyAgent({
           ? "https://dankezo.github.io/experz/"
           : new URL(base, location.origin),
       ).href;
+    const packLang = contentLanguage(lang);
     const pack = card
-      ? "techniques/" + card.id + "." + lang + ".md"
-      : "people/" + person.id + "/context." + lang + ".md";
+      ? "techniques/" + card.id + "." + packLang + ".md"
+      : "people/" + person.id + "/context." + packLang + ".md";
     const lines = [
       w.prompt,
-      "EXPERZ · " + person.name + " · " + lang.toUpperCase(),
+      "EXPERZ · " + person.name + " · " + packLang.toUpperCase(),
       t.disclaimer,
     ];
+    if (original) lines.push(...original.lines, link(original.route));
     if (activity)
       lines.push(
         activity.title +
@@ -358,7 +467,7 @@ export function CopyAgent({
         t.limits + " — " + card.limit,
         card.source.url + " · " + card.source.locator,
       );
-    else if (!activity)
+    else if (!activity && !original)
       lines.push(
         person.bio,
         link("people/" + person.id + "/profile.json"),
@@ -380,18 +489,17 @@ export function CopyAgent({
             c.source.locator,
         ),
       );
-    lines.push(
-      link(
-        activity?.lesson
-          ? "techniques/" + activity.lesson + "." + lang + ".md"
-          : pack,
-      ),
-    );
-    lines.push(
-      link("people/" + person.id + "/activity.json"),
-      link("people/" + person.id + "/profile.json"),
-      link("llms.txt"),
-    );
+    if (!original)
+      lines.push(
+        link(
+          activity?.lesson
+            ? "techniques/" + activity.lesson + "." + packLang + ".md"
+            : pack,
+        ),
+        link("people/" + person.id + "/activity.json"),
+        link("people/" + person.id + "/profile.json"),
+        link("llms.txt"),
+      );
     const text = lines.join("\n");
     try {
       await navigator.clipboard.writeText(text);
@@ -411,7 +519,9 @@ export function CopyAgent({
         }
         onClick={copy}
         aria-label={
-          label + " · " + (card?.title || activity?.title || person.name)
+          label +
+          " · " +
+          (card?.title || activity?.title || original?.title || person.name)
         }
         title={label}
       >
@@ -450,6 +560,10 @@ const icon = { post: Newspaper, talk: Quote, video: Play };
 const depthLabel = (lang: Lang, n: number) =>
   ({
     vi: "Ghi chú theo mốc",
+    fil: "Tala sa bawat bahagi",
+    th: "บันทึกตามเวลา",
+    ja: "時間別メモ",
+    ko: "구간별 노트",
     en: "Chapter notes",
     fr: "Notes",
     es: "Notas por capítulo",
@@ -532,7 +646,10 @@ export function Story({
           </h3>
           <ChevronRight size={16} />
         </a>
-        <p>{item.note}</p>
+        <p lang={contentLanguage(lang)}>
+          {lang !== contentLanguage(lang) && <span>EN · </span>}
+          {item.note}
+        </p>
         {(!profile || stat || item.study.chapters.length > 0) && (
           <div className="origin">
             {stat && (

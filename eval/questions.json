@@ -70,5 +70,17 @@
   {"lang":"fr","id":"categorize-deps","query":"Comment organiser les paquets pnpm par usage ?"},
   {"lang":"vi","id":"trace-first-mismatch","query":"Đổi tên đã lưu nhưng tải lại lại thấy tên cũ"},
   {"lang":"vi","id":"compare-execution-plans","query":"So sánh hai lịch chạy khi chia việc cho hai GPU"},
-  {"lang":"vi","id":null,"query":"Độ ẩm lý tưởng để bảo quản hạt cà phê là bao nhiêu?"}
+  {"lang":"vi","id":null,"query":"Độ ẩm lý tưởng để bảo quản hạt cà phê là bao nhiêu?"},
+  {"lang":"en","id":"measure-security-outcomes","query":"How can I tell whether a security warning reduces errors?"},
+  {"lang":"vi","id":"compare-quantum-workloads","query":"So sánh qubit và độ sâu mạch lượng tử"},
+  {"lang":"en","id":"separate-migration-evidence","query":"What evidence supports a post-quantum migration for signed updates?"},
+  {"lang":"vi","id":"separate-reinvestment","query":"Warren Buffett và vốn tái đầu tư tại See’s"},
+  {"lang":"en","id":"match-cash-flows","query":"Which discount rate should I use for equity cash flows?"},
+  {"lang":"vi","id":"test-reversibility","query":"Quyết định nào có thể đảo ngược theo Bezos?"},
+  {"lang":"en","id":"choose-a-viable-audience","query":"How small can a viable audience be?"},
+  {"lang":"vi","id":"identify-real-alternatives","query":"Khách hàng cân nhắc phương án thay thế nào?"},
+  {"lang":"en","id":"onboard-users-manually","query":"How does Paul Graham help the first users manually?"},
+  {"lang":"en","id":"compare-income-distributions","query":"How does Hans Rosling compare income distributions?"},
+  {"lang":"vi","id":"check-before-after-evidence","query":"Atul Gawande đánh giá bảng kiểm trước và sau như thế nào?"},
+  {"lang":"en","id":"distinguish-detection-outcomes","query":"Does more detection mean better patient outcomes?"}
 ]

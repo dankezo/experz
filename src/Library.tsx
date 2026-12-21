@@ -13,8 +13,8 @@ import {
   BookOpen,
 } from "lucide-react";
 import type { Lang, Person, Lesson, Link } from "./ui";
-import { strings, clock } from "./ui";
-import { words, Story, type Activity } from "./News";
+import { strings, clock, localePath } from "./ui";
+import { words, Story, CopyAgent, type Activity } from "./News";
 import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
 import notes from "../data/transcript-notes.json";
@@ -26,8 +26,49 @@ import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
 export const archive = library;
 const videoMarkers = (id: string) => markers[id as keyof typeof markers] ?? [];
+const passagesFor = (id: string) => notes[id as keyof typeof notes] ?? [];
+type Passage = ReturnType<typeof passagesFor>[number];
+type Match = (query: string, fields: string[]) => boolean;
+type Hit = { time: number; title: string; lang: string };
+function passageTerms(p: Passage) {
+  return [
+    p.title,
+    p.context,
+    p.application,
+    p.en.title,
+    p.en.context,
+    p.en.application,
+    p.en.keywords,
+  ];
+}
+function localizedPassage(p: Passage, lang: Lang) {
+  const { title, context, application } = lang === "vi" ? p : p.en;
+  return {
+    title,
+    context,
+    application,
+    time: p.time,
+    lang: lang === "vi" ? "vi" : "en",
+  };
+}
+function passageHits(
+  id: string,
+  query: string,
+  match: Match,
+  lang: Lang,
+): Hit[] {
+  return query.trim()
+    ? passagesFor(id)
+        .filter((p) => match(query, passageTerms(p)))
+        .map((p) => localizedPassage(p, lang))
+    : [];
+}
 const chapterLabel = {
   vi: "Mốc từ kênh đăng",
+  fil: "Mga bahagi mula sa channel",
+  th: "หัวข้อจากผู้เผยแพร่",
+  ja: "配信元のチャプター",
+  ko: "게시자가 지정한 구간",
   en: "Publisher chapters",
   ru: "Главы от канала",
   zh: "发布频道的章节",
@@ -36,6 +77,10 @@ const chapterLabel = {
 };
 const jumpLabel = {
   vi: "Có mốc video",
+  fil: "May marka ng oras",
+  th: "มีเวลาอ้างอิง",
+  ja: "タイムスタンプ付き",
+  ko: "타임스탬프 포함",
   en: "With timestamps",
   ru: "С таймкодами",
   zh: "有时间标记",
@@ -50,6 +95,31 @@ const videoLabels = {
     "Kênh đăng",
     "Xem tiếp",
     "Mở trên YouTube",
+  ],
+  fil: [
+    "Panayam",
+    "Dokumentaryo",
+    "Mula sa simula",
+    "Inilathala ng",
+    "Isunod",
+    "Buksan sa YouTube",
+  ],
+  th: ["สัมภาษณ์", "สารคดีบุคคล", "เริ่มตั้งแต่ต้น", "เผยแพร่โดย", "ดูต่อ", "เปิดใน YouTube"],
+  ja: [
+    "インタビュー",
+    "人物紹介",
+    "最初から",
+    "配信元",
+    "次の動画",
+    "YouTube で開く",
+  ],
+  ko: [
+    "인터뷰",
+    "인물 소개",
+    "처음부터",
+    "게시자",
+    "다음 영상",
+    "YouTube에서 열기",
   ],
   en: [
     "Interview",
@@ -157,6 +227,10 @@ function VideoListRow({
 }
 const briefs = {
   vi: ["Tóm tắt", "Theo mô tả nguồn", "Gợi ý từ tiêu đề"],
+  fil: ["Buod", "Mula sa paglalarawan", "Paksa ayon sa pamagat"],
+  th: ["สรุป", "จากคำอธิบาย", "หัวข้อจากชื่อเรื่อง"],
+  ja: ["要約", "概要欄より", "タイトルから見たテーマ"],
+  ko: ["요약", "설명에서 발췌", "제목으로 본 주제"],
   en: ["Summary", "From the description", "Topic from the title"],
   fr: ["Résumé", "D’après la description", "Sujet selon le titre"],
   es: ["Resumen", "Según la descripción", "Tema según el título"],
@@ -170,6 +244,7 @@ export const archiveTerms = (a: (typeof library)[number]) => [
   a.brief.short,
   a.brief.detail,
   ...videoMarkers(a.id).map((m) => m.title),
+  ...passagesFor(a.id).flatMap(passageTerms),
 ];
 
 const labels = {
@@ -183,6 +258,50 @@ const labels = {
     "Chương trình",
     "Xem thêm",
     "Các bài học từ nguồn này",
+  ],
+  fil: [
+    "Lahat",
+    "Paparating",
+    "Mga orihinal na sanggunian",
+    "May tala",
+    "Wala pang tala",
+    "Mga slide",
+    "Iskedyul",
+    "Magpakita pa",
+    "Mga aral mula rito",
+  ],
+  th: [
+    "ทั้งหมด",
+    "เร็ว ๆ นี้",
+    "สื่อต้นฉบับ",
+    "มีบันทึก",
+    "ยังไม่มีบันทึก",
+    "สไลด์",
+    "กำหนดการ",
+    "ดูเพิ่ม",
+    "บทเรียนจากแหล่งนี้",
+  ],
+  ja: [
+    "すべて",
+    "開催予定",
+    "原資料",
+    "メモあり",
+    "メモなし",
+    "スライド",
+    "日程",
+    "もっと見る",
+    "この資料から学べること",
+  ],
+  ko: [
+    "전체",
+    "예정",
+    "원본 자료",
+    "노트 있음",
+    "아직 노트 없음",
+    "슬라이드",
+    "일정",
+    "더 보기",
+    "이 자료에서 배울 점",
   ],
   en: [
     "All",
@@ -282,11 +401,13 @@ export function ProfileLinks({ list, lang }: { list: Link[]; lang: Lang }) {
 }
 export function ArchiveReader({
   entry,
+  base,
   p,
   lang,
   offset,
 }: {
   entry: (typeof library)[number];
+  base: string;
   offset?: string;
   p: Person;
   lang: Lang;
@@ -295,7 +416,7 @@ export function ArchiveReader({
   const info = entry.recording,
     labelsVideo = videoLabels[lang];
   const chapters = videoMarkers(entry.id);
-  const passages = notes[entry.id as keyof typeof notes] ?? [];
+  const passages = passagesFor(entry.id).map((p) => localizedPassage(p, lang));
   const seek =
     offset &&
     [
@@ -307,8 +428,59 @@ export function ArchiveReader({
       ? Number(offset)
       : undefined;
   const route = "#original/" + entry.id + "/";
-  const link = new URL(entry.url);
-  if (seek !== undefined && video) link.searchParams.set("t", seek + "s");
+  const sourceAt = (time?: number) => {
+    const url = new URL(entry.url);
+    if (time !== undefined && video) url.searchParams.set("t", time + "s");
+    return url.href;
+  };
+  const selected =
+    seek === undefined ? passages[0] : passages.find((p) => p.time === seek);
+  const chapter = chapters.find((ch) => ch.time === seek);
+  const vi = lang === "vi";
+  const basis =
+    entry.brief.basis === "text"
+      ? 0
+      : entry.brief.basis === "description"
+        ? 1
+        : 2;
+  const noteLabel = vi ? "Ghi chú Experz · VI" : "Experz notes · EN";
+  const original = {
+    title: entry.title,
+    route:
+      localePath(lang) +
+      "#original/" +
+      entry.id +
+      (seek === undefined ? "" : "/" + seek),
+    lines: [
+      [entry.title, info?.channel, entry.date].filter(Boolean).join(" · "),
+      sourceAt(seek),
+      ...(seek === undefined
+        ? []
+        : [clock(seek) + (chapter ? " · " + chapter.title + " · VI" : "")]),
+      ...(selected
+        ? [
+            ...(seek === undefined
+              ? [clock(selected.time) + " · " + sourceAt(selected.time)]
+              : []),
+            noteLabel +
+              (vi
+                ? " · Diễn giải, không phải trích dẫn."
+                : " · Editorial interpretation, not a quotation."),
+            selected.title,
+            selected.context,
+            (vi ? "Ví dụ của Experz — " : "Experz example — ") +
+              selected.application,
+          ]
+        : [
+            vi
+              ? "Tóm tắt Experz · VI · Chỉ dùng để tra cứu. Kiểm tra nguồn gốc trước khi trích dẫn hay quy lời cho nhân vật."
+              : "Experz brief · VI · For discovery only. Check the original before quoting or attributing claims.",
+            vi ? briefs.vi[basis] : "Based on the source " + entry.brief.basis,
+            entry.brief.short,
+            entry.brief.detail,
+          ]),
+    ],
+  };
   const next = library
     .filter((a) => a.person === p.id && a.kind === "video" && a.id !== entry.id)
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
@@ -342,6 +514,14 @@ export function ArchiveReader({
           <ArrowLeft size={17} />
           {p.name}
         </a>
+        <CopyAgent
+          key={seek ?? "overview"}
+          lang={lang}
+          base={base}
+          person={p}
+          original={original}
+          compact
+        />
       </div>
       <div className="studyGrid">
         <section>
@@ -357,25 +537,29 @@ export function ArchiveReader({
             </div>
           )}
           <Speech id={entry.id} lang={lang} />
-          <div className="briefBox">
-            <div className="briefMeta">
-              <span className="briefTag" lang="vi">
-                {entry.brief.tag}
-              </span>
-              {
-                briefs[lang][
-                  entry.brief.basis === "text"
-                    ? 0
-                    : entry.brief.basis === "description"
-                      ? 1
-                      : 2
-                ]
-              }{" "}
-              · VI
+          {selected && !vi ? (
+            <div className="briefBox" lang="en">
+              <a className="briefMeta" href={route + selected.time}>
+                <Play size={14} />
+                {clock(selected.time)} · {noteLabel}
+              </a>
+              <p>
+                <b>{selected.title}</b>
+              </p>
+              <p>{selected.context}</p>
             </div>
-            <p lang="vi">{entry.brief.short}</p>
-            <p lang="vi">{entry.brief.detail}</p>
-          </div>
+          ) : (
+            <div className="briefBox">
+              <div className="briefMeta">
+                <span className="briefTag" lang="vi">
+                  {entry.brief.tag}
+                </span>
+                {briefs[lang][basis]} · VI
+              </div>
+              <p lang="vi">{entry.brief.short}</p>
+              <p lang="vi">{entry.brief.detail}</p>
+            </div>
+          )}
           {video ? (
             <>
               {!info?.external && (
@@ -407,7 +591,7 @@ export function ArchiveReader({
                     )}
                   </>
                 )}
-                <a href={link.href} target="_blank" rel="noreferrer">
+                <a href={sourceAt(seek)} target="_blank" rel="noreferrer">
                   {labelsVideo[5]} <ArrowUpRight size={15} />
                 </a>
               </div>
@@ -440,13 +624,20 @@ export function ArchiveReader({
             />
           )}
           {passages.map((passage) => (
-            <section className="speechNote" lang="vi" key={passage.time}>
-              <a href={route + passage.time}>
+            <section
+              className="speechNote"
+              lang={passage.lang}
+              key={passage.time}
+            >
+              <a
+                href={route + passage.time}
+                aria-current={passage.time === seek ? "true" : undefined}
+              >
                 <Play size={14} />
-                {clock(passage.time)} · Ghi chú Experz · VI
+                {clock(passage.time)} · {noteLabel}
               </a>
               <h2>{passage.title}</h2>
-              <p>{passage.context}</p>
+              {(vi || selected !== passage) && <p>{passage.context}</p>}
               <p>{passage.application}</p>
             </section>
           ))}
@@ -530,10 +721,12 @@ function ArchiveRow({
   a,
   lang,
   author,
+  hit,
 }: {
   a: Original;
   lang: Lang;
   author?: string;
+  hit?: Hit;
 }) {
   const vid = videoFrom(a.url),
     kind = formatOf(a),
@@ -549,7 +742,10 @@ function ArchiveRow({
   const Icon =
     kind === "slides" ? Presentation : kind === "video" ? Play : FileText;
   return (
-    <a className="archiveRow" href={"#original/" + a.id}>
+    <a
+      className="archiveRow"
+      href={"#original/" + a.id + (hit ? "/" + hit.time : "")}
+    >
       {vid ? (
         <Thumbnail
           video={vid.id}
@@ -565,18 +761,18 @@ function ArchiveRow({
       )}
       <span>
         <small className="briefMeta">
-          <span className="briefTag" lang="vi">
-            {a.brief.tag}
+          <span className="briefTag" lang={hit?.lang === "en" ? lang : "vi"}>
+            {hit?.lang === "en" ? labels[lang][3] : a.brief.tag}
           </span>
           {author && author + " · "}
           {kindLabel} · {a.recording?.channel && a.recording.channel + " · "}
           {a.date || new URL(a.url).hostname}
-          {a.brief.basis === "title" && " · " + briefs[lang][2]}
-          {lang !== "vi" ? " · VI" : ""}
+          {!hit && a.brief.basis === "title" && " · " + briefs[lang][2]}
+          {lang !== "vi" ? " · " + (hit?.lang || "vi").toUpperCase() : ""}
         </small>
         <strong lang="en">{a.title}</strong>
-        <span className="briefLine" lang="vi">
-          {a.brief.short}
+        <span className="briefLine" lang={hit?.lang || "vi"}>
+          {hit ? clock(hit.time) + " · " + hit.title : a.brief.short}
         </span>
       </span>
       <ChevronRight size={17} />
@@ -585,10 +781,14 @@ function ArchiveRow({
 }
 export function ArchiveMatches({
   results,
+  query,
+  match,
   lang,
   experts,
 }: {
   results: Original[];
+  query: string;
+  match: Match;
   lang: Lang;
   experts: Person[];
 }) {
@@ -605,6 +805,7 @@ export function ArchiveMatches({
           a={a}
           lang={lang}
           author={experts.find((p) => p.id === a.person)?.name}
+          hit={passageHits(a.id, query, match, lang)[0]}
         />
       ))}
       {results.length > limit && (
@@ -636,7 +837,7 @@ export function Library({
   base: string;
   query: string;
   search: ReactNode;
-  match: (q: string, fields: string[]) => boolean;
+  match: Match;
   rows: (c: Lesson[]) => ReactNode;
   tab: string;
   empty: ReactNode;
@@ -779,20 +980,20 @@ export function Library({
     });
   }
   for (const a of collection) {
-    const passages = notes[a.id as keyof typeof notes] ?? [];
-    if (
-      !match(query, [
-        ...archiveTerms(a),
-        a.url,
-        ...passages.flatMap((p) => [p.title, p.context, p.application]),
-      ])
-    )
-      continue;
+    const passages = passagesFor(a.id);
+    if (!match(query, [...archiveTerms(a), a.url])) continue;
     const kind = formatOf(a);
     const chapters = videoMarkers(a.id);
-    const hits = query.trim()
-      ? chapters.filter((ch) => match(query, [ch.title]))
-      : [];
+    const timedCount = new Set([...chapters, ...passages].map((c) => c.time))
+      .size;
+    const hits = passageHits(a.id, query, match, lang);
+    if (query.trim()) {
+      for (const ch of chapters) {
+        if (match(query, [ch.title]) && !hits.some((h) => h.time === ch.time))
+          hits.push({ ...ch, lang: "vi" });
+      }
+      hits.sort((a, b) => a.time - b.time);
+    }
     results.push({
       id: a.id,
       date: a.date || "",
@@ -801,7 +1002,7 @@ export function Library({
         ...(passages.length ? ["notes"] : []),
         ...(hasTranscript(a.id) ? ["transcript"] : []),
         ...(a.recording?.clip ? ["clip"] : [kind]),
-        ...(chapters.length ? ["timed"] : []),
+        ...(timedCount ? ["timed"] : []),
         ...(a.kind === "video" &&
         !a.recording?.clip &&
         a.recording?.role !== "subject"
@@ -812,7 +1013,7 @@ export function Library({
         a.kind === "video" ? (
           <VideoListRow
             href={"#original/" + a.id + (hits.length ? "/" + hits[0].time : "")}
-            count={chapters.length}
+            count={timedCount}
             video={videoFrom(a.url)?.id}
             title={a.title}
             channel={a.recording?.channel}
@@ -828,7 +1029,7 @@ export function Library({
         ) : undefined,
       entry: (
         <>
-          <ArchiveRow a={a} lang={lang} />
+          <ArchiveRow a={a} lang={lang} hit={hits[0]} />
           {hits.length > 0 && (
             <div className="bound">
               {hits.map((ch) => (
@@ -928,6 +1129,17 @@ export function Library({
 
 export const eventLabels = {
   vi: ["Sự kiện", "Đã diễn ra", "Đăng", "Chưa rõ ngày", "Có video", "Tất cả"],
+  fil: [
+    "Ganap",
+    "Mga nakaraang paglahok",
+    "Inilathala",
+    "Di-tiyak ang petsa",
+    "May video",
+    "Lahat",
+  ],
+  th: ["กิจกรรม", "กิจกรรมที่ผ่านมา", "เผยแพร่", "ไม่ทราบวันที่", "มีวิดีโอ", "ทั้งหมด"],
+  ja: ["イベント", "過去の登壇", "公開日", "日付不明", "動画あり", "すべて"],
+  ko: ["행사", "지난 행사", "게시일", "날짜 미상", "동영상 있음", "전체"],
   en: [
     "Events",
     "Past appearances",

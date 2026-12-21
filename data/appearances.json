@@ -775,5 +775,154 @@
     "date": "2012-06-14",
     "place": "Otaniemi",
     "evidence": "https://www.youtube.com/watch?v=MShbP3OpASA"
+  },
+  "schneier-mirage": {
+    "title": "TEDxPSU",
+    "date": "2010-10",
+    "place": "Penn State",
+    "evidence": "https://www.ted.com/talks/bruce_schneier_the_security_mirage"
+  },
+  "preskill-quics": {
+    "title": "Workshop on Noisy Intermediate-Scale Quantum Technologies",
+    "date": "2019-06-06",
+    "place": "University of Maryland",
+    "evidence": "https://www.youtube.com/watch?v=TlQABw_gCF4"
+  },
+  "preskill-q2b": {
+    "title": "Q2B",
+    "date": "2017",
+    "evidence": "https://www.youtube.com/watch?v=h4nUyF9cSaw"
+  },
+  "moody-ottawa": {
+    "title": "ETSI/IQC Quantum Safe Cryptography Conference",
+    "date": "2026-06",
+    "place": "Carleton University, Ottawa",
+    "evidence": "https://www.etsi.org/events/2592-etsi-iqc-qsc-conference-2026/"
+  },
+  "moody-project": {
+    "title": "The NIST Post-Quantum Cryptography Project",
+    "date": "2026-01-28",
+    "evidence": "https://csrc.nist.gov/Presentations/2026/mpts2026-3b1"
+  },
+  "buffett-florida": {
+    "title": "University of Florida · MBA Q&A",
+    "date": "1998-10-15",
+    "place": "Florida",
+    "evidence": "https://www.youtube.com/watch?v=7Z6x-Ov1smU"
+  },
+  "buffett-columbia": {
+    "title": "Columbia University · Buffett & Gates",
+    "date": "2017",
+    "place": "New York",
+    "evidence": "https://www.youtube.com/watch?v=RCU5crgxC_4"
+  },
+  "buffett-2025-agm": {
+    "title": "Berkshire Hathaway · Annual Meeting",
+    "date": "2025-05-03",
+    "place": "Omaha",
+    "evidence": "https://www.youtube.com/watch?v=or0rgxnkOfE"
+  },
+  "damodaran-mba": {
+    "title": "NYU Stern · Valuation MBA, Session 1",
+    "date": "2024",
+    "place": "NYU Stern",
+    "evidence": "https://www.youtube.com/watch?v=93d5tm9muJw"
+  },
+  "bezos-princeton": {
+    "title": "Princeton University · Baccalaureate",
+    "date": "2010-05-30",
+    "place": "Princeton",
+    "evidence": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+  },
+  "bezos-washington": {
+    "title": "The Economic Club of Washington, D.C.",
+    "date": "2018-09",
+    "place": "Washington, D.C.",
+    "evidence": "https://www.youtube.com/watch?v=zN1PyNwjHpc"
+  },
+  "godin-ted-ideas": {
+    "title": "TED2003",
+    "date": "2003",
+    "place": null,
+    "evidence": "https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread"
+  },
+  "godin-ted-tribes": {
+    "title": "TED · The tribes we lead",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=uQGYr9bnktw"
+  },
+  "godin-reinvention": {
+    "title": "The Reinvention Summit",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=2t1cy8YG0FM"
+  },
+  "godin-505": {
+    "title": "The 505 Podcast",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=SbHDPJNYHek"
+  },
+  "dunford-traction": {
+    "title": "Traction Conf",
+    "date": "2019",
+    "place": "Vancouver",
+    "evidence": "https://www.youtube.com/watch?v=ZLi5q7Ln1jE"
+  },
+  "dunford-lenny-positioning": {
+    "title": "Lenny’s Podcast · Product positioning",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=hdjlCLb9Hl8"
+  },
+  "dunford-lenny-sales": {
+    "title": "Lenny’s Podcast · Sales Pitch",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=-VqmFI9vY7w"
+  },
+  "graham-school": {
+    "title": "Startup School",
+    "date": "2008",
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=q7K0vRUKXKc"
+  },
+  "graham-before": {
+    "title": "How to Start a Startup · Lecture 3",
+    "date": "2014",
+    "place": "Stanford",
+    "evidence": "https://www.paulgraham.com/before.html"
+  },
+  "graham-vivian": {
+    "title": "Y Combinator · Vivian Shen",
+    "date": null,
+    "place": "Mountain View",
+    "evidence": "https://www.youtube.com/watch?v=5bxp78i96S8"
+  },
+  "rosling-ted-data": {
+    "title": "TED2006",
+    "date": "2006-02",
+    "evidence": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen"
+  },
+  "rosling-washing": {
+    "title": "TEDWomen 2010",
+    "date": "2010-12",
+    "evidence": "https://www.ted.com/talks/hans_rosling_the_magic_washing_machine"
+  },
+  "gawande-heal": {
+    "title": "TED2012",
+    "date": "2012-03",
+    "evidence": "https://www.ted.com/talks/atul_gawande_how_do_we_heal_medicine"
+  },
+  "gawande-coach": {
+    "title": "TED2017",
+    "date": "2017-04",
+    "evidence": "https://www.ted.com/talks/atul_gawande_want_to_get_great_at_something_get_a_coach"
+  },
+  "topol-wireless": {
+    "title": "TEDMED 2009",
+    "date": "2009-10",
+    "evidence": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
   }
 }

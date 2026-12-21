@@ -18,6 +18,54 @@ const copy = {
     "Dịch trang",
     "Không tải được bài tại đây.",
   ],
+  fil: [
+    "Orihinal",
+    "Salin",
+    "Buksan ang sanggunian",
+    "Mga tala",
+    "Naglo-load…",
+    "Basahin ang buong teksto sa orihinal na site.",
+    "Isalin sa device",
+    "Salin ng makina",
+    "Isalin ang pahina",
+    "Hindi mabuksan ang sanggunian.",
+  ],
+  th: [
+    "ต้นฉบับ",
+    "คำแปล",
+    "เปิดแหล่งข้อมูล",
+    "บันทึก",
+    "กำลังโหลด…",
+    "อ่านฉบับเต็มที่เว็บไซต์ต้นทาง",
+    "แปลบนอุปกรณ์",
+    "แปลโดยเครื่อง",
+    "แปลหน้าเว็บ",
+    "เปิดแหล่งข้อมูลนี้ไม่ได้",
+  ],
+  ja: [
+    "原文",
+    "翻訳",
+    "出典を開く",
+    "メモ",
+    "読み込み中…",
+    "全文は出典サイトでご覧ください。",
+    "端末で翻訳",
+    "機械翻訳",
+    "ページを翻訳",
+    "出典を読み込めませんでした。",
+  ],
+  ko: [
+    "원문",
+    "번역",
+    "출처 열기",
+    "노트",
+    "불러오는 중…",
+    "출처 사이트에서 전문을 읽어 보세요.",
+    "기기에서 번역",
+    "기계 번역",
+    "페이지 번역",
+    "출처를 불러올 수 없습니다.",
+  ],
   en: [
     "Original",
     "Translation",
@@ -183,6 +231,10 @@ export function SourceReader({
     }
   }
   const locale = {
+    fil: null,
+    th: null,
+    ja: "ja-JP",
+    ko: "ko-KR",
     en: "en",
     vi: "vi-VN",
     zh: "zh-Hans",
@@ -190,14 +242,13 @@ export function SourceReader({
     es: "es-ES",
     fr: "fr-FR",
   }[lang];
-  const official = url.startsWith(
-    "https://openai.com/index/harness-engineering/",
-  )
-    ? "https://openai.com/" + locale + "/index/harness-engineering/"
-    : null;
+  const official =
+    locale && url.startsWith("https://openai.com/index/harness-engineering/")
+      ? "https://openai.com/" + locale + "/index/harness-engineering/"
+      : null;
   const translation =
     "https://translate.google.com/translate?sl=en&tl=" +
-    (lang === "zh" ? "zh-CN" : lang) +
+    (lang === "zh" ? "zh-CN" : lang === "fil" ? "tl" : lang) +
     "&u=" +
     encodeURIComponent(url);
   const isTranslation = translated && !!edition?.text;

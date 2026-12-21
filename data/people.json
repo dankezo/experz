@@ -31,7 +31,11 @@
       "zh": "在参观星舰基地时，马斯克讲解了工程师如何在生产线自动化之前逐项审视需求。",
       "ru": "Во время экскурсии по Starbase Маск объяснил, как проверять требования до автоматизации производства.",
       "fr": "Lors d’une visite de Starbase, Musk a expliqué comment réexaminer les exigences avant d’automatiser la production.",
-      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción."
+      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción.",
+      "fil": "Sa paglilibot sa Starbase, ipinaliwanag ni Musk kung paano sinusuri ng mga inhinyero ang pangangailangan ng bawat hakbang bago gawing awtomatiko ang linya ng produksyon.",
+      "th": "ระหว่างพาชม Starbase มัสก์อธิบายวิธีที่วิศวกรตั้งคำถามกับข้อกำหนดก่อนเปลี่ยนสายการผลิตเป็นระบบอัตโนมัติ",
+      "ja": "マスクはスターベースの案内中、製造ラインの自動化に先立ち、技術者が要件をどう問い直すかを説明しました。",
+      "ko": "머스크는 스타베이스를 안내하며 생산 라인을 자동화하기 전에 엔지니어가 요구 사항을 검토하는 방법을 설명했습니다."
     }
   },
   {
@@ -66,7 +70,11 @@
       "zh": "Grok Bot 工程师。她分享了如何给多个智能体分工，以及如何判断新技能是否有效。",
       "ru": "Инженер Grok Bot. Тан рассказывает, как распределяет задачи между агентами и проверяет пользу новых навыков.",
       "fr": "Ingénieure sur Grok Bot, Tan explique comment elle répartit le travail entre agents et évalue l’utilité d’une compétence.",
-      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil."
+      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil.",
+      "fil": "Inhinyero sa Grok Bot si Tan. Ikinukuwento niya kung paano siya nag-aatas ng trabaho sa mga agent at sumusubok kung nakatutulong ang bagong skill.",
+      "th": "วิศวกรทีม Grok Bot เธอเล่าวิธีมอบหมายงานให้เอเจนต์และทดสอบว่าสกิลใหม่ช่วยให้งานดีขึ้นจริงหรือไม่",
+      "ja": "Grok Bot のエンジニア。エージェントへの作業の任せ方や、新しいスキルの効果を確かめる方法を紹介しています。",
+      "ko": "Grok Bot 엔지니어로, 에이전트에 작업을 맡기고 새 스킬이 도움이 되는지 검증하는 방법을 소개합니다."
     }
   },
   {
@@ -101,7 +109,11 @@
       "zh": "人工智能研究者和教育者。他教你用少量样本和简单的手算发现训练错误。",
       "ru": "Исследователь и преподаватель в области ИИ. Карпаты показывает, как найти ошибки обучения на нескольких примерах с помощью простого расчёта.",
       "fr": "Chercheur et enseignant en IA, Karpathy montre comment repérer les erreurs d’entraînement avec quelques exemples et un calcul à la main.",
-      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano."
+      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano.",
+      "fil": "Mananaliksik at guro sa AI si Karpathy. Ipinapakita niya kung paano matutukoy ang bug sa pagsasanay gamit ang ilang halimbawa at pagkukuwenta sa kamay.",
+      "th": "นักวิจัยและผู้สอนด้าน AI สอนวิธีหาบั๊กในการฝึกโมเดลด้วยตัวอย่างไม่กี่ชุดและการคำนวณด้วยมือ",
+      "ja": "AI 研究者・教育者。少数の例と手計算でモデルの学習中に起きるバグを見つける方法を教えています。",
+      "ko": "AI 연구자이자 교육자로, 몇 가지 예제와 손계산을 활용해 모델 학습 과정의 버그를 찾는 방법을 가르칩니다."
     }
   },
   {
@@ -136,7 +148,11 @@
       "zh": "Google Cloud 工程师。他曾在 OpenAI 整理代码、文档与测试，让 Codex 能自行检查改动。",
       "ru": "Инженер Google Cloud. В OpenAI он организовал код, документацию и тесты так, чтобы Codex сам проверял изменения.",
       "fr": "Ingénieur chez Google Cloud. Chez OpenAI, il a organisé le code, la documentation et les tests pour que Codex vérifie ses modifications.",
-      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
+      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios.",
+      "fil": "Inhinyero sa Google Cloud. Sa OpenAI, inayos niya ang code, dokumentasyon at mga test para masuri ng Codex ang sarili nitong mga pagbabago.",
+      "th": "วิศวกร Google Cloud เมื่อครั้งอยู่ที่ OpenAI เขาจัดระเบียบโค้ด เอกสาร และชุดทดสอบเพื่อให้ Codex ตรวจงานที่แก้ไขเองได้",
+      "ja": "Google Cloud のエンジニア。OpenAI では Codex が自分の変更を検証できるようにコード、文書、テストを整理しました。",
+      "ko": "Google Cloud 엔지니어입니다. OpenAI에서 Codex가 변경 사항을 스스로 검증할 수 있도록 코드와 문서, 테스트를 정리했습니다."
     }
   },
   {
@@ -167,7 +183,11 @@
       "zh": "Claude Code 的创建者。他分享了自己和团队如何规划改动、并行运行会话并验证结果。",
       "ru": "Создатель Claude Code. Черни рассказывает, как он и его коллеги планируют изменения, ведут параллельные сеансы и проверяют результаты.",
       "fr": "Créateur de Claude Code, Cherny présente les méthodes de son équipe pour planifier les modifications, mener plusieurs sessions et vérifier les résultats.",
-      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados."
+      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados.",
+      "fil": "Lumikha ng Claude Code. Ibinabahagi ni Cherny kung paano nagpaplano ang team niya, nagpapatakbo ng sabay-sabay na session at nagsusuri ng resulta.",
+      "th": "ผู้สร้าง Claude Code เล่าวิธีที่เขาและทีมวางแผนแก้ไขโค้ด ทำงานหลายเซสชันพร้อมกัน และตรวจผลลัพธ์",
+      "ja": "Claude Code の開発者。チームで変更を計画し、複数のセッションを並行して実行し、結果を検証する方法を紹介しています。",
+      "ko": "Claude Code를 만든 개발자입니다. 팀에서 변경 사항을 계획하고 여러 세션을 병렬로 실행한 뒤 결과를 검증하는 방법을 공유합니다."
     }
   },
   {
@@ -202,7 +222,11 @@
       "zh": "Microsoft 联合创始人，关注个人计算与公益成效。",
       "ru": "Сооснователь Microsoft. Работает над оценкой результатов благотворительных программ.",
       "fr": "Cofondateur de Microsoft, il étudie aussi les effets des programmes philanthropiques.",
-      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos."
+      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos.",
+      "fil": "Kapwa tagapagtatag ng Microsoft. Kabilang sa gawain niya ang personal computing at pagsukat ng epekto ng mga proyektong pangkawanggawa.",
+      "th": "ผู้ร่วมก่อตั้ง Microsoft งานของเขาครอบคลุมทั้งคอมพิวเตอร์ส่วนบุคคลและการวัดผลของโครงการการกุศล",
+      "ja": "Microsoft 共同創業者。パーソナルコンピューティングから慈善活動の効果測定まで幅広く取り組んでいます。",
+      "ko": "Microsoft 공동 창업자입니다. 개인용 컴퓨터부터 자선 사업의 성과 측정까지 여러 분야에서 활동합니다."
     }
   },
   {
@@ -237,7 +261,11 @@
       "zh": "Facebook 联合创始人，在 Meta 推进社交平台、混合现实和 Llama。",
       "ru": "Сооснователь Facebook. В Meta развивает соцсети, смешанную реальность и Llama.",
       "fr": "Cofondateur de Facebook, il développe les réseaux sociaux, la réalité mixte et Llama chez Meta.",
-      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta."
+      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta.",
+      "fil": "Kapwa tagapagtatag ng Facebook. Sa Meta, nakatuon siya sa mga social platform, mixed reality at mga teknolohiyang nakapaligid sa Llama.",
+      "th": "ผู้ร่วมก่อตั้ง Facebook ทำงานด้านแพลตฟอร์มสังคมออนไลน์ ความเป็นจริงผสม และระบบนิเวศ Llama ที่ Meta",
+      "ja": "Facebook 共同創業者。Meta でソーシャルプラットフォーム、複合現実、Llama のエコシステムに携わっています。",
+      "ko": "Facebook 공동 창업자로, Meta에서 소셜 플랫폼과 혼합 현실, Llama 생태계를 다룹니다."
     }
   },
   {
@@ -268,7 +296,11 @@
       "zh": "Scale AI 联合创始人，关注训练数据、评估和 Meta 的 AI 系统。",
       "ru": "Сооснователь Scale AI, занимается обучающими данными, оценкой и системами ИИ в Meta.",
       "fr": "Cofondateur de Scale AI, il travaille sur les données, les évaluations et les systèmes IA chez Meta.",
-      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta."
+      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta.",
+      "fil": "Kapwa tagapagtatag ng Scale AI. Gumagawa siya sa Meta sa larangan ng datos para sa pagsasanay, pagsusuri at mga sistemang AI.",
+      "th": "ผู้ร่วมก่อตั้ง Scale AI ทำงานด้านข้อมูลฝึกโมเดล การประเมินผล และระบบ AI ที่ Meta",
+      "ja": "Scale AI 共同創業者。Meta で学習データ、評価、AI システムに取り組んでいます。",
+      "ko": "Scale AI 공동 창업자로, Meta에서 학습 데이터와 평가, AI 시스템을 다룹니다."
     }
   },
   {
@@ -303,7 +335,11 @@
       "zh": "ProcTHOR、Objaverse 和 Molmo 的共同作者，研究视觉、模拟环境和多模态数据。",
       "ru": "Соавтор ProcTHOR, Objaverse и Molmo. Изучает зрение и мультимодальные данные.",
       "fr": "Coauteur de ProcTHOR, Objaverse et Molmo, il étudie la vision et les données multimodales.",
-      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales."
+      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales.",
+      "fil": "Kasamang may-akda ng ProcTHOR, Objaverse at Molmo. Pinag-aaralan niya ang computer vision, mga simulasyon at datos mula sa iba’t ibang uri ng media para sa pagsasanay.",
+      "th": "ผู้ร่วมเขียนงานวิจัย ProcTHOR, Objaverse และ Molmo ศึกษาการมองเห็นของคอมพิวเตอร์ สภาพแวดล้อมจำลอง และข้อมูลฝึกหลายรูปแบบ",
+      "ja": "ProcTHOR、Objaverse、Molmo の共著者。コンピュータービジョン、シミュレーション環境、マルチモーダル学習データを研究しています。",
+      "ko": "ProcTHOR, Objaverse, Molmo의 공동 저자입니다. 컴퓨터 비전과 시뮬레이션 환경, 멀티모달 학습 데이터를 연구합니다."
     }
   },
   {
@@ -338,7 +374,11 @@
       "zh": "Tweet Hunter 和 Taplio 联合创始人，分享小团队获客经验。",
       "ru": "Сооснователь Tweet Hunter и Taplio. Пишет о привлечении клиентов в небольших командах.",
       "fr": "Cofondateur de Tweet Hunter et Taplio, il partage ses expériences de distribution en petite équipe.",
-      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños."
+      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños.",
+      "fil": "Kapwa tagapagtatag ng Tweet Hunter at Taplio. Nagsusulat siya tungkol sa pag-abot sa merkado, mga nagbabayad na customer at maliliit na team ng developer.",
+      "th": "ผู้ร่วมก่อตั้ง Tweet Hunter และ Taplio เขียนเรื่องการเข้าถึงตลาด ลูกค้าที่จ่ายเงิน และทีมซอฟต์แวร์ขนาดเล็ก",
+      "ja": "Tweet Hunter と Taplio の共同創業者。販路の開拓、有料顧客、小規模なソフトウェア開発チームについて書いています。",
+      "ko": "Tweet Hunter와 Taplio의 공동 창업자입니다. 제품 유통과 유료 고객, 소규모 소프트웨어 개발팀에 관해 글을 씁니다."
     }
   },
   {
@@ -373,7 +413,11 @@
       "zh": "Linux 和 Git 创始人，分享代码设计和内核维护经验。",
       "ru": "Создатель Linux и Git. Говорит о проектировании кода и сопровождении ядра.",
       "fr": "Créateur de Linux et de Git, il parle de conception du code et de maintenance du noyau.",
-      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo."
+      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo.",
+      "fil": "Lumikha ng Linux at Git. Tinatalakay niya ang disenyo ng code, distributed development at pagpapanatili ng kernel.",
+      "th": "ผู้สร้าง Linux และ Git บรรยายเรื่องการออกแบบโค้ด การพัฒนาแบบกระจาย และการดูแลเคอร์เนล",
+      "ja": "Linux と Git の開発者。講演ではコードの設計、分散開発、カーネルの保守を取り上げています。",
+      "ko": "Linux와 Git을 만들었습니다. 강연에서 코드 설계와 분산 개발, 커널 유지보수를 다룹니다."
     }
   },
   {
@@ -408,7 +452,11 @@
       "zh": "万维网发明者，关注持久标识符、关联数据与数据控制权。",
       "ru": "Изобретатель Всемирной паутины. Пишет о постоянных адресах и связанных данных.",
       "fr": "Inventeur du Web, il étudie les adresses durables et les données liées.",
-      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados."
+      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados.",
+      "fil": "Imbentor ng World Wide Web. Nagsusulat siya tungkol sa mga permanenteng identifier, linked data at pagkontrol sa sariling datos.",
+      "th": "ผู้คิดค้นเวิลด์ไวด์เว็บ เขียนเรื่องตัวระบุถาวร ข้อมูลเชื่อมโยง และการควบคุมข้อมูลส่วนบุคคล",
+      "ja": "World Wide Web の発明者。永続識別子、リンクトデータ、個人データを自分で管理する権利について書いています。",
+      "ko": "월드 와이드 웹을 발명했습니다. 영구 식별자와 연결 데이터, 개인 데이터 통제권에 관해 글을 씁니다."
     }
   },
   {
@@ -456,7 +504,11 @@
       "zh": "Quartz 作者，用 Markdown 笔记生成网站。在 Replit 参与编程智能体基础设施建设，记录了智能体编辑文件后的处理过程。",
       "ru": "Автор Quartz, генератора сайтов из заметок Markdown. В Replit работал над инфраструктурой агентов и описал, как обрабатываются правки кода.",
       "fr": "Créateur de Quartz, qui transforme des notes Markdown en sites web. Chez Replit, il a travaillé sur les outils des agents de programmation et décrit le traitement de leurs modifications.",
-      "es": "Creador de Quartz, que convierte notas Markdown en sitios web. En Replit trabajó en la infraestructura de agentes de programación y explicó cómo se procesan sus cambios."
+      "es": "Creador de Quartz, que convierte notas Markdown en sitios web. En Replit trabajó en la infraestructura de agentes de programación y explicó cómo se procesan sus cambios.",
+      "fil": "Gumawa si Zhao ng Quartz para gawing website ang mga tala sa Markdown. Sa Replit, bumuo siya ng imprastraktura para sa coding agent at nagsulat tungkol sa bawat pagbabago sa code.",
+      "th": "ผู้สร้าง Quartz ที่เปลี่ยนบันทึก Markdown เป็นเว็บไซต์ เขาพัฒนาโครงสร้างพื้นฐานสำหรับเอเจนต์เขียนโค้ดที่ Replit และเขียนถึงสิ่งที่เกิดขึ้นหลังแก้โค้ดแต่ละครั้ง",
+      "ja": "Markdown のノートをウェブサイトに変える Quartz の開発者。Replit でコーディングエージェントの基盤を構築し、編集後の処理を解説しています。",
+      "ko": "Markdown 노트를 웹사이트로 바꾸는 Quartz를 만들었습니다. Replit에서 코딩 에이전트의 인프라를 구축하고 코드 수정 후 일어나는 일에 관해 썼습니다."
     }
   },
   {
@@ -512,7 +564,11 @@
       "zh": "Vue、Vite 和 Nuxt 核心团队成员。他开发了测试工具 Vitest 和演示代码变化的幻灯片工具 Slidev。",
       "ru": "Участник основных команд Vue, Vite и Nuxt. Создал Vitest для тестирования и Slidev для показа изменений кода в презентациях.",
       "fr": "Membre des équipes principales de Vue, Vite et Nuxt, il a créé Vitest pour les tests et Slidev pour présenter les changements de code.",
-      "es": "Miembro de los equipos principales de Vue, Vite y Nuxt. Creó Vitest para hacer pruebas y Slidev para mostrar cambios de código en presentaciones."
+      "es": "Miembro de los equipos principales de Vue, Vite y Nuxt. Creó Vitest para hacer pruebas y Slidev para mostrar cambios de código en presentaciones.",
+      "fil": "Miyembro ng pangunahing team ng Vue, Vite at Nuxt. Binuo ni Fu ang Vitest para sa pagsusuri ng code at ang Slidev para maipakita ang mga pagbabago sa code sa mga presentasyon.",
+      "th": "สมาชิกทีมหลักของ Vue, Vite และ Nuxt สร้าง Vitest สำหรับทดสอบโค้ด และ Slidev สำหรับแสดงการเปลี่ยนแปลงของโค้ดในงานนำเสนอ",
+      "ja": "Vue、Vite、Nuxt のコアメンバー。コードをテストする Vitest や、スライドでコードの変更を見せる Slidev を開発しました。",
+      "ko": "Vue, Vite, Nuxt의 핵심 팀원입니다. 코드 테스트 도구 Vitest와 슬라이드에서 코드 변경을 보여 주는 Slidev를 만들었습니다."
     }
   },
   {
@@ -531,7 +587,11 @@
       "zh": "Wizard Zines 和 Ruby 性能分析工具 rbspy 的作者。她用小实验讲解 Git、Linux 和调试。",
       "ru": "Создательница Wizard Zines и профилировщика Ruby rbspy. Объясняет Git, Linux и отладку на небольших опытах.",
       "fr": "Créatrice de Wizard Zines et du profileur Ruby rbspy. Elle explique Git, Linux et le débogage par de petites expériences.",
-      "es": "Creadora de Wizard Zines y del perfilador de Ruby rbspy. Explica Git, Linux y la depuración con pequeños experimentos."
+      "es": "Creadora de Wizard Zines y del perfilador de Ruby rbspy. Explica Git, Linux y la depuración con pequeños experimentos.",
+      "fil": "Lumikha ng Wizard Zines at ng Ruby profiler na rbspy. Sa maliliit na eksperimento, ipinapaliwanag ni Evans ang Git, Linux at pag-debug.",
+      "th": "ผู้สร้าง Wizard Zines และ rbspy เครื่องมือวิเคราะห์ประสิทธิภาพของ Ruby อธิบาย Git, Linux และการดีบักผ่านการทดลองเล็ก ๆ",
+      "ja": "Wizard Zines と Ruby プロファイラー rbspy の作者。小さな実験を通じて Git、Linux、デバッグを解説しています。",
+      "ko": "Wizard Zines와 Ruby 프로파일러 rbspy를 만들었습니다. 작은 실험을 통해 Git, Linux, 디버깅을 설명합니다."
     },
     "links": [
       {
@@ -575,7 +635,11 @@
       "zh": "又名 geohot，创办了 comma.ai 和 tiny corp。他撰文讨论 tinygrad、GPU 调度和软件复杂性。",
       "ru": "Основатель comma.ai и tiny corp, известный как geohot. Пишет о tinygrad, планировании вычислений на GPU и сложности ПО.",
       "fr": "Aussi connu sous le nom de geohot, il a fondé comma.ai et tiny corp. Il écrit sur tinygrad, l’ordonnancement sur GPU et la complexité du logiciel.",
-      "es": "Conocido como geohot, fundó comma.ai y tiny corp. Escribe sobre tinygrad, la planificación de tareas en GPU y la complejidad del software."
+      "es": "Conocido como geohot, fundó comma.ai y tiny corp. Escribe sobre tinygrad, la planificación de tareas en GPU y la complejidad del software.",
+      "fil": "Kilala rin bilang geohot. Itinatag niya ang comma.ai at tiny corp. Nagsusulat siya tungkol sa tinygrad, pag-iskedyul ng mga gawain sa GPU at pagiging kumplikado ng software.",
+      "th": "รู้จักกันในชื่อ geohot ผู้ก่อตั้ง comma.ai และ tiny corp เขียนเรื่อง tinygrad การจัดตารางงานบน GPU และความซับซ้อนของซอฟต์แวร์",
+      "ja": "geohot の名でも知られる comma.ai と tiny corp の創業者。tinygrad、GPU のスケジューリング、ソフトウェアの複雑さについて書いています。",
+      "ko": "geohot으로도 알려진 comma.ai와 tiny corp의 창업자입니다. tinygrad와 GPU 스케줄링, 소프트웨어 복잡성에 관해 글을 씁니다."
     },
     "links": [
       {
@@ -607,5 +671,491 @@
         "url": "https://x.com/realgeorgehotz"
       }
     ]
+  },
+  {
+    "id": "bruce-schneier",
+    "name": "Bruce Schneier",
+    "role": "Schneier on Security · Harvard",
+    "topics": [
+      "Cybersecurity",
+      "Risk"
+    ],
+    "bio": {
+      "en": "Security technologist and author of Beyond Fear. He examines how incentives and perceptions shape decisions about risk.",
+      "vi": "Tác giả Beyond Fear, nghiên cứu cách lợi ích và cảm giác an toàn chi phối quyết định bảo mật.",
+      "zh": "《Beyond Fear》作者，研究利益和安全感如何影响风险决策。",
+      "ru": "Эксперт по безопасности и автор Beyond Fear. Изучает, как стимулы и ощущение защищённости влияют на решения.",
+      "fr": "Auteur de Beyond Fear, il étudie le rôle des incitations et du sentiment de sécurité dans les choix face au risque.",
+      "es": "Autor de Beyond Fear. Estudia cómo los incentivos y la sensación de seguridad influyen en las decisiones sobre riesgos.",
+      "fil": "May-akda ng Beyond Fear. Sinusuri niya kung paano nakaaapekto ang pakiramdam ng kaligtasan sa mga pasiya.",
+      "th": "ผู้เขียน Beyond Fear ศึกษาว่าความรู้สึกปลอดภัยและแรงจูงใจมีผลต่อการตัดสินใจอย่างไร",
+      "ja": "『Beyond Fear』の著者。安心感や利害がリスク判断に及ぼす影響を研究する。",
+      "ko": "『Beyond Fear』의 저자. 이해관계와 안도감이 위험 판단에 미치는 영향을 연구한다."
+    },
+    "links": [
+      {
+        "label": "Bruce Schneier",
+        "url": "https://www.schneier.com/about/"
+      },
+      {
+        "label": "Blog",
+        "url": "https://www.schneier.com/"
+      },
+      {
+        "label": "Crypto-Gram",
+        "url": "https://www.schneier.com/crypto-gram/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/talks/bruce_schneier_the_security_mirage"
+      },
+      {
+        "label": "Essays",
+        "url": "https://www.schneier.com/essays/"
+      }
+    ]
+  },
+  {
+    "id": "john-preskill",
+    "name": "John Preskill",
+    "role": "Caltech · IQIM",
+    "topics": [
+      "Quantum Computing",
+      "Physics"
+    ],
+    "bio": {
+      "en": "Caltech physicist and founder of its Institute for Quantum Information. He introduced the term NISQ for an era of noisy quantum devices.",
+      "vi": "Nhà vật lý Caltech, sáng lập Viện Thông tin Lượng tử. Ông đặt tên NISQ cho giai đoạn máy tính lượng tử còn nhiều nhiễu.",
+      "zh": "加州理工学院物理学家、量子信息研究所创始人，提出了 NISQ 一词。",
+      "ru": "Физик Калтеха и основатель Института квантовой информации. Ввёл термин NISQ.",
+      "fr": "Physicien à Caltech et fondateur de son institut d’information quantique. Il a proposé le terme NISQ.",
+      "es": "Físico de Caltech y fundador de su Instituto de Información Cuántica. Acuñó el término NISQ.",
+      "fil": "Pisiko sa Caltech at nagtatag ng Institute for Quantum Information. Siya ang nagpakilala ng terminong NISQ.",
+      "th": "นักฟิสิกส์แห่งคาลเทค ผู้ก่อตั้งสถาบันสารสนเทศควอนตัมและผู้บัญญัติคำว่า NISQ",
+      "ja": "カリフォルニア工科大学の物理学者。量子情報研究所を設立し、NISQという用語を提唱した。",
+      "ko": "칼텍의 물리학자이자 양자정보연구소 설립자. NISQ라는 용어를 만들었다."
+    },
+    "links": [
+      {
+        "label": "Caltech",
+        "url": "https://preskill.caltech.edu/bio.html"
+      },
+      {
+        "label": "Quantum Frontiers",
+        "url": "https://quantumfrontiers.com/author/preskill/"
+      },
+      {
+        "label": "Lectures",
+        "url": "https://preskill.caltech.edu/ph229/"
+      },
+      {
+        "label": "IQIM",
+        "url": "https://iqim.caltech.edu/"
+      }
+    ]
+  },
+  {
+    "id": "dustin-moody",
+    "name": "Dustin Moody",
+    "role": "NIST · Cryptographic Technology Group",
+    "topics": [
+      "Cryptography",
+      "Post-quantum",
+      "Cybersecurity"
+    ],
+    "bio": {
+      "en": "NIST mathematician and coauthor of its transition guidance for post-quantum cryptography.",
+      "vi": "Nhà toán học của NIST, đồng tác giả hướng dẫn chuyển đổi sang mật mã hậu lượng tử.",
+      "zh": "美国国家标准与技术研究院数学家，后量子密码迁移指南合著者。",
+      "ru": "Математик NIST и соавтор рекомендаций по переходу на постквантовую криптографию.",
+      "fr": "Mathématicien au NIST et coauteur du guide de transition vers la cryptographie post-quantique.",
+      "es": "Matemático del NIST y coautor de sus pautas de transición a la criptografía poscuántica.",
+      "fil": "Matematikong taga-NIST at kasamang may-akda ng gabay sa paglipat sa post-quantum cryptography.",
+      "th": "นักคณิตศาสตร์ของ NIST และผู้ร่วมเขียนแนวทางเปลี่ยนผ่านสู่การเข้ารหัสหลังควอนตัม",
+      "ja": "米国NISTの数学者。耐量子計算機暗号への移行指針を共同執筆した。",
+      "ko": "미국 NIST 수학자이자 양자내성암호 전환 지침의 공동 저자."
+    },
+    "links": [
+      {
+        "label": "NIST",
+        "url": "https://www.nist.gov/people/dustin-moody"
+      },
+      {
+        "label": "NIST IR 8547",
+        "url": "https://csrc.nist.gov/pubs/ir/8547/final"
+      },
+      {
+        "label": "PQC",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+      },
+      {
+        "label": "Migration",
+        "url": "https://www.nccoe.nist.gov/projects/migration-post-quantum-cryptography"
+      }
+    ]
+  },
+  {
+    "id": "warren-buffett",
+    "name": "Warren Buffett",
+    "role": "Berkshire Hathaway",
+    "topics": [
+      "Finance",
+      "Capital allocation",
+      "Business"
+    ],
+    "links": [
+      {
+        "label": "Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/"
+      },
+      {
+        "label": "Letters to shareholders",
+        "url": "https://www.berkshirehathaway.com/letters/letters.html"
+      },
+      {
+        "label": "Buffett Archive",
+        "url": "https://buffett.cnbc.com/"
+      },
+      {
+        "label": "University of Nebraska",
+        "url": "https://news.unl.edu/article/buffett-to-provide-send-off-for-nebraska-s-december-graduates"
+      }
+    ],
+    "bio": {
+      "en": "Warren Buffett led Berkshire Hathaway. His shareholder letters examine how much cash growing businesses need to reinvest.",
+      "vi": "Warren Buffett từng điều hành Berkshire Hathaway. Qua thư cổ đông, ông phân tích số tiền doanh nghiệp cần giữ lại để tăng trưởng.",
+      "zh": "沃伦·巴菲特曾掌管伯克希尔·哈撒韦。他在股东信中分析企业为了增长需要再投入多少资金。",
+      "ru": "Уоррен Баффетт руководил Berkshire Hathaway. В письмах акционерам он разбирал, сколько денег приходится вкладывать в рост бизнеса.",
+      "fr": "Warren Buffett a dirigé Berkshire Hathaway. Dans ses lettres aux actionnaires, il étudiait les besoins de réinvestissement des entreprises en croissance.",
+      "es": "Warren Buffett dirigió Berkshire Hathaway. Sus cartas a los accionistas explican cuánto debe reinvertir una empresa para crecer.",
+      "fil": "Pinamunuan ni Warren Buffett ang Berkshire Hathaway. Ipinaliliwanag sa kanyang mga liham sa mga shareholder kung magkano ang kailangang muling ipuhunan upang lumago.",
+      "th": "วอร์เรน บัฟเฟตต์ เคยบริหาร Berkshire Hathaway จดหมายถึงผู้ถือหุ้นของเขาอธิบายว่าแต่ละธุรกิจต้องลงทุนซ้ำเท่าใดจึงจะเติบโต",
+      "ja": "バークシャー・ハサウェイを率いたウォーレン・バフェットは、株主への手紙で事業の成長に必要な再投資額を分析した。",
+      "ko": "버크셔 해서웨이를 이끈 워런 버핏은 주주 서한에서 기업이 성장에 얼마나 재투자해야 하는지 분석했다."
+    }
+  },
+  {
+    "id": "aswath-damodaran",
+    "name": "Aswath Damodaran",
+    "role": "NYU Stern",
+    "topics": [
+      "Finance",
+      "Valuation",
+      "Corporate finance"
+    ],
+    "links": [
+      {
+        "label": "NYU Stern",
+        "url": "https://www.stern.nyu.edu/faculty/bio/aswath-damodaran"
+      },
+      {
+        "label": "Damodaran Online",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home1.htm"
+      },
+      {
+        "label": "Musings on Markets",
+        "url": "https://aswathdamodaran.blogspot.com/"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCLvnJL8htRR1T9cbSccaoVw"
+      }
+    ],
+    "bio": {
+      "en": "Aswath Damodaran teaches valuation and corporate finance at NYU Stern. He publishes the spreadsheets and data behind his models.",
+      "vi": "Aswath Damodaran dạy định giá và tài chính doanh nghiệp ở NYU Stern. Ông chia sẻ cả dữ liệu lẫn bảng tính cho người học kiểm tra mô hình.",
+      "zh": "阿斯沃斯·达莫达兰在纽约大学斯特恩商学院教授估值与公司金融，并公开模型所用的数据和电子表格。",
+      "ru": "Асват Дамодаран преподаёт оценку бизнеса и корпоративные финансы в NYU Stern. Он публикует свои данные и расчётные таблицы.",
+      "fr": "Aswath Damodaran enseigne la valorisation et la finance d’entreprise à NYU Stern. Il publie les données et les feuilles de calcul de ses modèles.",
+      "es": "Aswath Damodaran enseña valoración y finanzas corporativas en NYU Stern. Publica los datos y las hojas de cálculo de sus modelos.",
+      "fil": "Nagtuturo si Aswath Damodaran ng pagtataya ng halaga at pananalapi ng negosyo sa NYU Stern. Ibinabahagi niya ang datos at mga spreadsheet ng kanyang mga modelo.",
+      "th": "อัศวัต ดาโมดารัน สอนการประเมินมูลค่าและการเงินธุรกิจที่ NYU Stern เขาเผยแพร่ข้อมูลและตารางคำนวณที่ใช้ในแบบจำลองด้วย",
+      "ja": "アスワス・ダモダランはニューヨーク大学スターン校で企業価値評価と企業財務を教え、モデルのデータと計算シートを公開している。",
+      "ko": "애스워스 다모다란은 뉴욕대 스턴에서 가치평가와 기업재무를 가르치며 모형에 쓰는 데이터와 계산표를 공개한다."
+    }
+  },
+  {
+    "id": "jeff-bezos",
+    "name": "Jeff Bezos",
+    "role": "Amazon · Blue Origin",
+    "topics": [
+      "Business",
+      "Leadership",
+      "Operations"
+    ],
+    "links": [
+      {
+        "label": "Amazon",
+        "url": "https://www.aboutamazon.com/"
+      },
+      {
+        "label": "Blue Origin",
+        "url": "https://www.blueorigin.com/"
+      },
+      {
+        "label": "Princeton",
+        "url": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/JeffBezos"
+      }
+    ],
+    "bio": {
+      "en": "Jeff Bezos founded Amazon and Blue Origin. His shareholder letters explore customer needs, long-term bets and decisions teams can reverse.",
+      "vi": "Jeff Bezos sáng lập Amazon và Blue Origin. Qua thư cổ đông, ông phân tích nhu cầu khách hàng, đầu tư dài hạn và cách nhận ra quyết định có thể đảo ngược.",
+      "zh": "杰夫·贝索斯创办了亚马逊和蓝色起源。他在股东信中讨论客户需求、长期投入和可以撤回的决策。",
+      "ru": "Джефф Безос основал Amazon и Blue Origin. В письмах акционерам он разбирает запросы клиентов, долгосрочные проекты и обратимые решения.",
+      "fr": "Jeff Bezos a fondé Amazon et Blue Origin. Ses lettres aux actionnaires traitent des besoins des clients, des paris à long terme et des décisions réversibles.",
+      "es": "Jeff Bezos fundó Amazon y Blue Origin. Sus cartas a los accionistas exploran las necesidades del cliente, las apuestas a largo plazo y las decisiones reversibles.",
+      "fil": "Itinatag ni Jeff Bezos ang Amazon at Blue Origin. Tinatalakay niya sa kanyang mga liham ang pangangailangan ng mga mamimili, pangmatagalang plano at mga pasyang puwedeng bawiin.",
+      "th": "เจฟฟ์ เบโซส ก่อตั้ง Amazon และ Blue Origin ในจดหมายถึงผู้ถือหุ้น เขาพูดถึงความต้องการของลูกค้า การลงทุนระยะยาว และการตัดสินใจที่เปลี่ยนกลับได้",
+      "ja": "アマゾンとブルーオリジンを創業したジェフ・ベゾスは、株主への手紙で顧客の要望、長期投資、やり直せる意思決定を論じている。",
+      "ko": "아마존과 블루 오리진 창업자 제프 베이조스는 주주 서한에서 고객의 요구, 장기 투자, 되돌릴 수 있는 결정을 다뤘다."
+    }
+  },
+  {
+    "id": "seth-godin",
+    "name": "Seth Godin",
+    "role": "Permission Marketing · altMBA",
+    "topics": [
+      "Marketing",
+      "Strategy",
+      "Publishing"
+    ],
+    "links": [
+      {
+        "label": "Blog",
+        "url": "https://seths.blog/"
+      },
+      {
+        "label": "Bio",
+        "url": "https://seths.blog/about/"
+      },
+      {
+        "label": "Books",
+        "url": "https://www.sethgodin.com/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread"
+      }
+    ],
+    "bio": {
+      "en": "Author of Permission Marketing and founder of altMBA. Godin writes about earning attention and choosing an audience that will recommend your work.",
+      "vi": "Tác giả Permission Marketing, người sáng lập altMBA. Godin viết về cách giành được sự chú ý và chọn nhóm khách hàng sẵn lòng giới thiệu sản phẩm.",
+      "zh": "《许可营销》作者、altMBA 创始人。他研究如何赢得关注，找到愿意主动推荐产品的受众。",
+      "ru": "Автор Permission Marketing и основатель altMBA. Пишет о том, как заслужить внимание и найти аудиторию, которая посоветует ваш продукт другим.",
+      "fr": "Auteur de Permission Marketing et fondateur de l’altMBA, il étudie comment mériter l’attention et trouver un public prêt à recommander un produit.",
+      "es": "Autor de Permission Marketing y fundador de altMBA. Escribe sobre cómo ganarse la atención y encontrar un público que recomiende tu trabajo.",
+      "fil": "May-akda ng Permission Marketing at nagtatag ng altMBA. Isinusulat niya kung paano makuha ang atensyon ng mga taong magrerekomenda ng iyong produkto.",
+      "th": "ผู้เขียน Permission Marketing และผู้ก่อตั้ง altMBA เขาเขียนถึงการดึงดูดความสนใจและการเลือกกลุ่มลูกค้าที่พร้อมบอกต่อ",
+      "ja": "『Permission Marketing』の著者で、altMBAの創設者。信頼を得て、自ら製品を薦めてくれる顧客を見つける方法を論じる。",
+      "ko": "Permission Marketing의 저자이자 altMBA 설립자. 사람들의 관심을 얻고 제품을 추천해 줄 고객층을 찾는 법을 다룬다."
+    }
+  },
+  {
+    "id": "april-dunford",
+    "name": "April Dunford",
+    "role": "Obviously Awesome · Sales Pitch",
+    "topics": [
+      "Marketing",
+      "Positioning",
+      "B2B"
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.aprildunford.com/"
+      },
+      {
+        "label": "Books",
+        "url": "https://www.aprildunford.com/books"
+      },
+      {
+        "label": "Newsletter",
+        "url": "https://aprildunford.substack.com/"
+      },
+      {
+        "label": "Bio",
+        "url": "https://www.aprildunford.com/about"
+      }
+    ],
+    "bio": {
+      "en": "Author of Obviously Awesome and Sales Pitch. Dunford helps B2B teams explain why buyers should switch from the tools they use today.",
+      "vi": "Tác giả Obviously Awesome và Sales Pitch. Dunford giúp các nhóm bán cho doanh nghiệp giải thích vì sao khách nên đổi công cụ đang dùng.",
+      "zh": "《Obviously Awesome》和《Sales Pitch》作者，帮助企业销售团队向客户说明为何值得换掉现有工具。",
+      "ru": "Автор Obviously Awesome и Sales Pitch. Помогает командам B2B объяснить клиентам, зачем менять привычные инструменты.",
+      "fr": "Autrice de Obviously Awesome et de Sales Pitch, elle aide les équipes B2B à expliquer aux clients pourquoi changer leurs outils actuels.",
+      "es": "Autora de Obviously Awesome y Sales Pitch. Ayuda a equipos B2B a explicar por qué conviene cambiar las herramientas actuales.",
+      "fil": "May-akda ng Obviously Awesome at Sales Pitch. Tinutulungan niya ang mga B2B team na ipaliwanag kung bakit sulit palitan ang kasalukuyang gamit ng kliyente.",
+      "th": "ผู้เขียน Obviously Awesome และ Sales Pitch เธอช่วยทีม B2B อธิบายเหตุผลที่ลูกค้าควรเปลี่ยนเครื่องมือที่ใช้อยู่",
+      "ja": "『Obviously Awesome』と『Sales Pitch』の著者。法人向け製品の担当者が、顧客に今のツールから乗り換える価値を伝えるのを支援している。",
+      "ko": "Obviously Awesome과 Sales Pitch의 저자. B2B 기업이 고객에게 기존 도구를 바꿀 이유를 설명할 수 있도록 돕는다."
+    }
+  },
+  {
+    "id": "paul-graham",
+    "name": "Paul Graham",
+    "role": "Y Combinator · Viaweb",
+    "topics": [
+      "Business",
+      "Startups",
+      "Software"
+    ],
+    "links": [
+      {
+        "label": "Essays",
+        "url": "https://www.paulgraham.com/articles.html"
+      },
+      {
+        "label": "Bio",
+        "url": "https://www.paulgraham.com/bio.html"
+      },
+      {
+        "label": "Y Combinator",
+        "url": "https://www.ycombinator.com/blog/author/paul-graham/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/paulg"
+      }
+    ],
+    "bio": {
+      "en": "Programmer, essayist and co-founder of Viaweb and Y Combinator. Graham writes about finding startup ideas and working with the first users.",
+      "vi": "Lập trình viên, tác giả tiểu luận, đồng sáng lập Viaweb và Y Combinator. Graham viết về cách tìm ý tưởng khởi nghiệp và làm việc với những người dùng đầu tiên.",
+      "zh": "程序员、随笔作家，Viaweb 和 Y Combinator 联合创始人。文章讨论如何找到创业点子并与首批用户合作。",
+      "ru": "Программист, эссеист и сооснователь Viaweb и Y Combinator. Пишет о поиске идей для стартапа и работе с первыми пользователями.",
+      "fr": "Programmeur, essayiste et cofondateur de Viaweb et de Y Combinator. Il écrit sur la recherche d’idées et le travail avec les premiers utilisateurs.",
+      "es": "Programador, ensayista y cofundador de Viaweb y Y Combinator. Escribe sobre cómo encontrar ideas para empresas y trabajar con los primeros usuarios.",
+      "fil": "Programmer, manunulat at isa sa mga nagtatag ng Viaweb at Y Combinator. Isinusulat niya kung paano maghanap ng ideya para sa startup at makipagtulungan sa mga unang gumagamit.",
+      "th": "โปรแกรมเมอร์ นักเขียน และผู้ร่วมก่อตั้ง Viaweb กับ Y Combinator เขาเขียนเรื่องการหาแนวคิดเริ่มธุรกิจและทำงานกับผู้ใช้กลุ่มแรก",
+      "ja": "プログラマー、エッセイスト。ViawebとY Combinatorを共同創業し、起業のアイデア探しや最初の利用者との仕事について書いている。",
+      "ko": "프로그래머이자 에세이 작가로 Viaweb과 Y Combinator를 공동 창업했다. 창업 아이디어를 찾고 초기 사용자와 일하는 법을 쓴다."
+    }
+  },
+  {
+    "id": "hans-rosling",
+    "name": "Hans Rosling",
+    "role": "Gapminder · Karolinska Institutet",
+    "topics": [
+      "Public Health",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "links": [
+      {
+        "label": "Gapminder",
+        "url": "https://www.gapminder.org/"
+      },
+      {
+        "label": "Income Mountains",
+        "url": "https://www.gapminder.org/fw/income-mountains/"
+      },
+      {
+        "label": "World Health Chart",
+        "url": "https://www.gapminder.org/fw/world-health-chart/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen"
+      },
+      {
+        "label": "Karolinska Institutet",
+        "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+      }
+    ],
+    "bio": {
+      "en": "Swedish physician and Gapminder co-founder. His animated charts let viewers compare income and health across generations.",
+      "vi": "Bác sĩ Thụy Điển, đồng sáng lập Gapminder. Biểu đồ động của ông giúp so sánh thu nhập và sức khỏe qua nhiều thế hệ.",
+      "zh": "瑞典医生，Gapminder 联合创始人。他用动态图表比较几代人的收入与健康。",
+      "ru": "Шведский врач и сооснователь Gapminder. Его анимированные графики показывают, как менялись доходы и здоровье разных поколений.",
+      "fr": "Médecin suédois et cofondateur de Gapminder. Ses graphiques animés permettent de comparer revenus et santé sur plusieurs générations.",
+      "es": "Médico sueco y cofundador de Gapminder. Sus gráficos animados permiten comparar ingresos y salud entre generaciones.",
+      "fil": "Doktor na Suweko at isa sa mga nagtatag ng Gapminder. Ginamit niya ang mga gumagalaw na tsart upang ihambing ang kita at kalusugan ng iba’t ibang henerasyon.",
+      "th": "แพทย์ชาวสวีเดนและผู้ร่วมก่อตั้ง Gapminder ใช้กราฟเคลื่อนไหวเปรียบเทียบรายได้และสุขภาพของคนหลายรุ่น",
+      "ja": "スウェーデンの医師で Gapminder の共同創設者。動くグラフで世代ごとの所得と健康を比較した。",
+      "ko": "스웨덴 의사이자 Gapminder 공동 창립자. 움직이는 그래프로 세대별 소득과 건강을 비교했다."
+    }
+  },
+  {
+    "id": "atul-gawande",
+    "name": "Atul Gawande",
+    "role": "Harvard · Ariadne Labs",
+    "topics": [
+      "Medicine",
+      "Public Health",
+      "Patient Safety"
+    ],
+    "links": [
+      {
+        "label": "Atul Gawande",
+        "url": "https://atulgawande.com/about/"
+      },
+      {
+        "label": "The New Yorker",
+        "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+      },
+      {
+        "label": "MacArthur Foundation",
+        "url": "https://www.macfound.org/fellows/class-of-2006/atul-gawande"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/talks/atul_gawande_how_do_we_heal_medicine"
+      }
+    ],
+    "bio": {
+      "en": "Surgeon, writer and Ariadne Labs co-founder who studies how teams deliver care and measure safety.",
+      "vi": "Bác sĩ phẫu thuật, tác giả và đồng sáng lập Ariadne Labs. Ông nghiên cứu cách các nhóm phối hợp chăm sóc và đo lường độ an toàn.",
+      "zh": "外科医生、作家和 Ariadne Labs 联合创始人，研究医疗团队的协作与安全评估。",
+      "ru": "Хирург, писатель и сооснователь Ariadne Labs. Изучает командную работу и оценку безопасности в медицине.",
+      "fr": "Chirurgien, écrivain et cofondateur d’Ariadne Labs. Il étudie le travail en équipe et la mesure de la sécurité des soins.",
+      "es": "Cirujano, escritor y cofundador de Ariadne Labs. Estudia el trabajo en equipo y la evaluación de la seguridad asistencial.",
+      "fil": "Siruhano, manunulat at isa sa mga nagtatag ng Ariadne Labs. Pinag-aaralan niya ang pagtutulungan sa pangangalaga at pagsukat ng kaligtasan.",
+      "th": "ศัลยแพทย์ นักเขียน และผู้ร่วมก่อตั้ง Ariadne Labs ศึกษาการทำงานเป็นทีมและการวัดความปลอดภัยในการดูแลผู้ป่วย",
+      "ja": "外科医、作家、Ariadne Labs の共同創設者。医療チームの連携と安全性の評価を研究する。",
+      "ko": "외과 의사이자 작가, Ariadne Labs 공동 창립자. 진료 팀의 협업과 안전성 평가를 연구한다."
+    }
+  },
+  {
+    "id": "eric-topol",
+    "name": "Eric Topol",
+    "role": "Scripps Research · Ground Truths",
+    "topics": [
+      "Medicine",
+      "Digital Health",
+      "Clinical Trials"
+    ],
+    "links": [
+      {
+        "label": "Scripps Research",
+        "url": "https://www.scripps.edu/faculty/topol/"
+      },
+      {
+        "label": "Ground Truths",
+        "url": "https://erictopol.substack.com/"
+      },
+      {
+        "label": "TEDMED",
+        "url": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
+      },
+      {
+        "label": "Topol Review",
+        "url": "https://oxfordhealth.nhs.uk/library/cpd/topol-review-preparing-the-workforce-to-deliver-the-digital-future/"
+      }
+    ],
+    "bio": {
+      "en": "Cardiologist and founder of the Scripps Research Translational Institute. He studies wearable sensors and the evidence behind digital medicine.",
+      "vi": "Bác sĩ tim mạch, sáng lập Scripps Research Translational Institute. Ông nghiên cứu cảm biến đeo và bằng chứng đánh giá y học số.",
+      "zh": "心脏病学家，斯克里普斯研究所转化医学研究院创始人。研究可穿戴传感器和数字医疗的实证依据。",
+      "ru": "Кардиолог, основатель Scripps Research Translational Institute. Изучает носимые датчики и доказательную базу цифровой медицины.",
+      "fr": "Cardiologue et fondateur du Scripps Research Translational Institute. Il étudie les capteurs portés sur le corps et les données probantes en médecine numérique.",
+      "es": "Cardiólogo y fundador del Scripps Research Translational Institute. Estudia sensores portátiles y las pruebas que respaldan la medicina digital.",
+      "fil": "Kardyologo at tagapagtatag ng Scripps Research Translational Institute. Sinusuri niya ang mga naisusuot na sensor at ang ebidensiya sa digital na medisina.",
+      "th": "แพทย์โรคหัวใจและผู้ก่อตั้ง Scripps Research Translational Institute ศึกษาเซนเซอร์แบบสวมใส่และหลักฐานด้านการแพทย์ดิจิทัล",
+      "ja": "循環器内科医で Scripps Research Translational Institute の創設者。ウェアラブルセンサーとデジタル医療の根拠を研究する。",
+      "ko": "심장 전문의이자 Scripps Research Translational Institute 설립자. 착용형 센서와 디지털 의료의 근거를 연구한다."
+    }
   }
 ]

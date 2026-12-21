@@ -1,0 +1,125 @@
+{
+  "person": "hans-rosling",
+  "intro": [
+    "Hans Rosling (1948–2017) từng đứng trước hai kiểu khán giả rất khác nhau. Một bên là sinh viên y tế quốc tế tại Thụy Điển, bên kia là hàng triệu người xem TED. Ở cả hai nơi ông đều có thể bắt đầu bằng một câu đố để người nghe tự bộc lộ hình dung về thế giới rồi so nó với dữ liệu."
+  ],
+  "early": {
+    "born": "1948-07-27",
+    "place": "Uppsala, Thụy Điển",
+    "text": "Rosling lớn lên ở khu Luthagen trong căn nhà chỉ có một phòng và bếp. Ông học ở Đại học Uppsala và sang Bangalore, Ấn Độ, theo chương trình trao đổi năm 1972. Nhiều năm sau, ông dùng chính ký ức về ngày gia đình lắp máy giặt để kể một câu chuyện kinh tế. Phần lợi ích khó thấy trong giá bán là những giờ người mẹ có thể dành cho việc khác.",
+    "sources": [
+      {
+        "label": "Karolinska Institutet",
+        "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+      },
+      {
+        "label": "TEDWomen",
+        "url": "https://www.ted.com/talks/hans_rosling_the_magic_washing_machine"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "1972–1999",
+      "title": "Học về sức khỏe giữa các quốc gia",
+      "story": "Từ việc học ở Ấn Độ đến công việc bác sĩ ở miền bắc Mozambique, ông gặp những hoàn cảnh sống rất khác Thụy Điển. Trở về trường đại học, ông nghiên cứu và giảng dạy về sức khỏe quốc tế."
+    },
+    {
+      "from": 4,
+      "period": "2005–2007",
+      "title": "Từ lớp học tới biểu đồ công khai",
+      "story": "Nhóm Gapminder đưa dân số, tuổi thọ và thu nhập vào các hình có thể theo dõi qua thời gian. Người xem tự chọn quốc gia và kiểm tra lại hình dung của mình."
+    },
+    {
+      "from": 7,
+      "period": "2010–2017",
+      "title": "Kể chuyện qua đồ vật và số liệu",
+      "story": "Một chiếc máy giặt kể được chuyện phân bổ thời gian trong gia đình. Một biểu đồ hai thế kỷ lại cho thấy tốc độ thay đổi khác nhau giữa các nước."
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "track": "study",
+      "title": "Trao đổi tại Bangalore",
+      "detail": "Rosling và Agneta cùng tham gia chương trình trao đổi ở Ấn Độ khi học tại Uppsala.",
+      "impact": "Đây là một trải nghiệm đào tạo quốc tế sớm trong con đường y khoa của ông.",
+      "label": "Karolinska Institutet",
+      "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+    },
+    {
+      "date": "Cuối thập niên 1970",
+      "track": "career",
+      "title": "Hai năm tại Mozambique",
+      "detail": "Hai vợ chồng sang miền bắc Mozambique, ông làm bác sĩ và bà làm hộ sinh.",
+      "impact": "Công việc đặt ông vào bối cảnh phân phối dịch vụ y tế ở một địa phương rất khác quê nhà.",
+      "label": "Karolinska Institutet",
+      "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+    },
+    {
+      "date": "1986",
+      "track": "study",
+      "title": "Bảo vệ luận án ở Uppsala",
+      "detail": "Ông hoàn thành luận án rồi đạt học hàm docent về nội khoa năm 1990.",
+      "impact": "Con đường nghiên cứu nối với nhiệm vụ đào tạo nhân lực y tế quốc tế.",
+      "label": "Karolinska Institutet",
+      "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+    },
+    {
+      "date": "1999",
+      "track": "career",
+      "title": "Giáo sư sức khỏe quốc tế",
+      "detail": "Sau khi về Karolinska Institutet năm 1996, ông được bổ nhiệm giáo sư năm 1999.",
+      "impact": "Các câu hỏi so sánh sức khỏe giữa các nước trở thành trọng tâm giảng dạy.",
+      "label": "Karolinska Institutet",
+      "url": "https://nyheter.ki.se/hans-rosling-forelaste-och-varlden-lyssnade"
+    },
+    {
+      "date": "02/2005",
+      "track": "career",
+      "title": "Thành lập Gapminder",
+      "detail": "Ngày 25 tháng 2 ở Stockholm, Hans Rosling, Ola Rosling và Anna Rosling Rönnlund cùng lập quỹ.",
+      "impact": "Nhóm có nơi phát triển và phổ biến công cụ trực quan hóa dữ liệu.",
+      "label": "Gapminder",
+      "url": "https://www.gapminder.org/about/about-gapminder/history/"
+    },
+    {
+      "date": "02/2006",
+      "track": "tech",
+      "title": "Đưa phân bố thu nhập lên sân khấu TED",
+      "detail": "Ông chuyển từ các điểm đại diện cho quốc gia sang phân bố thu nhập của từng nhóm dân cư.",
+      "impact": "Người xem thấy những chênh lệch mà một điểm trung bình sẽ che khuất.",
+      "label": "TED",
+      "url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen",
+      "related": "rosling-income"
+    },
+    {
+      "date": "2007",
+      "track": "career",
+      "title": "Dành phần lớn thời gian cho Gapminder",
+      "detail": "Theo hai đồng sáng lập, ông giữ lại 5% thời gian làm giáo sư tại Karolinska.",
+      "impact": "Việc phổ biến kiến thức cho công chúng trở thành công việc chính của ông.",
+      "label": "Gapminder",
+      "url": "https://www.gapminder.org/news/sad-to-announce-hans-rosling-passed-away-this-morning/"
+    },
+    {
+      "date": "12/2010",
+      "track": "tech",
+      "title": "Máy giặt và thời gian rảnh",
+      "detail": "Ông kể câu chuyện của gia đình tại TEDWomen.",
+      "impact": "Khi so sánh công nghệ, có thể xét cả thời gian người dùng lấy lại được sau mỗi lần dùng.",
+      "label": "TEDWomen",
+      "url": "https://www.ted.com/talks/hans_rosling_the_magic_washing_machine"
+    },
+    {
+      "date": "02/2017",
+      "track": "career",
+      "title": "Di sản giáo dục mở",
+      "detail": "Ông qua đời ngày 7 tháng 2 tại Uppsala. Hai đồng sáng lập thông báo tin này trên trang của quỹ.",
+      "impact": "Các bản cập nhật dữ liệu sau đó thuộc về tổ chức và những người tiếp tục dự án.",
+      "label": "Gapminder",
+      "url": "https://www.gapminder.org/news/sad-to-announce-hans-rosling-passed-away-this-morning/"
+    }
+  ]
+}

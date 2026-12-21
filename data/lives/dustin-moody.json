@@ -1,0 +1,101 @@
+{
+  "person": "dustin-moody",
+  "intro": [
+    "Dustin Moody là nhà toán học tại nhóm công nghệ mật mã của NIST. Điểm đáng theo dõi trong công việc công khai của ông là cách các tiêu chuẩn đi từ bản công bố đến kế hoạch chuyển đổi của tổ chức và nhà cung cấp."
+  ],
+  "early": {
+    "text": "Ông học toán tại Brigham Young University, nhận bằng cử nhân năm 2002 và thạc sĩ năm 2004. Sau tiến sĩ tại University of Washington, ông làm nghiên cứu sau tiến sĩ tại University of Calgary giai đoạn 2009–2010.",
+    "sources": [
+      {
+        "label": "NIST",
+        "url": "https://www.nist.gov/people/dustin-moody"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "2002–2010",
+      "title": "Từ đào tạo đến nghiên cứu ứng dụng",
+      "story": "Hai chương trình sau đại học và một năm nghiên cứu tại Canada dẫn tới công việc ở cơ quan tiêu chuẩn Hoa Kỳ."
+    },
+    {
+      "from": 3,
+      "period": "2010–2020",
+      "title": "Giải thích tiêu chuẩn cho công chúng",
+      "story": "Song song với công việc toán học, Moody viết cho độc giả cần hiểu vì sao việc thay đổi tiêu chuẩn mất nhiều năm."
+    },
+    {
+      "from": 5,
+      "period": "2026",
+      "title": "Từ tiêu chuẩn sang chuyển đổi",
+      "story": "Bài trình bày đầu năm và báo cáo đồng tác giả cuối năm giúp phân biệt mốc công bố với khối lượng công việc còn lại của đơn vị triển khai."
+    }
+  ],
+  "events": [
+    {
+      "date": "2002–2004",
+      "track": "study",
+      "title": "Hai bậc học toán tại BYU",
+      "detail": "Moody hoàn thành chương trình cử nhân rồi thạc sĩ.",
+      "impact": "Ông tiếp tục sang Seattle để học tiến sĩ.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/people/dustin-moody"
+    },
+    {
+      "date": "2009",
+      "track": "study",
+      "title": "Nhận bằng tiến sĩ toán",
+      "detail": "Ông tốt nghiệp University of Washington.",
+      "impact": "Bước tiếp theo là nghiên cứu sau tiến sĩ tại Canada.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/people/dustin-moody"
+    },
+    {
+      "date": "2009–2010",
+      "track": "career",
+      "title": "Nghiên cứu tại Calgary",
+      "detail": "Ông làm nghiên cứu sau tiến sĩ ở University of Calgary.",
+      "impact": "Đây là giai đoạn liền trước khi gia nhập NIST.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/people/dustin-moody"
+    },
+    {
+      "date": "2010",
+      "track": "career",
+      "title": "Gia nhập NIST",
+      "detail": "Moody trở thành nhà toán học tại NIST.",
+      "impact": "Công việc gắn với nhóm Cryptographic Technology Group.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/people/dustin-moody"
+    },
+    {
+      "date": "02/12/2020",
+      "track": "career",
+      "title": "Viết cho Taking Measure",
+      "detail": "Ông giới thiệu công việc phổ biến kiến thức về mật mã hậu lượng tử.",
+      "impact": "Bài viết đặt bối cảnh cho một quá trình chuẩn hóa dài hạn.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/blogs/taking-measure/future-now-spreading-word-about-post-quantum-cryptography"
+    },
+    {
+      "date": "28/01/2026",
+      "track": "tech",
+      "title": "Trình bày tiến độ dự án PQC",
+      "detail": "Bài nói điểm lại tiêu chuẩn đã công bố và các hạng mục đang tiến hành.",
+      "impact": "Phân biệt phần đã hoàn tất với công việc tiếp diễn.",
+      "label": "NIST CSRC",
+      "url": "https://csrc.nist.gov/Presentations/2026/mpts2026-3b1"
+    },
+    {
+      "date": "27/10/2026",
+      "track": "tech",
+      "title": "Đồng tác giả NIST IR 8547",
+      "detail": "Moody cùng Ray Perlner, Andrew Regenscheid, Angela Robinson và David Cooper công bố hướng dẫn chuyển đổi.",
+      "impact": "Báo cáo phân biệt nhu cầu chữ ký và thiết lập khóa trong kế hoạch triển khai.",
+      "label": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+      "related": "moody-transition"
+    }
+  ]
+}

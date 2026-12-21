@@ -45,6 +45,46 @@ const phrases = {
     "Tiêu đề",
     "Dịch trang",
   ],
+  fil: [
+    "Ipakita ang orihinal na post",
+    "Isalin sa device",
+    "Salin ng makina",
+    "Hindi makita rito. Buksan ang sanggunian.",
+    "Basahin sa Experz",
+    "Sipi",
+    "Pamagat",
+    "Isalin ang pahina",
+  ],
+  th: [
+    "แสดงโพสต์ต้นฉบับ",
+    "แปลบนอุปกรณ์",
+    "แปลโดยเครื่อง",
+    "ดูที่นี่ไม่ได้ เปิดแหล่งต้นฉบับ",
+    "อ่านใน Experz",
+    "ข้อความบางส่วน",
+    "ชื่อเรื่อง",
+    "แปลหน้าเว็บ",
+  ],
+  ja: [
+    "元の投稿を表示",
+    "端末で翻訳",
+    "機械翻訳",
+    "ここでは表示できません。出典を開いてください。",
+    "Experz で読む",
+    "抜粋",
+    "タイトル",
+    "ページを翻訳",
+  ],
+  ko: [
+    "원본 게시물 보기",
+    "기기에서 번역",
+    "기계 번역",
+    "여기에서는 볼 수 없습니다. 원본을 열어 주세요.",
+    "Experz에서 읽기",
+    "발췌",
+    "제목",
+    "페이지 번역",
+  ],
   en: [
     "Show original post",
     "Translate locally",
@@ -196,6 +236,10 @@ async function bluesky(p: Post, signal: AbortSignal) {
 
 const actions = {
   vi: ["Chép liên kết", "Đã chép", "Đọc nguyên văn"],
+  fil: ["Kopyahin ang link", "Nakopya", "Basahin nang buo"],
+  th: ["คัดลอกลิงก์", "คัดลอกแล้ว", "อ่านฉบับเต็ม"],
+  ja: ["リンクをコピー", "コピー済み", "全文を読む"],
+  ko: ["링크 복사", "복사 완료", "전문 읽기"],
   en: ["Copy link", "Copied", "Read full text"],
   zh: ["复制链接", "已复制", "阅读原文"],
   fr: ["Copier le lien", "Copié", "Lire le texte intégral"],
@@ -260,6 +304,10 @@ async function xText(p: Post, signal: AbortSignal): Promise<Chunk[]> {
 type Status = "loading" | "ready" | "failed";
 const showEmbed = {
   vi: "Mở bài nhúng",
+  fil: "Ipakita ang naka-embed na post",
+  th: "ดูโพสต์ที่ฝังไว้",
+  ja: "埋め込みを表示",
+  ko: "임베드 보기",
   en: "Show embed",
   zh: "展开嵌入内容",
   fr: "Afficher la publication intégrée",
@@ -268,6 +316,10 @@ const showEmbed = {
 };
 const closeLabel = {
   vi: "Thu gọn",
+  fil: "Itiklop",
+  th: "ย่อ",
+  ja: "折りたたむ",
+  ko: "접기",
   en: "Collapse",
   zh: "收起",
   es: "Contraer",
@@ -464,7 +516,7 @@ export function Body({
   }, [live, lang, p.version, canTranslate, busy]);
   const google =
     "https://translate.google.com/translate?sl=auto&tl=" +
-    (lang === "zh" ? "zh-CN" : lang) +
+    (lang === "zh" ? "zh-CN" : lang === "fil" ? "tl" : lang) +
     "&u=" +
     encodeURIComponent(p.url);
   async function run(load: boolean) {
@@ -572,6 +624,10 @@ export function Body({
     const localTitle = p.translations?.[lang];
     const more = {
       vi: "Đọc tiếp",
+      fil: "Magbasa pa",
+      th: "อ่านต่อ",
+      ja: "続きを読む",
+      ko: "계속 읽기",
       en: "Read more",
       zh: "继续阅读",
       fr: "Lire la suite",
@@ -667,6 +723,10 @@ export function Body({
             : p.platform === "GitHub" && p.url.includes("/pull/")
               ? {
                   vi: "Đọc PR",
+                  fil: "Basahin ang PR",
+                  th: "อ่าน PR",
+                  ja: "PR を読む",
+                  ko: "PR 읽기",
                   en: "Read PR",
                   es: "Leer PR",
                   fr: "Lire la PR",

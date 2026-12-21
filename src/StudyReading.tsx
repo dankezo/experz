@@ -40,6 +40,10 @@ export function Inline({ text }: { text: string }) {
 
 const names = {
   vi: "Trong bài này",
+  fil: "Sa artikulong ito",
+  th: "ในบทความนี้",
+  ja: "この記事の内容",
+  ko: "이 글의 내용",
   en: "In this article",
   fr: "Dans cet article",
   es: "En este artículo",

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "buffett-sees",
+    "person": "warren-buffett",
+    "kind": "post",
+    "notes": {
+      "en": "How much extra capital did See’s need as its annual sales grew from $30m to $383m?",
+      "vi": "Doanh thu năm của See’s tăng từ 30 lên 383 triệu USD. Hãng cần thêm bao nhiêu vốn?",
+      "zh": "喜诗糖果的年销售额从3000万美元增至3.83亿美元，需要增加多少资本？",
+      "fr": "Les ventes annuelles de See’s passent de 30 à 383 millions de dollars. Combien de capital supplémentaire faut-il ?",
+      "es": "Las ventas anuales de See’s subieron de 30 a 383 millones de dólares. ¿Cuánto capital adicional hizo falta?",
+      "ru": "Годовые продажи See’s выросли с 30 до 383 млн долларов. Сколько добавочного капитала понадобилось?"
+    },
+    "resources": [
+      {
+        "label": "Berkshire · annual letters",
+        "url": "https://www.berkshirehathaway.com/letters/letters.html"
+      },
+      {
+        "label": "2007 annual report release",
+        "url": "https://www.berkshirehathaway.com/news/feb2708.pdf"
+      }
+    ],
+    "lesson": "separate-reinvestment",
+    "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+    "title": "Berkshire Hathaway · 2007 Letter to Shareholders",
+    "date": "2008-02-29",
+    "locator": "PDF p. 6 · See’s Candy · 1972 vs 2007"
+  }
+]

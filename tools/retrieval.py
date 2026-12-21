@@ -13,7 +13,7 @@ STOP = set("""
 how why what where should when who which for is do a of the an if that to in with on about i it can my
 lam nao sao the gi khi de cho toi la mot cua co duoc cach phai nen khi vao nhu va khong cac can muon
 que quel quels quelle quelles sous comment pour la le les et des du au un une en qui ce je sur mon dans de ne pas faut il
-como que para el los las al por un una con sin mi se del una puedo es donde cuando
+como que para el los las al por un una con sin mi se del una puedo es donde cuando cuanto cuanta cuantos cuantas
 как мне для на почему ли за или при что по где не и у в из а с от до если я когда зачем
 怎样 怎么 如何 哪些 什么 为什么 是否
 """.split())
@@ -72,11 +72,22 @@ def rank(rows, query, top=5):
         freq.update(weighted.keys())
     scored = []
     for row, weighted in docs:
+        # A lone keyword stem can match unrelated questions across disciplines.
+        # Keep inflected title hits and corroborated stems.
+        if units >= 4 and len(weighted) == 1:
+            term, weight = next(iter(weighted.items()))
+            if term.endswith("*") and weight < 1.5:
+                continue
+        # After folding accents, short isolated syllables are weak evidence
+        # in long questions. An adjacent phrase or a longer term still counts.
+        required = min_hits
+        if units >= 8 and all(len(t) <= 5 and " " not in t and t.isascii() for t in weighted):
+            required += 1
         score = sum(w * math.log(1 + len(rows)/freq[t]) for t, w in sorted(weighted.items()))
         # Short folded syllables often overlap between unrelated questions.
         hits = sum(1 / 3 if len(t) < 3 and t.isascii() else 1
                    for t in weighted if " " not in t)
-        if (hits >= min_hits or (units == 1 and hits)) and not (
+        if (hits >= required or (units == 1 and hits)) and not (
             len(q) >= 4 and all(w.isascii() and len(w) < 3 for w in weighted)
         ):
             scored.append((score, row))

@@ -710,5 +710,123 @@
       "time": 1056,
       "title": "Khả năng và mục đích của AI"
     }
+  ],
+  "godin-reinvention": [
+    {
+      "time": 208,
+      "title": "Thiết kế cho ai?"
+    },
+    {
+      "time": 256,
+      "title": "Nhóm khách tối thiểu"
+    },
+    {
+      "time": 317,
+      "title": "Vai trò của câu chuyện"
+    },
+    {
+      "time": 871,
+      "title": "Định vị và phân khúc"
+    }
+  ],
+  "godin-505": [
+    {
+      "time": 103,
+      "title": "Lượt xem và sức ảnh hưởng"
+    },
+    {
+      "time": 248,
+      "title": "Quảng cáo và marketing"
+    },
+    {
+      "time": 644,
+      "title": "Nói chuyện với khách hàng"
+    },
+    {
+      "time": 737,
+      "title": "Khi chỉ số đại diện gây nhầm lẫn"
+    }
+  ],
+  "dunford-lenny-positioning": [
+    {
+      "time": 737,
+      "title": "Định nghĩa định vị"
+    },
+    {
+      "time": 931,
+      "title": "Bất đồng nội bộ hay vấn đề định vị?"
+    },
+    {
+      "time": 1062,
+      "title": "Nhận biết định vị yếu"
+    },
+    {
+      "time": 1352,
+      "title": "Năm bước định vị"
+    },
+    {
+      "time": 1765,
+      "title": "Trường hợp Help Scout"
+    },
+    {
+      "time": 2154,
+      "title": "Vai trò của điểm khác biệt"
+    }
+  ],
+  "dunford-lenny-sales": [
+    {
+      "time": 226,
+      "title": "Thay cách kể tại Help Scout"
+    },
+    {
+      "time": 742,
+      "title": "Bối cảnh và giá trị khác biệt"
+    },
+    {
+      "time": 956,
+      "title": "Xử lý phản đối"
+    },
+    {
+      "time": 1153,
+      "title": "Góc nhìn của bên mua"
+    },
+    {
+      "time": 1768,
+      "title": "Mua phần mềm cho Airbnb"
+    },
+    {
+      "time": 1864,
+      "title": "Hỗ trợ người ủng hộ trong công ty khách hàng"
+    }
+  ],
+  "graham-vivian": [
+    {
+      "time": 0,
+      "title": "21 năm Y Combinator"
+    },
+    {
+      "time": 67,
+      "title": "Tham vọng của các công ty mới"
+    },
+    {
+      "time": 249,
+      "title": "Những ý tưởng đầy tham vọng"
+    },
+    {
+      "time": 313,
+      "title": "Động lực của nhà sáng lập"
+    },
+    {
+      "time": 568,
+      "title": "Sức thuyết phục của người sáng lập"
+    },
+    {
+      "time": 774,
+      "title": "Điều bất ngờ về AI"
+    },
+    {
+      "time": 1078,
+      "title": "YC đã bắt đầu như thế nào?"
+    }
   ]
 }

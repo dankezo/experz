@@ -1362,5 +1362,197 @@
       "Thử nghiệm rẻ trước khi huấn luyện lại",
       "Giữ nguyên mô hình, câu hỏi và định dạng trả lời. Lần đầu chỉ đưa ví dụ mẫu về cách phản hồi. Lần hai thêm bản ghi giả lập có trạng thái và thời điểm cập nhật. Lần ba đổi duy nhất trạng thái thành “đã bàn giao cho đơn vị vận chuyển”. Đáp án cần đổi ở lần ba, nhưng tuyệt đối không được tự thêm ngày giao dự kiến nếu cả hai bản ghi đều thiếu.\n\nĐây là phép thử hành vi cho một ứng dụng. Nó không cho phép suy ngược chính xác dữ liệu huấn luyện của mô hình. Muốn tìm hiểu phần dữ liệu có thể kiểm tra trước khi huấn luyện, đọc tiếp [cách Karpathy mở và xem trực tiếp kho văn bản](#read/karpathy-pretraining-corpus)."
     ]
+  ],
+  "schneier-perception": [
+    [
+      "Hai tháng yên ổn có đáng tiền?",
+      "Một nhóm vừa thêm hộp thoại xác nhận trước khi gửi tài liệu ra ngoài. Hai tháng trôi qua, không ai báo gửi nhầm. Đến buổi tổng kết, người duyệt ngân sách hỏi một câu khiến cả phòng phải mở lại sổ trực. Hai tháng trước khi có hộp thoại, đội đã nhận được bao nhiêu báo cáo? Cũng bằng không.\n\nĐây là tình huống giả định của Experz. Trong [bài luận năm 2008](@source), Bruce Schneier so sánh hai kiểu quan sát. Người ta có thể theo dõi nhiều vụ trộm để tìm hiểu tác dụng của chuông báo động. Với một sự kiện vốn đã rất hiếm, cả trước và sau đều im ắng. Chính sự im ắng khiến ta khó phân biệt một biện pháp rất tốt với một biện pháp chẳng có tác dụng."
+    ],
+    [
+      "Đưa sự nhầm lẫn vào một bài thử an toàn",
+      "Nhóm làm một bản mô phỏng chỉ dùng tên và tài liệu hư cấu. Mỗi người được giao gửi tài liệu đến một trong hai địa chỉ gần giống nhau. Máy ghi nhận địa chỉ cuối cùng trước khi dừng, không gửi thư thật. Nhóm giữ nguyên danh sách tên, độ khó và nội dung, rồi phân ngẫu nhiên người tham gia vào hai giao diện.\n\n@e\n\nPhép tính là 3 ÷ 300 = 1% và 4 ÷ 800 = 0,5%. Nếu chỉ đọc số tuyệt đối, ta dễ chọn nhầm giao diện. Nhưng bảy lần nhầm vẫn là quá ít để hứa rằng thêm cảnh báo sẽ giảm một nửa số sự cố ngoài đời."
+    ],
+    [
+      "Một con số còn thiếu ở buổi duyệt",
+      "Hãy hỏi thêm bao nhiêu người bỏ cuộc và mất bao lâu cho mỗi lần gửi đúng. Nếu giao diện mới làm nhiều người dừng giữa chừng, tỷ lệ lỗi trên số lần hoàn thành đẹp lên vì những ca khó đã biến mất. Phải giữ cả số nhiệm vụ được giao lẫn số đã hoàn tất.\n\n@a Cũng như khi [đọc một nghiên cứu trước và sau thay đổi quy trình](#read/gawande-checklists), điều quan trọng là biết điều gì khác đã thay đổi cùng lúc.\n\n@l"
+    ]
+  ],
+  "preskill-depth": [
+    [
+      "Hai chiếc máy và một sơ đồ chỗ ngồi",
+      "Hình dung một lớp học nơi học viên chỉ được trao đổi với người ngồi ngay cạnh. Bạn cần bốn cặp thảo luận cùng lúc. Nếu xếp đúng chỗ, một lượt là xong. Nếu hai thành viên mỗi cặp ngồi ở hai đầu phòng, một phần giờ học phải dành cho việc đổi chỗ. Thêm bàn học chưa chắc giải quyết được chuyện này.\n\nĐó là một phép ví von của Experz cho vấn đề kết nối. Trong [bài báo về NISQ](@source), John Preskill nhắc người đọc xem cặp qubit nào có thể tương tác trực tiếp, chất lượng phép đo và ảnh hưởng của nhiễu. NISQ là tên ông dùng cho giai đoạn thiết bị có quy mô trung gian và còn chịu nhiễu. Các con số trong bài báo năm 2018 thuộc bối cảnh lúc đó."
+    ],
+    [
+      "Một lớp không nhất thiết là một thao tác",
+      "Hai thao tác độc lập có thể diễn ra cùng lượt nếu phần cứng cho phép. Hai thao tác dùng chung qubit có thể phải đợi nhau. Số lớp thao tác nối tiếp sau khi sắp lịch là một cách hình dung độ sâu. Bước ánh xạ quyết định qubit nào đảm nhận vai trò nào trên máy thật.\n\n@e\n\nCả hai thiết bị đều đủ chỗ. Bản đồ kết nối mới là thứ làm hai lịch khác nhau. Điều này cũng xảy ra khi [xếp công việc trên nhiều GPU](#read/hotz-scheduling), dù cơ chế vật lý khác hẳn."
+    ],
+    [
+      "Điều nên yêu cầu trong báo cáo",
+      "Hãy bắt đầu bằng một bài mô phỏng nhỏ mà nhóm đã biết phân bố kết quả kỳ vọng. Chốt cùng tiêu chí sai lệch, cùng ngân sách số lượt đo và cùng cách tính thời gian. Ghi riêng thời gian xếp hàng, thời gian thực thi và phần xử lý kết quả.\n\n@a Nếu hai nhóm chỉ gửi ảnh chụp mạch trước khi ánh xạ, ta còn thiếu dữ kiện để chọn máy.\n\n@l"
+    ]
+  ],
+  "moody-transition": [
+    [
+      "Hai việc diễn ra trong một lần cập nhật",
+      "Một thiết bị ở chi nhánh tải bản cập nhật qua mạng. Để liên lạc với máy chủ, hai phía cần thiết lập khóa cho phiên kết nối. Khi nhận gói phần mềm, thiết bị còn có thể kiểm tra chữ ký để xác nhận gói đến từ bên phát hành được tin cậy. Trong giao diện người dùng chỉ có một nút cập nhật. Trong kế hoạch triển khai lại có hai việc cần xác nhận.\n\n[Báo cáo NIST IR 8547](@source) do Dustin Moody, Ray Perlner, Andrew Regenscheid, Angela Robinson và David Cooper cùng viết. Hai mục 4.1.1 và 4.1.2 tách chữ ký số và thiết lập khóa. Phần sau là cách Experz dùng sự phân biệt đó để đọc một hồ sơ mua sắm."
+    ],
+    [
+      "Một ô màu xanh đã che mất phiên bản nào?",
+      "@e\n\nHãy sửa bảng theo từng quy trình. Dòng kết nối ghi rõ cặp phiên bản máy khách và dịch vụ đã kiểm tra, ngày thử cùng người giữ biên bản. Dòng cập nhật ghi loại thiết bị, phiên bản thành phần kiểm tra gói và bên phát hành. Nếu chưa có biên bản cho dòng thứ hai, ghi nguyên trạng thái chưa xác minh.\n\nĐó là một điểm quan trọng trong [phần giải thích của NIST về chuỗi cung ứng](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography). Một tổ chức có thể quản lý dịch vụ nhưng phải đợi nhà sản xuất cung cấp phiên bản mới cho thiết bị."
+    ],
+    [
+      "Câu hỏi gửi lại cho nhà cung cấp",
+      "Hãy đề nghị họ chỉ ra tài liệu tương thích cho đúng cặp phiên bản đang triển khai và một kết quả thử cập nhật hợp lệ trên thiết bị đại diện. Ai sẽ xác nhận cho các phiên bản cũ còn nằm trong hợp đồng? Khi nào có bản thử cho chúng?\n\n@a Tương tự [khoảng cách giữa an tâm và kết quả đo được](#read/schneier-perception), một nhãn chung có thể khiến ta dừng kiểm tra quá sớm.\n\n@l"
+    ]
+  ],
+  "buffett-sees": [
+    [
+      "Ba con số trong một thương vụ",
+      "Một hãng kẹo đã bán gần gấp đôi lượng hàng, doanh thu năm tăng hơn mười lần. Nếu bạn phụ trách ngân quỹ của công ty mẹ, câu khó hơn là hãng kẹo phải giữ lại bao nhiêu để tiếp tục hoạt động. Tiền còn nằm trên kệ hoặc trong hóa đơn khách chưa trả thì chưa dùng được ở nơi khác.\n\nỞ [trang 6 của thư cổ đông năm 2007](@source), Warren Buffett trở lại vụ mua See’s Candy năm 1972 qua Blue Chip Stamps. Người mua bỏ ra 25 triệu USD. Nhưng để vận hành doanh nghiệp khi ấy cần khoảng 8 triệu USD vốn, ngoài một khoản nợ thời vụ nhỏ trong vài tháng. Giá mua phản ánh cả kỳ vọng của người mua vào khả năng kiếm tiền những năm sau. Lấy nó làm số dư vốn ban đầu sẽ trộn hai câu hỏi khác nhau."
+    ],
+    [
+      "Vì sao phép trừ là 40 trừ 8?",
+      "Đến năm 2007, Buffett cho biết lượng vốn cần để vận hành See’s đã lên 40 triệu USD. Ta có thể chép lại vài số liệu ông báo cáo rồi so cùng một hàng theo thời gian.\n\nChỉ tiêu / 1972 / 2007\nKẹo bán ra (triệu pound) / 16 / 31\nDoanh thu (triệu USD) / 30 / 383\nVốn cần cho hoạt động (triệu USD) / 8 / 40\n\nMức tăng vốn cần thiết là 32 triệu USD. Phép trừ 40 trừ 25 chỉ cho biết khoảng cách giữa vốn cuối kỳ và cái giá mà bên mua từng trả. Nó bỏ mất 17 triệu USD chênh lệch đã có ngay ngày mua.\n\nTrong cả giai đoạn, Buffett ghi nhận tổng lợi nhuận trước thuế 1,35 tỷ USD. Đây là số cộng dồn của nhiều năm. Con số 82 triệu USD ông cũng nhắc tới chỉ là lợi nhuận trước thuế của một năm cuối kỳ. Dùng lẫn hai con số có thể khiến người đọc tưởng công ty tạo ra hơn một tỷ đô la mỗi năm."
+    ],
+    [
+      "Một cửa hàng giống hệt nhưng bán chịu",
+      "Buffett kể rằng See’s thu tiền ngay và có chu kỳ sản xuất, phân phối ngắn. Hãy thử đổi điều kiện đầu tiên. Trong tình huống giả định của Experz, một hãng khác bán đều 365 triệu USD mỗi năm và cho toàn bộ khách nợ 30 ngày. Khi hoạt động ổn định, mỗi ngày hãng bán thêm một triệu USD mà phải đợi đến tháng sau mới thu được. Riêng khoản phải thu đã xấp xỉ 30 triệu USD nếu khách trả đúng hẹn. Hãng có thể bán ngang đối thủ mà vẫn cần tài trợ nhiều hơn.\n\nMuốn kiểm tra giả thuyết này, hãy đặt khoản phải thu, hàng tồn kho và tiền còn nợ nhà cung cấp cạnh nhau qua vài mùa bán hàng. Tín dụng từ nhà cung cấp có thể bù một phần tiền bị giữ ở khách hàng. Hai số dư vốn cách nhau nhiều năm cũng không cho biết tổng tiền đã chi thay máy móc trong kỳ. Khi chuyển sang ước tính giá trị, cần hỏi tiếp [dòng tiền còn lại thuộc về ai](#read/damodaran-hurdle)."
+    ]
+  ],
+  "damodaran-hurdle": [
+    [
+      "Một con số, hai lời kết luận",
+      "Bạn nhận bảng tính có một dòng màu xanh. Tỷ suất hoàn vốn nội bộ của khoản góp vốn cổ phần là 11%, cao hơn ngưỡng 9% ghi ở đầu trang. Đồng nghiệp mở trang giả định, chỉ vào mức 13% và tô đỏ đúng dòng ấy. Không ai sửa dự báo doanh thu. Ai đã chọn nhầm ngưỡng?\n\nĐây là ví dụ do Experz dựng từ [bài viết tháng 2/2026 của Aswath Damodaran](@source). Doanh nghiệp có thể nhận tiền từ cả chủ nợ lẫn cổ đông. Chủ nợ có quyền đòi một khoản theo hợp đồng. Cổ đông nhận phần còn lại sau khi thanh toán các nghĩa vụ. Một dự án duy nhất vì vậy có thể tạo ra hai chuỗi dòng tiền phục vụ hai câu hỏi."
+    ],
+    [
+      "Lần ngược từ ô màu xanh",
+      "Mở công thức tính 11% và nhìn các dòng nó tham chiếu. Đầu kỳ là tiền cổ đông thực góp. Những năm sau đã tính phần lãi, trả nợ gốc và khoản vay mới. Người đang chờ thu hồi tiền ở đây là cổ đông. Ngưỡng tương ứng là chi phí vốn chủ sở hữu, giả sử bằng 13%. Mức 11% thấp hơn hai điểm phần trăm.\n\nCon số 9% trong ví dụ là chi phí vốn bình quân gia quyền, thường viết là WACC. Nó kết hợp chi phí vốn chủ sở hữu với chi phí nợ sau thuế theo trọng số thị trường. Để dùng nó, cần dựng dòng tiền cho toàn dự án trước khi phân chia cho ngân hàng và cổ đông. Nếu chỉ biết 11% ở trên thì chưa đủ dữ liệu để kết luận lợi suất của toàn dự án.\n\nTrong [ví dụ đầu tiên của bài giảng tại NYU](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html), Damodaran để hai cột dòng tiền cạnh nhau. Ngay năm đầu, cột cho cổ đông là 50 USD, cột cho cả doanh nghiệp là 90 USD. Khoản chênh 40 USD trong mô hình này là lãi vay sau thuế. Với lịch vay thay đổi, còn cần kiểm tra nợ gốc và tiền vay mới."
+    ],
+    [
+      "Nếu dự án hoàn toàn mới với công ty thì sao?",
+      "Một hãng bán lẻ có thể mở thêm cửa hàng quen thuộc hoặc xây phần mềm để bán cho các hãng khác. Cả hai bảng tính đều có dòng tiền trước trả nợ, nhưng mức nhạy cảm với thị trường của hai hoạt động có thể rất khác. Sao chép nguyên WACC của công ty mẹ sang dự án phần mềm sẽ bỏ qua câu hỏi đó.\n\nTrước khi tranh luận tỷ lệ nào hợp lý, ghi bên cạnh mỗi kết quả ba thông tin. Ai góp tiền ban đầu? Các khoản vay đã đi vào dòng tiền chưa? Rủi ro dùng để ước tính ngưỡng đến từ hoạt động nào? Nếu chính khoản cần tái đầu tư còn mơ hồ, hãy quay về [trường hợp hãng kẹo See’s](#read/buffett-sees) để kiểm tra phần vốn bị giữ lại trong hoạt động."
+    ]
+  ],
+  "bezos-speed": [
+    [
+      "Vì sao một ô trên trang sản phẩm cần người phân xử?",
+      "Ai được quyền bán ngay trên trang giới thiệu một sản phẩm của Amazon? Trong [thư cổ đông năm 2016](@source), Jeff Bezos kể lại lúc Amazon mời bên thứ ba cạnh tranh trực tiếp trên chính trang đó. Khi ấy những người cùng muốn công ty thành công lại nhìn một quyết định theo các mục tiêu rất khác nhau. Thay đổi lớn kéo theo hàng trăm lựa chọn nhỏ hơn. Có những việc phải đưa lên đội ngũ lãnh đạo giải quyết.\n\nHình dung người phụ trách bán lẻ muốn đơn hàng về kho mình, còn người phụ trách sàn muốn khách tìm được đề nghị phù hợp nhất. Đây là cách Experz minh họa xung đột. Thêm báo cáo về tỷ lệ bấm có thể cho biết khách thích lựa chọn nào. Nó chưa trả lời được công ty muốn ưu tiên mục tiêu nào khi hai bên cùng có lý."
+    ],
+    [
+      "Thứ còn sót lại sau khi tắt công tắc",
+      "Thử một tình huống nhỏ hơn do Experz dựng. Cửa hàng muốn gắn dòng giao trong 24 giờ vào trang sản phẩm. Kỹ sư nói chỉ mất năm phút để gỡ dòng chữ ấy. Người vận hành hỏi lại nếu có 80 đơn mua trong thời gian hiển thị, còn kho chỉ đủ năng lực giao nhanh 50 đơn, ai lo cho 30 đơn còn lại?\n\nTách đề xuất thành hai quyết định. Nhóm có thể thử vị trí của dòng chữ trên bản mẫu với người tham gia thử nghiệm biết rõ đây là mô phỏng. Thử nghiệm này trả lời câu hỏi khách có nhìn thấy thông tin hay không. Đưa lời hứa ấy lên đơn hàng thật là việc khác. Kho phải xác nhận năng lực, xác định lúc ngừng nhận đơn và có người chịu trách nhiệm cho những đơn đã xác nhận.\n\nHai quyết định dùng cùng một dòng chữ. Chỉ một quyết định để lại hàng chờ giao ngay cả sau khi giao diện đã khôi phục. Chính hàng chờ đó làm thay đổi người cần có mặt khi phê duyệt."
+    ],
+    [
+      "Ai đủ thẩm quyền để nói có?",
+      "Ở [phút 60:06 trong cuộc trò chuyện với Lex Fridman](https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=3606s), Bezos nói về những lựa chọn tốn quá nhiều thời gian và tiền để quay lại. Đến phút 61:29, ông giải thích lý do nhiều lựa chọn dễ sửa nên do một cá nhân hoặc nhóm nhỏ ở gần công việc quyết định.\n\nHãy yêu cầu người đề xuất viết một đoạn mô tả buổi sáng sau khi thử nghiệm thất bại. Cần làm gì để khách đã đặt hàng nhận đủ điều đã hứa? Ai có quyền điều xe, duyệt chi phí và quyết định giữa hai bộ phận? Nếu nhóm thử nghiệm thiếu quyền giải quyết phần còn lại, cần thống nhất trách nhiệm trước khi mở bán. Cả khi mọi người đã đồng ý, [chi phí vốn dùng để xét dự án](#read/damodaran-hurdle) vẫn là một câu hỏi riêng."
+    ]
+  ],
+  "godin-viable-audience": [
+    [
+      "Một chỗ trống đáng giá bao nhiêu?",
+      "Giả sử tối nay bạn chỉ phục vụ được 14 người. Bạn có dành cả buổi chiều quay video để kiếm thêm mười nghìn lượt xem, hay gọi cho ba vị khách từng rủ đồng nghiệp tới? Chưa biết còn trống bao nhiêu ghế và khách cũ quay lại vì điều gì thì khó trả lời.\n\nTrong [The smallest viable audience](@source), Seth Godin nhắc đến một nhà hàng ở New York có vỏn vẹn 14 chỗ ngồi. Ông không công bố sổ thu chi. Điều khiến ông quan tâm là một đầu bếp có thể dành công sức cho một trải nghiệm đủ đặc biệt để một số người chủ động đi tìm."
+    ],
+    [
+      "Thử đổi bàn ăn thành bàn học",
+      "Experz dựng một lớp thực hành sửa máy ảnh cũng có 14 chỗ. Giá vé 80 nghìn đồng, vật liệu hết 30 nghìn mỗi người. Tiền thuê phòng và trả công giảng viên cộng lại là 600 nghìn mỗi tối. Tạm coi mọi chi phí khác bằng không. Một người đến thêm giúp trang trải 50 nghìn.\n\nGhế bán được / Phần còn lại sau vật liệu / Kết quả của buổi học\n10 / 500 nghìn / Thiếu 100 nghìn\n12 / 600 nghìn / Vừa đủ\n14 / 700 nghìn / Dư 100 nghìn\n\nĐến đây ta mới biết phải mời thêm bao nhiêu người. Nếu có mười khách chắc chắn tới, hai lượt đăng ký nữa đủ để mở lớp. Nhưng phép chia chưa cho biết ai có lý do tới học."
+    ],
+    [
+      "Ba người rủ bạn cùng đến vì điều gì?",
+      "Khi gọi lại, cả ba đều kể họ vừa mua máy cũ và ngại tự tháo chiếc máy duy nhất ở nhà. Họ rủ bạn vì lớp có thân máy hỏng cho từng người tập trước. Thay vì mở rộng chủ đề sang cả chụp phong cảnh, người dạy có thể thử một buổi chỉ dành cho người mới mua máy cũ. Lời mời ghi rõ mỗi người được tự thao tác trên một thân máy tập.\n\nHãy đếm số vé thực trả đến từ lời giới thiệu trong vài buổi cùng thứ, cùng giá. Giữ chỗ cho khách quay lại và ghi riêng người đến lần đầu. Một tối kín chỗ nhờ câu lạc bộ thuê trọn phòng không bảo đảm tuần sau vẫn có khách lẻ."
+    ],
+    [
+      "?Nếu thêm thân máy tập làm chi phí tăng thì sao?",
+      "Giả sử hao mòn làm chi phí mỗi người tăng 10 nghìn. Mỗi ghế giờ chỉ đóng góp 40 nghìn. Cả phòng bán hết cũng chỉ thu được 560 nghìn sau chi phí biến đổi, vẫn thiếu 40 nghìn. Lúc này, tìm thêm khách cho đúng buổi tối đó không giải quyết được vấn đề. Cần thử giá khác, chia sẻ địa điểm hoặc đổi cách tổ chức.\n\nKhi đã chọn được nhóm khách, câu hỏi tiếp theo là [họ sẽ làm gì nếu không có lớp của bạn](#read/dunford-alternatives). Câu trả lời giúp quyết định nên giới thiệu thân máy tập, sự hướng dẫn trực tiếp hay một lợi ích khác."
+    ]
+  ],
+  "dunford-alternatives": [
+    [
+      "Đối thủ không có mặt trong bản so sánh",
+      "Phần mềm quản lý đơn của bạn nhập được hàng nghìn dòng, có phân quyền và báo cáo tự động. Buổi giới thiệu kết thúc bằng lời khen. Một tháng sau, khách nói họ vẫn dùng tệp cũ. Trong báo cáo bán hàng, bạn sẽ xếp ca này vào cột thua ai?\n\nTrong [Positioning and Competition](@source), April Dunford đề nghị bắt đầu từ việc khách sẽ làm nếu bạn không xuất hiện. Bảng tính thắng ở một điểm thường bị bỏ quên. Nó đã có sẵn danh sách khách, người phụ trách biết cách sửa và sáng mai họ có thể dùng tiếp."
+    ],
+    [
+      "Vì sao cuộc gọi thứ 21 làm đổi câu hỏi?",
+      "Trong [bài kể về công việc đầu tiên](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning), Dunford được giao gọi cho khách trước khi nhóm ngừng bán phần mềm cơ sở dữ liệu. Sau hai mươi cuộc đầu, ít người còn nhớ đã mua nó. Người thứ 21 lại coi công cụ này là bước ngoặt cho đội bán hàng.\n\nTrước đó, họ chép đơn lên giấy tại chỗ rồi về văn phòng nhập lại. Có tờ thiếu thông tin hoặc ghi sai. Khi có cơ sở dữ liệu trên máy tính xách tay, họ nhập ngay tại hiện trường, về trụ sở mới đồng bộ. Trong một trăm cuộc trò chuyện, bà tìm thấy sáu khách hàng có thay đổi lớn. Nhóm thử giới thiệu sản phẩm như một cơ sở dữ liệu nhúng cho thiết bị di động. Bộ tính năng không cần thay đổi để người mua so nó với một cách làm khác."
+    ],
+    [
+      "Bao lâu mới lấy lại bốn giờ?",
+      "Trong tình huống do Experz đặt ra, khách mất 40 phút mỗi tuần để đối chiếu đơn. Bản dùng thử rút xuống 10 phút, nhưng chuyển dữ liệu và hướng dẫn nhân viên mất bốn giờ. Mỗi tuần lấy lại 30 phút, đến hết tuần thứ tám mới bù công chuyển đổi. Với chiến dịch bán hàng sáu tuần, khách có lý do để giữ bảng tính.\n\nNếu cái giá lớn nhất là giao nhầm địa chỉ, phép chia trên bỏ sót phần quan trọng. Hãy lấy một đơn từng bị trả về, thay dữ liệu nhận diện bằng dữ liệu mẫu rồi thử nhập lại ở cả hai bên. Công cụ có phát hiện đúng trường bị thiếu ngay lúc còn gặp khách không? Nếu người mua chỉ quan tâm chuyện đó, hãy mở buổi giới thiệu tiếp theo bằng chính đơn này."
+    ],
+    [
+      "Dành một chỗ cho câu trả lời ngoài dự kiến",
+      "Ghi lại cách làm hiện tại, những phương án có tên trong cuộc họp mua hàng và lý do từng phương án bị bỏ. Một đối thủ chỉ xuất hiện trong kết quả tìm kiếm có thể nằm trong danh sách theo dõi của nhóm sản phẩm. Chờ đến khi khách thật sự đặt nó lên bàn rồi mới dành thời gian so sánh trong buổi demo.\n\nNếu khách không mô tả được vì sao đơn cứ sai, hãy thử [cùng họ hoàn thành một việc thật](#read/graham-manual). Có thể màn hình nhập liệu hoàn toàn ổn, còn lỗi xảy ra khi nhân viên sao chép dữ liệu sang hệ thống giao hàng."
+    ]
+  ],
+  "graham-manual": [
+    [
+      "Một lời đồng ý cách giao dịch đầu tiên bao xa?",
+      "Bạn vừa giới thiệu phần mềm tạo cửa hàng cho một người bán đồ da. Anh ấy thích bản mẫu và đồng ý dùng thử. Bạn gửi đường dẫn đăng ký. Ba hôm sau, cửa hàng vẫn trống. Có thể anh ấy từ chối khéo. Cũng có thể anh đã cố nhập bảng giá lúc mười giờ tối, gặp thông báo lỗi rồi quay về cách bán cũ. Cùng một con số không đơn hàng che giấu hai vấn đề khác hẳn.\n\nTrong [Do Things that Don’t Scale, mục Recruit](@source), Paul Graham kể chuyện hai anh em nhà Collison. Khi một người đồng ý thử Stripe, họ đề nghị giúp thiết lập ngay trên máy của người đó. Nhờ thế, họ có mặt ngay lúc một lời đồng ý phải biến thành thao tác cụ thể."
+    ],
+    [
+      "Lúc tự bán vali, lập trình viên nhìn thấy gì?",
+      "Ở mục Consult, Graham kể một tình huống khó hơn. Có thương nhân không muốn tự dựng cửa hàng bằng Viaweb nhưng sẵn lòng để đội sáng lập dựng giúp. Graham phải dùng phần mềm của chính mình để bày bán vali, bút và áo sơ mi. Có lúc đang làm trang cho khách, ông phát hiện thiếu một chức năng, dừng lại viết thêm rồi tiếp tục.\n\nHai cách can thiệp dạy những điều khác nhau. Ngồi cạnh người dùng cho biết họ hiểu nút bấm ra sao. Tự tay làm hết công việc mới cho biết dữ liệu, thời gian và các ngoại lệ ngoài đời đòi hỏi gì. Nếu làm thay từ đầu đến cuối, bạn dễ bỏ qua việc chính mình biết quá nhiều về sản phẩm."
+    ],
+    [
+      "Dòng giá khiến cả tệp bị từ chối",
+      "Trở lại cửa hàng đồ da trong ví dụ giả định của Experz. Với sự đồng ý của chủ tiệm, hãy tạo tệp mẫu chỉ có một mặt hàng. Tệp chứa giá dạng chữ “120.000 đ” trong khi hệ thống nhận số nguyên đồng. Bạn thay bằng “120000”, nhập lại và kiểm tra giá hiển thị trên kệ. Lần này thành công.\n\nĐừng vội cho phần mềm xóa mọi dấu chấm trên thế giới. Ở nơi dùng dấu chấm cho phần thập phân, cùng một quy tắc có thể làm sai giá. Một thay đổi nhỏ hơn là chỉ rõ dòng lỗi, nêu định dạng mong đợi và cho xem giá sau khi nhập trước khi xác nhận. Hãy nhờ chủ tiệm kiểm lại giá cuối cùng."
+    ],
+    [
+      "?Một cửa hàng đã lên kệ có đủ để tự động hóa?",
+      "Chưa. Thử cho một cửa hàng khác có cùng kiểu dữ liệu tự nhập mặt hàng đầu tiên. Ghi họ dừng ở đâu, có đọc được thông báo và sửa đúng giá không. Nếu mỗi khách đều cần bạn tự viết một bộ chuyển đổi riêng, hãy kiểm tra xem họ đang mua công cụ dùng chung hay thực chất cần dịch vụ nhập liệu. Graham lưu ý rằng hợp đồng tính giờ dễ thay đổi kỳ vọng của khách về phần việc nhóm phải đảm nhận.\n\nNếu lần này nhập liệu thuận lợi mà khách vẫn bỏ đi, hãy quay lại [cách họ xử lý đơn trước khi có bạn](#read/dunford-alternatives). Có khi bảng giá cũ vẫn đủ dùng, còn rào cản lớn nhất là thời gian huấn luyện cả đội."
+    ]
+  ],
+  "rosling-income": [
+    [
+      "Một dấu chấm chứa bao nhiêu câu chuyện?",
+      "Nếu hai địa phương cùng có thu nhập bình quân 10 đơn vị mỗi ngày, đội khảo sát có thể chọn ngẫu nhiên một nơi để tìm hiểu hoàn cảnh người sống dưới mức 5 không? Câu trả lời phụ thuộc vào thứ đã biến mất sau phép chia tổng thu nhập cho dân số.\n\nTrong [bài nói tại TED năm 2006](@source), Hans Rosling dùng các bong bóng để theo dõi quốc gia rồi chuyển sang đồ thị cho thấy thu nhập của người dân phân bố ra sao. Hình thứ nhất giúp theo dõi một nước dịch chuyển qua nhiều năm. Đến hình thứ hai, ta có thể hỏi có bao nhiêu người ở từng mức thu nhập."
+    ],
+    [
+      "Cùng tổng 40, cùng bốn người",
+      "Experz dựng hai nhóm nhỏ để ta tính tay. Đơn vị thu nhập và ngày quan sát giống nhau. Mỗi con số dưới đây là thu nhập của một người.\n\nNơi / Thu nhập từng người / Bình quân / Số người dưới 5\nA / 2, 2, 2, 34 / 10 / 3 trên 4\nB / 10, 10, 10, 10 / 10 / 0 trên 4\n\nNếu chỉ còn cột bình quân, ta không thể khôi phục cột cuối. Ở A, người có thu nhập 34 kéo mức bình quân lên cao gấp năm lần thu nhập của ba người còn lại. Bốn người ở B đều nằm ngay tại mức bình quân."
+    ],
+    [
+      "Thử đổi một con số",
+      "Giả sử ngày mai người có thu nhập 34 tăng lên 54. Mức bình quân A tăng từ 10 lên 15. Ba người ở đáy phân bố vẫn có đúng 2 mỗi ngày. Nếu mục đích khảo sát là tìm hiểu đời sống dưới ngưỡng 5, quyết định chọn A không đổi. Nếu mục đích là đo tổng thu nhập, biến động đó lại rất đáng quan tâm."
+    ],
+    [
+      "Đọc lại hình núi thu nhập",
+      "Mở [Income Mountains của Gapminder](https://www.gapminder.org/fw/income-mountains/), chọn cùng một năm và xem các dải thu nhập. Khi hai nước có dân số khác nhau, một dải đông người hơn vẫn có thể chiếm tỷ lệ nhỏ hơn. Cần biết mình đang cần số người để tính quy mô công việc hay tỷ lệ để so hai dân số.\n\n@l Khi chuyển sang số liệu y tế, hãy kiểm tra thêm [số ca được phát hiện có trả lời đúng câu hỏi đang hỏi không](#read/topol-detection)."
+    ]
+  ],
+  "gawande-checklists": [
+    [
+      "Một con số có hai cách kể",
+      "Một bản trình chiếu ghi “giảm gần một nửa”, bản khác ghi “giảm 0,7 điểm phần trăm”. Cả hai có thể đang nói về cùng một kết quả. Điều khó hơn là xác định liệu ta có thể gắn phần giảm ấy cho một thay đổi duy nhất trong bệnh viện hay không.\n\nTrong [nghiên cứu của Alex Haynes, Atul Gawande và cộng sự](@source), tám bệnh viện ở tám thành phố tham gia chương trình an toàn phẫu thuật của WHO. Nhóm ghi nhận 3.733 người trước khi áp dụng bảng kiểm và 3.955 người sau đó. Đây là những bệnh nhân từ 16 tuổi trở lên được phẫu thuật ngoài tim. Chỉ tiêu chính là biến chứng, bao gồm tử vong, trong thời gian nằm viện thuộc 30 ngày đầu sau phẫu thuật."
+    ],
+    [
+      "Đặt hai tỷ lệ lên cùng mẫu số",
+      "Riêng tỷ lệ tử vong được báo cáo là 1,5% trước và 0,8% sau. Phép tính của Experz dùng số đã làm tròn. Từ 15 xuống 8 trên 1.000 là giảm 7 trên 1.000. Lấy 7 chia cho mức ban đầu 15, ta được khoảng 47% giảm tương đối.\n\nNếu viết “cứ dùng bảng kiểm cho 1.000 người sẽ cứu được 7 người”, ta đã thêm một giả định rất mạnh. Câu ấy đòi hỏi biết điều gì sẽ xảy ra cho chính nhóm sau nếu họ được chăm sóc trong cùng điều kiện nhưng thiếu bảng kiểm. Nhóm bệnh nhân trước đó chỉ giúp ước lượng một phần câu trả lời."
+    ],
+    [
+      "Vì sao cần xem thêm Ontario?",
+      "Trong [nghiên cứu khác của David Urbach và cộng sự](https://pubmed.ncbi.nlm.nih.gov/24620866/), 101 bệnh viện ở Ontario thực hiện 109.341 thủ thuật trong giai đoạn trước và 106.370 trong giai đoạn sau. Nguy cơ tử vong đã hiệu chỉnh lần lượt là 0,71% và 0,65%. Khoảng tin cậy 95% của tỷ số odds đi từ 0,80 đến 1,03, bao gồm cả 1. Dữ liệu này chưa cho thấy khác biệt có ý nghĩa thống kê về chỉ tiêu đó.\n\nHai chương trình bắt đầu từ mức nguy cơ khác nhau, cách ghi nhận kết quả cũng khác nhau. Để hiểu sự khác biệt, ta muốn biết thêm về cơ cấu ca, mức độ tham gia của các nhóm và những việc khác đã đổi trong cùng thời gian. Không thể chọn một trong những lời giải thích ấy chỉ từ hai bảng kết quả."
+    ],
+    [
+      "?Thử mang lập luận sang một đội phần mềm",
+      "@e\n\nNếu có đội khác cùng chuyển lịch nhưng chưa áp dụng bảng kiểm, diễn biến ở đội đó là một đối chiếu hữu ích. Cần kiểm tra thêm khác biệt về quy mô bản phát hành và cách ghi nhận sự cố. Bài về [phân bố ẩn dưới số bình quân](#read/rosling-income) giúp hình dung vì sao trộn các nhóm khác nhau có thể làm thay đổi kết quả.\n\n@l"
+    ]
+  ],
+  "topol-detection": [
+    [
+      "Đặt lại tên cho cột kết quả",
+      "Một cảm biến giúp tìm thấy nhiều ca rung nhĩ hơn. Có thể đưa câu “giảm đột quỵ” lên trang giới thiệu sản phẩm từ kết quả ấy không? Để trả lời, hãy mở phần chỉ tiêu trong [nghiên cứu mSToPS của Steven Steinhubl, Eric Topol và cộng sự](@source). Thứ được đếm ở mốc bốn tháng là số người nhận chẩn đoán rung nhĩ mới.\n\nCâu chuyện này cũng xảy ra trong kỹ thuật phần mềm. Ngày bật thêm công cụ ghi lỗi, số báo cáo có thể tăng ngay cả khi phần mềm chưa hề thay đổi. Muốn biết người dùng có gặp ít sự cố hơn hay không, ta cần quan sát cả những lần sử dụng sau đó. Đây là phép so sánh minh họa của Experz."
+    ],
+    [
+      "Bốn tháng đầu có một phép so sánh rõ ràng",
+      "Người tham gia được phân ngẫu nhiên vào nhóm bắt đầu theo dõi ngay và nhóm bắt đầu muộn hơn bốn tháng. Nhìn vào số người đã được phân nhóm giúp ta tránh chỉ chọn những người hợp tác tốt nhất sau khi biết kết quả.\n\nNhóm / Chẩn đoán mới / Số người / Tỷ lệ\nBắt đầu ngay / 53 / 1.366 / 3,9%\nBắt đầu muộn / 12 / 1.293 / 0,9%\n\n@e Nghiên cứu báo cáo khoảng tin cậy 95% của chênh lệch từ 1,8 đến 4,1 điểm phần trăm. Cả hai đầu khoảng này cùng nói về phát hiện rung nhĩ."
+    ],
+    [
+      "Đến một năm, mẫu số đã khác",
+      "Ở phần phân tích một năm, nhóm nghiên cứu gộp người được theo dõi và đối chiếu họ với nhóm quan sát ghép cặp. Các tỷ suất 6,7 và 2,6 được tính trên 100 người-năm. Một người được quan sát một năm đóng góp một người-năm. Hai người mỗi người được quan sát nửa năm cũng đóng góp tổng cộng một người-năm.\n\nTa không thể nối 3,9% ở tháng thứ tư với 6,7 trên 100 người-năm thành đường biểu diễn một nhóm. Cách tạo nhóm và đơn vị đo đều đổi. Ghép cặp có thể làm hai nhóm giống nhau ở một số đặc điểm đã ghi nhận, nhưng không tự loại bỏ mọi khác biệt chưa đo."
+    ],
+    [
+      "?Có thể viết tiêu đề nào?",
+      "“Theo dõi ngay phát hiện thêm rung nhĩ sau bốn tháng ở nhóm nguy cơ cao” giữ lại đối tượng, thời gian và kết quả. Còn để nói người tham gia ít đột quỵ hơn, ta cần một nghiên cứu đo kết quả ấy với nhóm so sánh thích hợp.\n\n@l Với một báo cáo có hai đợt đo ở bệnh viện, thử tiếp [cách tìm nhóm đối chiếu còn thiếu](#read/gawande-checklists)."
+    ]
   ]
 }

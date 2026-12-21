@@ -1,0 +1,131 @@
+{
+  "person": "eric-topol",
+  "intro": [
+    "Eric Topol là bác sĩ tim mạch và nhà nghiên cứu y học số. Có thể đọc công trình của ông theo một câu hỏi xuyên suốt. Khi một công cụ giúp người ta ghi nhận nhiều tín hiệu hơn ngoài bệnh viện, làm thế nào để biết việc đó thực sự thay đổi điều gì cho người được theo dõi?"
+  ],
+  "early": {
+    "born": "1954-06-26",
+    "place": "Chưa xác minh nơi sinh",
+    "text": "Eric Jeffrey Topol tốt nghiệp ngành y sinh tại Đại học Virginia năm 1975, nhận bằng bác sĩ tại Đại học Rochester năm 1979 và học chuyên sâu về tim mạch tại Johns Hopkins giai đoạn 1982–1985. Ông làm việc ở khoa nội Đại học Michigan trước khi tới Cleveland Clinic.",
+    "sources": [
+      {
+        "label": "Scripps Research",
+        "url": "https://www.scripps.edu/faculty/topol/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Topol"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "1975–1991",
+      "title": "Từ y sinh tới tim mạch",
+      "story": "Quá trình đào tạo và giảng dạy ở Virginia, Rochester, Johns Hopkins và Michigan là phần nền của sự nghiệp nghiên cứu tim mạch."
+    },
+    {
+      "from": 2,
+      "period": "1991–2006",
+      "title": "Xây dựng hệ thống đào tạo",
+      "story": "Ở Cleveland Clinic, ông vừa điều hành khoa tim mạch vừa tham gia xây dựng trường y. Hai công việc đặt nghiên cứu và đào tạo trong cùng một môi trường bệnh viện."
+    },
+    {
+      "from": 4,
+      "period": "2007–2018",
+      "title": "Đưa phép đo ra ngoài bệnh viện",
+      "story": "Tại Scripps, các thiết bị ghi tín hiệu từ xa trở thành đối tượng nghiên cứu. Khoảng cách từ một dự đoán trên sân khấu đến phép so sánh trong thử nghiệm kéo dài nhiều năm."
+    },
+    {
+      "from": 7,
+      "period": "Từ 2019",
+      "title": "Đánh giá công nghệ và người sử dụng",
+      "story": "Báo cáo cho hệ thống y tế Anh nhìn vào đào tạo nhân lực. Trong Ground Truths, Topol đọc các nghiên cứu mới và bàn về những gì từng phép thử cho phép kết luận."
+    }
+  ],
+  "events": [
+    {
+      "date": "1975–1979",
+      "track": "study",
+      "title": "Nối y sinh với đào tạo bác sĩ",
+      "detail": "Sau bằng cử nhân ở Virginia, Topol học y tại Rochester.",
+      "impact": "Giai đoạn này có trước quá trình đào tạo chuyên khoa tim mạch.",
+      "label": "Scripps Research",
+      "url": "https://www.scripps.edu/faculty/topol/"
+    },
+    {
+      "date": "1982–1991",
+      "track": "career",
+      "title": "Từ Johns Hopkins tới Michigan",
+      "detail": "Ông hoàn thành chương trình chuyên sâu năm 1985 rồi làm việc tại Đại học Michigan đến 1991.",
+      "impact": "Công việc chuyển từ đào tạo chuyên khoa sang giảng dạy ở khoa nội.",
+      "label": "Scripps Research",
+      "url": "https://www.scripps.edu/faculty/topol/"
+    },
+    {
+      "date": "1991–2006",
+      "track": "career",
+      "title": "Đứng đầu khoa tim mạch tại Cleveland Clinic",
+      "detail": "Topol điều hành Department of Cardiovascular Medicine trong 15 năm.",
+      "impact": "Đây là bối cảnh bệnh viện của giai đoạn trước khi ông thành lập viện tại Scripps.",
+      "label": "Scripps Research",
+      "url": "https://www.scripps.edu/faculty/topol/"
+    },
+    {
+      "date": "2002–2005",
+      "track": "study",
+      "title": "Thành lập trường y Lerner",
+      "detail": "Ông là người sáng lập và giữ vị trí provost tại Cleveland Clinic Lerner College of Medicine.",
+      "impact": "Bên cạnh vai trò lâm sàng, ông tham gia định hình môi trường đào tạo bác sĩ.",
+      "label": "Scripps Research",
+      "url": "https://www.scripps.edu/faculty/topol/"
+    },
+    {
+      "date": "2007",
+      "track": "career",
+      "title": "Thành lập viện nghiên cứu tại Scripps",
+      "detail": "Topol lập Scripps Research Translational Institute.",
+      "impact": "Viện là nơi kết nối nghiên cứu với việc đánh giá công nghệ trong bối cảnh chăm sóc thực tế.",
+      "label": "Scripps Research",
+      "url": "https://www.scripps.edu/faculty/topol/"
+    },
+    {
+      "date": "10/2009",
+      "track": "tech",
+      "title": "Dự báo vai trò của thiết bị không dây",
+      "detail": "Tại TEDMED, ông trình bày khả năng theo dõi chỉ số sức khỏe bằng thiết bị di động.",
+      "impact": "Có thể so dự đoán này với kết quả các nghiên cứu về cảm biến ở nhà sau đó.",
+      "label": "TEDMED",
+      "url": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
+    },
+    {
+      "date": "07/2018",
+      "track": "tech",
+      "title": "Đồng tác giả nghiên cứu mSToPS",
+      "detail": "Steven Steinhubl, Topol và cộng sự công bố nghiên cứu về phát hiện rung nhĩ ngoài bệnh viện.",
+      "impact": "Bài báo tách hai thiết kế so sánh ở mốc bốn tháng và một năm.",
+      "label": "JAMA · PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29998336/",
+      "related": "topol-detection"
+    },
+    {
+      "date": "02/2019",
+      "track": "career",
+      "title": "Công bố Topol Review",
+      "detail": "Báo cáo cho NHS xem xét năng lực nhân viên y tế cần có trước sự phát triển của y học số, AI và robot.",
+      "impact": "Chi phí đưa công nghệ vào sử dụng có cả thời gian đào tạo và thay đổi công việc.",
+      "label": "Oxford Health NHS",
+      "url": "https://oxfordhealth.nhs.uk/library/cpd/topol-review-preparing-the-workforce-to-deliver-the-digital-future/"
+    },
+    {
+      "date": "07/2023",
+      "track": "tech",
+      "title": "Phân tích một loạt nghiên cứu về AI",
+      "detail": "Trên Ground Truths, ông điểm lại các công trình trên Science, trong đó có một thí nghiệm về công việc viết.",
+      "impact": "Đây là dịp so sánh nhiệm vụ được thử với ứng dụng y khoa mà độc giả có thể hình dung.",
+      "label": "Ground Truths",
+      "url": "https://erictopol.substack.com/p/medical-ai-is-on-a-tear-part-two"
+    }
+  ]
+}

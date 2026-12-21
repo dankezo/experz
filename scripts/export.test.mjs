@@ -28,12 +28,12 @@ test("same inputs produce the same compact, linked, multilingual export", (t) =>
     read("llms.txt"),
     /https:\/\/example\.org\/experz\/manifest\.json/,
   );
-  assert.match(read("rss.xml"), /#lesson\//);
+  assert.match(read("rss.xml"), /\/experz\/vi\/#lesson\//);
   assert.equal(json("schemas/technique.schema.json").type, "object");
   assert.ok(read("llms.txt").includes("schemas/technique.schema.json"));
   for (const p of manifest.people) {
     const context = read(p.context);
-    assert.equal(context, read("people/" + p.id + "/context.vi.md"));
+    assert.equal(context, read("people/" + p.id + "/context.en.md"));
     assert.ok(Buffer.byteLength(context) < 4000);
     assert.equal(json(p.profile).id, p.id);
     for (const lang of manifest.languages)
@@ -58,7 +58,7 @@ test("same inputs produce the same compact, linked, multilingual export", (t) =>
       assert.ok(read(path + "." + lang + ".md").includes(card.source.locator));
       assert.ok(
         read(path + "." + lang + ".md").includes(
-          "/experz/" + (lang === "vi" ? "" : lang + "/") + "#lesson/" + row.id,
+          "/experz/" + (lang === "en" ? "" : lang + "/") + "#lesson/" + row.id,
         ),
       );
     }
