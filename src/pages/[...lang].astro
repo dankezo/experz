@@ -1,9 +1,10 @@
 ---
 import App from '../App'
-import {locales, localePath, contentLanguage, type Lang} from '../ui'
+import {locales, localePath, rssFeed, contentLanguage, type Lang} from '../ui'
 import people from '../../data/people.json'
 import techniques from '../../data/techniques.json'
 import {revision} from '../../scripts/version.mjs'
+import {englishActivity,englishLives} from '../../scripts/editorial.mjs'
 import {loadActivity,loadLives} from '../../scripts/activity.mjs'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/space-grotesk'
@@ -31,10 +32,12 @@ const metadata = {
   fil:['Kaalaman ng mga eksperto','Tuklasin ang mga teknik, talakayan at artikulo ng mga eksperto. Tingnan ang orihinal na sanggunian ng bawat ideya.'],
   th:['คลังความรู้จากผู้เชี่ยวชาญ','ค้นหาเทคนิค บทสัมภาษณ์ และบทความของผู้เชี่ยวชาญ พร้อมลิงก์ไปยังแหล่งต้นฉบับ'],
 }[lang]
-const items=loadActivity().map(({notes,...entry})=>({...entry,note:notes[contentLang]}))
+const sourceItems=loadActivity()
+const sourceLives=loadLives(sourceItems)
+const items=(lang==='vi'?sourceItems:englishActivity(sourceItems)).map(({notes,...entry})=>({...entry,note:notes[contentLang]}))
 const base=import.meta.env.BASE_URL.replace(/\/?$/, '/')
 const pageURL=(code:Lang)=>new URL(base+localePath(code),Astro.site).href
-const lives=loadLives(items)
+const lives=lang==='vi'?sourceLives:englishLives(sourceLives)
 const experts=people.map(p=>({...p,life:lives[p.id],bio:p.bio[lang]||p.bio.en,bioLang:p.bio[lang]?lang:"en"}))
 const cards=techniques.map(({text,...t})=>{
  const {version,updated,translations}=revision({text,...t})
@@ -49,8 +52,8 @@ const cards=techniques.map(({text,...t})=>{
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="theme-color" content="#101014"/>
 <link rel="icon" href={base+'icon.svg'}/>
-<link rel="alternate" type="application/rss+xml" href={base+'rss.xml'}/>
-<link rel="alternate" type="application/rss+xml" title="Experz News" href={base+'activity.xml'}/>
+<link rel="alternate" type="application/rss+xml" href={base+rssFeed('rss',lang)}/>
+<link rel="alternate" type="application/rss+xml" title="Experz News" href={base+rssFeed('activity',lang)}/>
 <link rel="canonical" href={pageURL(lang)}/>
 <link rel="alternate" hreflang="x-default" href={pageURL('en')}/>
 {(Object.keys(locales) as Lang[]).map(code=><link rel="alternate" hreflang={code} href={pageURL(code)}/>)}

@@ -1,0 +1,1705 @@
+{
+  "elon-musk": {
+    "intro": [
+      "Elon Musk built online maps and payment services before founding SpaceX and joining Tesla. His acquisition of Twitter brought him back to consumer software, this time alongside a new AI lab."
+    ],
+    "early": "Growing up in Pretoria, South Africa, Musk saved up and persuaded his father to buy a Commodore VIC-20. Its manuals taught him to program. He sold two programs to magazines, including the space game Blastar, before leaving for Canada in 1989.",
+    "phases": [
+      [
+        "Maps and money",
+        "Musk’s first two companies helped people find local businesses and send money online."
+      ],
+      [
+        "SpaceX and Tesla",
+        "In both companies, raising money and recruiting engineers went hand in hand with getting a first vehicle to work."
+      ],
+      [
+        "Flying again and building at scale",
+        "A successful first flight left SpaceX with the challenge of reusing hardware. Tesla faced a different test in repeating assembly at volume."
+      ],
+      [
+        "From Twitter to Grok",
+        "The social network, AI lab and space company eventually came under common ownership."
+      ]
+    ],
+    "events": [
+      [
+        "Physics and business",
+        "After two years at Queen’s, Musk moved to Penn to study physics and take business courses at Wharton.",
+        "In 1995 he put plans for graduate study at Stanford on hold to start an internet business."
+      ],
+      [
+        "Co-founding Zip2",
+        "Zip2 paired local directories with online maps for publishers.",
+        "The New York Times was among the customers."
+      ],
+      [
+        "From X.com to PayPal",
+        "X.com merged with Confinity in March 2000. Musk led the combined company from May to September.",
+        "The company became PayPal. Its email payments caught on with eBay users, and eBay bought the business in 2002."
+      ],
+      [
+        "Falcon 1 reaches orbit",
+        "Musk founded SpaceX in 2002. In September 2008 Falcon 1 became the first privately developed liquid-fueled rocket to reach Earth orbit.",
+        "In December NASA awarded SpaceX a contract for 12 supply flights to the space station."
+      ],
+      [
+        "Joining Tesla",
+        "Musk became chairman in 2004, raised funds, recruited engineers and worked on the Roadster.",
+        "He took over as CEO in 2008."
+      ],
+      [
+        "Flying a used booster",
+        "SpaceX landed a Falcon 9 first stage in December 2015.",
+        "In March 2017 it launched SES-10 using a previously flown booster."
+      ],
+      [
+        "Rethinking Model 3 automation",
+        "Tesla acknowledged moving too fast on automation in battery assembly, materials handling and vehicle assembly.",
+        "The company scaled back automation on the line."
+      ],
+      [
+        "Crew Dragon certification",
+        "Demo-2 carried two NASA astronauts to the space station and back.",
+        "NASA certified the system in November. Crew-1 began regular missions on November 15."
+      ],
+      [
+        "Buying Twitter",
+        "The acquisition closed on October 27.",
+        "Twitter became a wholly owned subsidiary of X Holdings I."
+      ],
+      [
+        "Introducing Grok",
+        "Musk became CEO of xAI in March.",
+        "In November the team introduced Grok, which drew on current information from X."
+      ],
+      [
+        "Bringing the companies together",
+        "xAI acquired X Holdings in March 2025.",
+        "SpaceX acquired xAI, including X, in February 2026."
+      ]
+    ]
+  },
+  "lauren-tan": {
+    "intro": [
+      "Lauren Tan moved from interface design into web development when her first startup ran out of money. She has built tools for filmmakers at Netflix, worked on React Compiler at Meta and designed workflows for coding agents."
+    ],
+    "early": "At school in Singapore, Tan spent so much time on HTML, CSS, FTP and graphic design that her grades suffered. She loved drawing but saw few local jobs in concept art. Even after studying design, she had yet to see web development as a career.",
+    "phases": [
+      [
+        "Learning Ember in public",
+        "Tan worked her way into open source by explaining what she was learning."
+      ],
+      [
+        "Building teams at Netflix",
+        "Work on tools for film production led to managing engineers and eventually a return to programming."
+      ],
+      [
+        "From Relay to React Compiler",
+        "At Meta she worked on both where React components run and how a compiler can optimize their execution."
+      ],
+      [
+        "From Cursor to Grok Bot",
+        "Her later projects turn a developer’s habits into routines agents can run and check."
+      ]
+    ],
+    "events": [
+      [
+        "Writing the Ember documentation",
+        "Thousands read Tan’s Ember posts in 2014.",
+        "She joined the documentation team and was chosen to speak at EmberConf 2015 before she had ever attended a technical conference."
+      ],
+      [
+        "Tools for film production",
+        "At EmberFest, Tan and Offir Golan described studying more than 20 large applications.",
+        "Teams making tools for different stages of film production could share tables, forms and data loading code."
+      ],
+      [
+        "Returning to code",
+        "Tan recruited and led an 11-person team building tools for finding and managing talent at Netflix.",
+        "After four years at Netflix, including two in management, she left to focus on hands-on technical work."
+      ],
+      [
+        "React Server Components",
+        "At Meta, Tan led a trial of Server Components.",
+        "She introduced herself at React Conf as the React team’s new engineering manager."
+      ],
+      [
+        "React Compiler reaches 1.0",
+        "Tan worked on the first rewrite with Joe Savona, Sathya Gunasekaran and Mofei Zhang.",
+        "The stable release in October 2025 could identify computations to reuse between renders, saving developers manual optimization work."
+      ],
+      [
+        "Packaging workflows at Cursor",
+        "Tan contributed pstack to Cursor’s plugin repository.",
+        "The poteto-mode entry point picks a workflow for the task at hand."
+      ],
+      [
+        "Bots that check their work",
+        "In a conversation with Peng Zheng and Peter Yang, Tan described engineering bots at Grok Bot.",
+        "That put two decisions in engineers’ hands up front. What would count as a successful check, and when should the bot stop?"
+      ]
+    ]
+  },
+  "andrej-karpathy": {
+    "intro": [
+      "Andrej Karpathy studied how machines interpret images, led computer vision at Tesla and worked on language model training. His courses and open projects let students repeat key experiments on a smaller scale."
+    ],
+    "early": "Karpathy moved from Bratislava, then in Czechoslovakia, to Toronto at 15. He preferred writing programs to play games to playing them himself. Chess, Tetris and World of Warcraft were among his experiments. At Toronto he also minored in mathematics.",
+    "phases": [
+      [
+        "Physics and motion",
+        "His early training in physics led to graduate work on simulated movement."
+      ],
+      [
+        "Vision at Stanford",
+        "Karpathy paired research on image descriptions with a course where students trained their own networks."
+      ],
+      [
+        "From OpenAI to Tesla",
+        "His work moved from a new research lab to networks for driver assistance."
+      ],
+      [
+        "Teaching from scratch",
+        "His public lessons start with small working programs, while his research explores what goes into training larger models."
+      ],
+      [
+        "Automating experiments",
+        "Short, repeatable training runs gave agents a practical way to compare changes."
+      ]
+    ],
+    "events": [
+      [
+        "Simulating motion",
+        "After his undergraduate degree in Toronto, Karpathy studied with Michiel van de Panne at the University of British Columbia.",
+        "He studied how simulated characters could reuse acquired skills to learn harder movements."
+      ],
+      [
+        "Linking pictures and words",
+        "During his Stanford doctorate, Karpathy worked with Fei-Fei Li on image captions.",
+        "Their models matched regions of an image to phrases."
+      ],
+      [
+        "Teaching CS231n",
+        "Karpathy helped design and lead Stanford’s first deep learning course.",
+        "The course grew from 150 students in its first year to 750 enrollments in 2017."
+      ],
+      [
+        "Joining OpenAI",
+        "Karpathy joined the founding research group in December 2015.",
+        "He expanded his work from image captioning to generative models and reinforcement learning."
+      ],
+      [
+        "Leading vision at Tesla",
+        "As director of AI, he led the team developing neural networks for Autopilot.",
+        "His responsibilities extended to labeling data and deploying models for Autopilot."
+      ],
+      [
+        "Launching Zero to Hero",
+        "The YouTube series opened with a walkthrough of micrograd.",
+        "Students could trace how each input affects a calculation."
+      ],
+      [
+        "Returning to OpenAI",
+        "Karpathy assembled a research team working on synthetic data.",
+        "It also studied an intermediate stage of model training."
+      ],
+      [
+        "Founding Eureka Labs",
+        "Karpathy announced an education project built around instructor-written material.",
+        "In the initial LLM101n syllabus, students would train a small version of their own AI assistant."
+      ],
+      [
+        "From nanochat to autoresearch",
+        "Karpathy simplified the training loop in nanochat.",
+        "An agent could run five-minute experiments on one GPU."
+      ],
+      [
+        "Joining Anthropic",
+        "On May 19, Karpathy announced his return to research and development.",
+        "Anthropic said he would help build a team using Claude to experiment with improvements to pretraining."
+      ]
+    ]
+  },
+  "ryan-lopopolo": {
+    "intro": [
+      "Ryan Lopopolo oversaw tools for roughly 350 engineers at Brex. At OpenAI he helped run a five-month experiment in which agents wrote the code. Both jobs raised a question about what engineers should still do themselves."
+    ],
+    "early": "MIT course records from 2012 list Lopopolo on the Woodrow team. The prototype helped people contact elected representatives. Testers could select an office, complete a form and schedule a call without placing a real one.",
+    "phases": [
+      [
+        "From MIT to infrastructure",
+        "Lopopolo moved from computer science coursework to applications at Box and platform engineering at Citadel."
+      ],
+      [
+        "Payments and Ruby",
+        "At Stripe he worked on cloud costs and payments while developing a Ruby interpreter in Rust."
+      ],
+      [
+        "Developer tools at Brex",
+        "Supporting several engineering teams meant weighing the disruption of changing tools against the expected benefit."
+      ],
+      [
+        "From OpenAI to Google Cloud",
+        "His work on agents expanded from software development environments to cloud operations."
+      ]
+    ],
+    "events": [
+      [
+        "Studying at MIT",
+        "Lopopolo earned a BS in computer science and engineering.",
+        "He began work as a software engineer at Box after graduating."
+      ],
+      [
+        "From Box to Citadel",
+        "His work at Box spanned Scala, PHP, Objective-C and Go.",
+        "In 2016 he moved to Citadel’s platform team, where he worked on automating machine setup."
+      ],
+      [
+        "Making cloud costs visible",
+        "Lopopolo helped start a team at Stripe to optimize AWS spending.",
+        "A cost allocation system connected usage to the teams responsible."
+      ],
+      [
+        "Building Artichoke",
+        "An experiment connecting Rust and Ruby became a Ruby interpreter.",
+        "Regular expressions and strings tested how closely it could reproduce Ruby behavior."
+      ],
+      [
+        "Engineering tools at Brex",
+        "He led technical work across five groups serving about 350 engineers.",
+        "He halted a difficult repository migration to focus on shortening build times."
+      ],
+      [
+        "Giving Codex the implementation",
+        "OpenAI’s experiment put each proposed change in its own environment.",
+        "Recurring errors could become automated checks with hints that helped Codex fix its own mistakes."
+      ],
+      [
+        "Agent infrastructure at Google Cloud",
+        "Lopopolo listed his role as principal engineer for Agentic Google Cloud Platform.",
+        "On The Agent Factory he described how gathering system state before calling a model could reduce the work the model had to do."
+      ]
+    ]
+  },
+  "boris-cherny": {
+    "intro": [
+      "Boris Cherny built Claude Code from a small program he wrote to learn an API. Before that, he worked on Facebook Groups and Instagram and wrote a book on finding mistakes with TypeScript."
+    ],
+    "early": "In middle school Cherny taught himself BASIC on a TI-83 calculator and posted a tutorial online. He told Y Combinator he tends to learn a language when he already has something he wants to build.",
+    "phases": [
+      [
+        "Leaving economics",
+        "Cherny left university to work on a startup."
+      ],
+      [
+        "Meta and TypeScript",
+        "Working on social products and writing a technical book gave him two ways to study how developers handle mistakes."
+      ],
+      [
+        "Trying Claude in the terminal",
+        "A small API experiment became a coding tool developers could try for themselves."
+      ],
+      [
+        "Taking Claude Code into daily work",
+        "The public release brought proposed edits into familiar development environments."
+      ]
+    ],
+    "events": [
+      [
+        "Starting a company",
+        "Cherny studied at UC San Diego from 2009 to 2011.",
+        "He left economics to pursue a startup."
+      ],
+      [
+        "Nearly seven years at Meta",
+        "Cherny worked on Facebook Groups, Messenger and Instagram.",
+        "When researchers were scarce, he taught colleagues to run short feature trials themselves."
+      ],
+      [
+        "Publishing Programming TypeScript",
+        "Cherny spent about a year and a half on his first technical book for O’Reilly.",
+        "He recommended sharing the outline early and finding technically qualified readers to challenge the draft."
+      ],
+      [
+        "Joining Anthropic Labs",
+        "Cherny left Meta for Anthropic in September.",
+        "Within weeks, the terminal program he wrote to learn the API had spread from nearby colleagues to other teams."
+      ],
+      [
+        "Opening the research preview",
+        "Anthropic announced a limited preview of Claude Code on February 24.",
+        "Developers could locate files, edit them, write tests and run those tests in one terminal session."
+      ],
+      [
+        "General availability",
+        "Claude Code became widely available in May.",
+        "Preview extensions for VS Code and JetBrains displayed proposed edits in the editor."
+      ],
+      [
+        "Leading applications",
+        "A November CNN profile identified Cherny as Head of Applications at Anthropic.",
+        "The role extended his remit beyond the original terminal tool."
+      ]
+    ]
+  },
+  "bill-gates": {
+    "intro": [
+      "Bill Gates and Paul Allen wrote BASIC for the Altair and helped turn personal computing into a software market. At the Gates Foundation he has explored how to measure what an investment changes."
+    ],
+    "early": "At Lakeside School in Seattle, the parents’ association bought a terminal connected by phone to a shared General Electric computer. Each run used up paid computer time. One of Gates’s first assignments was to schedule students’ classes.",
+    "phases": [
+      [
+        "From class schedules to BASIC",
+        "Gates went from solving one school’s scheduling problem to writing software that let other people program their own machines."
+      ],
+      [
+        "Software for the PC",
+        "Microsoft supplied an operating system for IBM’s personal computer. Gates later handed over management to concentrate on software architecture."
+      ],
+      [
+        "Measuring results",
+        "In speeches on philanthropy and education he described ways to check how a proposed solution works in practice."
+      ]
+    ],
+    "events": [
+      [
+        "Scheduling classes",
+        "Students chose different combinations of subjects.",
+        "Gates’s program had to fit those choices around teachers’ timetables."
+      ],
+      [
+        "BASIC for the Altair 8800",
+        "Allen and Gates wrote an interpreter that let Altair owners program in BASIC.",
+        "The interpreter led to a contract with MITS and the start of Microsoft."
+      ],
+      [
+        "PC DOS on the IBM PC",
+        "Microsoft supplied an operating system for IBM’s personal computer.",
+        "The licensing model eventually extended beyond one hardware manufacturer."
+      ],
+      [
+        "Passing the CEO role to Steve Ballmer",
+        "Gates shifted his attention to software architecture.",
+        "He also expanded his philanthropic work."
+      ],
+      [
+        "Back at Harvard",
+        "In his commencement address, Gates separated a goal from the means of reaching it.",
+        "He asked graduates to distinguish the ideal technology from what could help in the meantime."
+      ],
+      [
+        "Watching a lesson again",
+        "At TED Talks Education, Gates described recording classroom lessons.",
+        "Teachers could review their teaching and discuss specific moments with colleagues."
+      ]
+    ]
+  },
+  "mark-zuckerberg": {
+    "intro": [
+      "Mark Zuckerberg co-founded Facebook as a campus network. His work expanded to infrastructure serving billions of people, mixed reality devices and the Llama family of AI models."
+    ],
+    "early": "Born in White Plains, New York, Zuckerberg grew up in Dobbs Ferry. His ZuckNet messaging program linked his family’s computers with his father’s dental office. As a teenager he and a friend built Synapse to predict listeners’ musical tastes.",
+    "phases": [
+      [
+        "Connecting people he knew",
+        "Zuckerberg built tools for fellow students before opening a social network at Harvard."
+      ],
+      [
+        "Beyond the directory",
+        "Collecting profile updates into a feed changed how visible personal information felt."
+      ],
+      [
+        "New platforms",
+        "The company invested in immersive devices and models that developers could adapt."
+      ]
+    ],
+    "events": [
+      [
+        "Starting Harvard",
+        "Zuckerberg studied psychology and computer science.",
+        "He put those interests to work on tools for students."
+      ],
+      [
+        "Launching TheFacebook",
+        "The site opened at Harvard on February 4.",
+        "It later expanded to other schools."
+      ],
+      [
+        "Introducing News Feed",
+        "Facebook gathered many updates into a single stream.",
+        "Even previously visible information raised privacy concerns. Facebook had to add controls over which activities people shared."
+      ],
+      [
+        "Speaking at Harvard",
+        "At commencement Zuckerberg recalled leaving college to build Facebook.",
+        "He used his story to discuss how a community finds a shared purpose."
+      ],
+      [
+        "Renaming the company Meta",
+        "The parent company changed its name while the Facebook app kept its own.",
+        "The new identity emphasized virtual and augmented reality."
+      ],
+      [
+        "Making the case for Llama 3.1",
+        "Zuckerberg described how developers could customize the models.",
+        "He highlighted the ability to move a model between environments."
+      ]
+    ]
+  },
+  "alexandr-wang": {
+    "intro": [
+      "Scale AI co-founder Alexandr Wang has worked on getting difficult cases into training and evaluation data, from winter road scenes to three-dimensional LiDAR scans."
+    ],
+    "early": "Wang was born in January 1997 in Los Alamos, New Mexico. Both parents were physicists at the national laboratory. He competed in math and physics in high school. A job at Quora later introduced him to the challenge of sourcing enough useful data for machine learning.",
+    "phases": [
+      [
+        "From physics to training data",
+        "Wang and Lucy Guo built a service for tasks requiring human judgment."
+      ],
+      [
+        "Teaching models about roads",
+        "Labeling street scenes meant accounting for depth, weather and objects that were hard to distinguish."
+      ],
+      [
+        "Moving into model development",
+        "After leading a data provider, Wang joined Meta to work on AI."
+      ]
+    ],
+    "events": [
+      [
+        "Making the physics team",
+        "Wang competed in physics while still in high school.",
+        "He earned a place on the US physics team."
+      ],
+      [
+        "Co-founding Scale",
+        "Wang and Lucy Guo developed a service for routing tasks to people.",
+        "Machine learning teams used the API to request human judgments for labeling data."
+      ],
+      [
+        "Segmenting point clouds",
+        "Wang introduced a labeling tool for LiDAR data.",
+        "Point-by-point labels could capture complex shapes that a simple bounding box would miss."
+      ],
+      [
+        "Explaining CADC",
+        "Wang wrote about a University of Waterloo dataset of winter driving scenes.",
+        "A snowy test set could expose problems hidden by an average across all weather conditions."
+      ],
+      [
+        "Scale’s Series F",
+        "Scale announced a new funding round.",
+        "Wang outlined why specialized data mattered to both training and evaluation."
+      ],
+      [
+        "Joining Meta",
+        "Scale announced Wang’s departure from executive duties in June.",
+        "He moved to Meta to work on AI."
+      ]
+    ]
+  },
+  "matt-deitke": {
+    "intro": [
+      "Matt Deitke and his collaborators built ProcTHOR, Objaverse and Molmo. Their work explores how machines learn from simulated homes, 3D objects and points people mark on images."
+    ],
+    "early": "Deitke studied computer science at the University of Washington in Seattle. He worked at the Allen Institute for AI as a student and continued with Ali Farhadi during his doctoral studies. His early research involved building places where agents could observe and act.",
+    "phases": [
+      [
+        "Virtual homes",
+        "Procedural generation let researchers test agents in thousands of different rooms."
+      ],
+      [
+        "Objects and descriptions",
+        "The team moved from entire environments to individual objects and the ways people describe them."
+      ],
+      [
+        "Vision for computer tasks",
+        "Deitke brought visual learning to agents that use computer interfaces."
+      ]
+    ],
+    "events": [
+      [
+        "Introducing ProcTHOR",
+        "The team generated thousands of indoor environments from layout rules.",
+        "Researchers could hold back unfamiliar homes to test whether an agent could work somewhere new."
+      ],
+      [
+        "Recognition at NeurIPS",
+        "The team presented its work on ProcTHOR.",
+        "The paper received an Outstanding Paper Award."
+      ],
+      [
+        "Releasing Objaverse",
+        "The team opened a large collection of 3D objects.",
+        "Descriptions accompanied the models, linking their geometry to language."
+      ],
+      [
+        "Molmo and PixMo",
+        "Deitke and his co-authors described collecting image descriptions and coordinates from people.",
+        "When a model gave a count, a reader could check which objects it had picked out in the image."
+      ],
+      [
+        "Co-founding Vercept",
+        "Deitke shifted to agents that use computer interfaces.",
+        "These tasks tied visual understanding to actions on a screen."
+      ],
+      [
+        "Joining Meta Superintelligence Labs",
+        "Deitke moved to Meta.",
+        "His personal site describes his role leading the data team at TBD Labs."
+      ]
+    ]
+  },
+  "tibo-louis-lucas": {
+    "intro": [
+      "Tibo Louis-Lucas co-founded Tweet Hunter and Taplio. He writes about finding paying users, working with people who already have an audience and testing several products with a small team."
+    ],
+    "early": "Before Tweet Hunter, Louis-Lucas built venture-backed businesses. He told SaaS Club that two failed startups changed how he thought about monthly expenses. He began testing smaller tools he could sell directly to users.",
+    "phases": [
+      [
+        "Trying small products",
+        "Louis-Lucas worked with the same collaborator across a series of short experiments."
+      ],
+      [
+        "Finding distribution",
+        "Once customers began paying, the team looked for a partner with an established audience."
+      ],
+      [
+        "Sharing a sales team",
+        "With several products to run, he separated product development from the job of reaching customers."
+      ]
+    ],
+    "events": [
+      [
+        "Turning to self-funding",
+        "Two failed startups left Louis-Lucas wary of recurring costs.",
+        "He wanted to fund the next project himself."
+      ],
+      [
+        "Eleven products in four months",
+        "The team tested a succession of tools.",
+        "In his account, Tweet Hunter held the interest of paying customers."
+      ],
+      [
+        "Working with JK Molina",
+        "The team partnered with a creator active on Twitter.",
+        "They could test distribution through an existing audience."
+      ],
+      [
+        "Selling Tweet Hunter and Taplio",
+        "Louis-Lucas described the sale on Indie Bites.",
+        "He also discussed staying involved after the transaction."
+      ],
+      [
+        "Buying Typeframes",
+        "He documented the acquisition of an existing product.",
+        "The account puts the cost of taking over a tool alongside the alternative of building it from scratch."
+      ],
+      [
+        "Organizing TMAKER",
+        "Louis-Lucas described a portfolio of products.",
+        "Each builder could work with a shared team responsible for reaching customers."
+      ]
+    ]
+  },
+  "linus-torvalds": {
+    "intro": [
+      "Linus Torvalds started the Linux kernel and Git. In public talks he moves between individual C pointers and the problem of coordinating thousands of changes while preserving their history."
+    ],
+    "early": "Born in Helsinki, Finland, Torvalds began using his grandfather’s Commodore VIC-20 at 11. He went from BASIC to programming the 6502 processor directly. On a Sinclair QL he began modifying the system itself.",
+    "phases": [
+      [
+        "From home computers to a kernel",
+        "Computer science at Helsinki gave Torvalds a chance to explore operating systems and write his own kernel."
+      ],
+      [
+        "Coordinating contributors",
+        "Licensing and version control shaped how developers could share and combine their work."
+      ],
+      [
+        "Explaining design choices",
+        "Torvalds has used both short code examples and the history of Git to discuss software design."
+      ]
+    ],
+    "events": [
+      [
+        "Studying at Helsinki",
+        "Torvalds began studying computer science at the University of Helsinki.",
+        "Unix gave him a reference point for his own operating system project."
+      ],
+      [
+        "Sharing Linux",
+        "He announced his project on comp.os.minix.",
+        "Publishing the source let other developers examine the kernel."
+      ],
+      [
+        "Moving to the GPL",
+        "Early Linux releases adopted the GNU General Public License.",
+        "The license set out how contributors could distribute modified versions."
+      ],
+      [
+        "Starting Git",
+        "Linux development required a tool that could handle a large history quickly.",
+        "Git accommodated many independent branches of work."
+      ],
+      [
+        "A linked list at TED",
+        "Torvalds compared two ways of removing an item from a list.",
+        "A change in how the code handled pointers eliminated a conditional branch."
+      ],
+      [
+        "Twenty years of Git",
+        "Torvalds revisited Git’s origins in a conversation with GitHub.",
+        "He traced its design back to the demands of Linux development."
+      ]
+    ]
+  },
+  "tim-berners-lee": {
+    "intro": [
+      "Tim Berners-Lee invented the World Wide Web at CERN. He has since written about keeping web addresses stable, connecting data across sites and giving people control of their own information."
+    ],
+    "early": "Both of Berners-Lee’s parents worked in early computing. Growing up in London, he enjoyed model railways and the circuits that controlled them. As a physics student at Oxford he built a computer using an old television as its display.",
+    "phases": [
+      [
+        "Keeping knowledge when teams change",
+        "At CERN, Berners-Lee looked for a way to preserve relationships between pieces of information as people moved on."
+      ],
+      [
+        "From prototype to standards",
+        "A working browser and server demonstrated the idea. A consortium brought organizations together to agree on how the Web would work."
+      ],
+      [
+        "Keeping links useful",
+        "Stable identifiers allow readers and software to follow connections long after a site changes hands."
+      ]
+    ],
+    "events": [
+      [
+        "Writing ENQUIRE",
+        "Berners-Lee built an information system at CERN.",
+        "It recorded both individual entries and how they related to each other."
+      ],
+      [
+        "Proposing a new information system",
+        "His proposal described how an organization loses knowledge as people and structures change.",
+        "Links let readers navigate documents without imposing a single hierarchy on them."
+      ],
+      [
+        "Building the first web browser and server",
+        "Berners-Lee wrote the WorldWideWeb browser.",
+        "Its users could edit pages as well as read them."
+      ],
+      [
+        "Founding the W3C",
+        "He brought organizations together in the World Wide Web Consortium.",
+        "They could develop shared standards for the Web."
+      ],
+      [
+        "Writing Cool URIs don’t change",
+        "He examined addresses that included team names, draft status or file extensions.",
+        "All three can change while the resource itself remains useful."
+      ],
+      [
+        "Outlining Linked Data",
+        "Berners-Lee proposed using HTTP identifiers to look up entities.",
+        "Links in the result can lead to information about related entities."
+      ]
+    ]
+  },
+  "jacky-zhao": {
+    "intro": [
+      "Jacky Zhao created Quartz to publish linked Markdown notes as websites. At Replit he has built infrastructure for coding agents and investigated what happens after an agent edits a file."
+    ],
+    "early": "Zhao spent four university years at nwPlus, which runs Vancouver hackathons. He led a team of 48 and helped run HackCamp, an online event for more than 500 beginners. At the University of British Columbia in 2023 he also helped organize Saturday sessions for personal projects.",
+    "phases": [
+      [
+        "Hackathons and personal notes",
+        "Alongside student events, Zhao built a way to share the network of ideas in his notes."
+      ],
+      [
+        "Working in a shared editor",
+        "At Replit he worked on connections between browser and server and on a command line that people could use together."
+      ],
+      [
+        "When an agent edits the code",
+        "Repeated actions exposed the cost of rebuilding browser state and comparing entire files."
+      ]
+    ],
+    "events": [
+      [
+        "Organizing with nwPlus",
+        "Zhao helped run hackathons throughout his undergraduate years.",
+        "HackCamp gave beginners a chance to participate online."
+      ],
+      [
+        "Building Quartz",
+        "Quartz generated static pages from Markdown files.",
+        "Links between notes survived publication."
+      ],
+      [
+        "Designing River at Replit",
+        "River supported long-running exchanges between browser and server.",
+        "Editors and chat windows could receive partial results while a call was still running."
+      ],
+      [
+        "Writing about Shell2",
+        "Zhao and Szymon Kaliski described Replit’s web terminal.",
+        "People joining a shared session could read output produced before they connected."
+      ],
+      [
+        "Testing with Agent 3",
+        "Peter Zhong, Zhao and Ryan Carelli described an environment for running code.",
+        "The browser kept its state across successive test steps."
+      ],
+      [
+        "Finding a bottleneck in code comparisons",
+        "Zhao traced pauses of several seconds to comparing whole files.",
+        "Tracking the parts that changed offered a way to avoid repeating the work."
+      ],
+      [
+        "Simulating sunlight through leaves",
+        "Zhao noticed a rendering problem when zooming a page in Chrome.",
+        "He experimented with branching rules to draw tree shadows."
+      ]
+    ]
+  },
+  "anthony-fu": {
+    "intro": [
+      "Anthony Fu is a core contributor to Vue, Vite and Nuxt. His projects include Vitest for testing code and Slidev for presenting it across a sequence of slides."
+    ],
+    "early": "Fu began contributing to open source in 2015 as a computer science student at Tamkang University in New Taipei. At Fastfish in 2016 he worked on sales software in C# and ASP.NET, including SQL generation. At ByteDance he built interfaces for exploring development tools.",
+    "phases": [
+      [
+        "Computer science and commercial software",
+        "Fu combined university study and open source with internships on business and developer tools."
+      ],
+      [
+        "Working with the Vue community",
+        "He demonstrated Vite to developers and then helped integrate it into Nuxt."
+      ],
+      [
+        "Making changes visible",
+        "His later work helps developers follow edits across slides, organize dependencies and inspect Vite projects."
+      ]
+    ],
+    "events": [
+      [
+        "Studying at Tamkang",
+        "Fu pursued a computer science degree in New Taipei.",
+        "During those years he started contributing on GitHub."
+      ],
+      [
+        "An internship at ByteDance",
+        "In Shanghai, Fu helped build a showcase for low-code and no-code platforms.",
+        "The interface gave visitors a way to explore development tools."
+      ],
+      [
+        "Introducing Vite in Beijing",
+        "Fu presented Vite to the Vue community.",
+        "He showed how it fit into frontend development."
+      ],
+      [
+        "Joining NuxtLabs",
+        "Fu worked on bringing Vite into Nuxt 3.",
+        "His work also included the unplugin project."
+      ],
+      [
+        "Explaining Shiki Magic Move",
+        "Fu revisited an experiment with Eduardo San Martin Morote.",
+        "Matching code fragments between slides helps viewers follow an edit."
+      ],
+      [
+        "Organizing packages with pnpm",
+        "Fu tried named catalogs for dependencies.",
+        "The names distinguished testing tools from interface libraries and other packages."
+      ],
+      [
+        "Presenting Vite DevTools",
+        "Fu appeared at ViteConf in Amsterdam.",
+        "He introduced a set of tools for developers working on Vite projects."
+      ]
+    ]
+  },
+  "julia-evans": {
+    "intro": [
+      "Julia Evans created Wizard Zines and the Ruby profiler rbspy. She starts with familiar puzzles, such as a renamed file or a page showing stale content, and traces the software behind them."
+    ],
+    "early": "In 2004 a math teacher gave Evans a TI-83 calculator. She wrote BASIC in class. Learning Perl, a book from her father, showed her how to name variables and group instructions into functions. The following year she turned digits of pi into MIDI music for a gift CD.",
+    "phases": [
+      [
+        "Learning in a computer lab",
+        "Maintaining shared computers and keeping a daily programming journal gave Evans concrete problems to investigate."
+      ],
+      [
+        "Watching a running program",
+        "System calls and stack samples let her see what a process was doing while it ran."
+      ],
+      [
+        "From illustrated guides to Git documentation",
+        "Evans learned to explain debugging and version control through small experiments readers could repeat."
+      ]
+    ],
+    "events": [
+      [
+        "Studying math and computer science",
+        "Evans wrote user management software for a university computer lab.",
+        "It served four Linux and three Windows machines."
+      ],
+      [
+        "Keeping a Recurse Center journal",
+        "She spent the fall at what was then Hacker School in New York.",
+        "Daily entries preserved her progress as she learned."
+      ],
+      [
+        "Demonstrating strace",
+        "Evans presented strace at !!Con.",
+        "She showed how to observe a program calling the operating system."
+      ],
+      [
+        "Creating rbspy",
+        "The profiler samples the call stack of a running Ruby process.",
+        "Evans explained how she built it at Localhost."
+      ],
+      [
+        "A year for writing and drawing",
+        "After six years of blogging and 11 zines, Evans left her job.",
+        "She planned to devote a year to technical explanations."
+      ],
+      [
+        "Teaching debugging",
+        "Evans studied research on how people learn to debug.",
+        "She translated five areas of knowledge into skills programmers could practice."
+      ],
+      [
+        "Tracing a file through Git",
+        "Evans investigated how Git stored one of her blog posts.",
+        "The following year she released the illustrated book How Git Works."
+      ],
+      [
+        "Revising Git’s own documentation",
+        "Evans described changes she made with Marie Flanagan.",
+        "Their work explained Git’s data model within its official documentation."
+      ]
+    ]
+  },
+  "george-hotz": {
+    "intro": [
+      "George Hotz, also known as geohot, founded comma.ai and tiny corp. His writing on tinygrad asks how much software a model needs to run on a GPU and how experiments might reveal a faster execution plan."
+    ],
+    "early": "Hotz grew up in Glen Rock, New Jersey, and studied engineering and design at Bergen County Academies. He attended the Johns Hopkins Center for Talented Youth and briefly studied at Rochester Institute of Technology and Carnegie Mellon. His geohot alias dates back to the early iPhone community.",
+    "phases": [
+      [
+        "From a device to open software",
+        "The cancellation of a hardware product changed how comma.ai distributed its driving assistance software."
+      ],
+      [
+        "Building a neural network toolkit",
+        "The tinygrad project preceded the company that would build computers around it."
+      ],
+      [
+        "Sharing work between compiler and GPU",
+        "Hotz has explored how to represent, test and simplify the steps involved in executing a model."
+      ]
+    ],
+    "events": [
+      [
+        "Founding comma.ai",
+        "The team explored machine learning for driver assistance.",
+        "Its next challenge was getting software onto a working device."
+      ],
+      [
+        "Releasing openpilot",
+        "The company canceled plans to sell the comma one.",
+        "It released its driving assistance software as open source."
+      ],
+      [
+        "The first tinygrad commit",
+        "Hotz dates the project’s beginnings to October 2020.",
+        "The code predates tiny corp by more than two years."
+      ],
+      [
+        "Starting tiny corp",
+        "Hotz stepped back from daily management at comma.ai.",
+        "His new company focused on computing infrastructure."
+      ],
+      [
+        "Announcing $5.1 million in funding",
+        "Hotz disclosed the amount raised.",
+        "He outlined a plan to finance operations by selling computers."
+      ],
+      [
+        "Searching for execution schedules",
+        "Hotz asked whether one representation could cover scheduling on the host and GPU.",
+        "Different schedules could then be timed against the same workload."
+      ],
+      [
+        "Five years of tinygrad",
+        "Hotz reviewed the project’s development.",
+        "He described early efforts to reduce reliance on LLVM for AMD GPUs."
+      ],
+      [
+        "A proposal for personal training computers",
+        "Hotz described a computer that could update model weights as its owner used it.",
+        "He presented this as a longer-term goal."
+      ]
+    ]
+  },
+  "bruce-schneier": {
+    "intro": [
+      "Bruce Schneier writes for system operators and the people who set their budgets. He asks how much a safeguard reduces risk, whose workload it increases and whether it changes how safe people feel."
+    ],
+    "early": "Schneier teaches public policy at Harvard Kennedy School. His writing ranges from long essays and the Crypto-Gram newsletter to short blog posts that invite discussion.",
+    "phases": [
+      [
+        "Deciding what to pay for",
+        "Schneier asks what it takes to keep a safeguard working after a product is installed."
+      ],
+      [
+        "Understanding reassurance",
+        "His writing explores why perceived safety can diverge from measured outcomes."
+      ],
+      [
+        "Designing for the actual job",
+        "A rule that conflicts with routine work puts the person following it in a difficult position."
+      ]
+    ],
+    "events": [
+      [
+        "Writing The Process of Security",
+        "Schneier examined the work that continues after installation.",
+        "Operating a system safely requires ongoing attention."
+      ],
+      [
+        "Publishing Beyond Fear",
+        "The book considers how to weigh the benefits and costs of precautions.",
+        "It also asks what risks remain after a choice is made."
+      ],
+      [
+        "Launching Schneier on Security",
+        "The blog published shorter writing between issues of Crypto-Gram.",
+        "Readers could discuss developments as they unfolded."
+      ],
+      [
+        "Separating perception from outcomes",
+        "Schneier examined the difficulty of measuring prevention when an event is rare.",
+        "A quiet period alone tells us little about how well a safeguard worked."
+      ],
+      [
+        "Speaking at TEDxPSU",
+        "In The security mirage he discussed threats that frequently make headlines.",
+        "He explored how coverage affects which dangers command attention."
+      ],
+      [
+        "Security at a reservations desk",
+        "Schneier examined warnings about messages from strangers.",
+        "Those warnings can conflict with a job that requires handling inquiries from new customers."
+      ]
+    ]
+  },
+  "john-preskill": {
+    "intro": [
+      "John Preskill moved from particle physics and cosmology to quantum information. At Caltech he built a research program and published lecture notes that help readers examine the assumptions behind claims about quantum computers."
+    ],
+    "early": "Preskill studied physics at Princeton and completed a doctorate at Harvard under Steven Weinberg. He stayed at Harvard to teach and conduct research before moving to Caltech.",
+    "phases": [
+      [
+        "From Princeton to Caltech",
+        "Training in physics took Preskill from undergraduate study to research and teaching."
+      ],
+      [
+        "Building a research community",
+        "Preskill shared course notes publicly and helped establish a dedicated institute at Caltech."
+      ],
+      [
+        "Evaluating noisy devices",
+        "His writing asks what real hardware can accomplish given its physical limitations."
+      ]
+    ],
+    "events": [
+      [
+        "Graduating from Princeton",
+        "Preskill earned an AB in physics.",
+        "He continued his studies at Harvard."
+      ],
+      [
+        "Completing a Harvard doctorate",
+        "Steven Weinberg supervised his doctoral work.",
+        "Preskill continued his research at the Harvard Society of Fellows."
+      ],
+      [
+        "Joining Caltech",
+        "Preskill moved to Caltech from Harvard.",
+        "Caltech became the home of his later work on quantum information."
+      ],
+      [
+        "Sharing course notes",
+        "He posted his quantum computing lectures online.",
+        "Readers outside the course could follow the same material."
+      ],
+      [
+        "Founding IQI",
+        "Preskill established an institute for quantum information.",
+        "Researchers at Caltech gained a dedicated center for the field."
+      ],
+      [
+        "Joining IQIM",
+        "IQI became part of a larger institute.",
+        "Its scope extended to the study of both quantum information and matter."
+      ],
+      [
+        "Writing about NISQ",
+        "Preskill described the role of noise in quantum computers.",
+        "His account also examined how connections between qubits constrain a device."
+      ],
+      [
+        "Recognition from Quantum World Congress",
+        "The congress honored Preskill’s work in quantum information.",
+        "He received the Academic Pioneer in Quantum award."
+      ]
+    ]
+  },
+  "dustin-moody": {
+    "intro": [
+      "Dustin Moody is a mathematician in NIST’s cryptographic technology group. His public work tracks the path from publishing a standard to helping organizations and vendors plan a transition."
+    ],
+    "early": "Moody studied mathematics at Brigham Young University, earning a bachelor’s degree in 2002 and a master’s in 2004. After his doctorate at the University of Washington, he held a postdoctoral position at the University of Calgary.",
+    "phases": [
+      [
+        "Training in mathematics",
+        "Moody pursued graduate study in Washington and postdoctoral research in Calgary."
+      ],
+      [
+        "Explaining standards",
+        "His work at NIST has included writing for readers outside specialist teams."
+      ],
+      [
+        "Planning a transition",
+        "Public briefings and guidance help organizations distinguish published requirements from work still in progress."
+      ]
+    ],
+    "events": [
+      [
+        "Studying at BYU",
+        "Moody earned two degrees in mathematics at Brigham Young University.",
+        "He went on to doctoral study."
+      ],
+      [
+        "Completing his doctorate",
+        "Moody earned a PhD in mathematics at the University of Washington.",
+        "His next research appointment took him to Canada."
+      ],
+      [
+        "Research in Calgary",
+        "He held a postdoctoral position at the University of Calgary.",
+        "He moved from academic research to NIST in 2010."
+      ],
+      [
+        "Joining NIST",
+        "Moody joined the standards agency as a mathematician.",
+        "His public work would include explaining cryptographic standards."
+      ],
+      [
+        "Writing for Taking Measure",
+        "He introduced NIST’s public education work on post-quantum cryptography.",
+        "The article gave a general audience a way into the standards process."
+      ],
+      [
+        "Reporting on the PQC project",
+        "Moody reviewed the standards already published.",
+        "He distinguished them from items still under development."
+      ],
+      [
+        "Co-authoring NIST IR 8547",
+        "Moody worked with Ray Perlner, Andrew Regenscheid, Angela Robinson and David Cooper.",
+        "Their transition report distinguishes the deployment needs of signatures and key establishment."
+      ]
+    ]
+  },
+  "warren-buffett": {
+    "intro": [
+      "When a candy business earns an extra dollar, how much can it send back to its parent? That question runs through Warren Buffett’s letters about reinvesting in a business, buying another one or waiting for a better opportunity."
+    ],
+    "early": "Warren Edward Buffett was born in Omaha, Nebraska. He spent his secondary school years in Washington, DC, while his father represented Nebraska in Congress. He delivered newspapers, studied business at Wharton and finished his undergraduate degree in Nebraska. His Columbia teacher Benjamin Graham later employed him.",
+    "phases": [
+      [
+        "From student to money manager",
+        "Taking responsibility for partners’ money meant explaining what he bought and how he measured results."
+      ],
+      [
+        "From textiles to a holding company",
+        "Control of Berkshire gave Buffett a way to channel earnings from one business into ownership of another."
+      ],
+      [
+        "Revisiting old decisions",
+        "Decades of shareholder letters let readers compare the figures at acquisition with the results that followed."
+      ]
+    ],
+    "events": [
+      [
+        "Graduating in Nebraska",
+        "Buffett earned a business administration degree at the University of Nebraska.",
+        "He continued to Columbia to study economics."
+      ],
+      [
+        "Working with Graham",
+        "Buffett completed his master’s in 1951 and joined Graham-Newman in 1954.",
+        "He could apply his studies of price and value to an investment portfolio."
+      ],
+      [
+        "Starting a partnership",
+        "Back in Omaha, Buffett began managing money for partners.",
+        "The partnership eventually accumulated a controlling interest in a textile company."
+      ],
+      [
+        "Taking control of Berkshire Hathaway",
+        "Berkshire manufactured textiles when Buffett took control.",
+        "Its name would eventually cover a group of independently run businesses."
+      ],
+      [
+        "Acquiring See’s Candy",
+        "Blue Chip Stamps, controlled by Buffett and Charlie Munger, paid $25 million for See’s.",
+        "The price far exceeded the tangible capital needed to operate the business."
+      ],
+      [
+        "Comparing candy with flight simulators",
+        "Buffett compared See’s and FlightSafety in his 2007 shareholder letter.",
+        "The two businesses needed very different amounts of new capital to grow."
+      ],
+      [
+        "Accounting for mistakes",
+        "In the 2024 letter Buffett discussed his duty to explain errors.",
+        "Readers can see how he reported decisions that went wrong."
+      ],
+      [
+        "Berkshire announces Buffett’s death",
+        "Berkshire reported that Buffett died at 96 after stepping down as chairman in September.",
+        "His signed letters form a separate record from those of his successors."
+      ]
+    ]
+  },
+  "aswath-damodaran": {
+    "intro": [
+      "Aswath Damodaran asks where a company’s story shows up in a valuation spreadsheet. He connects claims about growth to market size, margins and reinvestment, then publishes the data behind those assumptions."
+    ],
+    "early": "Born in Chennai, India, in 1957, Damodaran studied accounting at the University of Madras and management at the Indian Institute of Management Bangalore. He went to California to study finance.",
+    "phases": [
+      [
+        "From accounting to finance",
+        "His studies took him from recording past results to estimating future cash flows."
+      ],
+      [
+        "Teaching valuation",
+        "Damodaran developed courses in New York and published textbooks comparing ways to value an asset."
+      ],
+      [
+        "Opening up the model",
+        "His essays let readers change an assumption and check how much of the conclusion survives."
+      ]
+    ],
+    "events": [
+      [
+        "Studying in India",
+        "Damodaran studied accounting at Madras and completed a management program at IIM Bangalore.",
+        "Both disciplines feature in his corporate finance teaching."
+      ],
+      [
+        "Two degrees at UCLA",
+        "He earned an MBA and a PhD in finance.",
+        "He also taught at Berkeley before moving to New York."
+      ],
+      [
+        "Joining NYU Stern",
+        "Damodaran developed finance and valuation classes at Stern.",
+        "Teaching awards followed in 1988 and 1990."
+      ],
+      [
+        "Publishing two valuation textbooks",
+        "Damodaran on Valuation was followed by Investment Valuation.",
+        "The books gave readers a framework for comparing methods."
+      ],
+      [
+        "Telling the story behind a spreadsheet",
+        "Introducing Narrative and Numbers, Damodaran described learning to tell stories.",
+        "He asked what changes in markets or customer behavior might justify a growth assumption."
+      ],
+      [
+        "Updating hurdle rates",
+        "Damodaran examined measures of risk and the rates businesses use to assess projects.",
+        "The analysis shows how using the wrong cost of capital can change a decision."
+      ]
+    ]
+  },
+  "jeff-bezos": {
+    "intro": [
+      "Jeff Bezos started Amazon as an online bookstore. As the catalog, workforce and seller base grew, his shareholder letters increasingly asked how people close to customers could keep making decisions for themselves."
+    ],
+    "early": "Born in Albuquerque, New Mexico, Jeffrey Preston Bezos grew up in Houston and Miami. In a Princeton speech he recalled helping repair windmills on his grandparents’ Texas ranch. A childhood calculation that made his grandmother cry became a lesson in choosing how to use a talent.",
+    "phases": [
+      [
+        "Leaving finance for online books",
+        "Bezos had to decide whether to leave a good job in New York to test a business idea on the growing web."
+      ],
+      [
+        "Long-term investments",
+        "After Amazon went public, Bezos had to explain his spending priorities to shareholders. He also started a separate aerospace company."
+      ],
+      [
+        "Delegating decisions",
+        "In letters and interviews he distinguishes decisions a small team can make from commitments that deserve more scrutiny."
+      ]
+    ],
+    "events": [
+      [
+        "Graduating from Princeton",
+        "Bezos studied electrical engineering and computer science.",
+        "His first jobs brought technology and financial services together."
+      ],
+      [
+        "Founding Amazon",
+        "He left his job in New York to sell books online.",
+        "An online store could offer more titles than a neighborhood shop could stock."
+      ],
+      [
+        "Going public",
+        "Amazon surpassed 1.5 million customer accounts in the year it went public.",
+        "Bezos returned to that figure in his final shareholder letter as CEO."
+      ],
+      [
+        "Founding Blue Origin",
+        "Bezos started an aerospace company separate from Amazon.",
+        "Human spaceflight presented very different consequences for mistakes than online retail."
+      ],
+      [
+        "Returning to Princeton",
+        "He recalled a conversation with his boss before leaving to start Amazon.",
+        "The audience heard what staying in New York might have meant."
+      ],
+      [
+        "Writing about decision speed",
+        "Bezos described the debate over inviting third parties to sell on Amazon’s product pages.",
+        "He showed when conflicting goals require a senior decision."
+      ],
+      [
+        "Handing over to Andy Jassy",
+        "Bezos stepped down as Amazon CEO.",
+        "He became executive chairman."
+      ],
+      [
+        "Revisiting delegation",
+        "Bezos told Lex Fridman when leaders should slow a decision down.",
+        "The difficulty of reversing a choice helps determine who should approve it."
+      ]
+    ]
+  },
+  "seth-godin": {
+    "intro": [
+      "Seth Godin has worked in book production, online campaigns and education. In each setting he asks what makes someone willingly give a writer more of their time."
+    ],
+    "early": "Born in 1960, Godin studied at Tufts and earned an MBA at Stanford in 1984. After working for software company Spinnaker, he set up a book production business in New York. Each title needed its own audience.",
+    "phases": [
+      [
+        "From books to online campaigns",
+        "Producing books and running games for brands taught Godin to ask what draws people into a project."
+      ],
+      [
+        "How ideas travel",
+        "Godin followed the path from a reader’s first encounter with an idea to their decision to pass it along."
+      ],
+      [
+        "Practicing strategy",
+        "He turned questions about audiences, capacity and resources into exercises for teams."
+      ]
+    ],
+    "events": [
+      [
+        "Earning a Stanford MBA",
+        "Stanford lists Godin in the MBA class of 1984.",
+        "His early career took him into software and book production."
+      ],
+      [
+        "Starting Yoyodyne",
+        "Godin and Mark Hurst co-founded the company.",
+        "They ran online contests and games for brands."
+      ],
+      [
+        "Joining Yahoo",
+        "Yahoo acquired Yoyodyne.",
+        "Godin took responsibility for direct marketing at Yahoo."
+      ],
+      [
+        "Publishing Unleashing the Ideavirus",
+        "Godin explored how information moves between customers.",
+        "The book focused attention on the people who pass an idea along."
+      ],
+      [
+        "Speaking at TED",
+        "Godin used sliced bread as an example.",
+        "He examined what makes an idea spread after it is invented."
+      ],
+      [
+        "Revisiting permission marketing",
+        "Godin suggested asking whether recipients anticipate the next message.",
+        "The question gives senders a way to think about continued attention."
+      ],
+      [
+        "Creating altMBA",
+        "Godin designed a 30-day program.",
+        "Participants had a deadline to turn decisions into finished work. The program ended in 2024."
+      ],
+      [
+        "A restaurant with 14 seats",
+        "Godin examined a small restaurant in New York.",
+        "Its capacity shaped how many loyal customers it needed."
+      ],
+      [
+        "Publishing strategy questions",
+        "He assembled questions about audiences, resources and constraints.",
+        "The list also asks when a team should stop a project."
+      ]
+    ]
+  },
+  "april-dunford": {
+    "intro": [
+      "April Dunford studies how buyers make sense of unfamiliar products. A database that looked weak on a desktop proved hard to replace for salespeople away from the office. She turned that experience into a method for positioning products."
+    ],
+    "early": "After studying engineering, Dunford took a product marketing job at a startup. Before retiring a database, the team asked her to call customers. The few who still used it shared a problem the original sales pitch had overlooked.",
+    "phases": [
+      [
+        "Finding value in actual use",
+        "Customer interviews revealed why a small group depended on a product most buyers had forgotten."
+      ],
+      [
+        "Building a shared method",
+        "Dunford turned positioning into a discussion about buyers’ alternatives and the context they need to evaluate a product."
+      ],
+      [
+        "Meeting the buyer",
+        "Her later writing carries positioning into sales conversations and workshop preparation."
+      ]
+    ],
+    "events": [
+      [
+        "Calling database customers",
+        "Dunford recalls contacting 100 buyers.",
+        "Six described a shared need that pointed to a market for an embedded database on mobile devices."
+      ],
+      [
+        "Leading B2B teams",
+        "Dunford led teams at seven technology companies, including DataMirror and Janna Systems.",
+        "Her account draws on 16 product launches across those roles."
+      ],
+      [
+        "Publishing Obviously Awesome",
+        "Her first book set out a process for positioning a product.",
+        "It gave teams a way to work through the question together."
+      ],
+      [
+        "Speaking at Traction",
+        "In Vancouver, Dunford discussed the context buyers need to understand a new product.",
+        "The framing affects what they compare it with."
+      ],
+      [
+        "Identifying real alternatives",
+        "In Positioning and Competition, Dunford considered what buyers do today.",
+        "A spreadsheet or manual task can compete with a commercial product."
+      ],
+      [
+        "Publishing Sales Pitch",
+        "Her second book took positioning into a sales meeting.",
+        "It explained how to order the parts of a presentation."
+      ],
+      [
+        "Revising Obviously Awesome",
+        "Dunford announced a second edition.",
+        "She added preparation for workshops and a chapter devoted to value."
+      ]
+    ]
+  },
+  "paul-graham": {
+    "intro": [
+      "Paul Graham writes about the problems he faced on two sides of a startup. At Viaweb he needed to find out whether merchants would use software in a browser. At Y Combinator he had to decide which founding teams to support."
+    ],
+    "early": "Graham was born in Weymouth, Dorset, England, and grew up near Pittsburgh in the United States. He began programming in high school, studied philosophy at Cornell and computer science at Harvard, and studied painting at the Rhode Island School of Design and in Florence. His essays often return to the experience of moving between code and painting.",
+    "phases": [
+      [
+        "From philosophy to language design",
+        "Graham’s academic work led into writing about advanced Lisp programming."
+      ],
+      [
+        "Building stores for customers",
+        "At Viaweb he worked directly with merchants and made the case for using Lisp in a commercial product."
+      ],
+      [
+        "Learning from groups of founders",
+        "At Y Combinator he could compare the ways different companies won their first customers."
+      ],
+      [
+        "Revisiting Lisp and larger companies",
+        "His later work ranges from designing a language to asking how founders should run a growing organization."
+      ]
+    ],
+    "events": [
+      [
+        "From Cornell to Harvard",
+        "Graham earned a philosophy degree in 1986.",
+        "He completed a doctorate in computer science in 1990."
+      ],
+      [
+        "Publishing On Lisp",
+        "The book examined advanced Lisp techniques.",
+        "Readers could follow how macros let programmers define new forms of expression."
+      ],
+      [
+        "Co-founding Viaweb",
+        "Graham and Robert Morris built an online store builder that ran on a server.",
+        "Merchants used a browser, so the team could ship changes without reinstalling software at each store."
+      ],
+      [
+        "Becoming Yahoo Store",
+        "Yahoo acquired Viaweb.",
+        "It renamed the service Yahoo Store."
+      ],
+      [
+        "Writing Beating the Averages",
+        "Graham drew on a talk at the Franz Developer Symposium.",
+        "He explained why the Viaweb team had chosen Lisp."
+      ],
+      [
+        "Starting Y Combinator",
+        "Graham founded YC with Jessica Livingston, Robert Morris and Trevor Blackwell.",
+        "They could work with several startups at once."
+      ],
+      [
+        "Writing Do Things that Don’t Scale",
+        "Graham described helping customers at Viaweb.",
+        "He compared that experience with Stripe’s approach to its first users."
+      ],
+      [
+        "Handing over YC",
+        "Graham announced a change in leadership.",
+        "Sam Altman would become president with the next batch."
+      ],
+      [
+        "Publishing Bel",
+        "Graham released a new dialect of Lisp.",
+        "He used Bel itself to write the language."
+      ],
+      [
+        "Reconsidering the founder’s role",
+        "A talk by Brian Chesky at YC prompted Graham to write Founder Mode.",
+        "The essay asks how involved founders should remain as their companies grow."
+      ],
+      [
+        "Tracing the customer relationship",
+        "In Making Startups Powerful, Graham examined a company’s place in the value chain.",
+        "He suggested asking who deals directly with the customer."
+      ]
+    ]
+  },
+  "hans-rosling": {
+    "intro": [
+      "Hans Rosling (1948–2017) taught international health in Sweden and reached millions through TED. He often began with a quiz that gave listeners a chance to compare their assumptions with the data."
+    ],
+    "early": "Rosling grew up in a one-room home with a kitchen in Luthagen, Uppsala, Sweden. As a university student he went on exchange to Bangalore in 1972. Later he used a family memory of getting a washing machine to explain the value of the hours it freed for his mother.",
+    "phases": [
+      [
+        "Studying health across countries",
+        "Training in Sweden, an exchange in India and medical work in Mozambique preceded his appointment at Karolinska."
+      ],
+      [
+        "From the classroom to public charts",
+        "With Gapminder, Rosling brought the data behind his lessons to audiences beyond the university."
+      ],
+      [
+        "Stories in everyday objects",
+        "A household appliance could illustrate an economic change that was hard to see in a price tag."
+      ]
+    ],
+    "events": [
+      [
+        "An exchange in Bangalore",
+        "Rosling and Agneta joined an exchange program in India.",
+        "The trip was part of their studies at Uppsala."
+      ],
+      [
+        "Two years in Mozambique",
+        "The couple moved to northern Mozambique.",
+        "He worked there as a physician and she as a midwife."
+      ],
+      [
+        "Defending his thesis",
+        "Rosling completed his dissertation in Uppsala.",
+        "He earned the title of docent in internal medicine in 1990."
+      ],
+      [
+        "Professor of international health",
+        "Rosling joined Karolinska Institutet in 1996.",
+        "He became a professor there in 1999."
+      ],
+      [
+        "Creating Gapminder",
+        "Hans Rosling, Ola Rosling and Anna Rosling Rönnlund established the foundation in Stockholm on February 25.",
+        "It became a home for their public education work."
+      ],
+      [
+        "Showing income distributions at TED",
+        "Rosling moved from dots representing whole countries to distributions within populations.",
+        "The audience could see differences hidden by a single national figure."
+      ],
+      [
+        "Focusing on Gapminder",
+        "Rosling devoted most of his time to the foundation.",
+        "His co-founders said he retained a five percent appointment at Karolinska."
+      ],
+      [
+        "A washing machine and time",
+        "At TEDWomen, Rosling told the story of his family’s washing machine.",
+        "The example illustrated how a purchase could change the way a household spent its time."
+      ],
+      [
+        "An educational legacy",
+        "Rosling died in Uppsala on February 7.",
+        "His two co-founders announced his death on the foundation’s website."
+      ]
+    ]
+  },
+  "atul-gawande": {
+    "intro": [
+      "Atul Gawande writes about the distance between a decision on paper and the work of a hospital team. He has told individual stories in The New Yorker and worked on studies comparing outcomes across hospitals."
+    ],
+    "early": "Gawande was born in Brooklyn, New York, and grew up in Athens, Ohio, with two physician parents. He graduated from Stanford in 1987 and earned a master’s degree at Oxford in 1989. In 1992, before completing medical school, he advised Bill Clinton’s presidential campaign on health policy.",
+    "phases": [
+      [
+        "From surgery to writing",
+        "Medical and public health training gave Gawande two perspectives on mistakes and uncertainty."
+      ],
+      [
+        "Studying the whole team",
+        "His reporting on intensive care and research on surgical checklists examined how people coordinate care."
+      ],
+      [
+        "Leading health organizations",
+        "Gawande moved from a joint venture formed by three employers to a global health role in government."
+      ]
+    ],
+    "events": [
+      [
+        "Completing medical school",
+        "After Stanford and Oxford, Gawande trained at Harvard Medical School.",
+        "He received his medical degree in 1995."
+      ],
+      [
+        "Studying public health",
+        "He earned an MPH at the Harvard School of Public Health.",
+        "The degree added a population perspective to his clinical training."
+      ],
+      [
+        "Publishing Complications",
+        "Gawande wrote about learning to practice medicine.",
+        "The book explores difficult choices and the possibility of error."
+      ],
+      [
+        "Reporting on Peter Pronovost",
+        "The New Yorker published Gawande’s article The Checklist.",
+        "The intensive care project raised a practical question. Who can speak up when a step is missed?"
+      ],
+      [
+        "Comparing eight hospitals",
+        "Gawande co-authored a study led by Alex Haynes.",
+        "The researchers compared outcomes before and after introducing a surgical safety checklist."
+      ],
+      [
+        "Discussing coordination at TED",
+        "Gawande spoke on How do we heal medicine?",
+        "He examined the difficulty of coordinating care when many people are involved."
+      ],
+      [
+        "Publishing Being Mortal",
+        "The book turned to aging and the end of life.",
+        "It asks what patients themselves value as their circumstances change."
+      ],
+      [
+        "Running Haven",
+        "Gawande became CEO of Haven.",
+        "The venture brought together Amazon, Berkshire Hathaway and JPMorgan Chase."
+      ],
+      [
+        "Directing global health at USAID",
+        "He served as Assistant Administrator for Global Health.",
+        "The appointment ran from January 2022 through January 2025."
+      ]
+    ]
+  },
+  "eric-topol": {
+    "intro": [
+      "Cardiologist Eric Topol studies digital medicine. A recurring question in his work is how to tell whether collecting more information outside the hospital actually helps patients."
+    ],
+    "early": "Topol graduated in biomedical studies from the University of Virginia in 1975, earned his medical degree at the University of Rochester in 1979 and trained in cardiology at Johns Hopkins from 1982 to 1985. He worked in internal medicine at Michigan before joining Cleveland Clinic.",
+    "phases": [
+      [
+        "From biomedicine to cardiology",
+        "Topol combined medical training with a specialty in cardiovascular medicine."
+      ],
+      [
+        "Building medical education programs",
+        "He led a clinical department and helped establish a new medical school in Cleveland."
+      ],
+      [
+        "Measuring health outside hospitals",
+        "At Scripps his work included investigating the potential of mobile monitoring."
+      ],
+      [
+        "Assessing tools and training",
+        "Topol has examined the skills staff need to work with digital medicine and the evidence behind emerging AI tools."
+      ]
+    ],
+    "events": [
+      [
+        "Training as a physician",
+        "After undergraduate study in Virginia, Topol attended medical school in Rochester.",
+        "He qualified as a physician in 1979."
+      ],
+      [
+        "From Johns Hopkins to Michigan",
+        "Topol completed his specialist training in 1985.",
+        "He worked at the University of Michigan until 1991."
+      ],
+      [
+        "Leading cardiology at Cleveland Clinic",
+        "Topol headed the Department of Cardiovascular Medicine.",
+        "His tenure spanned 15 years."
+      ],
+      [
+        "Establishing the Lerner medical school",
+        "Topol founded Cleveland Clinic Lerner College of Medicine.",
+        "He also served as its provost."
+      ],
+      [
+        "Starting a research institute",
+        "Topol established the Scripps Research Translational Institute.",
+        "It provided a base for his research in digital medicine."
+      ],
+      [
+        "Discussing wireless devices",
+        "At TEDMED, Topol explored the potential of mobile devices.",
+        "He described how they might record health measurements outside clinical settings."
+      ],
+      [
+        "Publishing mSToPS findings",
+        "Topol co-authored the study with Steven Steinhubl and colleagues.",
+        "Their work on detecting atrial fibrillation outside the hospital used different comparisons at four months and one year."
+      ],
+      [
+        "Publishing the Topol Review",
+        "The report examined the implications of digital medicine, AI and robotics for the NHS.",
+        "It focused on the capabilities health workers would need."
+      ],
+      [
+        "Reviewing AI research",
+        "In Ground Truths, Topol discussed a series of papers published in Science.",
+        "His review included an experiment involving writing tasks."
+      ]
+    ]
+  }
+}

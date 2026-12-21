@@ -103,16 +103,17 @@ def search(base, query, lang, top):
             "results": [{**row, "version": entries[row["id"]]["version"]} for row in hits]}
 
 
-def study(base, query, person=None, top=5, key=None, version=None):
+def study(base, query, person=None, top=5, key=None, version=None, lang="vi"):
     """Locate a study or exact chapter and verify only the selected Markdown."""
-    index = json.loads(read_bytes(base, "studies/index.json"))
+    suffix = ".en" if lang == "en" else ""
+    index = json.loads(read_bytes(base, "studies/index" + suffix + ".json"))
     entries = by_id(index["items"])
     if key:
         item = entries.get(key)
         if not item or (person and item["person"] != person):
             return {"status": "insufficient_evidence"}
         require(not version or item["version"] == version, "Study version mismatch")
-        body = read_bytes(base, "studies/" + key + ".md")
+        body = read_bytes(base, "studies/" + key + suffix + ".md")
         require(sha256(body).hexdigest() == item["hash"], "Study hash mismatch")
         return {"id": key, "lang": index["locale"], "version": item["version"],
                 "source": item["source"], "markdown": body.decode("utf8")}

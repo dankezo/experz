@@ -1,3 +1,5 @@
+import { englishActivity, englishLives } from "./editorial.mjs";
+import { englishEntry } from "../src/edition.mjs";
 import { digest } from "../src/bulletinRows.mjs";
 import { collectPosts, postFiles } from "./posts.mjs";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -209,8 +211,30 @@ for (const [id, notes] of Object.entries(read("data/transcript-notes.json"))) {
       "s",
   }));
 }
+const englishExamples = read("data/english/examples.json");
+const englishLife = englishLives(lives);
+const englishItems = englishActivity(activity).map(({ notes, ...item }) => ({
+  ...item,
+  notes: { en: notes.en },
+}));
+const englishMarkers = read("data/english/markers.json");
+const briefs = read("data/english/briefs.json");
+const englishLibrary = library.map((item) => {
+  const entry = englishEntry(item, briefs);
+  if (item.markers)
+    entry.markers = item.markers.map((marker, i) => ({
+      ...marker,
+      title: englishMarkers[item.id][i].title,
+      lang: "en",
+    }));
+  return entry;
+});
 const version = hash(
   JSON.stringify([
+    englishExamples,
+    englishLife,
+    englishItems,
+    englishLibrary,
     people,
     entries,
     activity,
@@ -244,6 +268,22 @@ emit(
 );
 for (const { person, part, body } of feeds)
   emit("posts/" + person + "/" + part + ".json", body);
+emit("library.en.json", {
+  version,
+  items: englishLibrary,
+  status: "source_only",
+});
+emit("activity.en.json", { version, items: englishItems });
+emit("lesson-reads.en.json", {
+  version,
+  locale: "en",
+  items: Object.fromEntries(
+    Object.entries(readings).map(([id, { read }]) => [
+      id,
+      { read, en: englishExamples[id] },
+    ]),
+  ),
+});
 emit("lesson-reads.json", { version, locale: "vi", items: readings });
 emit("transcript-sources.json", { version, ...speech });
 emit("library.json", { version, items: library, status: "source_only" });
@@ -368,6 +408,62 @@ const studyIndex = activity.map((a) => {
   };
 });
 emit("studies/index.json", { version, locale: "vi", items: studyIndex });
+const englishIndex = englishItems.map((a) => {
+  const { study: s } = a;
+  const url = "studies/" + a.id + ".en.md";
+  const video = s.video ? "https://www.youtube.com/watch?v=" + s.video : null;
+  const sections = s.guide.map(([heading, body]) => ({
+    heading,
+    body: absoluteReferences(body),
+  }));
+  const markdown =
+    [
+      "# " + a.title,
+      "Experz · EN · v" + a.version,
+      a.notes.en,
+      ...sections.map(({ heading, body }) => "## " + heading + "\n\n" + body),
+      "[Original source](" + a.url + ") · " + a.locator,
+      ...(s.transcript
+        ? ["[Transcript](" + s.transcript + ") · Selected passages checked"]
+        : video
+          ? ["Transcript not reviewed."]
+          : []),
+      ...s.chapters.map(
+        (c) =>
+          "## [" +
+          c.title +
+          "](https://www.youtube.com/watch?v=" +
+          s.video +
+          "&t=" +
+          c.time +
+          "s)\n\n" +
+          c.note,
+      ),
+      ...(a.resources || []).map((r) => "- [" + r.label + "](" + r.url + ")"),
+      ...(s.related || []).map(
+        (id) =>
+          "- [" + bySource.get(id).title + "](" + root + "#read/" + id + ")",
+      ),
+    ].join("\n\n") + "\n";
+  return {
+    id: a.id,
+    person: a.person,
+    title: a.title,
+    summary: a.notes.en,
+    source: a.url,
+    locator: a.locator,
+    sections,
+    version: a.version,
+    url,
+    hash: emit(url, markdown),
+    video,
+    transcript: s.transcript,
+    recap: s.recap,
+    related: s.related,
+    chapters: s.chapters,
+  };
+});
+emit("studies/index.en.json", { version, locale: "en", items: englishIndex });
 emit("coverage.json", {
   version,
   profiles: people.map((p) => {
@@ -418,6 +514,27 @@ const profiles = people.map((person) => {
         ([, row]) => row.person === person.id,
       ),
     ),
+  });
+  emit(path + "activity.en.json", {
+    person: person.id,
+    version,
+    items: englishItems.filter((a) => a.person === person.id),
+  });
+  emit(path + "profile.en.json", {
+    ...person,
+    bio: { en: person.bio.en },
+    life: englishLife[person.id],
+    posts: root + "posts/" + person.id + "/index.json",
+    events: upcoming.filter((e) => e.people.includes(person.id)),
+    appearances: appearances
+      .filter((e) => e.person === person.id)
+      .map((e) => ({
+        ...e,
+        study: e.study?.replace(/\.md$/, ".en.md") ?? null,
+      })),
+    library: englishLibrary.filter((e) => e.person === person.id),
+    techniques: cardsForPerson.map((t) => t.id),
+    transcript_sources: root + path + "transcript-sources.json",
   });
   emit(path + "profile.json", {
     transcript_sources: root + path + "transcript-sources.json",
@@ -608,13 +725,13 @@ emit(
 - [Versioned manifest](${root}manifest.json)
 - posts/bulletin.json aggregates reviewed public posts over the trailing year. Filter to the requested date window, exclude future dates, and cite each original URL. Coverage varies by author.
 - Public posts are linked from each profile under posts. Load a year from the archive only on request. Only text is an original post. Titles, previews and translations must never be cited as full original text.
-- [Worked examples by technique ID](${root}lesson-reads.json) include Experz scenarios (vi) and companion study IDs (read). These examples are editorial illustrations. Cite the linked study sources for author claims.
+- [Worked examples by technique ID](${root}lesson-reads.en.json) include Experz scenarios (en) and companion study IDs (read). These examples are editorial illustrations. Cite the linked study sources for author claims.
 - [Speech sources](${root}transcript-sources.json) are keyed by library or study ID. text_ready means a transcript was located and still needs review. Written versions, translations and caption tracks are separate. Timings refer to the linked edition. Check speakers against the recording.
-- [Public author directories](${root}library.json) include Vietnamese reading briefs. Check brief.basis (text, description or title) before use. Title-only previews are reading prompts. Publisher markers are translated navigation hints from chapter descriptions. Verify claims against the linked source. [Announced events](${root}upcoming.json) have local dates and time zones. Recheck the organizer before citing.
-- [Source studies and video notes](${root}studies/index.json) — select an ID, then read only its Markdown. VI editorial examples are separate from source claims. Check original timestamps. Profiles include sourced career events.
+- [Public author directories](${root}library.en.json) include English reading briefs. Check brief.basis (text, description or title) before use. Title-only previews are reading prompts. Publisher markers are translated navigation hints from chapter descriptions. Verify claims against the linked source. [Announced events](${root}upcoming.json) have local dates and time zones. Recheck the organizer before citing.
+- [Source studies and video notes](${root}studies/index.en.json) — select an ID, then read only its Markdown. For Vietnamese, use studies/index.json. Separate editorial examples from source claims. Check original timestamps. Profiles include sourced career events.
 - [Coverage per person](${root}coverage.json) — selected public sources only. Partial review never implies a complete transcription.
 - [Changes](${root}changes.json)
-- [Selected articles, statements and videos](${root}activity.json) — or people/{id}/activity.json per expert. Notes are editorial paraphrases. Metrics are snapshots, never evidence of accuracy.
+- [Selected articles, statements and videos](${root}activity.en.json) — or people/{id}/activity.en.json per expert. Notes are editorial paraphrases. Metrics are snapshots, never evidence of accuracy.
 - [Past appearances](${root}appearances.json) share IDs with studies or source-only material. A missing event date must not be inferred from the source date. Check [scheduled events](${root}upcoming.json) against the venue time zone and organizer.
 - [Manifest schema](${root}schemas/manifest.schema.json)
 - [Technique schema](${root}schemas/technique.schema.json)
@@ -635,52 +752,64 @@ const daily = digest(
   { items: current, today: new Date().toISOString().slice(0, 10) },
   activity,
 );
-emit(
-  "bulletin.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz · Bản tin</title><link>${xml(localeRoot("vi"))}#news</link><description>Bài đăng và video chọn lọc theo ngày gốc</description><language>vi</language>
+const feedNames = {
+  vi: ["Bản tin", "Tin mới", "Kỹ thuật mới cập nhật"],
+  en: ["Bulletin", "Recent sources", "Updated techniques"],
+  es: ["Boletín", "Fuentes recientes", "Técnicas actualizadas"],
+  fr: ["Bulletin", "Sources récentes", "Techniques mises à jour"],
+  ru: ["Дайджест", "Новые источники", "Обновлённые методы"],
+  zh: ["简报", "最新来源", "最新技巧"],
+};
+for (const lang of langs) {
+  const [bulletin, news, techniques] = feedNames[lang];
+  const suffix = lang === "vi" ? ".xml" : "." + lang + ".xml";
+  emit(
+    "bulletin" + suffix,
+    `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Experz · ${bulletin}</title><link>${xml(localeRoot(lang))}#news</link><description>${bulletin}</description><language>${lang}</language>
 ${daily
   .slice(0, 60)
   .map(({ person, post, story, date, href }) => {
     const source = post?.url || story.url;
     const title =
-      story?.headline ||
-      post.translations?.vi ||
+      (lang === "vi" ? story?.headline : story?.title) ||
+      post.translations?.[lang] ||
       post.title ||
       post.preview ||
       post.text;
-    return `<item><title>${xml(names[person] + " · " + title)}</title><link>${xml(localeRoot("vi") + href)}</link><guid>${xml(source)}</guid><pubDate>${new Date(date).toUTCString()}</pubDate></item>`;
+    return `<item><title>${xml(names[person] + " · " + title)}</title><link>${xml(localeRoot(lang) + href)}</link><guid>${xml(source)}</guid><pubDate>${new Date(date).toUTCString()}</pubDate></item>`;
   })
   .join("\n")}
 </channel></rss>`,
-);
-emit(
-  "activity.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz · Tin mới</title><link>${xml(localeRoot("vi"))}#news</link><description>Nguồn công khai do Experz chọn lọc</description><language>vi</language>
+  );
+  emit(
+    "activity" + suffix,
+    `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Experz · ${news}</title><link>${xml(localeRoot(lang))}#news</link><description>${news}</description><language>${lang}</language>
 ${activity
   .filter((item) => item.date)
   .slice(0, 60)
   .map(
     (item) =>
-      `<item><title>${xml(names[item.person] + " · " + item.headline)}</title><link>${xml(item.url)}</link><guid isPermaLink="false">${item.id}</guid><pubDate>${new Date(item.date).toUTCString()}</pubDate><description>${xml(item.notes.vi)}</description></item>`,
+      `<item><title>${xml(names[item.person] + " · " + (lang === "vi" ? item.headline : item.title))}</title><link>${xml(item.url)}</link><guid isPermaLink="false">${item.id}</guid><pubDate>${new Date(item.date).toUTCString()}</pubDate><description>${xml(item.notes[lang])}</description></item>`,
   )
   .join("\n")}
 </channel></rss>`,
-);
-const lookup = new Map(cards.map((t) => [t.id, t]));
-const items = latest.slice(0, 50).map((entry) => {
-  const card = lookup.get(entry.id),
-    { text } = view(card, "vi");
-  return `<item><title>${xml(names[card.person] + " · " + text.title)}</title><link>${xml(localeRoot("vi") + "#lesson/" + card.id)}</link><guid isPermaLink="false">${entry.id}-${entry.version}</guid><pubDate>${new Date(entry.updated).toUTCString()}</pubDate><description>${xml(text.summary)}</description></item>`;
-});
-emit(
-  "rss.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz</title><link>${xml(localeRoot("vi"))}</link><description>Kỹ thuật mới cập nhật</description><language>vi</language>
+  );
+  const lookup = new Map(cards.map((t) => [t.id, t]));
+  const items = latest.slice(0, 50).map((entry) => {
+    const card = lookup.get(entry.id),
+      { text } = view(card, lang);
+    return `<item><title>${xml(names[card.person] + " · " + text.title)}</title><link>${xml(localeRoot(lang) + "#lesson/" + card.id)}</link><guid isPermaLink="false">${entry.id}-${entry.version}</guid><pubDate>${new Date(entry.updated).toUTCString()}</pubDate><description>${xml(text.summary)}</description></item>`;
+  });
+  emit(
+    "rss" + suffix,
+    `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Experz</title><link>${xml(localeRoot(lang))}</link><description>${techniques}</description><language>${lang}</language>
 ${items.join("\n")}
 </channel></rss>\n`,
-);
+  );
+}
 console.log(
   `Experz ${version} · ${people.length} people · ${cards.length} techniques · ${langs.length} languages`,
 );

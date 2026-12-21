@@ -104,7 +104,8 @@
       "ru": "Я ИДУ С ТОБОЙ"
     },
     "intro": {
-      "vi": "Hotz nối bài viết về cảm giác mất phương hướng trước AI với một ca khúc. Anh mô tả việc làm video cho bài hát và những chỗ công cụ tạo sinh vẫn chưa theo kịp ý mình."
+      "vi": "Hotz nối bài viết về cảm giác mất phương hướng trước AI với một ca khúc. Anh mô tả việc làm video cho bài hát và những chỗ công cụ tạo sinh vẫn chưa theo kịp ý mình.",
+      "en": "Hotz turns a sense of disorientation about AI into a song and describes where the tools fell short while making its video."
     }
   },
   {
@@ -137,7 +138,8 @@
       "ru": "Мой список книг к концу года"
     },
     "intro": {
-      "vi": "Danh sách đọc cuối năm của Bill Gates, kèm lý do ông chọn từng cuốn cho kỳ nghỉ."
+      "vi": "Danh sách đọc cuối năm của Bill Gates, kèm lý do ông chọn từng cuốn cho kỳ nghỉ.",
+      "en": "Bill Gates shares his holiday reading list and explains what drew him to each book."
     }
   },
   {
@@ -183,7 +185,8 @@
       "ru": "Технофеодализм"
     },
     "intro": {
-      "vi": "Ai đủ sức cạnh tranh khi hạ tầng AI tập trung trong tay vài công ty? Hotz nhìn cuộc tranh luận qua vận động chính sách và quyền tiếp cận tài nguyên tính toán."
+      "vi": "Ai đủ sức cạnh tranh khi hạ tầng AI tập trung trong tay vài công ty? Hotz nhìn cuộc tranh luận qua vận động chính sách và quyền tiếp cận tài nguyên tính toán.",
+      "en": "Hotz explores how access to computing resources and policy debates shape who can compete in AI."
     }
   },
   {
@@ -391,7 +394,8 @@
       "ru": "ИИ теперь умнее меня"
     },
     "intro": {
-      "vi": "Hotz tách khả năng viết một đoạn mã nhỏ khỏi khả năng dẫn dắt cả dự án. Phần đáng chú ý là cách anh nhận ra mô hình đã vượt mình ở việc thứ nhất."
+      "vi": "Hotz tách khả năng viết một đoạn mã nhỏ khỏi khả năng dẫn dắt cả dự án. Phần đáng chú ý là cách anh nhận ra mô hình đã vượt mình ở việc thứ nhất.",
+      "en": "Hotz separates writing a small piece of code from steering a project and describes the moment a model surpassed him at the first task."
     }
   },
   {
@@ -409,7 +413,8 @@
       "ru": "Дарио Амодеи"
     },
     "intro": {
-      "vi": "Hotz nêu nỗi lo về một chủ thể có nhiều quyền lực hơn tất cả những bên còn lại cộng lại và đặt câu hỏi điều gì có thể duy trì thế cân bằng."
+      "vi": "Hotz nêu nỗi lo về một chủ thể có nhiều quyền lực hơn tất cả những bên còn lại cộng lại và đặt câu hỏi điều gì có thể duy trì thế cân bằng.",
+      "en": "Hotz asks what could keep power in balance if one participant became stronger than all the others combined."
     }
   },
   {
@@ -441,7 +446,8 @@
       "ru": "slopcore"
     },
     "intro": {
-      "vi": "Hotz chất vấn lập luận giới hạn quyền tiếp cận GPU vì an toàn và đặt lại câu hỏi ai sẽ có quyền phát triển thế hệ AI kế tiếp."
+      "vi": "Hotz chất vấn lập luận giới hạn quyền tiếp cận GPU vì an toàn và đặt lại câu hỏi ai sẽ có quyền phát triển thế hệ AI kế tiếp.",
+      "en": "Hotz questions safety arguments for restricting GPU access and asks who would get to build the next generation of AI."
     }
   }
 ]

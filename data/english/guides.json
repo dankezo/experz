@@ -1,0 +1,772 @@
+{
+  "tan-code-memory": {
+    "heading": "The rule that survives a new session",
+    "analysis": "A contributor can forget a paragraph in a project guide. A compiler sees every call site. If a published document must have a URL, give the published state a required URL and allow a draft to omit it.",
+    "action": "Try an invalid state",
+    "example": "Try constructing a published record without the field. A type error catches that mistake before review. Data arriving over the network still needs a runtime check.",
+    "limit": "Types cannot prove that a URL resolves to the intended resource."
+  },
+  "boris-split-ci": {
+    "heading": "A faster green check can conceal a missing job",
+    "analysis": "Suppose the API suite takes six minutes and the browser suite takes four. With independent fixtures and two runners, the slower suite sets the lower bound on elapsed time. Setup and queueing can consume much of the saving.",
+    "action": "Break the faster build",
+    "example": "Introduce one failing browser test on a test branch. The combined gate should block merging even when every API check passes.",
+    "limit": "Parallel suites that share mutable fixtures can introduce failures that never appear in isolation."
+  },
+  "musk-two-catches": {
+    "heading": "Two vehicles, two decisions",
+    "analysis": "On Flight 15, the booster cut its return burn short and diverted. That distinction matters when diagnosing the outcome. A vehicle that turns away before the tower never tests the tower’s ability to catch it.",
+    "action": "What the flight can establish",
+    "example": "Separate the decision to attempt a return from the catch itself. Extra fuel affects the first decision. Imagery of the upper stage addresses a separate question about the condition of the returning vehicle.",
+    "limit": "A stated goal for a later flight remains a plan until its own telemetry or flight report is available."
+  },
+  "tan-blind-controls": {
+    "heading": "The winner that changed seats",
+    "analysis": "A judge prefers the response on the left. Swap the two responses and run the same rubric again. If the left side wins twice, two different answers just received the same endorsement.",
+    "action": "Measure the flip rate",
+    "example": "Save answer IDs separately from their screen positions. Send reversed decisions for human review and report the share that flipped. A stable preference can still reflect verbosity or style.",
+    "limit": "A handful of reversals is a reason to inspect the grader before comparing systems."
+  },
+  "tan-judges": {
+    "heading": "When two graders agree too easily",
+    "analysis": "A model that writes a long explanation may also reward that style when grading. Give a second model family the same task, answers and scoring criteria. Hide the first verdict until the second has committed.",
+    "action": "Resolve disagreement",
+    "example": "Start with cases where the scores diverge. A reviewer can often resolve a vague criterion by adding one example of an acceptable answer and one near miss.",
+    "limit": "The second model may share the first model’s training biases."
+  },
+  "tan-reframe": {
+    "heading": "What does “make search faster” mean?",
+    "analysis": "One user waits for the first suggestion. Another gets suggestions instantly but waits for a results page. Both can file the same ticket, yet only one benefits from a faster search index.",
+    "action": "Pick a clock",
+    "example": "Measure the interval from first keystroke to suggestion and the interval from submit to results. Ask which wait triggered the complaint before committing to a fix.",
+    "limit": "A faster median can still conceal poor performance on slow devices."
+  },
+  "tan-verdict": {
+    "heading": "Read past the green verdict",
+    "analysis": "A review can open with a pass and still describe data loss halfway down the page. A pipeline that reads only the first line will accept the change.",
+    "action": "Make conflicting evidence visible",
+    "example": "Compare the verdict with the highest unresolved severity in the findings. When they disagree, preserve the passage and ask a reviewer to reconcile it. Rewriting the verdict alone leaves the defect open.",
+    "limit": "A severity label still needs a person to check whether the finding is real."
+  },
+  "tan-webhooks": {
+    "heading": "The cost of asking “anything new?”",
+    "analysis": "A bot that wakes every minute can run 1,440 times a day for a queue that changes twice. A webhook lets the service announce the change and gives the worker a concrete event to process.",
+    "action": "Test redelivery",
+    "example": "Replay one delivery twice. Store its ID so the second delivery does not create a duplicate task. Keep a way to reconcile missed events after downtime.",
+    "limit": "The event tells you something changed. Read current state before taking a consequential action."
+  },
+  "musk-tomorrowx-training": {
+    "heading": "Where did the second GPU’s time go?",
+    "analysis": "At 16:22 Musk connects distributed training to experience coordinating networked systems. A training step can only finish once the required results arrive. A late worker can leave several expensive devices idle.",
+    "action": "What 80 milliseconds costs",
+    "example": "Hold the global batch fixed. Cutting step time from 100 ms to 80 ms raises throughput by 25%. Two equally priced GPUs now consume 160 GPU-ms per batch instead of 100. Inspect data loading and synchronization separately before spending more.",
+    "limit": "These timings are illustrative. A trace is needed to distinguish a slow input pipeline from slow communication."
+  },
+  "tan-slack-thread": {
+    "heading": "A thread as a decision record",
+    "analysis": "A request starts with “export all rows.” A reply narrows it to filtered rows. If the implementation bot sees only the opening message, a perfectly working export can deliver the wrong data.",
+    "action": "Check the last decision",
+    "example": "Keep the acceptance example and the final result beside the discussion. Before closing, reproduce the example with one filtered row and check which records appear.",
+    "limit": "An unresolved reply is a question, not approval for a scope change."
+  },
+  "tan-aie-constraints": {
+    "heading": "Introducing a rule into a noisy codebase",
+    "analysis": "Turning on a strict check can produce thousands of historical violations. Teams then face pressure to switch it off before it catches a single new problem.",
+    "action": "Shrink the exception list",
+    "example": "Record a baseline and reject new violations in changed code. Track the baseline separately so a file rename or a regenerated report cannot silently expand the exception list.",
+    "limit": "A baseline is meaningful only while the underlying rule stays comparable."
+  },
+  "karpathy-hackertube": {
+    "heading": "Independent recommendations are a scarce signal",
+    "analysis": "A dozen comments linking the same clip may come from one promoter. Collapse duplicate links, remove obvious spam and count independent recommenders before using the total to rank a video.",
+    "action": "Read the evidence behind the rank",
+    "example": "Read the comments behind a top result. Several people naming the same useful passage offer a stronger starting point for study than a pile of unexplained links.",
+    "limit": "Independent recommendations measure interest. They cannot establish the accuracy of a claim in the video."
+  },
+  "moody-transition": {
+    "heading": "One product can have several migration schedules",
+    "analysis": "A vendor demonstration may cover the connection between two clients while the updater still follows an entirely different release process. A single “supported” checkbox erases that distinction.",
+    "action": "What the demonstration covered",
+    "example": "Record the component, product version, function, evidence and deployment state separately. Keep a standards reference, a vendor announcement and a verified rollout as distinct milestones.",
+    "limit": "A published standard alone says nothing about which customers have the feature enabled."
+  },
+  "tan-bot-audit": {
+    "heading": "What would convince a reviewer?",
+    "analysis": "An agent can report that it fixed a broken button after editing the relevant component. The user still needs evidence that the click completes the task.",
+    "action": "Replay the original failure",
+    "example": "Ask for the original failure, the exact replay steps and the observed result on the new build. Check persisted state after a reload when the screen can update optimistically.",
+    "limit": "Passing the reproduction does not rule out regressions elsewhere."
+  },
+  "ryan-agent-factory": {
+    "heading": "A shorter path from claim to source",
+    "analysis": "A long list of links at the bottom makes a reader reconstruct which document supports each sentence. An agent may also spend its limited context opening every document to find one rule.",
+    "action": "Test the shortest reading path",
+    "example": "Group the relevant links immediately after the decision they justify. Start a fresh session and ask it to locate the source for one exception without reading the entire handbook.",
+    "limit": "An accessible reference can still be out of date. Record the version that the rule applies to."
+  },
+  "tan-trust-talk": {
+    "heading": "A bug with an invitation built in",
+    "analysis": "Two adjacent Boolean arguments can be swapped without any warning. If reviews keep catching the same swap, the call signature is part of the problem.",
+    "action": "Try the old mistake again",
+    "example": "Replace positional flags with named options or a small set of valid states. Try to express the original mistake with the new API and check whether the type system catches it.",
+    "limit": "Changing a public interface also creates migration work for existing callers."
+  },
+  "boris-reconsider": {
+    "heading": "A better answer to the wrong question",
+    "analysis": "Imagine a team optimizing a slow report. A trace shows most users abandon the form before requesting it. Faster rendering may still be valuable, but the trace changes which problem deserves attention first.",
+    "action": "Reopen the decision",
+    "example": "Write down what changed in the evidence, which assumption it contradicts and whether the goal still holds. Keep a record of the abandoned approach so it can be reconsidered if usage changes.",
+    "limit": "One trace may reflect an unusual session. Check how often the pattern occurs."
+  },
+  "ryan-aligned": {
+    "heading": "A boundary for delegated judgment",
+    "analysis": "A reviewer can follow every line of a change and still miss a domain rule. A refund calculation may be technically consistent while violating the terms attached to a particular transaction.",
+    "action": "Who owns the assumption?",
+    "example": "Mark the business assumption in the change request and route it to the person who owns that policy. Once confirmed, keep a small example beside the implementation.",
+    "limit": "A passing unit test only confirms the policy encoded in the example."
+  },
+  "ryan-platform": {
+    "heading": "An upgrade can change the meaning of a click",
+    "analysis": "A model that previously drafted a message may become good enough to choose recipients and prepare delivery. The user who approved drafting has yet to authorize sending.",
+    "action": "Replay the approval boundary",
+    "example": "Replay a task that should stop at a preview. Check the action log as well as the final text. Verify that no side effect occurred before approval.",
+    "limit": "Repeat the check whenever tools, permissions or the model change."
+  },
+  "ryan-just-in-time": {
+    "heading": "An example at the point of choice",
+    "analysis": "A style guide read before planning may have faded from context when the agent starts writing tests. A single nearby example can make the expected level of evidence concrete.",
+    "action": "Change one assumption",
+    "example": "Show a representative test while the agent is designing its own. Change the input case and check whether the new test preserves the reasoning instead of copying the fixture.",
+    "limit": "An example can become misleading when the new task has different constraints."
+  },
+  "tan-context-routines": {
+    "heading": "What the queue leaves out",
+    "analysis": "A bug tracker shows what people filed. Support conversations may reveal that several apparently unrelated tickets all begin with the same import step.",
+    "action": "Count independent reports",
+    "example": "Collect only approved sources. Group reports by the action that failed, link back to the evidence and distinguish repeated messages from independent reports.",
+    "limit": "Support traffic overrepresents people willing to file a report."
+  },
+  "tan-mts-demo": {
+    "heading": "From a polished demo to a useful trial",
+    "analysis": "A familiar task gives you something the presenter cannot provide for your team. You know what a correct result looks like and where the workflow usually breaks.",
+    "action": "Try the task on familiar data",
+    "example": "Use a disposable sample and predict the result before starting. Compare the steps, permissions and final state with the manual path. Keep the first mismatch as a reproducible case.",
+    "limit": "A single demonstration cannot establish the cost of maintaining the integration."
+  },
+  "zhao-light": {
+    "heading": "Why a leaf shadow needs a skeleton",
+    "analysis": "Random speckles can fill a surface without suggesting a tree. Start with branches that divide the light into recognizable clusters. Noise can then break up their edges without destroying the larger silhouette.",
+    "action": "Inspect each layer",
+    "example": "Render the structure, foliage and blur separately. If the image only starts to look convincing after heavy blur, inspect the spacing and scale of the branches first.",
+    "limit": "This exercise illustrates a visual technique. It does not reproduce the author’s render settings."
+  },
+  "ryan-berkeley-panel": {
+    "heading": "The missing sentence in a pull request",
+    "analysis": "A reviewer spots a convention the agent missed. The useful question for the next run is where a new contributor could have discovered it before writing the patch.",
+    "action": "Where the rule belongs",
+    "example": "Trace the decision back to the files the agent read. Put the constraint there and add a test when a machine can recognize the failure.",
+    "limit": "One reviewer’s preference may not be a project-wide convention."
+  },
+  "musk-economist-forecast": {
+    "heading": "Giving a forecast a fair hearing",
+    "analysis": "A prediction about “human-level” performance changes meaning depending on whether the comparison group is a novice, a typical professional or an expert with tools.",
+    "action": "Freeze the comparison",
+    "example": "Save the original wording, task, comparison group and evaluation date together. At review time, record any change in the benchmark before deciding whether the evidence answers the original question.",
+    "limit": "Changing the evaluation task creates a different forecast to assess."
+  },
+  "boris-prompt-rebuild": {
+    "heading": "Which instructions still earn their place?",
+    "analysis": "A workaround for an older model can turn into a distraction after an upgrade. Use a small set of familiar tasks so that changes in behavior are visible.",
+    "action": "Put one rule back",
+    "example": "Run the new model with the full prompt and a shorter version. Restore removed rules one at a time when a specific failure returns. Keep permission boundaries in force throughout.",
+    "limit": "A shorter prompt that performs well on one repository may fail on another."
+  },
+  "zhao-diff": {
+    "heading": "The editor already knows where the text changed",
+    "analysis": "A general diff algorithm receives two complete files and has to infer their relationship. An editor that recorded each replacement starts with a useful advantage. It knows which ranges were touched.",
+    "action": "Prove the patch round-trips",
+    "example": "Express edits in a consistent coordinate system, expand them to line boundaries and merge overlapping context. Apply the patch to the original bytes. If the result differs from the edited file, the fast path has failed its most important test.",
+    "limit": "A reconstructed file can be correct while the displayed changes are still hard for a reviewer to follow."
+  },
+  "ryan-devcon": {
+    "heading": "Where should the agent stop?",
+    "analysis": "A dependency update might include a mechanical rename, a behavior change and a policy decision about dropping an old platform. Those steps deserve different levels of autonomy.",
+    "action": "Define the stopping point",
+    "example": "Give the agent a concrete stopping condition at the first decision that requires product judgment. Ask it to bring the affected callers and test results to that review.",
+    "limit": "A clean build cannot decide which platforms a product should support."
+  },
+  "ryan-quality-loops": {
+    "heading": "Pick one recurring review comment",
+    "analysis": "A team may repeat the same warning every week because the rule lives only in reviewers’ memories. Start with a violation that has an observable signature.",
+    "action": "Count false alarms",
+    "example": "Run a proposed check against recent changes before making it mandatory. Count false alarms and give the diagnostic enough context for a contributor to fix the problem.",
+    "limit": "Keep an appeal path for unusual but legitimate code."
+  },
+  "ryan-product-growth": {
+    "heading": "What happens after the signup screen?",
+    "analysis": "An account creation test can pass while a new user still lands on an empty dashboard with no way to proceed. The meaningful outcome is the first completed task.",
+    "action": "Replay the first useful task",
+    "example": "Start with a clean account and replay the journey through that first task. Capture the first missing affordance and verify the resulting record in a new session.",
+    "limit": "A scripted replay cannot tell you whether a new user will discover the control unaided."
+  },
+  "karpathy-sequoia-ascent": {
+    "heading": "What would a good result look like?",
+    "analysis": "A model can quickly produce a plausible migration plan. If nobody knows which records must survive the migration, a polished plan is hard to evaluate.",
+    "action": "Write the expected output",
+    "example": "Write a tiny input and the exact output you expect before delegation. Add one awkward case such as a missing identifier. Ask for a result that can be checked against both.",
+    "limit": "An incomplete acceptance test can reward an answer that misses the real objective."
+  },
+  "ryan-aie-quality": {
+    "heading": "A test plan that outlives the conversation",
+    "analysis": "A useful plan captures the starting state, the action and what counts as success. In a chat transcript, a future contributor may have trouble finding those details.",
+    "action": "Change the user role",
+    "example": "Keep one annotated plan beside the feature. Have a new session derive a case for a different user role and see whether the original assumptions still hold.",
+    "limit": "A single approved plan is a worked example, not a universal test matrix."
+  },
+  "ryan-latent-space": {
+    "heading": "A clean merge can still break a budget",
+    "analysis": "Two branches change the same request path. Each is fast on its own, but the merged version repeats an expensive lookup. Resolving the text conflict leaves that regression invisible.",
+    "action": "Test the combined build",
+    "example": "Specify which changes must be preserved and the performance budget for the combined build. Run the original workload after merging and flag any decision that changes the intended behavior.",
+    "limit": "A local benchmark may miss contention in a shared environment."
+  },
+  "karpathy-llm-wiki": {
+    "heading": "The wiki that disagrees with itself",
+    "analysis": "An old setup guide says a flag is required. A newer release note says it was removed. A search engine can return either page with equal confidence.",
+    "action": "Repair the path to the correction",
+    "example": "Follow both claims to their dated sources. Add the applicable release range beside each one, then search from a new user’s starting page. Check whether the correction is actually reachable.",
+    "limit": "Two conflicting statements can both be true for different releases."
+  },
+  "karpathy-autoresearch": {
+    "heading": "Five minutes changes the winning experiment",
+    "analysis": "A larger model may learn more per update but complete fewer updates in the same time. A fixed clock makes the additional cost visible in the score.",
+    "action": "Keep the clock honest",
+    "example": "Keep the hardware and validation text fixed. Record the bytes processed and validation bits per byte for each run. Repeat narrow wins across seeds before treating them as durable improvements.",
+    "limit": "A five-minute winner may lose when trained to convergence."
+  },
+  "boris-pragmatic": {
+    "heading": "Parallel tasks with a hidden dependency",
+    "analysis": "Two sessions can work comfortably in different folders and still disagree about a shared response format. File overlap is only one signal of a conflict.",
+    "action": "Agree on a shared fixture",
+    "example": "Agree on the interface first. Give each session a fixture for that contract, then run both changes together against the same fixture before accepting the time saving.",
+    "limit": "Independent branches still need an integration check."
+  },
+  "boris-lenny": {
+    "heading": "Look for the spreadsheet beside the product",
+    "analysis": "A customer who copies a weekly report into a spreadsheet has already designed part of a feature. Watch what they remove, rename and calculate before proposing a replacement.",
+    "action": "Watch the next report",
+    "example": "Prototype the smallest shortcut that eliminates one repeated step. Let the customer run the next real report and see whether they still need the old workaround.",
+    "limit": "A workaround used by one power user may be irrelevant to a wider audience."
+  },
+  "boris-lightcone": {
+    "heading": "The instruction you type every Monday",
+    "analysis": "Each fresh session guesses the test command and gets the same correction. That repeated correction is a good candidate for a short, repository-specific instruction.",
+    "action": "Start a clean session",
+    "example": "Add the exact command and its working directory to CLAUDE.md. Start clean and watch the first attempt. If the command changes, update the instruction alongside the build change.",
+    "limit": "Keep secrets and machine-specific credentials out of shared instructions."
+  },
+  "karpathy-microgpt": {
+    "heading": "A vocabulary small enough to inspect",
+    "analysis": "For the names Ana and Ann, list the distinct characters, assign each an integer and reserve a separate boundary symbol. The first prediction now has a well-defined input even before the first letter appears.",
+    "action": "Round-trip a name",
+    "example": "Encode a name and decode it immediately. If the round trip changes capitalization or loses a repeated character, fix the mapping before interpreting training loss.",
+    "limit": "A character-level exercise says little about the efficiency of a production tokenizer."
+  },
+  "ryan-harness": {
+    "heading": "Two windows, one accidental server",
+    "analysis": "A browser test can pass against a running copy of yesterday’s branch. A second worktree isolates files, but both sessions might still point at the same port or database.",
+    "action": "Give each branch a distinct value",
+    "example": "Assign a separate port and disposable data store to each instance. Put an unmistakable value into one and verify the other cannot see it.",
+    "limit": "Shared external services can still leak state between otherwise isolated runs."
+  },
+  "damodaran-hurdle": {
+    "heading": "Who receives the cash in this spreadsheet?",
+    "analysis": "A project appears to clear a 9% hurdle with an 11% return. Another reviewer applies 13% and reaches the opposite conclusion. The first clue is in the formula for that 11%.",
+    "action": "Trace the initial outlay",
+    "example": "If the initial outlay is equity and later flows include debt service and borrowing, compare the result with the required return on equity. A firm-wide cash flow belongs with a firm-wide rate. The numbers here illustrate the distinction.",
+    "limit": "Check that the cash flows and discount rate also use the same currency and inflation convention."
+  },
+  "musk-dwarkesh-shared-components": {
+    "heading": "A shared chip still has two jobs",
+    "analysis": "A car and a robot may both need fast inference. That creates a reason to investigate a shared chip, while their packaging, power and heat constraints may differ substantially.",
+    "action": "Test both environments",
+    "example": "Write down each product’s limits next to the shared requirement. Test the proposed component under both workloads and count the engineering work left in each integration.",
+    "limit": "A common chip does not guarantee common packaging or cooling costs."
+  },
+  "musk-orbital-data-centers": {
+    "heading": "What would the launch pad have to deliver?",
+    "analysis": "In the scenario, moving one million tons a year at 200 tons per flight takes 5,000 launches. Spread evenly over a year, that is roughly 13.7 flights a day.",
+    "action": "Halve the payload",
+    "example": "Halving the payload doubles the requirement to 10,000 launches. An hourly cadence gives only 8,760 slots in a 365-day year. This is a capacity calculation under assumptions, not a flight schedule.",
+    "limit": "The arithmetic leaves out downtime, launch losses and the rest of the proposed infrastructure."
+  },
+  "boris-team-worktrees": {
+    "heading": "Two ways to give a session its own files",
+    "analysis": "A Git worktree creates another working directory backed by the same repository. A separate clone also gives the session an independent local repository. Either setup can isolate uncommitted edits.",
+    "action": "Check what remains shared",
+    "example": "Try switching branches in one session while the other runs its tests. Then check shared caches, environment variables and local services. They can connect sessions that look isolated in the file browser.",
+    "limit": "Two worktrees share repository metadata such as branch references."
+  },
+  "musk-moonshots-chips": {
+    "heading": "The date on the purchase order",
+    "analysis": "A plan calls for thousands of chips in one quarter. A supplier quotes enough annual capacity. Both statements may be true while the first installation still misses its window.",
+    "action": "Delay one shipment",
+    "example": "Build a delivery calendar by week. Count chips available for installation after qualification and allocate them to specific sites. Move one shipment back a month to find which milestone slips first.",
+    "limit": "Contracted capacity can differ from qualified components on site."
+  },
+  "boris-setup": {
+    "heading": "Give the fix a replay button",
+    "analysis": "A bug report says the shopping cart forgets a discount. Without the order of actions, the agent can easily test a path that never failed.",
+    "action": "Try the failing sequence again",
+    "example": "Provide a disposable cart, the coupon, the navigation sequence and the expected total. Reproduce the wrong amount before editing and run the identical sequence afterward.",
+    "limit": "Random timing failures often need more than one replay."
+  },
+  "hotz-dependencies": {
+    "heading": "What does a wrapper really do?",
+    "analysis": "A request passes through several libraries. One renames a parameter. Another changes its units. Removing both may leave the code shorter and the model receiving a very different input.",
+    "action": "Track a single value",
+    "example": "Trace one known value at every boundary. Replace a wrapper only after a test demonstrates that the downstream value, type and meaning survive the change.",
+    "limit": "One matching input cannot establish equivalence for every supported data type."
+  },
+  "zhao-self-test": {
+    "heading": "The save button that lied",
+    "analysis": "An optimistic interface can display a new name before the server stores it. A screenshot taken immediately after saving will look correct even when the request failed.",
+    "action": "Reopen the saved record",
+    "example": "Have the agent reopen the record in a fresh session and read it from storage. Compare the submitted value, server response and restored view to locate the first discrepancy.",
+    "limit": "A cached response may still conceal a failed write."
+  },
+  "karpathy-dwarkesh-reliability": {
+    "heading": "The second hundred attempts",
+    "analysis": "A polished demo shows a path where the system worked. Real usage reveals which errors recur when people change the wording, attach an unfamiliar file or interrupt the flow.",
+    "action": "Hold back fresh cases",
+    "example": "Group failures by the first incorrect step and retain representative examples. After a fix, replay those cases alongside a fresh sample to check whether the improvement generalizes.",
+    "limit": "A collection of reports cannot estimate an overall error rate without a usage denominator."
+  },
+  "karpathy-nanochat": {
+    "heading": "Time to reach a useful model",
+    "analysis": "One training configuration processes more tokens per second but needs more tokens to reach the same evaluation score. Raw speed alone cannot tell you when the model is ready.",
+    "action": "Define the finish line",
+    "example": "Choose the target CORE score and evaluation schedule in advance. Record elapsed time to the first qualifying check. Mark runs that never reach it explicitly.",
+    "limit": "Sparse evaluation intervals limit how precisely the crossing time can be measured."
+  },
+  "tan-compiler": {
+    "heading": "Compiler feedback before a rollout",
+    "analysis": "A team considering React Compiler can learn a great deal by running its lint diagnostics on existing components. A flagged component gives the team a small, inspectable starting point.",
+    "action": "Fix one diagnostic first",
+    "example": "Enable the relevant checks in eslint-plugin-react-hooks. Investigate one diagnostic, fix the underlying assumption and compare behavior before increasing the rollout.",
+    "limit": "A clean lint report cannot establish a performance improvement."
+  },
+  "hotz-scheduling": {
+    "heading": "A balanced schedule that finishes late",
+    "analysis": "Suppose tasks A and B can start together. C needs A and D needs B. Even if the work totals 20 ms across two devices, a 16 ms chain from A to C already rules out a 10 ms finish.",
+    "action": "Draw the critical path",
+    "example": "Draw the dependency arrows and mark each transfer between devices. Compare a 19 ms schedule with that 16 ms lower bound. Moving work can help only if it shortens the time until the final required result arrives.",
+    "limit": "The lower bound assumes the stated operations and dependencies stay fixed."
+  },
+  "boris-mastering": {
+    "heading": "A checkout the agent can inspect",
+    "analysis": "A checkout form may fit a desktop screenshot and hide the payment button behind a mobile keyboard. Static inspection misses the state that matters most.",
+    "action": "Verify the stored order",
+    "example": "Set a narrow viewport, focus the last input and complete a sandbox purchase. Pair the screenshot with the stored order and confirm that a repeated click cannot create another one.",
+    "limit": "Use an isolated checkout environment to avoid real transactions."
+  },
+  "fu-deps": {
+    "heading": "What a dependency name leaves out",
+    "analysis": "A package update can change the production bundle, a build step or only a test utility. A reviewer needs to know which surface is exposed before choosing what to rerun.",
+    "action": "Review the affected surface",
+    "example": "Group pnpm catalogs by purpose. When a package moves from tooling to runtime, check the shipped output and document the reason for the change in scope.",
+    "limit": "A catalog name documents intended use. Inspect actual imports before trusting it."
+  },
+  "karpathy-everyday": {
+    "heading": "A confident answer with yesterday’s date",
+    "analysis": "Ask a question whose answer changed recently. Save the model’s unaided response, then enable retrieval and ask the same question with an explicit date.",
+    "action": "Check the dates on the evidence",
+    "example": "Open the sources behind the second response. Check that each was available by the requested date and actually states the fact it is being used to support.",
+    "limit": "A newly published page can repeat an older claim."
+  },
+  "karpathy-pretraining-corpus": {
+    "heading": "Read what survived the filter",
+    "analysis": "An extraction pipeline can keep a page’s navigation menu while discarding the article. Aggregate byte counts can look healthy even if this happens repeatedly.",
+    "action": "Inspect a raw page beside its output",
+    "example": "Compare a small sample of raw pages with the final training text. Include short pages, mixed languages and code blocks. Keep representative mistakes as test cases for the next filter revision.",
+    "limit": "A small sample can reveal a failure mode without measuring its prevalence."
+  },
+  "matt-points": {
+    "heading": "The right total for the wrong reason",
+    "analysis": "A model counts five cups. It may have counted one cup twice and missed another. A single number would hide both errors.",
+    "action": "Overlay the predictions",
+    "example": "Request a point for every cup and overlay the coordinates on the image. Inspect overlapping points and uncovered objects separately. Specify how to treat partially visible cups before scoring.",
+    "limit": "Point locations alone cannot settle ambiguous rules about what counts as an object."
+  },
+  "musk-lex-conflicting-goals": {
+    "heading": "When both requirements pass",
+    "analysis": "A support system is rewarded for fast closure and low escalation. Closing unresolved cases immediately could improve both numbers while leaving customers worse off.",
+    "action": "Construct a bad success",
+    "example": "Construct an example that scores well under every existing rule but violates the user’s goal. Add a check for resolution, such as a confirmed outcome or the rate of reopened cases.",
+    "limit": "A new metric can create incentives of its own. Recheck what behavior it rewards."
+  },
+  "tan-forget-memo": {
+    "heading": "Why changing the theme filters the list again",
+    "analysis": "A component recalculates a filtered list during rendering. Changing a color triggers another render even though the search string and the list stayed the same.",
+    "action": "Trace the dependencies",
+    "example": "Trace which values the calculation reads. Profile the same theme toggle with compiler optimization enabled. If one dependency is recreated every time, investigate why before adding more caching.",
+    "limit": "Development instrumentation can distort timings. Compare equivalent builds."
+  },
+  "zuck-portability": {
+    "heading": "The cost of changing providers",
+    "analysis": "Two models may answer the same prompt well while requiring different tool definitions, output parsers and recovery logic. The migration cost appears in those seams.",
+    "action": "Replay the integration",
+    "example": "Run one representative workflow on both systems with identical acceptance checks. Record integration time, retries, latency and errors separately from output quality.",
+    "limit": "One workflow can expose migration costs without predicting every workload."
+  },
+  "musk-starfactory-tour": {
+    "heading": "Follow the part instead of the floor plan",
+    "analysis": "A factory tour can make a line look efficient because every station is busy. A single part may spend most of its day waiting for the next operation.",
+    "action": "Find the longest wait",
+    "example": "Track its arrival, work time and departure at each station. Look for the handoff where waiting dominates. A faster machine upstream can make that queue longer.",
+    "limit": "One part’s route may miss a bottleneck affecting another product."
+  },
+  "karpathy-reproduce": {
+    "heading": "A reference run before the first update",
+    "analysis": "A reproduction can train for hours with the wrong tensor layout. If published weights are available, a short forward pass can expose the mismatch much sooner.",
+    "action": "Compare a single prefix",
+    "example": "Load the reference weights and use identical token IDs in both implementations. Compare logits at the same positions, then move backward through the layers to find where the outputs first diverge.",
+    "limit": "Small numerical differences can result from precision or hardware choices."
+  },
+  "fu-shiki": {
+    "heading": "What should move when code changes?",
+    "analysis": "When a new line is inserted, every token below it changes position. A naive animation can make unchanged code look as though it vanished and was rewritten.",
+    "action": "Follow the shared spans",
+    "example": "Find text spans shared by the two frames. Animate matched tokens between positions and fade only genuine additions and deletions. Inspect repeated identifiers because several plausible matches may exist.",
+    "limit": "Repeated tokens can make several animations equally plausible."
+  },
+  "karpathy-tokenizer-view": {
+    "heading": "The space that changed the bill",
+    "analysis": "A word at the beginning of a sentence and the same word after a space can have different token representations. A count of visible words misses the difference.",
+    "action": "Decode what changed",
+    "example": "Compare token IDs for the word alone, with a leading space and next to punctuation. Decode the full sequence after each edit and record which tokenizer produced the result.",
+    "limit": "Token IDs are specific to the vocabulary that produced them."
+  },
+  "karpathy-intro": {
+    "heading": "Who is supposed to speak next?",
+    "analysis": "A plain document and a chat transcript may contain exactly the same words. Role markers tell the model which passages belong to the user and where the assistant’s response begins.",
+    "action": "Mark the generation boundary",
+    "example": "Render one exchange using the model’s chat template. Compare it with the flattened text and identify the boundary where generation should start.",
+    "limit": "The required template depends on how the model was trained."
+  },
+  "tibo-a3306c2d4be7": {
+    "heading": "A product conversation grounded in use",
+    "analysis": "Tibo had already tried Typeframes before contacting its creator. Using a product gives a prospective collaborator something specific to discuss, including the point where a workflow begins to feel awkward.",
+    "action": "Bring a concrete example",
+    "example": "Make a small deliverable with the tool. Bring the saved result, the slowest step and one question about the intended user to the conversation. One person’s experience still needs wider validation.",
+    "limit": "Using a product does not establish how large its market is."
+  },
+  "evans-git-objects": {
+    "heading": "Two filenames, one object",
+    "analysis": "Save identical bytes as two files under different names in a Git repository. The object IDs for their contents match because the filename is recorded separately in the tree.",
+    "action": "Change just one byte",
+    "example": "Inspect the tree entries and compare their names and object IDs. Change a single byte in one file and repeat. The two experiments isolate the contribution of content and path.",
+    "limit": "Line-ending conversion can change the bytes Git stores."
+  },
+  "karpathy-state-gpt": {
+    "heading": "A support answer is more than a continuation",
+    "analysis": "A model can complete a sentence about a refund deadline in convincing prose. A support agent needs the deadline for a particular order under the policy that applied when it was placed.",
+    "action": "Remove the supporting document",
+    "example": "Run the question with the relevant policy and then remove the policy. Check whether the system recognizes when it lacks the evidence to answer.",
+    "limit": "A fluent answer may still apply the wrong policy version."
+  },
+  "karpathy-gpt-bigram": {
+    "heading": "A baseline that remembers one token",
+    "analysis": "A bigram model uses the immediately preceding token to predict the next one. It offers a small enough baseline that you can inspect specific transitions and see what information the model lacks.",
+    "action": "Introduce a longer dependency",
+    "example": "Save validation loss and samples before increasing the context. Keep the tokenizer and split fixed. Look for a dependency the larger model can capture that the baseline cannot see.",
+    "limit": "Validation loss and sample quality answer different questions."
+  },
+  "karpathy-wavenet": {
+    "heading": "How far can one output see?",
+    "analysis": "Combine adjacent pairs of characters into features. A second layer can combine neighboring pairs of features, so each result now depends on four original characters.",
+    "action": "Trace eight positions",
+    "example": "Label eight positions on paper and trace a single output back through three pairwise merges. Check tensor reshapes against that sketch to catch accidental mixing across training examples.",
+    "limit": "A larger theoretical receptive field does not guarantee useful learning at every position."
+  },
+  "karpathy-lex-data": {
+    "heading": "Turn one failure into a data question",
+    "analysis": "A missed object at dusk may point to a gap in the training set. Labeling random daytime frames will add volume without necessarily addressing that gap.",
+    "action": "Keep an unseen evaluation set",
+    "example": "Find similar scenes, inspect a sample and define a consistent labeling rule. Reserve separate examples for evaluation so the next improvement is measured on unseen cases.",
+    "limit": "Near-duplicate frames can inflate the apparent gain."
+  },
+  "karpathy-gradcheck": {
+    "heading": "Where the derivative went missing",
+    "analysis": "The final gradient is wrong, but the forward values match. Comparing the two final answers again gives little information about which derivative was lost.",
+    "action": "Compare intermediate gradients",
+    "example": "Break a composite operation into named intermediate values. Compare each manual derivative with autograd, starting at the loss. The first disagreement narrows the search to a single local operation.",
+    "limit": "Finite precision can create small differences even when both derivatives are correct."
+  },
+  "karpathy-batchnorm": {
+    "heading": "What the ends of the histogram tell you",
+    "analysis": "A tanh output close to either extreme changes very little as its input moves. If a layer starts with many activations there, gradients through those units can be tiny.",
+    "action": "Change one scale at a time",
+    "example": "Plot the distribution before and after adjusting the scale of the initial weights. Keep the batch fixed and inspect gradient magnitudes too. A prettier histogram alone does not demonstrate better learning.",
+    "limit": "A single batch may give a misleading picture of later training."
+  },
+  "karpathy-mlp": {
+    "heading": "Find the usable range first",
+    "analysis": "A tiny learning rate makes a sound model look stuck. A very large rate can erase progress after a few steps. Testing nearby values by hand may miss the useful range entirely.",
+    "action": "Restart at the chosen rate",
+    "example": "Sweep across orders of magnitude on a controlled batch. Pick a region where loss falls consistently and restart from the same initial state to verify the choice.",
+    "limit": "A rate suitable for a small batch may destabilize a longer run."
+  },
+  "karpathy-makemore": {
+    "heading": "What to do with a pair you never saw",
+    "analysis": "A row of transition counts assigns zero probability to every absent successor. A single such transition in held-out text can make the negative log likelihood infinite.",
+    "action": "Give an unseen pair a chance",
+    "example": "Add a small count to every cell and normalize the row again. Compare validation loss across several smoothing strengths. Too much smoothing washes out useful differences between frequent and rare transitions.",
+    "limit": "The best smoothing strength depends on the held-out distribution."
+  },
+  "evans-debug": {
+    "heading": "Follow one name through the stack",
+    "analysis": "The interface says a profile name was saved. After reload, the old name returns. Either the write failed, the read was stale or the UI displayed the wrong field.",
+    "action": "Identify the first changed value",
+    "example": "Use a distinctive test value. Compare the request, stored record, next response and rendered text in order. Stop at the first boundary where the value changes unexpectedly.",
+    "limit": "Asynchronous writes can make a correct value look stale for a short interval."
+  },
+  "karpathy-micrograd": {
+    "heading": "A value used twice gets two votes",
+    "analysis": "For y = x × x, the same input occupies both slots of a multiplication. At x = 3, each slot contributes 3 to the derivative. Replacing the first contribution with the second leaves half the correct gradient.",
+    "action": "Check the answer by perturbation",
+    "example": "Accumulate both contributions. Compare the result of 6 with a small finite difference and repeat with an expression that reuses the same intermediate on two different branches.",
+    "limit": "A graph reused across iterations needs a deliberate policy for clearing accumulated gradients."
+  },
+  "matt-procthor": {
+    "heading": "Has the agent already seen this house?",
+    "analysis": "A navigation model may appear to generalize when evaluation starts in a new room. If training included another room in the same house, familiar geometry can still guide the route.",
+    "action": "Split before sampling",
+    "example": "Split by house before sampling episodes. Compare performance in familiar and unseen layouts under the same task definition and check which floor plans leak across the split.",
+    "limit": "Success in unseen simulated houses still leaves the real-world transfer question open."
+  },
+  "godin-viable-audience": {
+    "heading": "Fourteen seats and a smaller audience",
+    "analysis": "A restaurant with fourteen seats needs enough people who want to come back on quiet evenings. A large launch crowd says little about whether the next Tuesday service will fill.",
+    "action": "Work back from a quiet evening",
+    "example": "Choose one group with a reason to return. Estimate visits per month against available seats and operating costs. Check the estimate with repeat bookings rather than expressions of interest.",
+    "limit": "Seat counts alone ignore cancellations, shifts and the cost of serving each additional guest."
+  },
+  "zuck-letter": {
+    "heading": "How would you notice a sense of presence?",
+    "analysis": "A virtual room can display everyone’s avatar and still make turn-taking difficult. A useful test gives two people a task that depends on noticing one another’s actions.",
+    "action": "Count moments of confusion",
+    "example": "Ask a pair to arrange objects on a shared surface. Record how often they point at different objects or need verbal clarification. Compare the same task over an ordinary video call.",
+    "limit": "Task completion time captures only one aspect of how present participants feel."
+  },
+  "musk-starbase-process": {
+    "heading": "The fastest approval is sometimes unnecessary",
+    "analysis": "A release waits three days for a second signature. The second reviewer only confirms receipt of the email. Automating the reminder would preserve a delay whose purpose nobody has checked.",
+    "action": "Check the original purpose",
+    "example": "Find the owner of the rule and the last defect it prevented. Confirm any audit obligations before changing it. Only then measure how much of the remaining process is worth automating.",
+    "limit": "Safety and compliance obligations need independent verification before anyone removes a step."
+  },
+  "evans-misadventures": {
+    "heading": "A delay with a suspiciously regular rhythm",
+    "analysis": "An extra 40 ms on nearly every message points toward a timer or a waiting condition. A job that never runs again raises a related question about which event should put it back on the queue.",
+    "action": "Reconstruct the missing wake-up",
+    "example": "Draw the expected wake-up path. Capture timestamps on each side of the wait and vary one setting at a time. A consistent interval is a clue, not a diagnosis.",
+    "limit": "The same delay can arise from different mechanisms in different systems."
+  },
+  "dunford-alternatives": {
+    "heading": "The competitor hiding in a spreadsheet",
+    "analysis": "The buyer likes the demo and still renews nothing. They may be comparing your subscription with a spreadsheet and a weekly meeting, even if every slide in your deck compares you with other vendors.",
+    "action": "Ask about tomorrow morning",
+    "example": "Ask what they would do tomorrow if the product disappeared. Compare your strongest capability with that actual alternative and test whether the improvement justifies the disruption of switching.",
+    "limit": "What a buyer says they would do may differ from what they did in the previous purchase cycle."
+  },
+  "wang-snow": {
+    "heading": "Good averages in bad weather",
+    "analysis": "A dataset dominated by clear conditions can hide a sudden drop in performance in snow. The aggregate may even improve while the rare condition gets worse.",
+    "action": "Break down the rare condition",
+    "example": "Report the sample count, error rate and representative mistakes for each condition. Keep the split definition stable between releases so a change in weather mix cannot masquerade as model progress.",
+    "limit": "A very small subgroup deserves wider uncertainty around its score."
+  },
+  "tan-narrowing": {
+    "heading": "An absent value can mean two different things",
+    "analysis": "A missing optional image may call for a placeholder. A missing identifier before a write may make the operation invalid. The same nullable type can represent either situation.",
+    "action": "Test both missing-value paths",
+    "example": "Use a guard when both branches have meaningful behavior. Use a checked assertion when continuing would violate an invariant. Test the missing-value path explicitly.",
+    "limit": "A type assertion that is erased at runtime cannot validate external input."
+  },
+  "wang-a7ce0d36f537": {
+    "heading": "What does a correct label need to preserve?",
+    "analysis": "A bounding box can tell a detector roughly where an object sits. A task that depends on its boundary may need a mask, and a depth-sensitive task may need another representation entirely.",
+    "action": "Draw both annotations",
+    "example": "Draw two candidate annotations on an ambiguous scene. Ask whether the downstream system could make the required decision from each one before paying to label the full collection.",
+    "limit": "A more detailed annotation may add cost without changing the decision."
+  },
+  "tan-interviews": {
+    "heading": "A design interview with one missing constraint",
+    "analysis": "A candidate proposes a cache before learning whether stale results are acceptable. A single constraint about freshness could change the entire design.",
+    "action": "Change one constraint",
+    "example": "Restate the goal, ask for an example of an unacceptable result and compare two designs under that constraint. Explain what new evidence would make you choose the other one.",
+    "limit": "The answer depends on assumptions the interviewer and candidate have actually agreed on."
+  },
+  "tan-lead": {
+    "heading": "Can a trial really end?",
+    "analysis": "A temporary move into leadership may quietly become permanent if nobody owns the transition back. The practical cost depends on what happens to the person’s earlier responsibilities.",
+    "action": "Name the return path",
+    "example": "Agree on the work, the review date and a route back before the trial begins. Record who covers the previous role and which outcomes both sides will assess.",
+    "limit": "Organizational changes can make an informal promise of reversibility difficult to honor."
+  },
+  "preskill-depth": {
+    "heading": "A machine needs time to finish the circuit",
+    "analysis": "Two devices can advertise the same number of qubits while a particular circuit requires very different sequences of operations on each. Routing and the available connections matter to the comparison.",
+    "action": "Compare the mapped circuits",
+    "example": "Choose one workload and a criterion for a usable output. Record the compiled depth, number of repetitions and observed quality together. A result for that circuit cannot rank the machines for every task.",
+    "limit": "The comparison is specific to the chosen circuit and quality threshold."
+  },
+  "topol-detection": {
+    "heading": "Which endpoint actually changed?",
+    "analysis": "In the four-month randomized comparison, newly diagnosed atrial fibrillation occurred in 3.9% and 0.9% of participants in the two groups. The gap is three percentage points, or about 30 additional diagnoses per 1,000 participants.",
+    "action": "Separate the two comparisons",
+    "example": "Keep the separate one-year observational analysis on its own line. More diagnoses alone cannot establish whether an intervention prevented strokes. That question needs its own outcome data and comparison.",
+    "limit": "The randomized and observational results answer different questions and have different sources of uncertainty."
+  },
+  "tan-communication": {
+    "heading": "A review comment someone can act on",
+    "analysis": "“This is careless” leaves the author guessing. “Submitting twice creates two orders” gives both people a behavior they can reproduce and a reason to care.",
+    "action": "Rewrite the comment",
+    "example": "Describe the starting state, action and outcome. Ask whether the behavior is intended and agree on a passing example. Leave guesses about the author’s motivation out of the report.",
+    "limit": "A reproducible symptom still leaves the underlying cause open."
+  },
+  "tan-skeleton": {
+    "heading": "Which part of the page is actually waiting?",
+    "analysis": "A slow recommendations service can delay an entire product page when every section shares one loading state. The title, price and navigation may have been available all along.",
+    "action": "Delay a single request",
+    "example": "Render independent regions as their data arrives. Throttle one request and check which actions still work, whether the layout jumps and how that region recovers from an error.",
+    "limit": "Independent loading states need an explicit plan for partial failure."
+  },
+  "bezos-speed": {
+    "heading": "A rollback cannot recall a promise",
+    "analysis": "A feature flag can disappear in minutes. A price promised in an email, data exported to a partner or a customer’s decision to switch plans can outlive the flag.",
+    "action": "Trace what survives rollback",
+    "example": "List the consequences that remain after rollback. Test the reversible portion with a limited audience and assign an owner to any commitment that survives. The slowest obligation sets the real recovery time.",
+    "limit": "A reversible technical change can create a lasting obligation to a customer."
+  },
+  "musk-tesla-factory": {
+    "heading": "Give the production line a version number",
+    "analysis": "A product can keep the same design while the process that builds it changes substantially. Comparing output across those changes requires a record of which line configuration produced each batch.",
+    "action": "Measure accepted units",
+    "example": "Change one station, record the version and compare acceptable units per hour under a similar product mix. Check rework and the next queue before crediting the station with a factory-wide gain.",
+    "limit": "A higher output rate can conceal a change in the proportion of defective units."
+  },
+  "linus-list": {
+    "heading": "The head is just another incoming link",
+    "analysis": "Removing a node usually means updating the previous node’s next field. The head appears special because it has no previous node. Both cases become similar when you track the location that points at the current node.",
+    "action": "Draw the pointer before changing it",
+    "example": "Walk a three-node list on paper. Redirect the incoming link to the following node. Repeat on the first node and on a single-node list, then check an empty list and an absent target.",
+    "limit": "Ownership and memory reclamation remain separate responsibilities."
+  },
+  "gawande-checklists": {
+    "heading": "What changed alongside the checklist?",
+    "analysis": "The eight-hospital study recorded 3,733 patients before implementation and 3,955 afterward. A drop from 1.5% to 0.8% in mortality amounts to seven fewer deaths per 1,000 patients using the rounded rates.",
+    "action": "Compare the patient groups",
+    "example": "The two groups were observed at different times. Patient mix, implementation and other changes can affect the comparison. Read the Ontario rollout separately and compare what each study design can establish before attributing the entire difference to a checklist.",
+    "limit": "A before-and-after comparison alone cannot isolate every change in clinical practice."
+  },
+  "schneier-perception": {
+    "heading": "The warning everybody liked",
+    "analysis": "An interface asks users to confirm the recipient before sharing a file. People report feeling safer, yet some may now click through every confirmation without checking the name.",
+    "action": "Count wrong recipients",
+    "example": "Use harmless sample files and deliberately similar recipients. Record mistakes, abandoned tasks and confidence separately. A warning can improve one measure while making another worse.",
+    "limit": "A short simulated task may miss how repeated warnings affect attention over time."
+  },
+  "buffett-sees": {
+    "heading": "The difference between buying and running a candy company",
+    "analysis": "Berkshire’s 2007 letter gives two starting figures for See’s. The purchase price was $25 million. Operations required about $8 million in capital. Only the second figure belongs in a comparison of operating capital over time.",
+    "action": "Keep the two starting values separate",
+    "example": "By 2007 the business required $40 million, an increase of $32 million. Sales rose from $30 million to $383 million. The $1.35 billion of pretax earnings Buffett discusses is cumulative across the period. Treating it as one year’s profit would distort the entire comparison.",
+    "limit": "Historical figures from this business cannot establish the reinvestment needs of a different company."
+  },
+  "gates-impact": {
+    "heading": "A target is easier to test in pieces",
+    "analysis": "A long-term impact target may assume several improvements at once. Some depend on getting an existing tool to more people. Others depend on a capability nobody has demonstrated yet.",
+    "action": "Estimate the remaining gap",
+    "example": "Estimate what current tools could do at realistic coverage. Separate the remaining gap into access, cost and performance constraints. Pick a measurable intermediate outcome for each.",
+    "limit": "Coverage estimates are only as reliable as their assumptions about who can use the tool."
+  },
+  "musk-tesla-first-market": {
+    "heading": "What financed the next car?",
+    "analysis": "The early plan described using proceeds from a premium sports car to help bring a family car to market. A plan identifies an intended sequence. The later financing record reveals how the next stage was actually funded.",
+    "action": "Follow the funding trail",
+    "example": "Compare that original account with the later $365 million loan allocation for Model S production engineering and assembly. Keep the purpose of the loan separate from claims about the total contribution of sports car sales.",
+    "limit": "An announced allocation does not establish the final amount drawn or spent."
+  },
+  "gates-lakeside": {
+    "heading": "When computer time was the expensive part",
+    "analysis": "Preparing code on paper tape moved some work outside the scarce window of access to a shared computer. The distinction between preparation and execution still matters when a team queues for an expensive machine.",
+    "action": "Move preparation off the clock",
+    "example": "Before reserving a GPU, test the input format and checkpoint path on a tiny local example. Record how much of the reserved session is spent on useful computation.",
+    "limit": "A small local run cannot reproduce every constraint of a shared machine."
+  },
+  "linus-objects": {
+    "heading": "A move can leave the contents untouched",
+    "analysis": "A Git tree associates names with objects. Moving a file changes the path represented by the surrounding trees, while identical file bytes can still refer to the same blob.",
+    "action": "Inspect a pure rename",
+    "example": "Compare two commits containing a pure rename. Inspect the tree and blob IDs separately. Then edit the file and repeat to see which part of the representation changes.",
+    "limit": "A displayed rename is inferred from the relationship between snapshots."
+  },
+  "boris-ramp": {
+    "heading": "Which part can safely repeat?",
+    "analysis": "Waiting for a CI run has a clear stop condition. Improving a slow endpoint requires interpreting each measurement before deciding which change to try next.",
+    "action": "Set a stopping condition",
+    "example": "Automate status checks with a time limit and stop on failure. For performance work, log each hypothesis and result. Choose the next experiment only after reading the trace.",
+    "limit": "An automated loop needs an explicit budget and a way to report stalled progress."
+  },
+  "boris-spotify": {
+    "heading": "The hidden cost of a cheap run",
+    "analysis": "A low-cost agent can require several retries and a long review. A more expensive run may finish the work in one pass. The comparison changes once you count accepted results.",
+    "action": "Count accepted work",
+    "example": "For the same task set, record tokens, elapsed time, reviewer minutes and accepted changes. Include failed attempts in the cost total and report how often each workflow needed human repair.",
+    "limit": "Differences in task difficulty can swamp a comparison of average costs."
+  },
+  "graham-manual": {
+    "heading": "The customer who said yes and never started",
+    "analysis": "A founder can hear a clear yes and still wait weeks for the first login. Sitting through setup may reveal that the customer lacks an import file, a permission or the confidence to choose a setting.",
+    "action": "Watch the second attempt",
+    "example": "With permission, walk through one installation and let the customer perform the next real task. Record the point where assistance was needed. Automate repeated obstacles only after seeing them recur.",
+    "limit": "Hands-on support can uncover a problem while hiding its cost at larger scale."
+  },
+  "rosling-income": {
+    "heading": "What disappeared in the average?",
+    "analysis": "Imagine five incomes of 10 in one town. In another they are 2, 3, 5, 15 and 25. Both towns average 10. The first has nobody below 5 and the second has two people below it.",
+    "action": "Put the people back on the chart",
+    "example": "Plot the distributions on the same scale. Specify whether the threshold includes exactly 5 and use comparable units and population weights. The example illustrates why a single country average can conceal very different lives.",
+    "limit": "A distribution at one point in time cannot show which individuals moved between income groups."
+  },
+  "tan-engineering-bot": {
+    "heading": "A notification that deserves an interruption",
+    "analysis": "Ten routine updates can bury a single request for a decision. The cost of a notification depends on whether someone can usefully act on it right now.",
+    "action": "Separate alerts from updates",
+    "example": "Batch progress messages into a digest. Send a separate alert when a review is ready or a blocker has an owner. Include the decision needed and a direct link to the work.",
+    "limit": "A notification rule needs a route for escalation when the recipient is unavailable."
+  },
+  "tibo-distribution": {
+    "heading": "Praise, payment and a second visit",
+    "analysis": "A launch post attracts compliments and signups. The next question is which visitors paid, returned and completed the task again after the initial excitement faded.",
+    "action": "Follow a cohort past launch",
+    "example": "Group customers by the channel that brought them in. Compare paid conversion and repeat use over equal windows. A tiny channel with enthusiastic early adopters may behave differently at scale.",
+    "limit": "Early renewals give limited evidence about retention over a full year."
+  },
+  "tim-cool-uris": {
+    "heading": "What happens when the department disappears?",
+    "analysis": "A useful document can outlive the team that published it and the software that rendered it. Embedding both in its public identifier turns an organizational change into a broken citation.",
+    "action": "Test an old bookmark",
+    "example": "Keep a stable public path and route it to the current implementation. Test an old bookmark after a migration and verify that the response still identifies the intended document.",
+    "limit": "Preserving a URL does not automatically preserve the historical version of its contents."
+  },
+  "tim-linked": {
+    "heading": "Two records, one person",
+    "analysis": "Two datasets may use the same name for different people or different spellings for the same person. A resolvable identifier gives a reader something more precise to follow.",
+    "action": "Follow a typed link",
+    "example": "Open the identifier, inspect the description and follow a typed link to a related resource. Distinguish the person from the page describing them and preserve the source of each relationship.",
+    "limit": "A shared identifier is useful only when the datasets agree on what it refers to."
+  }
+}

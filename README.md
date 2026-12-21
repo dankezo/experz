@@ -30,6 +30,7 @@ After building locally, run these commands from the repository root.
 python tools/experz.py search "inspect training data" --lang en
 python tools/experz.py get inspect-training-data --lang en
 python tools/experz.py study --id tan-judges
+python tools/experz.py study --lang vi --id tan-judges
 ```
 
 For video research, start with [one person's transcript index](https://dankezo.github.io/experz/people/lauren-tan/transcript-sources.json). A caption track alone does not establish what someone said. If the evidence is incomplete, say what is missing.
@@ -65,7 +66,9 @@ Set `BASE_PATH=/experz/` for both the build and browser tests to match GitHub Pa
 
 ## Languages and sources
 
-The interface supports English, Vietnamese, Chinese, French, Russian, Spanish, Filipino, Thai, Japanese and Korean. Technique packs cover the first six. Longer editorial notes are primarily in Vietnamese. Some entries show the source language when a translation is missing.
+The interface supports English, Vietnamese, Chinese, French, Russian, Spanish, Filipino, Thai, Japanese and Korean. Technique packs and summaries cover the first six. The English and Vietnamese reading editions share source IDs and timestamps. English guides are shorter, independently edited versions. When a local edition is missing, readers see a labeled English fallback or the author's original post.
+
+The study CLI defaults to English. Use [the English index](https://dankezo.github.io/experz/studies/index.en.json) or [the Vietnamese index](https://dankezo.github.io/experz/studies/index.json) to find the matching Markdown and version. The two editions have independent hashes.
 
 Daily scans queue public sources for review. To suggest someone, open the wiki and submit one public link. A single article can be enough if it teaches something useful. Editors check attribution and evidence before publishing through a pull request.
 
