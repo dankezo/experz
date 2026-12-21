@@ -807,6 +807,7 @@ try {
   await page.keyboard.press("Escape");
   await el(".language select").selectOption("en");
   await page.waitForURL(base + "#compare");
+  await el(".compare select").waitFor();
   await page.goto(base);
   await el(".search input").fill("UI testing");
   const passage = el('.archiveRow[href="#original/tan-palmer-factory/2168"]');

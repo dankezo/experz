@@ -190,6 +190,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     sortNames = [t.featured, t.byName, t.newest],
     levels = [t.easy, t.medium, t.advanced];
   const [route, setRoute] = useState("discover");
+  // The server sends the discovery form before the browser restores the route.
+  // Only accept input once the initial filter reset and React handlers are ready.
+  const [ready, setReady] = useState(false);
   const [query, setQuery] = useState("");
   const [topic, filter] = useState("");
   const [sort, order] = useState(0);
@@ -266,6 +269,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       }
     };
     go();
+    setReady(true);
     addEventListener("hashchange", go);
     addEventListener("keydown", key);
     return () => {
@@ -375,6 +379,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {sortNames[sort]}
         <ChevronDown size={14} />
         <select
+          disabled={!ready}
           aria-label={t.featured}
           value={sort}
           onChange={(e) => order(+e.target.value)}
@@ -407,6 +412,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       <Search size={21} />
       <input
         ref={search}
+        disabled={!ready}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder={page === "person" ? t.search : t.query}
@@ -552,6 +558,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   ) {
     return (
       <select
+        disabled={!ready}
         aria-label={title}
         value={value}
         onChange={(e) => action(e.target.value)}
@@ -865,6 +872,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             {lang.toUpperCase()}
             <ChevronDown size={14} />
             <select
+              disabled={!ready}
               aria-label={locales[lang]}
               value={lang}
               onChange={(e) => {
