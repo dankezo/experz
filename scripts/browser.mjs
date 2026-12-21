@@ -334,6 +334,11 @@ try {
   assert.equal(requests.length, 2);
   await page.unroute(feedURL + "*.json");
   await page.goto(base + "vi/#discover");
+  const field = page.locator(".fieldPicker select");
+  await field.selectOption("Finance");
+  await page.locator('.persona a[href*="warren-buffett"]').first().waitFor();
+  assert.equal(await page.locator('.persona a[href*="lauren-tan"]').count(), 0);
+  await field.selectOption("");
   const rail = page.locator(".shelf");
   await page.locator(".shelfArrows button").last().click();
   await page.waitForFunction(
@@ -548,24 +553,8 @@ try {
   await page.locator('.bound a[href="#read/tan-judges/1618"]').waitFor();
   await el('.tabs a[href$="/8"]').click();
 
-  for (const id of [
-    "anthony-fu",
-    "jacky-zhao",
-    "julia-evans",
-    "george-hotz",
-    "bill-gates",
-    "alexandr-wang",
-    "matt-deitke",
-    "mark-zuckerberg",
-    "tibo-louis-lucas",
-    "linus-torvalds",
-    "tim-berners-lee",
-    "andrej-karpathy",
-    "elon-musk",
-    "boris-cherny",
-    "ryan-lopopolo",
-    "lauren-tan",
-  ]) {
+  const profiles = JSON.parse(await readFile("data/people.json", "utf8"));
+  for (const { id } of profiles) {
     const life = JSON.parse(
       await readFile("data/lives/" + id + ".json", "utf8"),
     );

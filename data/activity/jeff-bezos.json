@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bezos-speed",
+    "person": "jeff-bezos",
+    "kind": "post",
+    "notes": {
+      "en": "You can switch a feature off in five minutes. Which commitments survive the rollback?",
+      "vi": "Tắt tính năng chỉ mất năm phút. Những cam kết nào vẫn còn sau đó?",
+      "zh": "五分钟就能关闭功能，哪些承诺依然有效？",
+      "fr": "La fonction se désactive en cinq minutes. Quels engagements restent à tenir ?",
+      "es": "Desactivas la función en cinco minutos. ¿Qué compromisos siguen vigentes?",
+      "ru": "Функцию можно отключить за пять минут. Какие обязательства останутся?"
+    },
+    "resources": [
+      {
+        "label": "Lex Fridman · transcript 01:00:06",
+        "url": "https://lexfridman.com/jeff-bezos-transcript/"
+      },
+      {
+        "label": "Princeton · We Are What We Choose",
+        "url": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+      }
+    ],
+    "lesson": "test-reversibility",
+    "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+    "title": "2016 Letter to Shareholders",
+    "date": "2017-04-17",
+    "locator": "High-Velocity Decision Making · first and fourth observations"
+  }
+]

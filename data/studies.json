@@ -488,5 +488,65 @@
     "analysis": "Tách lỗi bắt chước dạng văn bản, lỗi làm theo hướng dẫn và lỗi không có dữ liệu để trả lời.",
     "example": "Cố định một câu hỏi về đơn hàng. Thay phiên đưa vào ví dụ hỏi đáp và bản ghi mới nhất của đơn để quan sát hai thay đổi khác nhau.",
     "limit": "Bài nói mô tả một quy trình năm 2023. Các hệ thống khác có thể chọn giai đoạn và mục tiêu huấn luyện khác."
+  },
+  "schneier-perception": {
+    "analysis": "Để người dùng đánh giá cảm giác an toàn sau bài thử. Tách câu trả lời đó khỏi tỷ lệ chọn nhầm, rồi xem mức cải thiện có đáng với thời gian phát sinh hay không.",
+    "example": "Giả sử giao diện cũ có 3 lần chọn nhầm trong 300 nhiệm vụ, giao diện mới có 4 lần trong 800 nhiệm vụ. Nếu chỉ đếm số lần gửi nhầm, nhóm sẽ loại ngay phương án có tỷ lệ sai thấp hơn.",
+    "limit": "Kết quả trong mô phỏng chỉ là cơ sở để thử tiếp. Áp lực thật và thói quen bấm qua cảnh báo có thể làm hiệu quả thay đổi theo thời gian."
+  },
+  "preskill-depth": {
+    "analysis": "Đối chiếu phân bố đo được với mốc tham chiếu qua nhiều lần chạy. Chỉ so tốc độ sau khi biết cấu hình nào đạt ngưỡng sai lệch đã chọn.",
+    "example": "Trong ví dụ giả định, mạch cần 8 qubit. Sau khi ánh xạ, máy A có 24 qubit cần 20 lớp, máy B có 16 qubit chỉ cần 12 lớp. Chênh lệch bắt nguồn từ những bước trung gian để các cặp có thể tương tác.",
+    "limit": "Một lớp trên hai máy có thể mất thời gian khác nhau và có chất lượng khác nhau. Chưa có phép đo đó thì 12 lớp chưa đủ để kết luận máy B nhanh hay chính xác hơn."
+  },
+  "moody-transition": {
+    "analysis": "Chốt riêng trạng thái của từng luồng và ngày xem lại. Tính năng đã có trong sản phẩm, tính năng đã bật và khả năng tương thích đã được kiểm tra là ba mốc khác nhau.",
+    "example": "Trong ví dụ giả định, nhà cung cấp trình diễn máy khách phiên bản 5 kết nối thành công với dịch vụ. Một nửa số thiết bị ngoài chi nhánh vẫn ở phiên bản 4. Biên bản cũng chưa nói thành phần kiểm tra chữ ký gói cập nhật chạy phiên bản nào.",
+    "limit": "NIST mô tả lộ trình trong phạm vi cụ thể của Hoa Kỳ. Mốc áp dụng cho một đơn vị còn phụ thuộc vào nghĩa vụ và hợp đồng của đơn vị đó. Bảng này chỉ dùng để rà phạm vi bằng chứng."
+  },
+  "buffett-sees": {
+    "analysis": "Một hãng kẹo đã bán gần gấp đôi lượng hàng, doanh thu năm tăng hơn mười lần. Nếu bạn phụ trách ngân quỹ của công ty mẹ, câu khó hơn là hãng kẹo phải giữ lại bao nhiêu để tiếp tục hoạt động. Tiền còn nằm trên kệ hoặc trong hóa đơn khách chưa trả thì chưa dùng được ở nơi khác.\n\nỞ [trang 6 của thư cổ đông năm 2007](https://www.berkshirehathaway.com/letters/2007ltr.pdf), Warren Buffett trở lại vụ mua See’s Candy năm 1972 qua Blue Chip Stamps. Người mua bỏ ra 25 triệu USD. Nhưng để vận hành doanh nghiệp khi ấy cần khoảng 8 triệu USD vốn, ngoài một khoản nợ thời vụ nhỏ trong vài tháng. Giá mua phản ánh cả kỳ vọng của người mua vào khả năng kiếm tiền những năm sau. Lấy nó làm số dư vốn ban đầu sẽ trộn hai câu hỏi khác nhau.",
+    "example": "Đến năm 2007, Buffett cho biết lượng vốn cần để vận hành See’s đã lên 40 triệu USD. Ta có thể chép lại vài số liệu ông báo cáo rồi so cùng một hàng theo thời gian.\n\nChỉ tiêu / 1972 / 2007\nKẹo bán ra (triệu pound) / 16 / 31\nDoanh thu (triệu USD) / 30 / 383\nVốn cần cho hoạt động (triệu USD) / 8 / 40\n\nMức tăng vốn cần thiết là 32 triệu USD. Phép trừ 40 trừ 25 chỉ cho biết khoảng cách giữa vốn cuối kỳ và cái giá mà bên mua từng trả. Nó bỏ mất 17 triệu USD chênh lệch đã có ngay ngày mua.\n\nTrong cả giai đoạn, Buffett ghi nhận tổng lợi nhuận trước thuế 1,35 tỷ USD. Đây là số cộng dồn của nhiều năm. Con số 82 triệu USD ông cũng nhắc tới chỉ là lợi nhuận trước thuế của một năm cuối kỳ. Dùng lẫn hai con số có thể khiến người đọc tưởng công ty tạo ra hơn một tỷ đô la mỗi năm.",
+    "limit": "Buffett kể rằng See’s thu tiền ngay và có chu kỳ sản xuất, phân phối ngắn. Hãy thử đổi điều kiện đầu tiên. Trong tình huống giả định của Experz, một hãng khác bán đều 365 triệu USD mỗi năm và cho toàn bộ khách nợ 30 ngày. Khi hoạt động ổn định, mỗi ngày hãng bán thêm một triệu USD mà phải đợi đến tháng sau mới thu được. Riêng khoản phải thu đã xấp xỉ 30 triệu USD nếu khách trả đúng hẹn. Hãng có thể bán ngang đối thủ mà vẫn cần tài trợ nhiều hơn.\n\nMuốn kiểm tra giả thuyết này, hãy đặt khoản phải thu, hàng tồn kho và tiền còn nợ nhà cung cấp cạnh nhau qua vài mùa bán hàng. Tín dụng từ nhà cung cấp có thể bù một phần tiền bị giữ ở khách hàng. Hai số dư vốn cách nhau nhiều năm cũng không cho biết tổng tiền đã chi thay máy móc trong kỳ. Khi chuyển sang ước tính giá trị, cần hỏi tiếp [dòng tiền còn lại thuộc về ai](#read/damodaran-hurdle)."
+  },
+  "damodaran-hurdle": {
+    "analysis": "Bạn nhận bảng tính có một dòng màu xanh. Tỷ suất hoàn vốn nội bộ của khoản góp vốn cổ phần là 11%, cao hơn ngưỡng 9% ghi ở đầu trang. Đồng nghiệp mở trang giả định, chỉ vào mức 13% và tô đỏ đúng dòng ấy. Không ai sửa dự báo doanh thu. Ai đã chọn nhầm ngưỡng?\n\nĐây là ví dụ do Experz dựng từ [bài viết tháng 2/2026 của Aswath Damodaran](https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html). Doanh nghiệp có thể nhận tiền từ cả chủ nợ lẫn cổ đông. Chủ nợ có quyền đòi một khoản theo hợp đồng. Cổ đông nhận phần còn lại sau khi thanh toán các nghĩa vụ. Một dự án duy nhất vì vậy có thể tạo ra hai chuỗi dòng tiền phục vụ hai câu hỏi.",
+    "example": "Mở công thức tính 11% và nhìn các dòng nó tham chiếu. Đầu kỳ là tiền cổ đông thực góp. Những năm sau đã tính phần lãi, trả nợ gốc và khoản vay mới. Người đang chờ thu hồi tiền ở đây là cổ đông. Ngưỡng tương ứng là chi phí vốn chủ sở hữu, giả sử bằng 13%. Mức 11% thấp hơn hai điểm phần trăm.\n\nCon số 9% trong ví dụ là chi phí vốn bình quân gia quyền, thường viết là WACC. Nó kết hợp chi phí vốn chủ sở hữu với chi phí nợ sau thuế theo trọng số thị trường. Để dùng nó, cần dựng dòng tiền cho toàn dự án trước khi phân chia cho ngân hàng và cổ đông. Nếu chỉ biết 11% ở trên thì chưa đủ dữ liệu để kết luận lợi suất của toàn dự án.\n\nTrong [ví dụ đầu tiên của bài giảng tại NYU](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html), Damodaran để hai cột dòng tiền cạnh nhau. Ngay năm đầu, cột cho cổ đông là 50 USD, cột cho cả doanh nghiệp là 90 USD. Khoản chênh 40 USD trong mô hình này là lãi vay sau thuế. Với lịch vay thay đổi, còn cần kiểm tra nợ gốc và tiền vay mới.",
+    "limit": "Một hãng bán lẻ có thể mở thêm cửa hàng quen thuộc hoặc xây phần mềm để bán cho các hãng khác. Cả hai bảng tính đều có dòng tiền trước trả nợ, nhưng mức nhạy cảm với thị trường của hai hoạt động có thể rất khác. Sao chép nguyên WACC của công ty mẹ sang dự án phần mềm sẽ bỏ qua câu hỏi đó.\n\nTrước khi tranh luận tỷ lệ nào hợp lý, ghi bên cạnh mỗi kết quả ba thông tin. Ai góp tiền ban đầu? Các khoản vay đã đi vào dòng tiền chưa? Rủi ro dùng để ước tính ngưỡng đến từ hoạt động nào? Nếu chính khoản cần tái đầu tư còn mơ hồ, hãy quay về [trường hợp hãng kẹo See’s](#read/buffett-sees) để kiểm tra phần vốn bị giữ lại trong hoạt động."
+  },
+  "bezos-speed": {
+    "analysis": "Ai được quyền bán ngay trên trang giới thiệu một sản phẩm của Amazon? Trong [thư cổ đông năm 2016](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), Jeff Bezos kể lại lúc Amazon mời bên thứ ba cạnh tranh trực tiếp trên chính trang đó. Khi ấy những người cùng muốn công ty thành công lại nhìn một quyết định theo các mục tiêu rất khác nhau. Thay đổi lớn kéo theo hàng trăm lựa chọn nhỏ hơn. Có những việc phải đưa lên đội ngũ lãnh đạo giải quyết.\n\nHình dung người phụ trách bán lẻ muốn đơn hàng về kho mình, còn người phụ trách sàn muốn khách tìm được đề nghị phù hợp nhất. Đây là cách Experz minh họa xung đột. Thêm báo cáo về tỷ lệ bấm có thể cho biết khách thích lựa chọn nào. Nó chưa trả lời được công ty muốn ưu tiên mục tiêu nào khi hai bên cùng có lý.",
+    "example": "Thử một tình huống nhỏ hơn do Experz dựng. Cửa hàng muốn gắn dòng giao trong 24 giờ vào trang sản phẩm. Kỹ sư nói chỉ mất năm phút để gỡ dòng chữ ấy. Người vận hành hỏi lại nếu có 80 đơn mua trong thời gian hiển thị, còn kho chỉ đủ năng lực giao nhanh 50 đơn, ai lo cho 30 đơn còn lại?\n\nTách đề xuất thành hai quyết định. Nhóm có thể thử vị trí của dòng chữ trên bản mẫu với người tham gia thử nghiệm biết rõ đây là mô phỏng. Thử nghiệm này trả lời câu hỏi khách có nhìn thấy thông tin hay không. Đưa lời hứa ấy lên đơn hàng thật là việc khác. Kho phải xác nhận năng lực, xác định lúc ngừng nhận đơn và có người chịu trách nhiệm cho những đơn đã xác nhận.\n\nHai quyết định dùng cùng một dòng chữ. Chỉ một quyết định để lại hàng chờ giao ngay cả sau khi giao diện đã khôi phục. Chính hàng chờ đó làm thay đổi người cần có mặt khi phê duyệt.",
+    "limit": "Ở [phút 60:06 trong cuộc trò chuyện với Lex Fridman](https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=3606s), Bezos nói về những lựa chọn tốn quá nhiều thời gian và tiền để quay lại. Đến phút 61:29, ông giải thích lý do nhiều lựa chọn dễ sửa nên do một cá nhân hoặc nhóm nhỏ ở gần công việc quyết định.\n\nHãy yêu cầu người đề xuất viết một đoạn mô tả buổi sáng sau khi thử nghiệm thất bại. Cần làm gì để khách đã đặt hàng nhận đủ điều đã hứa? Ai có quyền điều xe, duyệt chi phí và quyết định giữa hai bộ phận? Nếu nhóm thử nghiệm thiếu quyền giải quyết phần còn lại, cần thống nhất trách nhiệm trước khi mở bán. Cả khi mọi người đã đồng ý, [chi phí vốn dùng để xét dự án](#read/damodaran-hurdle) vẫn là một câu hỏi riêng."
+  },
+  "godin-viable-audience": {
+    "analysis": "Godin chọn nhóm khách theo trải nghiệm họ cần và khả năng họ giới thiệu nhau. Phép tính sức chứa do Experz dựng.",
+    "example": "Một buổi học cần bán 12 trong 14 chỗ mới đủ trả chi phí cố định.",
+    "limit": "Số ghế hòa vốn phụ thuộc giá, chi phí và số lượt phục vụ. Ví dụ không cho biết lợi nhuận của nhà hàng trong bài."
+  },
+  "dunford-alternatives": {
+    "analysis": "April Dunford đưa cách làm hiện tại vào danh sách các phương án thực tế. Nhóm cần biết cả cách khách đang làm lẫn những lựa chọn khác họ đã cân nhắc.",
+    "example": "Nếu đồng bộ đơn giúp tiết kiệm 30 phút mỗi tuần nhưng cần bốn giờ để chuyển dữ liệu, phải mất tám tuần mới bù lại thời gian chuyển.",
+    "limit": "Thời gian tiết kiệm được không phản ánh hết chi phí và rủi ro. Cần xem lại theo từng nhóm khách."
+  },
+  "graham-manual": {
+    "analysis": "Stripe rút ngắn khoảng cách giữa lời đồng ý và lần dùng đầu. Viaweb học bằng cách tự làm công việc của chủ cửa hàng với sản phẩm của mình.",
+    "example": "Nhóm có thể theo dõi lần nhập hàng đầu tiên tới khi một sản phẩm có giá đúng xuất hiện trong cửa hàng.",
+    "limit": "Tác giả cảnh báo về công việc tư vấn tính giờ. Một yêu cầu riêng lẻ cũng chưa đủ để chứng minh nhu cầu rộng."
+  },
+  "rosling-income": {
+    "analysis": "Khi đổi từ điểm đại diện cho một nước sang phân bố của dân cư, đơn vị quan sát thay đổi. Hãy đọc lại chú thích trước khi so sánh hai hình.",
+    "example": "Trong ví dụ của Experz, tổng thu nhập mỗi nơi đều bằng 40, nhưng chỉ ở A mới có người dưới ngưỡng 5.",
+    "limit": "Ngưỡng 5 chỉ để minh họa cách đếm. Không dùng nó làm chuẩn nghèo. Thu nhập riêng lẻ cũng không đo trực tiếp tình trạng sức khỏe."
+  },
+  "gawande-checklists": {
+    "analysis": "Haynes, Gawande và cộng sự quan sát hai nhóm bệnh nhân nối tiếp nhau. Mức thay đổi mô tả điều đã xảy ra ở tám bệnh viện khi quy trình được triển khai.",
+    "example": "Từ các tỷ lệ đã làm tròn, chênh lệch là 0,7 điểm phần trăm, tương đương 7 trên 1.000 nếu quy về cùng mẫu số.",
+    "limit": "Hai nghiên cứu quan sát có bối cảnh khác nhau. Không dùng các tỷ lệ này để dự đoán nguy cơ của một người hoặc thay đổi quy trình chuyên môn."
+  },
+  "topol-detection": {
+    "analysis": "Nhóm nghiên cứu ghi nhận chẩn đoán rung nhĩ mới. Câu hỏi về giảm đột quỵ cần số liệu đột quỵ được theo dõi và đối chiếu riêng.",
+    "example": "Từ hai tỷ lệ làm tròn 3,9% và 0,9%, chênh lệch là 3 điểm phần trăm, tương đương khoảng 30 chẩn đoán thêm trên 1.000 người trong bốn tháng.",
+    "limit": "Nghiên cứu tuyển người có nguy cơ rung nhĩ cao. Kết quả này không xác định ai nên mua thiết bị, thực hiện sàng lọc hay thay đổi điều trị."
   }
 }

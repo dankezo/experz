@@ -1,0 +1,30 @@
+[
+  {
+    "id": "godin-viable-audience",
+    "person": "seth-godin",
+    "kind": "post",
+    "notes": {
+      "en": "Who would miss a 14-seat restaurant if it closed?",
+      "vi": "Nhà hàng 14 chỗ đóng cửa thì ai sẽ nhớ nó?",
+      "zh": "一家只有14个座位的餐厅关门，谁会怀念它？",
+      "ru": "Кому будет не хватать закрывшегося ресторана на 14 мест?",
+      "fr": "À qui manquerait un restaurant de 14 places s’il fermait ?",
+      "es": "¿Quién echaría de menos un restaurante de 14 plazas si cerrara?"
+    },
+    "resources": [
+      {
+        "label": "The Strategy Questions",
+        "url": "https://seths.blog/2024/10/the-strategy-questions/"
+      },
+      {
+        "label": "Permission Marketing",
+        "url": "https://seths.blog/2008/01/permission-mark/"
+      }
+    ],
+    "lesson": "choose-a-viable-audience",
+    "url": "https://seths.blog/2022/05/the-smallest-viable-audience/",
+    "date": "2022-05-22",
+    "title": "The smallest viable audience",
+    "locator": "The 14-seat restaurant and the closing paragraphs on choosing customers"
+  }
+]

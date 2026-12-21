@@ -1,0 +1,92 @@
+{
+  "person": "bruce-schneier",
+  "intro": [
+    "Bruce Schneier viết cho cả người vận hành hệ thống lẫn người quyết định ngân sách. Trong các bài viết của ông, cùng một hàng rào có thể giảm một loại rủi ro, gây thêm công việc cho người khác và làm công chúng yên tâm. Ba kết quả ấy cần được xét riêng."
+  ],
+  "early": {
+    "text": "Schneier giảng dạy về chính sách công tại Harvard Kennedy School. Ông còn phổ biến kiến thức qua Crypto-Gram, các bài luận dài và những bài đăng ngắn để độc giả thảo luận. Các nguồn dưới đây lần theo sự thay đổi trong cách ông đặt câu hỏi về an toàn.",
+    "sources": [
+      {
+        "label": "Bruce Schneier",
+        "url": "https://www.schneier.com/about/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "2000–2003",
+      "title": "Từ sản phẩm đến quyết định chi tiền",
+      "story": "Ông chuyển từ câu hỏi mua công cụ gì sang cách một tổ chức theo dõi rủi ro, phản ứng và đánh giá chi phí của từng lựa chọn."
+    },
+    {
+      "from": 2,
+      "period": "2004–2010",
+      "title": "Vì sao ta thấy yên tâm?",
+      "story": "Blog, bài luận và sân khấu TEDx cho phép ông thử nhiều cách giải thích cùng một khoảng cách giữa cảm giác và hiệu quả thực tế."
+    },
+    {
+      "from": 5,
+      "period": "2026",
+      "title": "Thiết kế theo công việc thật",
+      "story": "Tình huống ở quầy đặt phòng buộc người thiết kế chính sách phải tính cả áp lực phục vụ khách hàng."
+    }
+  ],
+  "events": [
+    {
+      "date": "04/2000",
+      "track": "tech",
+      "title": "Đặt trọng tâm vào vận hành",
+      "detail": "Trong The Process of Security, Schneier mô tả công việc bảo vệ hệ thống sau khi lắp đặt sản phẩm.",
+      "impact": "Trách nhiệm theo dõi và phản ứng kéo dài suốt vòng đời hệ thống.",
+      "label": "Information Security",
+      "url": "https://www.schneier.com/essays/archives/2000/04/the_process_of_secur.html"
+    },
+    {
+      "date": "09/2003",
+      "track": "career",
+      "title": "Xuất bản Beyond Fear",
+      "detail": "Cuốn sách phân tích lựa chọn giữa lợi ích, chi phí và những rủi ro còn lại.",
+      "impact": "Đưa câu hỏi về đánh đổi ra ngoài phạm vi đội kỹ thuật.",
+      "label": "Copernicus Books",
+      "url": "https://www.schneier.com/books/beyond-fear/"
+    },
+    {
+      "date": "01/10/2004",
+      "track": "career",
+      "title": "Ra mắt Schneier on Security",
+      "detail": "Các bài viết được đưa lên blog giữa hai kỳ Crypto-Gram.",
+      "impact": "Độc giả theo dõi và thảo luận từng chủ đề riêng.",
+      "label": "Schneier",
+      "url": "https://www.schneier.com/blog/archives/2004/10/new_blog_and_ch.html"
+    },
+    {
+      "date": "03/04/2008",
+      "track": "study",
+      "title": "Tách cảm giác an toàn khỏi kết quả",
+      "detail": "Ông phân tích vì sao rất khó biết hiệu quả của biện pháp ngăn một sự kiện hiếm.",
+      "impact": "Đặt ra yêu cầu có quan sát đối chứng trước khi giải thích một chuỗi ngày bình yên.",
+      "label": "Schneier",
+      "url": "https://www.schneier.com/essays/archives/2008/04/the_difference_betwe.html",
+      "related": "schneier-perception"
+    },
+    {
+      "date": "10/2010",
+      "track": "career",
+      "title": "Đưa chủ đề lên TEDxPSU",
+      "detail": "Bài nói The security mirage bàn về sự chú ý dành cho những nguy cơ thường xuất hiện trên báo.",
+      "impact": "Người xem có thêm góc nhìn về cách phân bổ nguồn lực.",
+      "label": "TED",
+      "url": "https://www.ted.com/talks/bruce_schneier_the_security_mirage"
+    },
+    {
+      "date": "16/11/2026",
+      "track": "tech",
+      "title": "Quy tắc bảo mật ở quầy đặt phòng",
+      "detail": "Schneier phân tích xung đột giữa cảnh báo an toàn và công việc nhận thư từ người lạ.",
+      "impact": "Cần kiểm tra xem nhân viên có thể vừa tuân thủ vừa làm xong việc hay không.",
+      "label": "Schneier",
+      "url": "https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html"
+    }
+  ]
+}

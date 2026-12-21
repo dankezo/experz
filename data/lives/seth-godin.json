@@ -1,0 +1,123 @@
+{
+  "person": "seth-godin",
+  "intro": [
+    "Seth Godin trải qua ba môi trường giao tiếp với công chúng. Ông làm sách, vận hành chiến dịch trực tuyến rồi xây dựng lớp học. Một câu hỏi xuyên suốt là khi nào người đọc tự nguyện dành thêm thời gian cho người viết."
+  ],
+  "early": {
+    "text": "Sinh năm 1960, Godin học tại Tufts rồi nhận bằng MBA tại Stanford năm 1984. Sau thời gian làm việc ở hãng phần mềm Spinnaker, ông tự lập công ty tổ chức sản xuất sách tại New York. Việc phải tìm độc giả cho từng đầu sách đặt ông trước bài toán thu hút sự chú ý từ rất sớm.",
+    "sources": [
+      {
+        "label": "Stanford GSB",
+        "url": "https://www.gsb.stanford.edu/alumni/news/books/unleashing-ideavirus"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Seth_Godin"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "1984–1998",
+      "title": "Từ sách sang chiến dịch có người tham gia",
+      "story": "Trong xuất bản, quyết định của độc giả thường hiện ra qua một lần mua sách. Ở Yoyodyne, trò chơi và cuộc thi cho phép quan sát người nào chủ động quay lại.",
+      "from": 0
+    },
+    {
+      "period": "2000–2008",
+      "title": "Từ một độc giả đến mạng lưới của họ",
+      "story": "Godin tách hai quyết định. Người đọc có muốn nhận thêm tin từ thương hiệu không? Họ có thấy ý tưởng đáng kể cho một người bạn không?",
+      "from": 3
+    },
+    {
+      "period": "2015–2024",
+      "title": "Đặt câu hỏi chiến lược thành công việc thực hành",
+      "story": "Từ lớp altMBA tới các bài tập trên blog, ông yêu cầu người làm dự án chọn một đối tượng cụ thể và giải thích họ muốn thay đổi điều gì.",
+      "from": 6
+    }
+  ],
+  "events": [
+    {
+      "date": "1984",
+      "track": "study",
+      "title": "Hoàn thành MBA tại Stanford",
+      "detail": "Stanford ghi Godin thuộc khóa MBA 1984.",
+      "impact": "Hồ sơ cựu sinh viên cũng lưu lại cuốn sách ông xuất bản về sự lan truyền ý tưởng.",
+      "label": "Stanford GSB",
+      "url": "https://www.gsb.stanford.edu/alumni/news/books/unleashing-ideavirus"
+    },
+    {
+      "date": "1995",
+      "track": "career",
+      "title": "Khởi động Yoyodyne",
+      "detail": "Godin và Mark Hurst đồng sáng lập doanh nghiệp dùng cuộc thi và trò chơi trực tuyến cho các nhãn hàng.",
+      "impact": "Việc người dùng tự tham gia tạo cơ hội liên lạc trực tiếp với người quan tâm.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seth_Godin"
+    },
+    {
+      "date": "1998",
+      "track": "career",
+      "title": "Yoyodyne về Yahoo",
+      "detail": "Sau thương vụ mua lại, Godin phụ trách tiếp thị trực tiếp ở Yahoo.",
+      "impact": "Ông mang kinh nghiệm xây chiến dịch tương tác sang một cổng thông tin đại chúng.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seth_Godin"
+    },
+    {
+      "date": "2000",
+      "track": "tech",
+      "title": "Xuất bản Unleashing the Ideavirus",
+      "detail": "Cuốn sách xem xét cách thông tin đi từ khách hàng này đến khách hàng khác.",
+      "impact": "Điểm quan sát chuyển sang chính người kể lại câu chuyện.",
+      "label": "Stanford GSB",
+      "url": "https://www.gsb.stanford.edu/alumni/news/books/unleashing-ideavirus"
+    },
+    {
+      "date": "2003",
+      "track": "career",
+      "title": "Trình bày tại TED",
+      "detail": "Ông dùng ví dụ bánh mì cắt lát để bàn về đường đi của ý tưởng.",
+      "impact": "Một cải tiến vẫn cần cách để người mua chú ý và nhớ tới nó.",
+      "label": "TED",
+      "url": "https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread"
+    },
+    {
+      "date": "2008",
+      "track": "tech",
+      "title": "Giải thích lại Permission Marketing",
+      "detail": "Godin đề nghị xét xem người nhận có chờ đợi thông điệp tiếp theo hay không.",
+      "impact": "Danh sách địa chỉ email tự nó chưa đo được mức độ tin tưởng.",
+      "label": "Seth Godin",
+      "url": "https://seths.blog/2008/01/permission-mark/"
+    },
+    {
+      "date": "2015",
+      "track": "career",
+      "title": "Tạo chương trình altMBA",
+      "detail": "Godin thiết kế khóa thực hành kéo dài 30 ngày.",
+      "impact": "Người học có thời hạn để biến quyết định thành sản phẩm cụ thể. Chương trình kết thúc vào năm 2024 theo trang giới thiệu của ông.",
+      "label": "Seth Godin",
+      "url": "https://seths.blog/about/"
+    },
+    {
+      "date": "05/2022",
+      "track": "tech",
+      "title": "Một nhà hàng chỉ có 14 chỗ",
+      "detail": "Godin dùng ví dụ nhà hàng ở New York để phân tích quan hệ giữa sức chứa và nhóm khách trung thành.",
+      "impact": "Người làm sản phẩm có thể bắt đầu từ công suất thực tế để chọn khách.",
+      "label": "Seth Godin",
+      "url": "https://seths.blog/2022/05/the-smallest-viable-audience/",
+      "related": "godin-viable-audience"
+    },
+    {
+      "date": "10/2024",
+      "track": "tech",
+      "title": "Công bố bộ câu hỏi chiến lược",
+      "detail": "Bộ câu hỏi đi từ đối tượng đến nguồn lực và mốc dừng dự án.",
+      "impact": "Một kế hoạch có thể được xem lại khi đến hạn thay vì kéo dài theo quán tính.",
+      "label": "Seth Godin",
+      "url": "https://seths.blog/2024/10/the-strategy-questions/"
+    }
+  ]
+}

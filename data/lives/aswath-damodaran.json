@@ -1,0 +1,98 @@
+{
+  "person": "aswath-damodaran",
+  "intro": [
+    "Aswath Damodaran đưa người đọc vào tận bên trong bảng tính định giá. Nếu một doanh nghiệp hứa sẽ trở thành nền tảng toàn cầu, giả định ấy xuất hiện ở ô nào? Ông thường buộc người dựng mô hình gắn câu chuyện với quy mô thị trường, biên lợi nhuận và vốn cần tái đầu tư.",
+    "Trang cá nhân của ông tập hợp bài giảng, công cụ và dữ liệu. Blog Musings on Markets ghi lại các lần ông thay giả định khi điều kiện thị trường đổi khác. Muốn tái tạo một ví dụ lịch sử cần dùng đúng bộ dữ liệu của thời điểm đó."
+  ],
+  "early": {
+    "place": "Chennai, Ấn Độ",
+    "text": "Damodaran sinh năm 1957 ở Chennai. Ông học kế toán tại Đại học Madras và hoàn thành chương trình sau đại học về quản trị ở Indian Institute of Management Bangalore trước khi chuyển sang học tài chính ở California. Từ báo cáo ghi lại điều đã xảy ra, ông chuyển sang bài toán ước lượng dòng tiền tương lai.",
+    "sources": [
+      {
+        "label": "NYU Stern",
+        "url": "https://www.stern.nyu.edu/faculty/bio/aswath-damodaran"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aswath_Damodaran"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "1977–1985",
+      "title": "Từ kế toán đến tài chính",
+      "story": "Học kế toán rồi nghiên cứu tài chính giúp đặt hai loại số liệu cạnh nhau. Một loại cho thấy doanh nghiệp đã ghi nhận gì, loại kia phụ thuộc vào giả định của người phân tích.",
+      "from": 0
+    },
+    {
+      "period": "1986–1995",
+      "title": "Đưa định giá vào lớp học",
+      "story": "Những khóa học ở New York dần có thêm giáo trình để người học có thể so sánh nhiều cách ước tính giá trị cùng một tài sản.",
+      "from": 2
+    },
+    {
+      "period": "2017–2026",
+      "title": "Mở mô hình cho người khác phản biện",
+      "story": "Các bài viết ghép dự báo với dữ liệu cụ thể. Người đọc có thể giữ nguyên phép tính, thay một giả định và xem kết luận còn đứng vững đến đâu.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "1977–1979",
+      "track": "study",
+      "title": "Học kế toán và quản trị tại Ấn Độ",
+      "detail": "Sau Đại học Madras, Damodaran hoàn thành chương trình quản trị tại IIM Bangalore.",
+      "impact": "Đó là hai lĩnh vực ông tiếp tục kết nối trong các bài giảng tài chính doanh nghiệp.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aswath_Damodaran"
+    },
+    {
+      "date": "1981–1985",
+      "track": "study",
+      "title": "Hoàn thành MBA rồi tiến sĩ tại UCLA",
+      "detail": "Cả hai văn bằng ở California đều thuộc lĩnh vực tài chính.",
+      "impact": "Trước khi tới New York, ông còn giảng dạy tài chính tại Berkeley.",
+      "label": "NYU Stern",
+      "url": "https://www.stern.nyu.edu/faculty/bio/aswath-damodaran"
+    },
+    {
+      "date": "1986",
+      "track": "career",
+      "title": "Gia nhập Stern tại Đại học New York",
+      "detail": "Ông phát triển các lớp tài chính và định giá ở New York.",
+      "impact": "Nhà trường trao giải giảng dạy năm 1988 và đại học vinh danh ông năm 1990.",
+      "label": "NYU Stern",
+      "url": "https://www.stern.nyu.edu/faculty/bio/aswath-damodaran"
+    },
+    {
+      "date": "1994–1995",
+      "track": "career",
+      "title": "Xuất bản hai giáo trình định giá",
+      "detail": "Damodaran on Valuation và Investment Valuation lần lượt ra mắt.",
+      "impact": "Các phương pháp ước tính giá trị được trình bày thành hệ thống để người đọc đối chiếu.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aswath_Damodaran"
+    },
+    {
+      "date": "01/2017",
+      "track": "tech",
+      "title": "Giải thích vai trò của câu chuyện trong bảng tính",
+      "detail": "Bài giới thiệu Narrative and Numbers kể lại cách ông học kể chuyện khi làm định giá.",
+      "impact": "Một giả định tăng trưởng cần có lời giải thích về khách hàng hoặc thị trường đứng sau nó.",
+      "label": "Musings on Markets",
+      "url": "https://aswathdamodaran.blogspot.com/2017/01/narrative-and-numbers-how-number.html"
+    },
+    {
+      "date": "02/2026",
+      "track": "tech",
+      "title": "Cập nhật dữ liệu tỷ suất sinh lời yêu cầu",
+      "detail": "Damodaran phân tách các loại rủi ro và cách doanh nghiệp chọn ngưỡng để xét dự án.",
+      "impact": "Đặt đúng ngưỡng giúp tránh đổi kết luận chỉ vì dùng nhầm chi phí vốn.",
+      "label": "Musings on Markets",
+      "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html",
+      "related": "damodaran-hurdle"
+    }
+  ]
+}

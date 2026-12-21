@@ -755,6 +755,18 @@ export type Lesson = {
   updated: string;
 };
 export const accent: Record<string, string> = {
+  "bruce-schneier": "#74ebdb",
+  "john-preskill": "#aeacff",
+  "dustin-moody": "#ffc57c",
+  "warren-buffett": "#a1ef82",
+  "aswath-damodaran": "#ffa87b",
+  "jeff-bezos": "#77c8ff",
+  "seth-godin": "#ffa3d8",
+  "april-dunford": "#9ed7ff",
+  "paul-graham": "#ffbe8f",
+  "hans-rosling": "#8fcafc",
+  "atul-gawande": "#7ef0cf",
+  "eric-topol": "#e6a2ff",
   "elon-musk": "#ff9975",
   "bill-gates": "#ffbd68",
   "mark-zuckerberg": "#7fbaff",

@@ -39,6 +39,119 @@ const authorSites = new Map([
   ["jvns.ca", ["julia-evans", /^\/blog\/\d{4}\/\d\d\/\d\d\/.+/]],
 ]);
 const signed = new Map([
+  // Individually checked bylines, including shared journals and publishers.
+  [
+    "https://www.schneier.com/essays/archives/2008/04/the_difference_betwe.html",
+    "bruce-schneier",
+  ],
+  ["https://quantum-journal.org/papers/q-2018-08-06-79/", "john-preskill"],
+  [
+    "https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html",
+    "bruce-schneier",
+  ],
+  [
+    "https://www.schneier.com/essays/archives/2000/04/the_process_of_secur.html",
+    "bruce-schneier",
+  ],
+  [
+    "https://www.schneier.com/blog/archives/2004/10/new_blog_and_ch.html",
+    "bruce-schneier",
+  ],
+  [
+    "https://quantumfrontiers.com/2026/07/18/my-friend-mark-wise/",
+    "john-preskill",
+  ],
+  [
+    "https://quantumfrontiers.com/2025/12/26/quantum-computing-in-the-second-quantum-century/",
+    "john-preskill",
+  ],
+  [
+    "https://www.nist.gov/blogs/taking-measure/future-now-spreading-word-about-post-quantum-cryptography",
+    "dustin-moody",
+  ],
+  ["https://www.berkshirehathaway.com/letters/2007ltr.pdf", "warren-buffett"],
+  [
+    "https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html",
+    "aswath-damodaran",
+  ],
+  [
+    "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+    "jeff-bezos",
+  ],
+  ["https://www.berkshirehathaway.com/letters/2024ltr.pdf", "warren-buffett"],
+  [
+    "https://aswathdamodaran.blogspot.com/2017/01/narrative-and-numbers-how-number.html",
+    "aswath-damodaran",
+  ],
+  [
+    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html",
+    "aswath-damodaran",
+  ],
+  [
+    "https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders",
+    "jeff-bezos",
+  ],
+  ["https://seths.blog/2008/01/permission-mark/", "seth-godin"],
+  ["https://seths.blog/2024/10/the-strategy-questions/", "seth-godin"],
+  ["https://seths.blog/2025/12/building-blocks-of-marketing/", "seth-godin"],
+  [
+    "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning",
+    "april-dunford",
+  ],
+  [
+    "https://aprildunford.substack.com/p/sales-pitch-book-available-today",
+    "april-dunford",
+  ],
+  [
+    "https://aprildunford.substack.com/p/new-book-available-early-announcement",
+    "april-dunford",
+  ],
+  [
+    "https://www.ycombinator.com/blog/meet-the-people-taking-over-hacker-news",
+    "paul-graham",
+  ],
+  ["https://www.ycombinator.com/blog/sam-altman-for-president", "paul-graham"],
+  ["https://www.ycombinator.com/blog/the-airbnbs", "paul-graham"],
+  ["https://www.ycombinator.com/blog/the-reddits", "paul-graham"],
+  [
+    "https://seths.blog/2026/12/and-all-the-things-that-come-with-it/",
+    "seth-godin",
+  ],
+  ["https://seths.blog/2026/12/your-greatest-teacher/", "seth-godin"],
+  ["https://seths.blog/2026/12/information-density-2/", "seth-godin"],
+  [
+    "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of",
+    "april-dunford",
+  ],
+  [
+    "https://aprildunford.substack.com/p/shifting-positioning-when-ai-capabilities",
+    "april-dunford",
+  ],
+  [
+    "https://aprildunford.substack.com/p/in-the-age-of-ai-you-need-a-point",
+    "april-dunford",
+  ],
+  [
+    "https://aprildunford.substack.com/p/positioning-in-the-age-of-ai",
+    "april-dunford",
+  ],
+  [
+    "https://www.theguardian.com/global-development/quiz/2013/nov/07/development-data-population-quiz-hans-rosling",
+    "hans-rosling",
+  ],
+  [
+    "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+    "atul-gawande",
+  ],
+  [
+    "https://erictopol.substack.com/p/medical-ai-is-on-a-tear-part-two",
+    "eric-topol",
+  ],
+  ["https://seths.blog/2022/05/the-smallest-viable-audience/", "seth-godin"],
+  [
+    "https://www.aprildunford.com/post/positioning-and-competition",
+    "april-dunford",
+  ],
   ["https://www.youtube.com/watch?v=8dbshqz1P1c", "bill-gates"],
   [
     "https://www.gatesnotes.com/home/home-page-topic/reader/holiday-books-2026",

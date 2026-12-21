@@ -10902,5 +10902,1233 @@
       "duration": 1217,
       "role": "subject"
     }
+  },
+  {
+    "person": "bruce-schneier",
+    "id": "schneier-mirage",
+    "url": "https://www.youtube.com/watch?v=wQJC2MMB8nA",
+    "kind": "video",
+    "via": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "title": "Bruce Schneier: The security mirage",
+    "date": "2011-04-27",
+    "recording": {
+      "channel": "TED",
+      "duration": 1265,
+      "role": "speaker"
+    },
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Nhận thức rủi ro",
+      "short": "Tại TEDxPSU, Schneier đối chiếu nỗi lo với mức độ an toàn có thể kiểm chứng.",
+      "detail": "Khi xem đoạn nói về sân bay, hãy tách điều hành khách quan sát được khỏi thay đổi mà đơn vị vận hành có thể đo."
+    }
+  },
+  {
+    "person": "john-preskill",
+    "id": "preskill-quics",
+    "url": "https://www.youtube.com/watch?v=TlQABw_gCF4",
+    "kind": "video",
+    "via": "https://www.youtube.com/channel/UCWR9jfDYZXNBP8kirwFaqQw",
+    "title": "John Preskill: Quantum speedups in the NISQ era",
+    "date": "2019-09-06",
+    "recording": {
+      "channel": "QuICS",
+      "duration": 3070,
+      "role": "speaker"
+    },
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "NISQ",
+      "short": "Trong hội thảo của QuICS, Preskill thảo luận khả năng tăng tốc trên các thiết bị còn nhiễu.",
+      "detail": "Một câu hỏi để theo dõi là phép so sánh dùng mốc tham chiếu nào và có yêu cầu cùng độ chính xác hay không."
+    }
+  },
+  {
+    "person": "john-preskill",
+    "id": "preskill-q2b",
+    "url": "https://www.youtube.com/watch?v=h4nUyF9cSaw",
+    "kind": "video",
+    "via": "https://www.youtube.com/channel/UCWXp-UHkvS_owa1GeIEbmvA",
+    "title": "Q2B: Keynote - John Preskill, Caltech",
+    "date": "2017-12-20",
+    "recording": {
+      "channel": "QC Ware",
+      "duration": 2967,
+      "role": "speaker"
+    },
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Q2B",
+      "short": "Bài khai mạc của Preskill phác họa kỳ vọng đối với phần cứng lượng tử vào năm 2017.",
+      "detail": "Đọc cùng bài báo năm 2018 để phân biệt kỳ vọng khi đó và điều có thể đo trên một thiết bị cụ thể."
+    }
+  },
+  {
+    "person": "dustin-moody",
+    "id": "moody-ottawa",
+    "url": "https://www.youtube.com/watch?v=gF4eNfj5jgA",
+    "kind": "video",
+    "via": "https://www.youtube.com/channel/UCW0W4NtxcaM2lFMzKEMOOmA",
+    "title": "Dustin Moody - The Future of Post-Quantum Cryptography",
+    "date": "2026-07-21",
+    "recording": {
+      "channel": "River Publishers",
+      "duration": 448,
+      "role": "interview"
+    },
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Tiêu chuẩn",
+      "short": "River Publishers phỏng vấn Moody tại hội nghị ETSI/IQC ở Ottawa về giai đoạn tiếp theo của dự án chuẩn hóa.",
+      "detail": "Cuộc phỏng vấn diễn ra trước bản báo cáo cuối tháng 10. Kiểm tra văn bản cuối cùng khi cần biết phạm vi hiện hành."
+    }
+  },
+  {
+    "person": "dustin-moody",
+    "id": "moody-preparedness",
+    "url": "https://www.youtube.com/watch?v=_q8wSWnAcKs",
+    "kind": "video",
+    "via": "https://www.youtube.com/channel/UCpBIBygkjPsEdrGkkWNGOsQ",
+    "title": "Post-quantum preparedness: Expert insights with Dustin Moody, Mathematician at NIST",
+    "date": "2026-06-30",
+    "recording": {
+      "channel": "Sectigo",
+      "duration": 1801,
+      "role": "interview"
+    },
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chuyển đổi",
+      "short": "Trong chương trình của Sectigo, Moody phân biệt các tiêu chuẩn đã công bố với phần còn đang xây dựng.",
+      "detail": "Dùng ngày ghi hình để đặt câu hỏi đúng thời điểm, rồi tra văn bản NIST khi lập danh sách công việc cho nhà cung cấp."
+    }
+  },
+  {
+    "id": "schneier-hotels",
+    "person": "bruce-schneier",
+    "kind": "writing",
+    "url": "https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html",
+    "date": "2026-11-16",
+    "via": "https://www.schneier.com/crypto-gram/",
+    "title": "Usable Security at Luxury Hotels",
+    "brief": {
+      "lang": "vi",
+      "tag": "Bảo mật dịch vụ",
+      "short": "Ở quầy đặt phòng, nhân viên phải đọc thư của người lạ để làm việc.",
+      "detail": "Schneier dùng tình huống khách sạn để chất vấn lời khuyên bảo mật khiến người thực hiện không thể phục vụ khách.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "schneier-process",
+    "person": "bruce-schneier",
+    "kind": "writing",
+    "url": "https://www.schneier.com/essays/archives/2000/04/the_process_of_secur.html",
+    "date": null,
+    "via": "https://www.schneier.com/about/",
+    "title": "The Process of Security",
+    "brief": {
+      "lang": "vi",
+      "tag": "Vận hành",
+      "short": "Mua và lắp một sản phẩm mới chỉ là một phần của công việc bảo vệ hệ thống.",
+      "detail": "Bài viết từ năm 2000 đặt lại câu hỏi ai chịu trách nhiệm quản lý rủi ro trong suốt thời gian hệ thống hoạt động.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "schneier-gram",
+    "person": "bruce-schneier",
+    "kind": "writing",
+    "url": "https://www.schneier.com/blog/archives/2004/10/new_blog_and_ch.html",
+    "date": "2004-10-01",
+    "via": "https://www.schneier.com/crypto-gram/",
+    "title": "New Blog, and Changes to Crypto-Gram",
+    "brief": {
+      "lang": "vi",
+      "tag": "Xuất bản",
+      "short": "Schneier giải thích lý do đưa bài viết lên blog trước kỳ phát hành bản tin tháng.",
+      "detail": "Hai hình thức phục vụ hai nhịp đọc, theo dõi thảo luận từng ngày hoặc nhận bản tổng hợp vào giữa tháng.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "preskill-wise",
+    "person": "john-preskill",
+    "kind": "writing",
+    "url": "https://quantumfrontiers.com/2026/07/18/my-friend-mark-wise/",
+    "date": "2026-07-18",
+    "via": "https://quantumfrontiers.com/author/preskill/",
+    "title": "My friend Mark Wise",
+    "brief": {
+      "lang": "vi",
+      "tag": "Đồng nghiệp",
+      "short": "Preskill viết về người bạn và đồng nghiệp Mark Wise.",
+      "detail": "Hồi ức cá nhân giúp hình dung môi trường vật lý lý thuyết ở Caltech và mối quan hệ giữa những người làm nghiên cứu.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "preskill-century",
+    "person": "john-preskill",
+    "kind": "writing",
+    "url": "https://quantumfrontiers.com/2025/12/26/quantum-computing-in-the-second-quantum-century/",
+    "date": "2025-12-26",
+    "via": "https://quantumfrontiers.com/author/preskill/",
+    "title": "Quantum computing in the second quantum century",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lịch sử khoa học",
+      "short": "Từ mốc một thế kỷ cơ học lượng tử, Preskill nhìn lại cách kỳ vọng về phần cứng thay đổi.",
+      "detail": "So thời điểm ông đánh giá khả năng chế tạo máy chịu lỗi với những câu hỏi về chất lượng thiết bị trong bài NISQ năm 2018.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "moody-outreach",
+    "person": "dustin-moody",
+    "kind": "writing",
+    "url": "https://www.nist.gov/blogs/taking-measure/future-now-spreading-word-about-post-quantum-cryptography",
+    "date": "2020-12-02",
+    "via": "https://www.nist.gov/people/dustin-moody",
+    "title": "The Future Is Now: Spreading the Word About Post-Quantum Cryptography",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phổ biến khoa học",
+      "short": "Moody viết về công việc giải thích quá trình chuẩn hóa cho người ngoài chuyên ngành.",
+      "detail": "Bài năm 2020 ghi lại bối cảnh trước khi các tiêu chuẩn đầu tiên được ban hành. Dùng hướng dẫn mới cho kế hoạch triển khai hiện tại.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "moody-project",
+    "person": "dustin-moody",
+    "kind": "slides",
+    "url": "https://csrc.nist.gov/Presentations/2026/mpts2026-3b1",
+    "date": "2026-01-28",
+    "via": "https://www.nist.gov/people/dustin-moody",
+    "title": "The NIST Post-Quantum Cryptography Project",
+    "brief": {
+      "lang": "vi",
+      "tag": "NIST",
+      "short": "Bài trình bày của Moody điểm lại các mốc trong chương trình chuẩn hóa của NIST.",
+      "detail": "Tách danh sách tiêu chuẩn đã hoàn tất khỏi công việc tiếp diễn khi đọc tài liệu hội nghị.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "buffett-mistakes",
+    "person": "warren-buffett",
+    "kind": "writing",
+    "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+    "via": "https://www.berkshirehathaway.com/letters/letters.html",
+    "title": "Berkshire Hathaway · 2024 Letter to Shareholders",
+    "date": "2025-02-22",
+    "brief": {
+      "lang": "vi",
+      "tag": "Trách nhiệm",
+      "short": "Khi thương vụ đi sai hướng, cổ đông cần nghe người quản lý giải thích điều gì?",
+      "detail": "Buffett mở đầu bằng phép đổi vai giữa người giữ tiền và người giao tiền. Thử dùng tiêu chuẩn ấy khi đọc đoạn ông kể về các sai lầm trong quá khứ.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "damodaran-story",
+    "person": "aswath-damodaran",
+    "kind": "writing",
+    "url": "https://aswathdamodaran.blogspot.com/2017/01/narrative-and-numbers-how-number.html",
+    "via": "https://aswathdamodaran.blogspot.com/",
+    "title": "Narrative and Numbers: How a number cruncher learned to tell stories!",
+    "date": "2017-01-11",
+    "brief": {
+      "lang": "vi",
+      "tag": "Định giá",
+      "short": "Damodaran kể lại vì sao một người quen làm việc với số liệu lại phải tập kể chuyện.",
+      "detail": "Chọn một ô tăng trưởng trong bảng tính và thử diễn đạt nó thành một thay đổi cụ thể trong hành vi mua hàng. Có dữ liệu nào để kiểm tra giả định vừa nêu?",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "damodaran-approach",
+    "person": "aswath-damodaran",
+    "kind": "writing",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html",
+    "via": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home1.htm",
+    "title": "Approaches to Valuation",
+    "date": null,
+    "brief": {
+      "lang": "vi",
+      "tag": "Chiết khấu",
+      "short": "Hai cột dòng tiền có thể bắt đầu ở 50 và 90 USD cho cùng năm đầu tiên của một doanh nghiệp.",
+      "detail": "Trong ví dụ đầu tiên, hãy tìm khoản lãi sau thuế tạo ra chênh lệch rồi kiểm tra kết quả khi dùng lẫn hai tỷ lệ chiết khấu.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "bezos-value",
+    "person": "jeff-bezos",
+    "kind": "writing",
+    "url": "https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders",
+    "via": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+    "title": "2020 Letter to Shareholders",
+    "date": "2021-04-15",
+    "brief": {
+      "lang": "vi",
+      "tag": "Giá trị",
+      "short": "Trong thư cuối trên cương vị CEO, Bezos thử quy đổi thời gian tiết kiệm của khách thành tiền.",
+      "detail": "Thay giả định về thời gian mua sắm trực tiếp và giá trị một giờ để xem phần lợi ích ước tính cho khách thay đổi ra sao.",
+      "basis": "text"
+    }
+  },
+  {
+    "id": "buffett-florida",
+    "person": "warren-buffett",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=7Z6x-Ov1smU",
+    "via": "https://www.youtube.com/channel/UCW9ENAWv7Gjpj5miQcvr-1Q",
+    "title": "Warren Buffett | Lecture | University Of Florida | 1998",
+    "date": "2020-11-11",
+    "brief": {
+      "lang": "vi",
+      "tag": "Hỏi đáp MBA",
+      "short": "Investor Archive lưu bài nói và phần hỏi đáp của Buffett với sinh viên MBA ở Florida năm 1998.",
+      "detail": "Phân biệt bối cảnh lớp học năm 1998 với ngày kênh đăng lại năm 2020 khi kiểm tra các ví dụ được đưa ra.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Investor Archive",
+      "duration": 5075,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "buffett-columbia",
+    "person": "warren-buffett",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=RCU5crgxC_4",
+    "via": "https://www.youtube.com/channel/UC5deUW7Kadp7x2wHZ48AQRw",
+    "title": "Back to School 2017 - Warren Buffett and Bill Gates at Columbia University",
+    "date": "2018-07-25",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lãnh đạo",
+      "short": "Tại Columbia, Charlie Rose trò chuyện với Buffett và Bill Gates về kinh doanh và hoạt động thiện nguyện.",
+      "detail": "Hai khách mời có kinh nghiệm điều hành khác nhau. Đối chiếu tên người trả lời trước khi trích một quan điểm về cách chọn dự án.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Buffett Online (Warren Buffett)",
+      "duration": 4583,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "buffett-2025-agm",
+    "person": "warren-buffett",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=or0rgxnkOfE",
+    "via": "https://www.youtube.com/channel/UCrp_UI8XtuYfpiqluWLD7Lw",
+    "title": "Berkshire's 2025 annual shareholder meeting: Watch the full morning session",
+    "date": "2025-05-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Đại hội cổ đông",
+      "short": "Bản ghi phiên sáng đại hội cổ đông Berkshire năm 2025 do Buffett chủ trì.",
+      "detail": "Chọn một câu hỏi cổ đông đặt ra rồi đối chiếu người trả lời và phần cùng chủ đề trong thư tổng kết năm 2024.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "CNBC Television",
+      "duration": 8988,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "damodaran-mba",
+    "person": "aswath-damodaran",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=93d5tm9muJw",
+    "via": "https://www.youtube.com/channel/UCLvnJL8htRR1T9cbSccaoVw",
+    "title": "Session 1 (Val MBAs): Valuation - Broad Themes and Logistical Details",
+    "date": "2024-01-29",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lớp MBA",
+      "short": "Buổi đầu khóa định giá của Damodaran đặt nhiều cách ước lượng giá trị cạnh nhau.",
+      "detail": "Một công ty có thể được xem qua dòng tiền nội tại hoặc giá của doanh nghiệp tương tự. Thử tìm dữ liệu cần có cho mỗi cách ngay từ đầu khóa.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Aswath Damodaran",
+      "duration": 5070,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "damodaran-tesla",
+    "person": "aswath-damodaran",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=f4skDr1Lqjc",
+    "via": "https://www.youtube.com/channel/UCLvnJL8htRR1T9cbSccaoVw",
+    "title": "Narrative and Numbers: Light in the Darkness",
+    "date": "2020-10-29",
+    "brief": {
+      "lang": "vi",
+      "tag": "Giả định",
+      "short": "Damodaran dùng hai thời điểm của Tesla để xem câu chuyện khác nhau có thể dẫn đến những định giá nào.",
+      "detail": "Khi so tháng 6/2019 và tháng 1/2020, tách thay đổi do thông tin mới khỏi thay đổi do người phân tích nhìn doanh nghiệp khác đi.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Aswath Damodaran",
+      "duration": 1871,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "damodaran-risk-video",
+    "person": "aswath-damodaran",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=r06tnztEOys",
+    "via": "https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html",
+    "title": "Data Update 5 for 2026: Risk and Hurdle Rates - The 2026 Edition!",
+    "date": "2026-02-05",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dữ liệu 2026",
+      "short": "Video đi cùng bản cập nhật rủi ro và ngưỡng sinh lời tháng 2/2026 của Damodaran.",
+      "detail": "Theo dõi cách ông chuyển từ dữ liệu theo ngành sang câu hỏi doanh nghiệp dùng ngưỡng nào khi cân nhắc một dự án.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "Aswath Damodaran",
+      "duration": 1933,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "bezos-princeton",
+    "person": "jeff-bezos",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=Duml1SHJqNE",
+    "via": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks",
+    "title": "Amazon founder Jeff Bezos delivers Princeton University's 2010 Baccalaureate address",
+    "date": "2010-08-27",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lựa chọn",
+      "short": "Bezos trở về Princeton kể chuyện mùa hè với ông bà và cuộc nói chuyện trước khi rời New York.",
+      "detail": "Ông đặt sự thông minh cạnh cách một người đối xử với người khác. Bản phát biểu do trường lưu giúp đối chiếu hai câu chuyện.",
+      "basis": "text"
+    },
+    "recording": {
+      "channel": "Princeton University",
+      "duration": 1124,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "bezos-washington",
+    "person": "jeff-bezos",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=zN1PyNwjHpc",
+    "via": "https://www.youtube.com/channel/UCMxg9TQdOZSu21CHffziZlw",
+    "title": "Jeff Bezos, CEO and Founder, Amazon",
+    "date": "2018-09-20",
+    "brief": {
+      "lang": "vi",
+      "tag": "Điều hành",
+      "short": "David Rubenstein phỏng vấn Bezos khi ông còn giữ vị trí CEO Amazon.",
+      "detail": "So cách vị CEO nói với một câu lạc bộ kinh tế với những giả định ông trình bày trong thư cổ đông về cùng giai đoạn.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "The Economic Club of Washington, D.C.",
+      "duration": 4237,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "bezos-fridman",
+    "person": "jeff-bezos",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=DcWqzZ3I2cY",
+    "via": "https://lexfridman.com/jeff-bezos-transcript/",
+    "title": "Jeff Bezos: Amazon and Blue Origin | Lex Fridman Podcast #405",
+    "date": "2023-12-14",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phân quyền",
+      "short": "Khi nào lãnh đạo nên làm chậm quyết định của nhóm? Bezos phân tích chi phí sửa sai trong tập 405 của Lex Fridman.",
+      "detail": "Đến 01:00:06 để nghe về việc quay lại lựa chọn cũ và 01:01:29 để đối chiếu ai nên chịu trách nhiệm phê duyệt.",
+      "basis": "text"
+    },
+    "recording": {
+      "channel": "Lex Fridman",
+      "duration": 7892,
+      "role": "interview",
+      "start": 3606
+    }
+  },
+  {
+    "id": "godin-permission",
+    "title": "Permission Marketing",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2008/01/permission-mark/",
+    "via": "https://seths.blog/",
+    "date": "2008-01-31",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Email",
+      "short": "Một người đã để lại email có thật sự mong nhận bản tin tuần sau?",
+      "detail": "Godin phân biệt sự chú ý mà người gửi phải tiếp tục gây dựng với việc đơn thuần có sẵn địa chỉ để liên lạc."
+    }
+  },
+  {
+    "id": "godin-questions",
+    "title": "The Strategy Questions",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2024/10/the-strategy-questions/",
+    "via": "https://seths.blog/",
+    "date": "2024-10-22",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Chiến lược",
+      "short": "Trước khi giao việc, thử ghi ngày ra mắt và ngày xem xét dừng dự án.",
+      "detail": "Bộ câu hỏi của Godin nối người hưởng lợi, sức cản, thời hạn và lý do khách hàng kể cho nhau về dự án."
+    }
+  },
+  {
+    "id": "godin-blocks",
+    "title": "Building blocks of marketing",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2025/12/building-blocks-of-marketing/",
+    "via": "https://seths.blog/",
+    "date": "2025-12-27",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Niềm tin",
+      "short": "Thử viết lại một đề nghị bán hàng từ vấn đề người nhận muốn giải quyết.",
+      "detail": "Đối chiếu điều người gửi muốn quảng bá với thông điệp mà người nhận chủ động chờ đợi."
+    }
+  },
+  {
+    "id": "godin-ted-ideas",
+    "title": "How to get your ideas to spread | Seth Godin",
+    "person": "seth-godin",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=xBIVlM435Zg",
+    "via": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "date": "2007-05-17",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Lan truyền",
+      "short": "Vì sao phát minh ra cách cắt bánh mì chưa đủ để thay đổi thói quen mua hàng?",
+      "detail": "TED giới thiệu bài nói về sự chú ý và những điều khiến người ta kể lại một ý tưởng. Bản đăng YouTube ra sau sự kiện bốn năm."
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1138,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "godin-ted-tribes",
+    "title": "The tribes we lead | Seth Godin",
+    "person": "seth-godin",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=uQGYr9bnktw",
+    "via": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "date": "2009-05-11",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Cộng đồng",
+      "short": "Điều gì liên kết những người ở xa nhau nhưng cùng muốn thay đổi một việc?",
+      "detail": "Trong mô tả của TED, điểm nối giữa thành viên là giá trị và ý tưởng chung. Hãy nghe xem người dẫn dắt giúp họ gặp nhau thế nào."
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1043,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "godin-reinvention",
+    "title": "Seth Godin - Finding an Elegant Strategy: Doing Work That Matters for People Who Care Plus Q&A",
+    "person": "seth-godin",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=2t1cy8YG0FM",
+    "via": "https://www.youtube.com/channel/UC4mUbOiabwSJMMgRaxF-Fgg",
+    "date": "2025-05-06",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chọn khách hàng",
+      "short": "Godin đặt lựa chọn khán giả vào quá trình thiết kế một chiến lược.",
+      "detail": "Mở phút 04:16 để nghe về nhóm khách tối thiểu rồi so với phần phân khúc thị trường ở 14:31."
+    },
+    "recording": {
+      "channel": "The Reinvention Summit",
+      "duration": 3324,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "godin-505",
+    "title": "How to Build a Magnetic Brand that Sells Itself ft. Seth Godin",
+    "person": "seth-godin",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=SbHDPJNYHek",
+    "via": "https://www.youtube.com/channel/UCBKHd9rl7PjWrmM4jN-ug4Q",
+    "date": "2025-08-14",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Đo ảnh hưởng",
+      "short": "Lượt xem tăng có kéo theo thay đổi cách người ta quyết định mua?",
+      "detail": "Podcast tách lượt xem khỏi ảnh hưởng ở 01:43 rồi trở lại những chỉ số dễ gây hiểu sai ở 12:17."
+    },
+    "recording": {
+      "channel": "THE 505 PODCAST",
+      "duration": 4687,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "dunford-quickstart",
+    "title": "A Quickstart Guide to Positioning",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning",
+    "via": "https://www.aprildunford.com/",
+    "date": "2021-03-15",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Cơ sở dữ liệu",
+      "short": "Sáu người trong một trăm khách được hỏi đã giúp nhóm thấy một hướng bán hàng khác.",
+      "detail": "Dunford lần lại cuộc gọi thứ 21, lúc bà nghe về việc nhập đơn ngoài hiện trường rồi đồng bộ về văn phòng."
+    }
+  },
+  {
+    "id": "dunford-sales-pitch",
+    "title": "Sales Pitch Book Available Today!",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/sales-pitch-book-available-today",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2023-10-04",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Bán hàng",
+      "short": "Thông điệp định vị có giữ nguyên khi đội bán hàng bước vào cuộc gặp?",
+      "detail": "Dunford kể việc tìm một cấu trúc giới thiệu sản phẩm khi còn điều hành marketing và quá trình đưa nó vào sách."
+    }
+  },
+  {
+    "id": "dunford-new-edition",
+    "title": "New Book Available (EARLY announcement for subscribers)",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/new-book-available-early-announcement",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2026-02-26",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Ấn bản mới",
+      "short": "Phần nào cần đọc lại khi đã có bản đầu của Obviously Awesome?",
+      "detail": "Dunford nêu các thay đổi về chuẩn bị, phân tích giá trị và tình huống của doanh nghiệp lớn trong ấn bản thứ hai."
+    }
+  },
+  {
+    "id": "dunford-traction",
+    "title": "April Dunford, Ambient Strategy - Obviously Awesome: How to Nail Product Positioning",
+    "person": "april-dunford",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ZLi5q7Ln1jE",
+    "via": "https://www.youtube.com/channel/UCmifzReE4ECNjSW3wX4RZdg",
+    "date": "2019-09-17",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Định vị",
+      "short": "Tại Vancouver, Dunford trình bày cách bối cảnh chi phối kỳ vọng của khách về sản phẩm.",
+      "detail": "Traction giới thiệu bài nói qua ảnh hưởng của định vị đến lộ trình phát triển và định giá. Thử chọn một sản phẩm và đổi nhóm công cụ dùng để so sánh."
+    },
+    "recording": {
+      "channel": "Traction",
+      "duration": 1716,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "dunford-lenny-positioning",
+    "title": "How to nail your product positioning | April Dunford (Obviously Awesome)",
+    "person": "april-dunford",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=hdjlCLb9Hl8",
+    "via": "https://www.youtube.com/channel/UC6t1O76G0jYXOAoYCm153dA",
+    "date": "2023-01-22",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Help Scout",
+      "short": "Lenny và Dunford bàn về dấu hiệu cho thấy một sản phẩm đang được giới thiệu sai cách.",
+      "detail": "So câu hỏi kiểm tra định vị ở 17:42 với trường hợp Help Scout ở 29:25 để hiểu mỗi bước cần dữ liệu gì."
+    },
+    "recording": {
+      "channel": "Lenny's Podcast",
+      "duration": 3939,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "dunford-lenny-sales",
+    "title": "A step-by-step guide to crafting a sales pitch that wins | April Dunford (author of Sales Pitch)",
+    "person": "april-dunford",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=-VqmFI9vY7w",
+    "via": "https://www.youtube.com/channel/UC6t1O76G0jYXOAoYCm153dA",
+    "date": "2023-10-22",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Thuyết phục",
+      "short": "Nếu người dự buổi demo phải trình bày lại cho cấp trên, họ mang theo được lập luận gì?",
+      "detail": "Lần trở lại podcast của Lenny đi từ cách mở câu chuyện tới xử lý phản đối và hỗ trợ người ủng hộ bên trong công ty khách hàng."
+    },
+    "recording": {
+      "channel": "Lenny's Podcast",
+      "duration": 5452,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "graham-viaweb",
+    "title": "Beating the Averages",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.paulgraham.com/avg.html",
+    "via": "https://www.paulgraham.com/articles.html",
+    "date": "2001-04",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Lisp",
+      "short": "Tại sao Viaweb dám chọn một ngôn ngữ ít đối thủ dùng?",
+      "detail": "Bài viết từ tháng 4/2001, sửa vào tháng 4/2003. Graham kể lại cách viết dịch vụ chạy trên máy chủ và cân nhắc lợi thế của Lisp."
+    }
+  },
+  {
+    "id": "graham-startup-ideas",
+    "title": "How to Get Startup Ideas",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.paulgraham.com/startupideas.html",
+    "via": "https://www.paulgraham.com/articles.html",
+    "date": "2012-11",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Ý tưởng",
+      "short": "Một vấn đề bạn gặp hằng ngày có đủ sức làm nền cho một công ty?",
+      "detail": "Graham liên hệ nhu cầu bản thân với khả năng tự xây sản phẩm và những vấn đề người khác chưa để ý."
+    }
+  },
+  {
+    "id": "graham-hn",
+    "title": "Meet the People Taking over Hacker News",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.ycombinator.com/blog/meet-the-people-taking-over-hacker-news",
+    "via": "https://www.ycombinator.com/blog/author/paul-graham/",
+    "date": "2014-03-29",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Hacker News",
+      "short": "Graham chia công việc vận hành Hacker News cho nhiều người thay vì chọn một người thay thế.",
+      "detail": "Bài bàn giao giải thích vai trò của Daniel Gackle trong việc điều hành cộng đồng và thời gian anh đã tham gia kiểm duyệt."
+    }
+  },
+  {
+    "id": "graham-president",
+    "title": "Sam Altman for President",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.ycombinator.com/blog/sam-altman-for-president",
+    "via": "https://www.ycombinator.com/blog/author/paul-graham/",
+    "date": "2014-02-21",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Chuyển giao",
+      "short": "Graham giải thích vì sao ông muốn chuyển quyền lãnh đạo Y Combinator cho Sam Altman.",
+      "detail": "Đặt nhu cầu tăng quy mô chương trình cạnh loại công việc mà người sáng lập muốn tiếp tục trực tiếp làm."
+    }
+  },
+  {
+    "id": "graham-airbnbs",
+    "title": "The Airbnbs",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.ycombinator.com/blog/the-airbnbs",
+    "via": "https://www.ycombinator.com/blog/author/paul-graham/",
+    "date": "2020-12-10",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Airbnb",
+      "short": "Khi chưa thấy tăng trưởng, những quan sát nào khiến YC đặt niềm tin vào đội Airbnb?",
+      "detail": "Graham nhớ lại cách các nhà sáng lập ghi chép trong buổi gặp và liên hệ với thói quen của Brian Chesky nhiều năm sau."
+    }
+  },
+  {
+    "id": "graham-reddits",
+    "title": "The Reddits",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.ycombinator.com/blog/the-reddits",
+    "via": "https://www.ycombinator.com/blog/author/paul-graham/",
+    "date": "2024-03-21",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Reddit",
+      "short": "Hai sinh viên đi tàu đến nghe Graham nói chuyện rồi đề xuất đặt thức ăn bằng điện thoại.",
+      "detail": "Graham kể lý do ông thích năng lực của hai người dù cho rằng thỏa thuận với các nhà mạng và chuỗi cửa hàng sẽ chặn ý tưởng ban đầu."
+    }
+  },
+  {
+    "id": "graham-founder-mode",
+    "title": "Founder Mode",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.paulgraham.com/foundermode.html",
+    "via": "https://www.paulgraham.com/articles.html",
+    "date": "2024-09",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Quản trị",
+      "short": "Khi công ty lớn lên, việc gì người sáng lập vẫn nên trực tiếp theo dõi?",
+      "detail": "Graham đặt vấn đề từ trải nghiệm Brian Chesky kể ở YC. Đây là giả thuyết quản trị của tác giả, chưa xác định kết quả ở mọi tổ chức."
+    }
+  },
+  {
+    "id": "graham-prepare",
+    "title": "How Universities Should Prepare Founders",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.paulgraham.com/prepare.html",
+    "via": "https://www.paulgraham.com/articles.html",
+    "date": "2026-08",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Đại học",
+      "short": "Một sinh viên muốn khởi nghiệp nên dành thời gian xây thứ gì khi còn đi học?",
+      "detail": "Bài tháng 8/2026 bàn về thói quen làm sản phẩm và cách các ngành chuyên môn chuẩn bị cho quyết định xây gì."
+    }
+  },
+  {
+    "id": "graham-powerful",
+    "title": "Making Startups Powerful",
+    "person": "paul-graham",
+    "kind": "writing",
+    "url": "https://www.paulgraham.com/powerful.html",
+    "via": "https://www.paulgraham.com/articles.html",
+    "date": "2026-09",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Vị trí thị trường",
+      "short": "Điều gì thay đổi khi một nhà cung cấp linh kiện có quan hệ trực tiếp với người dùng cuối?",
+      "detail": "Graham đặt câu hỏi về quyền tiếp cận khách hàng, hiệu ứng mạng và khả năng để người khác xây sản phẩm trên nền tảng của mình."
+    }
+  },
+  {
+    "id": "graham-school",
+    "title": "Paul Graham at Startup School 08",
+    "person": "paul-graham",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=q7K0vRUKXKc",
+    "via": "https://www.youtube.com/channel/UCpl3CA98zybDPLjRKYWcAlg",
+    "date": "2009-01-29",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Startup School",
+      "short": "Bài nói từ năm 2008 cho thấy Graham đặt vấn đề xây công ty ở giai đoạn đầu của YC.",
+      "detail": "Đối chiếu bối cảnh của Startup School 2008 với bài nói tại Stanford sáu năm sau. Video được kênh đăng vào năm 2009."
+    },
+    "recording": {
+      "channel": "startupschool",
+      "duration": 1833,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "graham-before",
+    "title": "Before the Startup with Paul Graham (How to Start a Startup 2014: Lecture 3)",
+    "person": "paul-graham",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=f4_14pZlJBs",
+    "via": "https://www.youtube.com/channel/UCcefcZRL2oaA_uBNeo5UOWg",
+    "date": "2017-03-18",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Stanford",
+      "short": "Trước khi lập công ty, sinh viên nên học gì và nên thử làm gì?",
+      "detail": "Bài giảng số ba ở Stanford diễn ra năm 2014. Graham có bản viết lại cùng chủ đề, không giữ nguyên từng câu và thời gian của video."
+    },
+    "recording": {
+      "channel": "Y Combinator",
+      "duration": 2901,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "graham-vivian",
+    "title": "Paul Graham On Startups, Ambition, and Great Founders",
+    "person": "paul-graham",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=5bxp78i96S8",
+    "via": "https://www.youtube.com/channel/UCcefcZRL2oaA_uBNeo5UOWg",
+    "date": "2026-09-03",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "21 năm YC",
+      "short": "Vivian Shen gặp Graham tại văn phòng cũ của YC ở Mountain View để nói về tham vọng của người sáng lập.",
+      "detail": "Từ phần động lực ở 05:13, chuyển đến 12:54 để xem điều gì về AI khiến ông bất ngờ."
+    },
+    "recording": {
+      "channel": "Y Combinator",
+      "duration": 1285,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "godin-commitments",
+    "title": "And all the things that come with it",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/and-all-the-things-that-come-with-it/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-20",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Cam kết",
+      "short": "Nếu biết trước toàn bộ công việc đi kèm, bạn có nhận lời như ban đầu không?",
+      "detail": "Godin đặt quyết định hấp dẫn ở thời điểm đầu cạnh những nghĩa vụ ít ai tính đến khi phải thực hiện nó lâu dài."
+    }
+  },
+  {
+    "id": "godin-teacher",
+    "title": "Your greatest teacher",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/your-greatest-teacher/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-19",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Tự học",
+      "short": "Nếu chính bạn là giáo viên của mình, bạn sẽ đổi bài tập tuần này ra sao?",
+      "detail": "Chọn một trải nghiệm vừa qua rồi xác định tài liệu hay người hướng dẫn nào giúp biến trải nghiệm đó thành bài học."
+    }
+  },
+  {
+    "id": "godin-density",
+    "title": "Information density",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/information-density-2/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-18",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "AI và viết",
+      "short": "Một đường dẫn có thể gợi lại cả câu chuyện, trong khi email dài lại chẳng nói được gì mới.",
+      "detail": "Godin đi từ tín hiệu của Paul Revere đến bài luận do AI viết. Ông hỏi người học cần thể hiện cách suy nghĩ của mình ở đoạn nào."
+    }
+  },
+  {
+    "id": "dunford-taste",
+    "title": "Taste, Postioning and Your Point of View",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2026-12-17",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Phán đoán",
+      "short": "Khi AI giúp tạo nhiều phương án, người làm sản phẩm dùng tiêu chí gì để chọn?",
+      "detail": "Dunford tách sở thích cá nhân khỏi năng lực phân biệt chất lượng bằng kinh nghiệm nghề nghiệp khi định vị sản phẩm."
+    }
+  },
+  {
+    "id": "dunford-ai-change",
+    "title": "Shifting Positioning When AI Capabilities are Rapidly Changing",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/shifting-positioning-when-ai-capabilities",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2026-09-03",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Cập nhật AI",
+      "short": "Mỗi lần mô hình mới xuất hiện có cần viết lại toàn bộ thông điệp bán hàng?",
+      "detail": "Dunford bắt đầu từ việc kiểm tra liệu năng lực vừa thay đổi có làm khách đem sản phẩm đi so với một lựa chọn khác hay không."
+    }
+  },
+  {
+    "id": "dunford-point-of-view",
+    "title": "In the Age of AI, You Need a Point of View",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/in-the-age-of-ai-you-need-a-point",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2026-06-11",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Người mua",
+      "short": "Người mua phải quyết định cho nhiều năm dù chưa rõ công nghệ AI sẽ đi tới đâu.",
+      "detail": "Dunford lưu ý khoảng cách giữa thời gian nhà cung cấp theo dõi công nghệ và thời gian người mua có thể dành cho nó."
+    }
+  },
+  {
+    "id": "dunford-ai-age",
+    "title": "Positioning in the Age of AI",
+    "person": "april-dunford",
+    "kind": "writing",
+    "url": "https://aprildunford.substack.com/p/positioning-in-the-age-of-ai",
+    "via": "https://aprildunford.substack.com/",
+    "date": "2026-05-21",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Thị trường AI",
+      "short": "Tính năng từng tạo khác biệt có thể trở thành thứ đối thủ nào cũng có.",
+      "detail": "Bài viết đưa ra những thay đổi đáng theo dõi ở sản phẩm và đối thủ trước khi quyết định sửa lời hứa với khách."
+    }
+  },
+  {
+    "id": "rosling-ted-data",
+    "person": "hans-rosling",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=hVimVzgtD6w",
+    "title": "The best stats you've ever seen | Hans Rosling",
+    "via": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen",
+    "date": "2007-01-16",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dữ liệu dân số",
+      "short": "Bài TED đầu tiên của Rosling đưa dữ liệu dân số lên màn hình bằng những điểm chuyển động.",
+      "detail": "Chọn một nước và quan sát cả hướng di chuyển lẫn kích thước điểm. Mỗi đặc điểm trên hình mang một ý nghĩa riêng.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1236,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "rosling-washing",
+    "person": "hans-rosling",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=BZoKfap4g4w",
+    "title": "The magic washing machine | Hans Rosling",
+    "via": "https://www.ted.com/talks/hans_rosling_the_magic_washing_machine",
+    "date": "2011-03-21",
+    "brief": {
+      "lang": "vi",
+      "tag": "Công nghệ gia đình",
+      "short": "Một chiếc máy giặt đã thay đổi cách gia đình Rosling sử dụng thời gian như thế nào?",
+      "detail": "Khi so chi phí của hai cách làm cùng một việc, hãy ghi riêng cả số giờ lao động gia đình mà hóa đơn không thể hiện.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 555,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "rosling-bbc",
+    "person": "hans-rosling",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=jbkSRLYSojo",
+    "title": "Hans Rosling's 200 Countries, 200 Years, 4 Minutes - The Joy of Stats - BBC",
+    "via": "https://www.youtube.com/channel/UCCj956IF62FbT7Gouszaj9w",
+    "date": "2010-11-26",
+    "brief": {
+      "lang": "vi",
+      "tag": "Lịch sử sức khỏe",
+      "short": "Trong trích đoạn của BBC, Rosling đặt tuổi thọ cạnh thu nhập của các nước qua hai thế kỷ.",
+      "detail": "Thử dừng ở hai năm cách xa nhau. Một chuyển động trên cả hai trục chưa đủ để kết luận thu nhập gây ra thay đổi tuổi thọ.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "BBC",
+      "duration": 287,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "rosling-population-quiz",
+    "person": "hans-rosling",
+    "kind": "writing",
+    "url": "https://www.theguardian.com/global-development/quiz/2013/nov/07/development-data-population-quiz-hans-rosling",
+    "title": "Population quiz: how well do you know the world?",
+    "via": "https://www.gapminder.org/news/sources-for-data-shown-in-dont-panic/",
+    "date": "2013-11-07",
+    "brief": {
+      "lang": "vi",
+      "tag": "Dân số",
+      "short": "Bài đố dân số của Rosling trên The Guardian kiểm tra trực giác của độc giả năm 2013.",
+      "detail": "Nếu làm lại hôm nay, hãy ghi riêng dự đoán cho năm bài được công bố và dự đoán cho hiện tại. Nhiều đại lượng đã thay đổi theo thời gian.",
+      "basis": "description"
+    }
+  },
+  {
+    "id": "gawande-heal",
+    "person": "atul-gawande",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=L3QkaS249Bc",
+    "title": "How do we heal medicine? | Atul Gawande",
+    "via": "https://www.ted.com/talks/atul_gawande_how_do_we_heal_medicine",
+    "date": "2012-04-16",
+    "brief": {
+      "lang": "vi",
+      "tag": "Phối hợp",
+      "short": "Gawande đặt câu hỏi về cách tổ chức bệnh viện khi một người bệnh cần nhiều chuyên môn.",
+      "detail": "Thử vẽ sơ đồ chuyển giao công việc. Tại mỗi chỗ đổi người phụ trách, ai có thể phát hiện thông tin bị thiếu?",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1159,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "gawande-coach",
+    "person": "atul-gawande",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=oHDq1PcYkT4",
+    "title": "Want to get great at something? Get a coach | Atul Gawande",
+    "via": "https://www.ted.com/talks/atul_gawande_want_to_get_great_at_something_get_a_coach",
+    "date": "2018-01-30",
+    "brief": {
+      "lang": "vi",
+      "tag": "Huấn luyện",
+      "short": "Gawande nói về việc nhờ người khác quan sát ngay cả khi người học đã có nhiều kinh nghiệm.",
+      "detail": "Để thử ý tưởng trong buổi thuyết trình, nhờ một đồng nghiệp ghi lại đúng lúc người nghe bắt đầu đặt lại cùng một câu hỏi.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1007,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "gawande-pronovost",
+    "person": "atul-gawande",
+    "kind": "writing",
+    "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+    "title": "The Checklist",
+    "via": "https://atulgawande.com/about/",
+    "date": "2007-12-03",
+    "brief": {
+      "lang": "vi",
+      "tag": "Chăm sóc tích cực",
+      "short": "Gawande kể lại công việc của Peter Pronovost trong các đơn vị chăm sóc tích cực.",
+      "detail": "Bài báo năm 2007 mô tả một dự án khác với nghiên cứu phẫu thuật tại tám bệnh viện công bố năm 2009. Hãy giữ riêng nhóm tác giả và dữ liệu của từng dự án.",
+      "basis": "description"
+    }
+  },
+  {
+    "id": "topol-wireless",
+    "person": "eric-topol",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=pTZM9X3JfTk",
+    "title": "Eric Topol: The wireless future of medicine",
+    "via": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine",
+    "date": "2010-02-23",
+    "brief": {
+      "lang": "vi",
+      "tag": "Thiết bị đeo",
+      "short": "Topol hình dung vai trò của điện thoại trong theo dõi sức khỏe tại TEDMED năm 2009.",
+      "detail": "Ghi lại dự đoán rồi tìm nghiên cứu đo từng kết quả. Khả năng ghi tín hiệu và lợi ích với người tham gia cần những phép kiểm tra khác nhau.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 1019,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "topol-inversion",
+    "person": "eric-topol",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=y9nS1b7ifSE",
+    "title": "The great Inversion of Medicine | Eric Topol | TEDxSanFrancisco",
+    "via": "https://www.youtube.com/channel/UCsT0YIqwnpJCM-mx7-gSA4Q",
+    "date": "2016-10-26",
+    "brief": {
+      "lang": "vi",
+      "tag": "Y học số",
+      "short": "Trong bài nói tại TEDxSanFrancisco, Topol dùng câu chuyện một người bệnh để mở đầu chủ đề công nghệ không dây.",
+      "detail": "Khi nghe một câu chuyện đơn lẻ, hãy ghi câu hỏi nghiên cứu mà nó gợi ra trước khi tìm dữ liệu từ một nhóm lớn hơn.",
+      "basis": "description"
+    },
+    "recording": {
+      "channel": "TEDx Talks",
+      "duration": 1184,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "topol-ai-roundup",
+    "person": "eric-topol",
+    "kind": "writing",
+    "url": "https://erictopol.substack.com/p/medical-ai-is-on-a-tear-part-two",
+    "title": "Medical A.I. is On a Tear, Part Two",
+    "via": "https://erictopol.substack.com/",
+    "date": "2023-07-14",
+    "brief": {
+      "lang": "vi",
+      "tag": "Nghiên cứu AI",
+      "short": "Topol điểm lại một loạt bài trên Science, gồm nghiên cứu ngẫu nhiên về hỗ trợ công việc viết bằng ChatGPT.",
+      "detail": "Một thí nghiệm về chất lượng bài viết có thể gợi ý cách đánh giá công cụ. Để kết luận về chăm sóc người bệnh, cần xem người tham gia và nhiệm vụ có phù hợp hay không.",
+      "basis": "text"
+    }
   }
 ]

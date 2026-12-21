@@ -94,5 +94,31 @@
         "application": "A team launching a product might need one video per quarter. A channel manager might need three a week. Group users by their stated goal and measure time from first export to second. Compare renewals too, since exporting another video during a trial tells you little about willingness to pay."
       }
     }
+  ],
+  "bezos-fridman": [
+    {
+      "time": 3606,
+      "title": "Cái giá của việc đổi ý",
+      "context": "Bezos phân biệt quyết định có thể thử rồi quay lại với quyết định mà việc quay lại quá khó, tốn thời gian hoặc quá đắt. Ông kể mình từng yêu cầu cấp dưới phân tích thêm khi hệ quả khó đảo ngược.",
+      "application": "Thử viết kịch bản khôi phục sau khi hủy một chương trình giao hàng. Nếu khách đã nhận xác nhận đơn, hãy tính cả phần nghĩa vụ với họ ngoài thời gian tắt tính năng.",
+      "en": {
+        "keywords": "one-way two-way doors reversible decisions rollback",
+        "title": "How expensive is it to change your mind?",
+        "context": "Bezos distinguishes choices that allow a quick return from decisions that would take substantial time or money to reverse. He describes asking for more analysis in the latter case.",
+        "application": "For a delivery offer, count what it would take to honor accepted orders as well as the time to turn off the feature."
+      }
+    },
+    {
+      "time": 3689,
+      "title": "Nhóm nào có quyền quyết định?",
+      "context": "Theo Bezos, nhiều lựa chọn có thể điều chỉnh nên giao cho một người hoặc nhóm nhỏ sát công việc. Những quyết định khó đảo ngược cần được đưa lên lãnh đạo cao hơn để thẩm định.",
+      "application": "Tách quyền thử giao diện mẫu khỏi quyền hứa hẹn ngày giao thật. Trước khi mở bán, xác định ai đủ thẩm quyền xử lý nếu hai bộ phận theo đuổi hai mục tiêu khác nhau.",
+      "en": {
+        "keywords": "delegation approval decision rights escalation",
+        "title": "Who should make the call?",
+        "context": "Bezos suggests delegating many reversible decisions to individuals or small teams and escalating hard-to-reverse ones to senior executives for closer scrutiny.",
+        "application": "Separate permission to test a prototype from authority to promise an actual delivery date. Name the person who can resolve a disagreement between teams."
+      }
+    }
   ]
 }

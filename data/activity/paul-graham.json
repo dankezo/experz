@@ -1,0 +1,30 @@
+[
+  {
+    "id": "graham-manual",
+    "person": "paul-graham",
+    "kind": "post",
+    "notes": {
+      "en": "What blocked the first customer after they agreed to try your product?",
+      "vi": "Sau khi đồng ý dùng thử, khách đầu tiên vướng ở đâu?",
+      "zh": "客户答应试用后，在哪一步卡住了？",
+      "ru": "Где застрял клиент после согласия попробовать продукт?",
+      "fr": "Où le client a-t-il bloqué après avoir accepté un essai ?",
+      "es": "¿Dónde se atascó el cliente tras aceptar la prueba?"
+    },
+    "resources": [
+      {
+        "label": "The Airbnbs",
+        "url": "https://www.ycombinator.com/blog/the-airbnbs"
+      },
+      {
+        "label": "How to Get Startup Ideas",
+        "url": "https://www.paulgraham.com/startupideas.html"
+      }
+    ],
+    "lesson": "onboard-users-manually",
+    "url": "https://www.paulgraham.com/ds.html",
+    "date": null,
+    "title": "Do Things that Don't Scale",
+    "locator": "July 2013 · Recruit (Stripe) and Consult (Viaweb)"
+  }
+]

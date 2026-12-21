@@ -127,10 +127,22 @@ test("shared publishers require the exact reviewed path and credited author", ()
     ["alexandr-wang", "https://scale.com/blog/point-cloud-segmentation"],
     ["elon-musk", "https://www.spacex.com/updates#xai-joins-spacex"],
     ["ryan-lopopolo", "https://openai.com/index/harness-engineering/"],
+    ["warren-buffett", "https://www.berkshirehathaway.com/letters/2007ltr.pdf"],
+    ["jeff-bezos", "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders"],
+    ["atul-gawande", "https://www.newyorker.com/magazine/2007/12/10/the-checklist"],
   ]) {
     assert.equal(byUrl.get(url)?.person, person, url);
     assert.ok(!matchesAuthor({ person, url: url + "-other" }), url);
     assert.ok(!matchesAuthor({ person: "bill-gates", url }), url);
+  }
+});
+
+test("joint research stays in Learn without a personal post byline", () => {
+  for (const person of ["dustin-moody", "atul-gawande", "eric-topol"]) {
+    const [paper] = read("activity/" + person);
+    assert.ok(paper.url);
+    assert.equal(byUrl.has(paper.url), false, paper.url);
+    assert.ok(!matchesAuthor(paper), paper.url);
   }
 });
 

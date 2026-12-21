@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "items": {
     "wang-agents": {
       "person": "alexandr-wang",
@@ -6719,6 +6719,1423 @@
       "video": "VdCLSj1Zw2g",
       "reason": "unconfirmed",
       "status": "find_transcript"
+    },
+    "schneier-mirage": {
+      "person": "bruce-schneier",
+      "video": "wQJC2MMB8nA",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ca",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "preskill-quics": {
+      "person": "john-preskill",
+      "video": "TlQABw_gCF4",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "preskill-q2b": {
+      "person": "john-preskill",
+      "video": "h4nUyF9cSaw",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "moody-ottawa": {
+      "person": "dustin-moody",
+      "video": "gF4eNfj5jgA",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "moody-preparedness": {
+      "person": "dustin-moody",
+      "video": "_q8wSWnAcKs",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "buffett-florida": {
+      "person": "warren-buffett",
+      "video": "7Z6x-Ov1smU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "buffett-columbia": {
+      "person": "warren-buffett",
+      "video": "RCU5crgxC_4",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "buffett-2025-agm": {
+      "person": "warren-buffett",
+      "video": "or0rgxnkOfE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "damodaran-mba": {
+      "person": "aswath-damodaran",
+      "video": "93d5tm9muJw",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "damodaran-tesla": {
+      "person": "aswath-damodaran",
+      "video": "f4skDr1Lqjc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "damodaran-risk-video": {
+      "person": "aswath-damodaran",
+      "video": "r06tnztEOys",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "bezos-princeton": {
+      "person": "jeff-bezos",
+      "video": "Duml1SHJqNE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "bezos-washington": {
+      "person": "jeff-bezos",
+      "video": "zN1PyNwjHpc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "bezos-fridman": {
+      "person": "jeff-bezos",
+      "video": "DcWqzZ3I2cY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "text_ready",
+      "text": {
+        "kind": "publisher",
+        "url": "https://lexfridman.com/jeff-bezos-transcript/",
+        "lang": "en",
+        "timing": "source",
+        "cues": 410
+      }
+    },
+    "godin-ted-ideas": {
+      "person": "seth-godin",
+      "video": "xBIVlM435Zg",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "et",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ckb",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "godin-ted-tribes": {
+      "person": "seth-godin",
+      "video": "uQGYr9bnktw",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "godin-reinvention": {
+      "person": "seth-godin",
+      "video": "2t1cy8YG0FM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "godin-505": {
+      "person": "seth-godin",
+      "video": "SbHDPJNYHek",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "dunford-traction": {
+      "person": "april-dunford",
+      "video": "ZLi5q7Ln1jE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "dunford-lenny-positioning": {
+      "person": "april-dunford",
+      "video": "hdjlCLb9Hl8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "dunford-lenny-sales": {
+      "person": "april-dunford",
+      "video": "-VqmFI9vY7w",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "graham-school": {
+      "person": "paul-graham",
+      "video": "q7K0vRUKXKc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "graham-before": {
+      "person": "paul-graham",
+      "video": "f4_14pZlJBs",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "written_only",
+      "text": {
+        "kind": "written",
+        "url": "https://www.paulgraham.com/before.html",
+        "lang": "en"
+      }
+    },
+    "graham-vivian": {
+      "person": "paul-graham",
+      "video": "5bxp78i96S8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "rosling-ted-data": {
+      "person": "hans-rosling",
+      "video": "hVimVzgtD6w",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "rosling-washing": {
+      "person": "hans-rosling",
+      "video": "BZoKfap4g4w",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "arq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hy",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "eu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ca",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "da",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "et",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "gl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "af",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ckb",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "my",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "no",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "rosling-bbc": {
+      "person": "hans-rosling",
+      "video": "jbkSRLYSojo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-419",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gawande-heal": {
+      "person": "atul-gawande",
+      "video": "L3QkaS249Bc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "da",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "no",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gawande-coach": {
+      "person": "atul-gawande",
+      "video": "oHDq1PcYkT4",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "topol-wireless": {
+      "person": "eric-topol",
+      "video": "pTZM9X3JfTk",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "topol-inversion": {
+      "person": "eric-topol",
+      "video": "y9nS1b7ifSE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
     }
   }
 }

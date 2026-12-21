@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dunford-alternatives",
+    "person": "april-dunford",
+    "kind": "post",
+    "notes": {
+      "en": "What would the buyer do tomorrow if your product disappeared?",
+      "vi": "Ngày mai khách sẽ làm gì nếu sản phẩm của bạn biến mất?",
+      "zh": "如果你的产品明天消失，买家会怎么办？",
+      "ru": "Как клиент будет работать завтра, если ваш продукт исчезнет?",
+      "fr": "Que ferait le client demain si votre produit disparaissait ?",
+      "es": "¿Qué haría el cliente mañana si tu producto desapareciera?"
+    },
+    "resources": [
+      {
+        "label": "A Quickstart Guide to Positioning",
+        "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning"
+      },
+      {
+        "label": "Sales Pitch",
+        "url": "https://aprildunford.substack.com/p/sales-pitch-book-available-today"
+      }
+    ],
+    "lesson": "identify-real-alternatives",
+    "url": "https://www.aprildunford.com/post/positioning-and-competition",
+    "date": "2020-12-28",
+    "title": "Positioning and Competition",
+    "locator": "Positioning Against Competitors vs. Competitive Alternatives · Not Every Competitor is an Alternative"
+  }
+]

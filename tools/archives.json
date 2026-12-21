@@ -160,5 +160,77 @@
     "url": "https://geohot.github.io/blog/",
     "kind": "writing",
     "pattern": "^/blog/.+/[0-9]{4}/"
+  },
+  {
+    "person": "bruce-schneier",
+    "url": "https://www.schneier.com/essays/",
+    "kind": "writing",
+    "pattern": "^/essays/archives/\\d{4}/"
+  },
+  {
+    "person": "john-preskill",
+    "url": "https://preskill.caltech.edu/",
+    "kind": "talk",
+    "pattern": "^/(talks|pubs|ph229)/"
+  },
+  {
+    "person": "dustin-moody",
+    "url": "https://www.nist.gov/people/dustin-moody",
+    "kind": "writing",
+    "pattern": "^/publications/[^/]+$"
+  },
+  {
+    "person": "warren-buffett",
+    "url": "https://www.berkshirehathaway.com/letters/letters.html",
+    "kind": "writing",
+    "pattern": "^/letters/\\d{4}[^/]*\\.(?:html|pdf)$"
+  },
+  {
+    "person": "aswath-damodaran",
+    "url": "https://aswathdamodaran.blogspot.com/",
+    "kind": "writing",
+    "pattern": "^/\\d{4}/\\d{2}/[^/]+\\.html"
+  },
+  {
+    "person": "jeff-bezos",
+    "url": "https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders",
+    "kind": "writing",
+    "pattern": "^/news/company-news/.+letter-to-shareholders"
+  },
+  {
+    "person": "seth-godin",
+    "url": "https://seths.blog/",
+    "kind": "writing",
+    "pattern": "^/\\d{4}/\\d{2}/"
+  },
+  {
+    "person": "april-dunford",
+    "url": "https://www.aprildunford.com/blog",
+    "kind": "writing",
+    "pattern": "^/post/.+"
+  },
+  {
+    "person": "paul-graham",
+    "url": "https://www.paulgraham.com/articles.html",
+    "kind": "writing",
+    "pattern": "^/[a-z0-9]+\\.html$"
+  },
+  {
+    "person": "hans-rosling",
+    "url": "https://www.gapminder.org/videos/",
+    "kind": "talk",
+    "pattern": "^/videos/.+"
+  },
+  {
+    "person": "atul-gawande",
+    "url": "https://www.newyorker.com/contributors/atul-gawande",
+    "kind": "writing",
+    "pattern": "^/(magazine|news|science|culture)/"
+  },
+  {
+    "person": "eric-topol",
+    "url": "https://erictopol.substack.com/archive",
+    "kind": "writing",
+    "pattern": "^/p/.+"
   }
 ]

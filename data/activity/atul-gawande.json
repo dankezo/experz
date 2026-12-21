@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gawande-checklists",
+    "person": "atul-gawande",
+    "kind": "post",
+    "notes": {
+      "en": "Read the eight-hospital study beside Ontario’s rollout. Identify the comparison behind each estimate.",
+      "vi": "Đặt kết quả ở tám bệnh viện cạnh đợt triển khai tại Ontario. Xác định từng con số đang so hai nhóm nào.",
+      "zh": "对照八家医院的研究和安大略省的推广，找出每个估计值比较的两组。",
+      "ru": "Сопоставьте исследование восьми больниц с внедрением в Онтарио. Какие группы сравнивались в каждом случае?",
+      "fr": "Comparer les huit hôpitaux au déploiement en Ontario. Quels groupes chaque estimation compare-t-elle ?",
+      "es": "Compara los ocho hospitales con el despliegue en Ontario. ¿Qué grupos se compararon en cada estudio?"
+    },
+    "resources": [
+      {
+        "label": "Urbach et al. · Ontario, 2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24620866/"
+      },
+      {
+        "label": "The New Yorker · The Checklist",
+        "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+      }
+    ],
+    "lesson": "check-before-after-evidence",
+    "title": "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19144931/",
+    "date": "2009-01-29",
+    "locator": "Haynes et al. · NEJM 360, 491–499 · abstract, Methods and Results"
+  }
+]

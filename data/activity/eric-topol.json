@@ -1,0 +1,30 @@
+[
+  {
+    "id": "topol-detection",
+    "person": "eric-topol",
+    "kind": "post",
+    "notes": {
+      "en": "Read the four-month randomized comparison and the separate one-year observational analysis in mSToPS.",
+      "vi": "Theo dõi cách mSToPS đổi nhóm so sánh giữa mốc bốn tháng và một năm.",
+      "zh": "辨别 mSToPS 的四个月随机比较和一年观察性分析。",
+      "ru": "Сравните рандомизированный анализ за четыре месяца и наблюдательный анализ за год в mSToPS.",
+      "fr": "Distinguer la comparaison randomisée à quatre mois de l’analyse observationnelle à un an dans mSToPS.",
+      "es": "Distingue la comparación aleatoria a cuatro meses del análisis observacional a un año en mSToPS."
+    },
+    "resources": [
+      {
+        "label": "mSToPS · Full study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583518/"
+      },
+      {
+        "label": "Eric Topol · TEDMED",
+        "url": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
+      }
+    ],
+    "lesson": "distinguish-detection-outcomes",
+    "title": "Effect of a Home-Based Wearable Continuous ECG Monitoring Patch on Detection of Undiagnosed Atrial Fibrillation: The mSToPS Randomized Clinical Trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29998336/",
+    "date": "2018-07-10",
+    "locator": "Steinhubl et al. · JAMA 320, 146–155 · Main Outcomes and Measures, Results"
+  }
+]

@@ -6,7 +6,7 @@
 
 **Search by problem. See how an expert approached it. Check the source.**
 
-Experz is an independent wiki of engineering talks, articles and working methods. People can jump to a moment in a talk. Agents can fetch the same evidence in a small, versioned file.
+Experz is an independent wiki of expert talks, articles and methods across technology, finance, business and health. People can jump to a moment in a talk. Agents can fetch the same evidence in a small, versioned file.
 
 [Explore the wiki](https://dankezo.github.io/experz/) · [▶ Watch the 32-second trailer](https://dankezo.github.io/experz/media/) · [Latest posts](https://dankezo.github.io/experz/#news) · [Agent entry point](https://dankezo.github.io/experz/llms.txt) · [Source coverage](research/video-backlog.md)
 
@@ -71,4 +71,4 @@ Daily scans queue public sources for review. To suggest someone, open the wiki a
 
 Profiles are independently compiled. Inclusion does not imply endorsement. Original works remain with their respective owners.
 
-[Pipeline](tools/README.md) · [Transcript review](tools/TRANSCRIPTS.md) · [Dot workflow](DOT.md) · [Request API](worker/README.md) · [Research](RESEARCH.md) · [Artwork](ART.md)
+[Pipeline](tools/README.md) · [Transcript review](tools/TRANSCRIPTS.md) · [Dot workflow](DOT.md) · [Request API](worker/README.md) · [Research](RESEARCH.md) · [New fields and sources](research/fields.md) · [Artwork](ART.md)

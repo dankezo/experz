@@ -1,0 +1,30 @@
+[
+  {
+    "id": "schneier-perception",
+    "person": "bruce-schneier",
+    "kind": "post",
+    "notes": {
+      "en": "A reassuring warning can still leave the same number of errors. Measure both effects.",
+      "vi": "Cảnh báo khiến người dùng yên tâm hơn. Liệu họ có gửi nhầm ít hơn?",
+      "zh": "提示能让人安心，但错误是否减少了？",
+      "ru": "Предупреждение успокаивает. Стало ли меньше ошибок?",
+      "fr": "Une alerte rassure. Réduit-elle les erreurs ?",
+      "es": "Un aviso tranquiliza. ¿También reduce los errores?"
+    },
+    "resources": [
+      {
+        "label": "Beyond Fear",
+        "url": "https://www.schneier.com/books/beyond-fear/"
+      },
+      {
+        "label": "The security mirage",
+        "url": "https://www.ted.com/talks/bruce_schneier_the_security_mirage"
+      }
+    ],
+    "lesson": "measure-security-outcomes",
+    "url": "https://www.schneier.com/essays/archives/2008/04/the_difference_betwe.html",
+    "title": "The Difference Between Feeling and Reality in Security",
+    "date": "2008-04-03",
+    "locator": "Home alarm example and the comparison of rare events before and after a change"
+  }
+]

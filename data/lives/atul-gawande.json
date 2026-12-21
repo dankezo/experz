@@ -1,0 +1,133 @@
+{
+  "person": "atul-gawande",
+  "intro": [
+    "Atul Gawande viết về điều xảy ra giữa một quyết định đúng trên giấy và công việc của cả đội trong bệnh viện. Ông vừa kể lại trường hợp cụ thể trên The New Yorker vừa tham gia các nghiên cứu theo dõi kết quả ở nhiều cơ sở. Đó là hai góc nhìn bổ sung cho nhau khi muốn biết một thay đổi có ích đến đâu."
+  ],
+  "early": {
+    "born": "1965-11-05",
+    "place": "Brooklyn, New York, Hoa Kỳ",
+    "text": "Sinh ở Brooklyn và lớn lên tại Athens, Ohio, trong gia đình có cả cha và mẹ làm bác sĩ, Gawande đi một vòng qua khoa học, chính sách và y khoa. Ông tốt nghiệp Stanford năm 1987 và nhận bằng thạc sĩ tại Oxford năm 1989. Năm 1992, trước khi nhận bằng bác sĩ, ông từng làm cố vấn y tế cho chiến dịch tranh cử của Bill Clinton.",
+    "sources": [
+      {
+        "label": "Ohio University",
+        "url": "https://www.ohio.edu/sites/default/files/sites/trustees/files/2010%20June%20Minutes.pdf#page=17"
+      },
+      {
+        "label": "MacArthur Foundation",
+        "url": "https://www.macfound.org/fellows/class-of-2006/atul-gawande"
+      },
+      {
+        "label": "Atul Gawande",
+        "url": "https://atulgawande.com/about/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Atul_Gawande"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "1995–2006",
+      "title": "Từ phòng mổ đến trang sách",
+      "story": "Sau thời gian đào tạo y khoa và y tế công cộng, ông viết về những quyết định khó trong nghề. Cuốn sách đầu tay theo sát trải nghiệm của một người học phẫu thuật."
+    },
+    {
+      "from": 3,
+      "period": "2007–2014",
+      "title": "Đặt câu hỏi ở cấp độ cả đội",
+      "story": "Câu chuyện về bảng kiểm trong chăm sóc tích cực đặt ra một vấn đề rộng hơn. Làm sao biết việc thay đổi phối hợp trong nhóm có đi cùng với thay đổi kết quả mà người bệnh nhận được?"
+    },
+    {
+      "from": 7,
+      "period": "2018–2025",
+      "title": "Quản lý các tổ chức y tế",
+      "story": "Gawande từng điều hành một liên doanh chăm sóc sức khỏe của ba tập đoàn rồi phụ trách sức khỏe toàn cầu tại cơ quan phát triển quốc tế của Hoa Kỳ."
+    }
+  ],
+  "events": [
+    {
+      "date": "1995",
+      "track": "study",
+      "title": "Tốt nghiệp Harvard Medical School",
+      "detail": "Sau Stanford và Oxford, ông nhận bằng bác sĩ tại Harvard.",
+      "impact": "Đào tạo lâm sàng cung cấp chất liệu cho những bài viết về quá trình học nghề phẫu thuật.",
+      "label": "MacArthur Foundation",
+      "url": "https://www.macfound.org/fellows/class-of-2006/atul-gawande"
+    },
+    {
+      "date": "1999",
+      "track": "study",
+      "title": "Học thêm y tế công cộng",
+      "detail": "Ông nhận bằng MPH tại Harvard School of Public Health.",
+      "impact": "Góc nhìn quần thể bổ sung cho việc xem xét từng trường hợp riêng lẻ.",
+      "label": "MacArthur Foundation",
+      "url": "https://www.macfound.org/fellows/class-of-2006/atul-gawande"
+    },
+    {
+      "date": "2002",
+      "track": "career",
+      "title": "Xuất bản Complications",
+      "detail": "Ông kể về những lựa chọn khó khăn và sai sót có thể xảy ra trong quá trình học nghề.",
+      "impact": "Độc giả ngoài ngành có thể theo dõi cách bác sĩ đối diện với điều chưa chắc chắn.",
+      "label": "MacArthur Foundation",
+      "url": "https://www.macfound.org/fellows/class-of-2006/atul-gawande"
+    },
+    {
+      "date": "12/2007",
+      "track": "career",
+      "title": "Viết về bảng kiểm của Peter Pronovost",
+      "detail": "Bài The Checklist trên The New Yorker theo chân một dự án chăm sóc tích cực.",
+      "impact": "Câu chuyện làm rõ vai trò của người có quyền lên tiếng khi một bước bị bỏ sót.",
+      "label": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+    },
+    {
+      "date": "01/2009",
+      "track": "tech",
+      "title": "Đồng tác giả nghiên cứu tại tám bệnh viện",
+      "detail": "Nhóm của Alex Haynes công bố kết quả trước và sau khi triển khai bảng kiểm an toàn phẫu thuật.",
+      "impact": "Người đọc có thể lần từ tỷ lệ được công bố về mẫu số, bối cảnh và thiết kế nghiên cứu.",
+      "label": "NEJM · PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19144931/",
+      "related": "gawande-checklists"
+    },
+    {
+      "date": "03/2012",
+      "track": "career",
+      "title": "Bàn về phối hợp tại TED",
+      "detail": "Trong How do we heal medicine?, ông trình bày khó khăn khi nhiều người cùng tham gia chăm sóc.",
+      "impact": "Ví dụ về các đội phối hợp giúp người nghe nhận diện khâu bàn giao dễ thất lạc thông tin.",
+      "label": "TED",
+      "url": "https://www.ted.com/talks/atul_gawande_how_do_we_heal_medicine"
+    },
+    {
+      "date": "2014",
+      "track": "career",
+      "title": "Xuất bản Being Mortal",
+      "detail": "Cuốn sách chuyển trọng tâm sang tuổi già và những điều người bệnh coi trọng vào cuối đời.",
+      "impact": "Chất lượng chăm sóc còn phụ thuộc vào việc hiểu mục tiêu của người nhận chăm sóc.",
+      "label": "Atul Gawande",
+      "url": "https://atulgawande.com/about/"
+    },
+    {
+      "date": "2018–2020",
+      "track": "career",
+      "title": "Điều hành Haven",
+      "detail": "Ông làm CEO liên doanh của Amazon, Berkshire Hathaway và JPMorgan Chase.",
+      "impact": "Công việc mở rộng sang cách các tổ chức sử dụng lao động tham gia hệ thống y tế.",
+      "label": "Atul Gawande",
+      "url": "https://atulgawande.com/about/"
+    },
+    {
+      "date": "01/2022–01/2025",
+      "track": "career",
+      "title": "Phụ trách sức khỏe toàn cầu tại USAID",
+      "detail": "Ông giữ chức Assistant Administrator for Global Health.",
+      "impact": "Đây là giai đoạn ông đảm nhiệm quản lý chương trình sức khỏe ở quy mô quốc tế.",
+      "label": "Atul Gawande",
+      "url": "https://atulgawande.com/about/"
+    }
+  ]
+}

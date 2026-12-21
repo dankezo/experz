@@ -1,0 +1,110 @@
+{
+  "person": "john-preskill",
+  "intro": [
+    "John Preskill đi từ vật lý hạt và vũ trụ học sang thông tin lượng tử. Tại Caltech, ông vừa xây dựng chương trình nghiên cứu vừa công bố bài giảng để người học theo được các giả định đằng sau một tuyên bố về máy tính lượng tử."
+  ],
+  "early": {
+    "text": "Preskill tốt nghiệp vật lý tại Princeton năm 1975 và hoàn thành tiến sĩ tại Harvard năm 1980 dưới sự hướng dẫn của Steven Weinberg. Ông ở lại Harvard làm nghiên cứu và giảng dạy trước khi sang Caltech.",
+    "sources": [
+      {
+        "label": "Caltech",
+        "url": "https://preskill.caltech.edu/bio.html"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "from": 0,
+      "period": "1975–1983",
+      "title": "Từ Princeton đến Caltech",
+      "story": "Các câu hỏi về hạt cơ bản, hấp dẫn và vũ trụ sơ khai định hình giai đoạn đầu của ông."
+    },
+    {
+      "from": 3,
+      "period": "1997–2011",
+      "title": "Xây một cộng đồng nghiên cứu",
+      "story": "Giáo trình mở và viện chuyên ngành nối nhóm sinh viên với các nhà nghiên cứu vật lý và khoa học máy tính."
+    },
+    {
+      "from": 6,
+      "period": "2018–2025",
+      "title": "Đánh giá máy tính còn nhiễu",
+      "story": "Ông đề xuất cách gọi cho giai đoạn thiết bị đã có nhiều qubit nhưng còn chịu giới hạn về độ dài phép tính."
+    }
+  ],
+  "events": [
+    {
+      "date": "1975",
+      "track": "study",
+      "title": "Tốt nghiệp Princeton",
+      "detail": "Ông nhận bằng A.B. vật lý.",
+      "impact": "Tiếp tục đào tạo về vật lý lý thuyết tại Harvard.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "1980",
+      "track": "study",
+      "title": "Hoàn thành tiến sĩ tại Harvard",
+      "detail": "Cố vấn của ông là Steven Weinberg.",
+      "impact": "Ông tiếp tục nghiên cứu ở Harvard Society of Fellows.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "1983",
+      "track": "career",
+      "title": "Gia nhập Caltech",
+      "detail": "Preskill tới Caltech sau thời gian giảng dạy ở Harvard.",
+      "impact": "Đây là nơi ông dần chuyển sang khoa học thông tin lượng tử.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "1997",
+      "track": "study",
+      "title": "Đưa bài giảng lên mạng",
+      "detail": "Ghi chú môn tính toán lượng tử được mở cho độc giả ngoài lớp học.",
+      "impact": "Sinh viên có thể đối chiếu định nghĩa và bài tập qua nhiều khóa.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "2000",
+      "track": "career",
+      "title": "Sáng lập IQI",
+      "detail": "Caltech có viện chuyên nghiên cứu thông tin lượng tử.",
+      "impact": "Các bài toán lý thuyết có đầu mối nghiên cứu riêng.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "2011",
+      "track": "career",
+      "title": "IQI trở thành một phần của IQIM",
+      "detail": "Viện mở rộng sang nghiên cứu vật chất và thông tin.",
+      "impact": "Liên kết các câu hỏi tính toán với hệ vật lý.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    },
+    {
+      "date": "06/08/2018",
+      "track": "tech",
+      "title": "Công bố bài viết về NISQ",
+      "detail": "Bài báo giải thích vai trò của nhiễu và khả năng kết nối giữa các qubit.",
+      "impact": "Người đọc có khung đối chiếu các tuyên bố về quy mô thiết bị.",
+      "label": "Quantum",
+      "url": "https://quantum-journal.org/papers/q-2018-08-06-79/",
+      "related": "preskill-depth"
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "title": "Được Quantum World Congress vinh danh",
+      "detail": "Ông nhận giải Academic Pioneer in Quantum.",
+      "impact": "Giải ghi nhận đóng góp học thuật xuyên suốt thời kỳ đầu của ngành.",
+      "label": "Caltech",
+      "url": "https://preskill.caltech.edu/bio.html"
+    }
+  ]
+}

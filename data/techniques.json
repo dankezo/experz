@@ -3313,5 +3313,1097 @@
         "exercise": "A y C tardan 8 ms cada una. C espera a A. ¿Pueden dos GPU acabar en 10 ms?"
       }
     }
+  },
+  {
+    "id": "measure-security-outcomes",
+    "person": "bruce-schneier",
+    "level": 1,
+    "topic": "Cybersecurity",
+    "tools": [
+      {
+        "label": "Beyond Fear",
+        "url": "https://www.schneier.com/books/beyond-fear/"
+      },
+      {
+        "label": "The security mirage",
+        "url": "https://www.ted.com/talks/bruce_schneier_the_security_mirage"
+      }
+    ],
+    "source": {
+      "url": "https://www.schneier.com/essays/archives/2008/04/the_difference_betwe.html",
+      "title": "The Difference Between Feeling and Reality in Security",
+      "date": "2008-04-03",
+      "locator": "Home alarm example and the comparison of rare events before and after a change",
+      "lang": "en"
+    },
+    "text": {
+      "en": {
+        "title": "Test whether a safeguard helps",
+        "summary": "A reassuring warning can still leave the same number of errors. Measure both effects.",
+        "steps": [
+          "Name the harm the safeguard should reduce.",
+          "Compare errors per opportunity in similar groups.",
+          "Measure reassurance and friction separately."
+        ],
+        "limit": "Zero rare incidents can be inconclusive.",
+        "exercise": "Which is safer, 3 mistakes in 300 attempts or 4 in 800?"
+      },
+      "vi": {
+        "title": "Đo tác dụng của biện pháp bảo vệ",
+        "summary": "Cảnh báo khiến người dùng yên tâm hơn. Liệu họ có gửi nhầm ít hơn?",
+        "steps": [
+          "Xác định thiệt hại muốn giảm.",
+          "So số lỗi trên mỗi lượt ở hai nhóm tương đồng.",
+          "Đo riêng sự an tâm và thời gian phát sinh."
+        ],
+        "limit": "Không thấy sự cố hiếm chưa đủ để kết luận.",
+        "exercise": "3 lỗi trong 300 lượt hay 4 lỗi trong 800 lượt có tỷ lệ thấp hơn?"
+      },
+      "zh": {
+        "title": "衡量防护措施的效果",
+        "summary": "提示能让人安心，但错误是否减少了？",
+        "steps": [
+          "确定要减少的损害。",
+          "在相似群体中比较每次操作的错误率。",
+          "另测安心程度和时间成本。"
+        ],
+        "limit": "罕见事件没有发生，仍难下结论。",
+        "exercise": "300 次错 3 次和 800 次错 4 次，哪组错误率低？"
+      },
+      "ru": {
+        "title": "Проверить пользу меры защиты",
+        "summary": "Предупреждение успокаивает. Стало ли меньше ошибок?",
+        "steps": [
+          "Назовите возможный ущерб.",
+          "Сравните доли ошибок в сопоставимых группах.",
+          "Отдельно измерьте спокойствие и затраты времени."
+        ],
+        "limit": "Отсутствие редких событий мало о чём говорит.",
+        "exercise": "Где доля ошибок ниже, 3 из 300 или 4 из 800?"
+      },
+      "fr": {
+        "title": "Évaluer une mesure de protection",
+        "summary": "Une alerte rassure. Réduit-elle les erreurs ?",
+        "steps": [
+          "Définir le préjudice à éviter.",
+          "Comparer les taux d’erreur de groupes semblables.",
+          "Mesurer séparément la confiance et le temps perdu."
+        ],
+        "limit": "L’absence d’incident rare ne suffit pas.",
+        "exercise": "Quel taux est inférieur, 3 sur 300 ou 4 sur 800 ?"
+      },
+      "es": {
+        "title": "Medir el efecto de una protección",
+        "summary": "Un aviso tranquiliza. ¿También reduce los errores?",
+        "steps": [
+          "Definir el daño que se quiere evitar.",
+          "Comparar tasas de error en grupos similares.",
+          "Medir aparte la confianza y el tiempo adicional."
+        ],
+        "limit": "La ausencia de sucesos raros aporta poca información.",
+        "exercise": "¿Qué tasa es menor, 3 de 300 o 4 de 800?"
+      }
+    }
+  },
+  {
+    "id": "compare-quantum-workloads",
+    "person": "john-preskill",
+    "level": 2,
+    "topic": "Quantum Computing",
+    "tools": [
+      {
+        "label": "Caltech lecture notes",
+        "url": "https://preskill.caltech.edu/ph229/"
+      },
+      {
+        "label": "Quantum Science Explained",
+        "url": "https://scienceexchange.caltech.edu/topics/quantum-science-explained"
+      }
+    ],
+    "source": {
+      "url": "https://quantum-journal.org/papers/q-2018-08-06-79/",
+      "title": "Quantum Computing in the NISQ era and beyond",
+      "date": "2018-08-06",
+      "locator": "Abstract and discussion of connectivity, measurement errors and circuit depth (footnote 2)",
+      "lang": "en"
+    },
+    "text": {
+      "en": {
+        "title": "Compare quantum devices on a fixed task",
+        "summary": "A qubit count hides how many steps a device must complete to run a circuit.",
+        "steps": [
+          "Fix the task and the acceptable error.",
+          "Compare circuit depth after mapping to each device.",
+          "Report useful outcomes and total runtime."
+        ],
+        "limit": "Depth alone cannot predict accuracy.",
+        "exercise": "Which other measurement would you request for a 20-layer circuit?"
+      },
+      "vi": {
+        "title": "So máy lượng tử trên cùng một tác vụ",
+        "summary": "Số qubit không cho biết mạch phải đi qua bao nhiêu bước trên từng máy.",
+        "steps": [
+          "Cố định bài toán và sai số chấp nhận được.",
+          "So độ sâu sau khi ánh xạ mạch lên từng thiết bị.",
+          "Báo kết quả đạt yêu cầu và tổng thời gian."
+        ],
+        "limit": "Độ sâu riêng lẻ không dự đoán được độ chính xác.",
+        "exercise": "Với mạch 20 lớp, bạn cần hỏi thêm số đo nào?"
+      },
+      "zh": {
+        "title": "在同一任务上比较量子设备",
+        "summary": "量子比特数无法显示运行电路所需的步骤。",
+        "steps": [
+          "固定任务和容许误差。",
+          "比较映射到各设备后的电路深度。",
+          "记录达标结果和总用时。"
+        ],
+        "limit": "仅凭深度无法预测准确度。",
+        "exercise": "对一个 20 层的电路，还要看什么指标？"
+      },
+      "ru": {
+        "title": "Сравнить квантовые устройства на одной задаче",
+        "summary": "Число кубитов не показывает, сколько шагов потребует схема.",
+        "steps": [
+          "Задайте задачу и допустимую ошибку.",
+          "Сравните глубину после привязки к устройствам.",
+          "Укажите пригодные результаты и общее время."
+        ],
+        "limit": "Одной глубины мало для оценки точности.",
+        "exercise": "Что ещё измерить для схемы из 20 слоёв?"
+      },
+      "fr": {
+        "title": "Comparer des machines quantiques sur une tâche",
+        "summary": "Le nombre de qubits ne révèle pas le nombre d’étapes du circuit.",
+        "steps": [
+          "Fixer la tâche et la tolérance.",
+          "Comparer la profondeur après adaptation à chaque machine.",
+          "Rapporter les résultats utilisables et la durée totale."
+        ],
+        "limit": "La profondeur seule ne prédit pas la précision.",
+        "exercise": "Quelle autre mesure demander pour un circuit de 20 couches ?"
+      },
+      "es": {
+        "title": "Comparar equipos cuánticos con una tarea fija",
+        "summary": "El número de cúbits oculta los pasos necesarios para ejecutar el circuito.",
+        "steps": [
+          "Fijar la tarea y el error admisible.",
+          "Comparar la profundidad tras adaptar el circuito a cada equipo.",
+          "Registrar resultados útiles y tiempo total."
+        ],
+        "limit": "La profundidad por sí sola no predice la precisión.",
+        "exercise": "¿Qué otro dato pedirías para un circuito de 20 capas?"
+      }
+    }
+  },
+  {
+    "id": "separate-migration-evidence",
+    "person": "dustin-moody",
+    "level": 2,
+    "topic": "Cryptography",
+    "tools": [
+      {
+        "label": "NIST announcement",
+        "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+      },
+      {
+        "label": "NCCoE migration project",
+        "url": "https://www.nccoe.nist.gov/projects/migration-post-quantum-cryptography"
+      }
+    ],
+    "source": {
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+      "title": "Transition to Post-Quantum Cryptography Standards",
+      "date": "2026-10-27",
+      "locator": "NIST IR 8547 final · §§ 3, 4.1.1 Digital Signatures, 4.1.2 Key Establishment",
+      "lang": "en"
+    },
+    "text": {
+      "en": {
+        "title": "Read a post-quantum migration claim",
+        "summary": "A vendor supports a new connection mode. Does that cover signed updates too?",
+        "steps": [
+          "Separate key establishment from signature verification.",
+          "List product versions, dependencies and owners for each.",
+          "Request interoperability evidence for each workflow."
+        ],
+        "limit": "Published support does not establish deployed coverage.",
+        "exercise": "What is still unknown after a successful connection test?"
+      },
+      "vi": {
+        "title": "Đọc cam kết chuyển đổi mật mã hậu lượng tử",
+        "summary": "Nhà cung cấp hỗ trợ kết nối mới. Điều đó nói gì về chữ ký của bản cập nhật?",
+        "steps": [
+          "Tách thiết lập khóa và xác minh chữ ký.",
+          "Ghi phiên bản, phụ thuộc và người phụ trách cho từng việc.",
+          "Yêu cầu bằng chứng tương thích cho từng quy trình."
+        ],
+        "limit": "Có tính năng chưa chứng minh đã triển khai đầy đủ.",
+        "exercise": "Sau lần thử kết nối thành công, còn thiếu bằng chứng gì?"
+      },
+      "zh": {
+        "title": "核对后量子迁移声明",
+        "summary": "支持新连接模式是否也涵盖更新签名？",
+        "steps": [
+          "区分密钥建立和签名验证。",
+          "分列版本、依赖和负责人。",
+          "分别索取互操作测试结果。"
+        ],
+        "limit": "支持功能不代表已全面部署。",
+        "exercise": "连接测试成功后还缺哪些证据？"
+      },
+      "ru": {
+        "title": "Проверить заявление о постквантовом переходе",
+        "summary": "Новый режим соединения поддерживается. А подпись обновлений?",
+        "steps": [
+          "Разделите установление ключей и проверку подписи.",
+          "Для каждого укажите версии, зависимости и ответственных.",
+          "Запросите результаты проверок совместимости."
+        ],
+        "limit": "Поддержка функции не подтверждает её внедрение.",
+        "exercise": "Чего не доказывает успешное соединение?"
+      },
+      "fr": {
+        "title": "Lire une annonce de migration post-quantique",
+        "summary": "Le nouveau mode de connexion couvre-t-il aussi les mises à jour signées ?",
+        "steps": [
+          "Séparer établissement de clés et vérification des signatures.",
+          "Lister versions, dépendances et responsables.",
+          "Demander des tests d’interopérabilité pour chaque usage."
+        ],
+        "limit": "La disponibilité ne prouve pas le déploiement.",
+        "exercise": "Que reste-t-il à vérifier après un test de connexion ?"
+      },
+      "es": {
+        "title": "Examinar una migración poscuántica",
+        "summary": "¿El nuevo modo de conexión cubre las actualizaciones firmadas?",
+        "steps": [
+          "Separar el establecimiento de claves y la verificación de firmas.",
+          "Anotar versiones, dependencias y responsables.",
+          "Pedir pruebas de interoperabilidad para cada flujo."
+        ],
+        "limit": "La compatibilidad anunciada no demuestra el despliegue.",
+        "exercise": "¿Qué falta tras una prueba de conexión exitosa?"
+      }
+    }
+  },
+  {
+    "id": "separate-reinvestment",
+    "person": "warren-buffett",
+    "level": 2,
+    "topic": "Finance",
+    "source": {
+      "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+      "title": "Berkshire Hathaway · 2007 Letter to Shareholders",
+      "date": "2008-02-29",
+      "locator": "PDF p. 6 · See’s Candy · 1972 vs 2007",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Berkshire · annual letters",
+        "url": "https://www.berkshirehathaway.com/letters/letters.html"
+      },
+      {
+        "label": "2007 annual report release",
+        "url": "https://www.berkshirehathaway.com/news/feb2708.pdf"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Separate reinvestment from purchase price",
+        "summary": "How much extra capital did See’s need as its annual sales grew from $30m to $383m?",
+        "steps": [
+          "Record the acquisition price separately.",
+          "Compare operating capital at both dates.",
+          "Check how inventory and customer credit changed."
+        ],
+        "limit": "Net capital growth does not measure total capital spending.",
+        "exercise": "See’s cost $25m. Operating capital rose from $8m to $40m. What was the increase?"
+      },
+      "vi": {
+        "title": "Tách vốn tái đầu tư khỏi giá mua",
+        "summary": "Doanh thu năm của See’s tăng từ 30 lên 383 triệu USD. Hãng cần thêm bao nhiêu vốn?",
+        "steps": [
+          "Ghi riêng giá mua doanh nghiệp.",
+          "So vốn vận hành ở hai thời điểm.",
+          "Xem hàng tồn kho và số tiền khách còn nợ thay đổi ra sao."
+        ],
+        "limit": "Mức tăng vốn ròng chưa cho biết tổng chi mua sắm tài sản.",
+        "exercise": "Giá mua là 25 triệu USD. Vốn vận hành từ 8 lên 40 triệu. Phần tăng thêm là bao nhiêu?"
+      },
+      "zh": {
+        "title": "区分再投资与收购价",
+        "summary": "喜诗糖果的年销售额从3000万美元增至3.83亿美元，需要增加多少资本？",
+        "steps": [
+          "单独记下收购价。",
+          "对比两个时点的经营资本。",
+          "核对存货和应收账款的变化。"
+        ],
+        "limit": "资本净增量无法反映全部资本支出。",
+        "exercise": "收购价为2500万美元。经营资本从800万增至4000万，增量是多少？"
+      },
+      "fr": {
+        "title": "Distinguer réinvestissement et prix d’achat",
+        "summary": "Les ventes annuelles de See’s passent de 30 à 383 millions de dollars. Combien de capital supplémentaire faut-il ?",
+        "steps": [
+          "Isoler le prix d’acquisition.",
+          "Comparer les capitaux nécessaires à l’activité aux deux dates.",
+          "Examiner les stocks et les créances clients."
+        ],
+        "limit": "La hausse nette du capital ne mesure pas les dépenses totales d’investissement.",
+        "exercise": "Le prix était de 25 millions. Le capital passe de 8 à 40 millions. De combien augmente-t-il ?"
+      },
+      "es": {
+        "title": "Separar la reinversión del precio de compra",
+        "summary": "Las ventas anuales de See’s subieron de 30 a 383 millones de dólares. ¿Cuánto capital adicional hizo falta?",
+        "steps": [
+          "Anota por separado el precio de compra.",
+          "Compara el capital necesario para operar en ambas fechas.",
+          "Revisa los inventarios y las cuentas por cobrar."
+        ],
+        "limit": "El aumento neto de capital no mide el gasto total en activos.",
+        "exercise": "La compra costó 25 millones. El capital pasó de 8 a 40 millones. ¿Cuánto aumentó?"
+      },
+      "ru": {
+        "title": "Разделить цену покупки и реинвестиции",
+        "summary": "Годовые продажи See’s выросли с 30 до 383 млн долларов. Сколько добавочного капитала понадобилось?",
+        "steps": [
+          "Запишите отдельно цену покупки.",
+          "Сравните капитал для ведения бизнеса на две даты.",
+          "Проверьте запасы и задолженность клиентов."
+        ],
+        "limit": "Чистый прирост капитала не показывает все затраты на активы.",
+        "exercise": "Цена покупки составила 25 млн. Капитал вырос с 8 до 40 млн. Каков прирост?"
+      }
+    }
+  },
+  {
+    "id": "match-cash-flows",
+    "person": "aswath-damodaran",
+    "level": 2,
+    "topic": "Finance",
+    "source": {
+      "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html",
+      "title": "Data Update 5 for 2026: Risk and Hurdle Rates",
+      "date": "2026-02-05",
+      "locator": "Paragraph beginning “As to the question of which of these hurdle rates”",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "NYU · Approaches to Valuation",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html"
+      },
+      {
+        "label": "Damodaran Online",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home1.htm"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Match cash flows and discount rates",
+        "summary": "Whose return are you measuring when a project clears one hurdle but misses another?",
+        "steps": [
+          "Identify whether the cash flow is before debt payments or for shareholders.",
+          "Match equity cash flows to the cost of equity.",
+          "Match firm cash flows to the weighted average cost of capital (WACC)."
+        ],
+        "limit": "A consistent rate still needs to reflect project risk.",
+        "exercise": "An equity return is 11%, equity costs 13% and WACC is 9%. Which comparison applies?"
+      },
+      "vi": {
+        "title": "Ghép dòng tiền với tỷ lệ chiết khấu",
+        "summary": "Một dự án vượt ngưỡng này nhưng trượt ngưỡng kia. Bạn đang đo lợi suất của ai?",
+        "steps": [
+          "Xác định dòng tiền trước trả nợ hay phần còn lại cho cổ đông.",
+          "Ghép dòng tiền cổ đông với chi phí vốn chủ sở hữu.",
+          "Ghép dòng tiền toàn doanh nghiệp với chi phí vốn bình quân gia quyền (WACC)."
+        ],
+        "limit": "Ngưỡng đúng loại vẫn cần phản ánh rủi ro dự án.",
+        "exercise": "Lợi suất vốn chủ là 11%, chi phí vốn chủ 13%, WACC 9%. Chọn ngưỡng nào?"
+      },
+      "zh": {
+        "title": "匹配现金流和折现率",
+        "summary": "同一项目超过一个门槛却低于另一个，你在衡量谁的回报？",
+        "steps": [
+          "判断是偿债前的现金流还是股东所得。",
+          "股权现金流对应股权资本成本。",
+          "企业现金流对应加权平均资本成本（WACC）。"
+        ],
+        "limit": "折现率还应反映项目风险。",
+        "exercise": "股权回报率11%，股权成本13%，WACC为9%。应该与哪个比？"
+      },
+      "fr": {
+        "title": "Associer flux et taux d’actualisation",
+        "summary": "Un projet franchit un seuil mais manque l’autre. De qui mesure-t-on le rendement ?",
+        "steps": [
+          "Identifier le flux avant remboursement ou la part des actionnaires.",
+          "Associer le flux des actionnaires au coût des fonds propres.",
+          "Associer le flux de l’entreprise au coût moyen pondéré du capital (WACC)."
+        ],
+        "limit": "Le taux doit aussi refléter le risque du projet.",
+        "exercise": "Rendement des fonds propres de 11 %, coût de 13 %, WACC de 9 %. Quel seuil retenir ?"
+      },
+      "es": {
+        "title": "Emparejar flujos y tasas de descuento",
+        "summary": "Un proyecto supera un umbral pero no otro. ¿De quién mides el rendimiento?",
+        "steps": [
+          "Identifica el flujo previo al pago de deuda o el residual para accionistas.",
+          "Usa el coste de los fondos propios para el flujo de los accionistas.",
+          "Usa el coste medio ponderado de capital (WACC) para el flujo de la empresa."
+        ],
+        "limit": "La tasa debe reflejar también el riesgo del proyecto.",
+        "exercise": "Rentabilidad del capital propio del 11 %, coste del 13 % y WACC del 9 %. ¿Qué umbral corresponde?"
+      },
+      "ru": {
+        "title": "Согласовать денежный поток и ставку дисконтирования",
+        "summary": "Проект проходит один порог, но не другой. Чью доходность вы считаете?",
+        "steps": [
+          "Различите поток до выплат кредиторам и остаток для акционеров.",
+          "Для потока акционерам возьмите стоимость собственного капитала.",
+          "Для потока фирмы возьмите средневзвешенную стоимость капитала (WACC)."
+        ],
+        "limit": "Ставка должна также отражать риск проекта.",
+        "exercise": "Доходность собственного капитала 11 %, его стоимость 13 %, WACC 9 %. С чем сравнить?"
+      }
+    }
+  },
+  {
+    "id": "test-reversibility",
+    "person": "jeff-bezos",
+    "level": 1,
+    "topic": "Business",
+    "source": {
+      "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+      "title": "2016 Letter to Shareholders",
+      "date": "2017-04-17",
+      "locator": "High-Velocity Decision Making · first and fourth observations",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Lex Fridman · transcript 01:00:06",
+        "url": "https://lexfridman.com/jeff-bezos-transcript/"
+      },
+      {
+        "label": "Princeton · We Are What We Choose",
+        "url": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Test whether a decision is reversible",
+        "summary": "You can switch a feature off in five minutes. Which commitments survive the rollback?",
+        "steps": [
+          "List what changes for customers.",
+          "Describe the cost and time to reverse each consequence.",
+          "Delegate reversible trials and escalate commitments that are hard to undo."
+        ],
+        "limit": "Fast rollback of software cannot undo a promise to a customer.",
+        "exercise": "A delivery badge vanishes. Who handles orders already accepted?"
+      },
+      "vi": {
+        "title": "Kiểm tra khả năng đảo ngược quyết định",
+        "summary": "Tắt tính năng chỉ mất năm phút. Những cam kết nào vẫn còn sau đó?",
+        "steps": [
+          "Liệt kê thay đổi đối với khách hàng.",
+          "Ghi thời gian và chi phí để đảo ngược từng hệ quả.",
+          "Giao thử nghiệm dễ đảo ngược cho nhóm và chuyển cam kết khó rút lại lên cấp có thẩm quyền."
+        ],
+        "limit": "Khôi phục phần mềm chưa xóa được lời hứa với khách.",
+        "exercise": "Nhãn giao nhanh đã biến mất. Ai xử lý các đơn vừa nhận?"
+      },
+      "zh": {
+        "title": "检验决策能否撤回",
+        "summary": "五分钟就能关闭功能，哪些承诺依然有效？",
+        "steps": [
+          "列出客户受到的影响。",
+          "估算消除每个影响所需的时间和成本。",
+          "把可逆的试验交给团队，将难以撤回的承诺提交上级。"
+        ],
+        "limit": "回滚软件不能撤销对客户的承诺。",
+        "exercise": "快速配送标记撤下后，已接订单由谁负责？"
+      },
+      "fr": {
+        "title": "Tester la réversibilité d’une décision",
+        "summary": "La fonction se désactive en cinq minutes. Quels engagements restent à tenir ?",
+        "steps": [
+          "Lister les changements vécus par les clients.",
+          "Chiffrer le coût et le délai pour annuler chaque effet.",
+          "Déléguer les essais réversibles et soumettre les engagements durables à la direction."
+        ],
+        "limit": "Rétablir le logiciel ne supprime pas une promesse au client.",
+        "exercise": "Le badge de livraison rapide disparaît. Qui traite les commandes déjà acceptées ?"
+      },
+      "es": {
+        "title": "Comprobar si una decisión es reversible",
+        "summary": "Desactivas la función en cinco minutos. ¿Qué compromisos siguen vigentes?",
+        "steps": [
+          "Enumera los cambios que afectan al cliente.",
+          "Calcula el coste y el tiempo de revertir cada efecto.",
+          "Delega los ensayos reversibles y eleva los compromisos difíciles de deshacer."
+        ],
+        "limit": "Restaurar el programa no anula una promesa al cliente.",
+        "exercise": "Desaparece la etiqueta de entrega rápida. ¿Quién atiende los pedidos aceptados?"
+      },
+      "ru": {
+        "title": "Проверить обратимость решения",
+        "summary": "Функцию можно отключить за пять минут. Какие обязательства останутся?",
+        "steps": [
+          "Перечислите изменения для клиентов.",
+          "Оцените стоимость и сроки устранения каждого последствия.",
+          "Делегируйте обратимые эксперименты, а долгосрочные обязательства согласуйте с руководством."
+        ],
+        "limit": "Откат программы не отменяет обещаний клиенту.",
+        "exercise": "Значок быстрой доставки исчез. Кто займётся уже принятыми заказами?"
+      }
+    }
+  },
+  {
+    "id": "choose-a-viable-audience",
+    "person": "seth-godin",
+    "level": 1,
+    "topic": "Marketing",
+    "source": {
+      "url": "https://seths.blog/2022/05/the-smallest-viable-audience/",
+      "date": "2022-05-22",
+      "title": "The smallest viable audience",
+      "locator": "The 14-seat restaurant and the closing paragraphs on choosing customers",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "The Strategy Questions",
+        "url": "https://seths.blog/2024/10/the-strategy-questions/"
+      },
+      {
+        "label": "Permission Marketing",
+        "url": "https://seths.blog/2008/01/permission-mark/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Choose a small audience that can sustain the work",
+        "summary": "Who would miss a 14-seat restaurant if it closed?",
+        "steps": [
+          "Describe one group and the occasion that brings them back.",
+          "State what you can do especially well for them.",
+          "Check repeat visits and referrals against the cost of serving that group."
+        ],
+        "limit": "A loyal group may still be too small to cover costs.",
+        "exercise": "How many seats cover a 600-unit cost at 50 per seat after variable costs?"
+      },
+      "vi": {
+        "title": "Chọn nhóm khách đủ nuôi dự án",
+        "summary": "Nhà hàng 14 chỗ đóng cửa thì ai sẽ nhớ nó?",
+        "steps": [
+          "Chọn một nhóm và hoàn cảnh khiến họ quay lại.",
+          "Nêu việc bạn có thể làm đặc biệt tốt cho họ.",
+          "Đối chiếu lượng khách quay lại và giới thiệu với chi phí phục vụ."
+        ],
+        "limit": "Khách trung thành vẫn có thể quá ít để bù chi phí.",
+        "exercise": "Chi phí cố định 600, mỗi chỗ góp 50 sau chi phí biến đổi. Cần bán bao nhiêu chỗ?"
+      },
+      "zh": {
+        "title": "找到足以支撑业务的小群体",
+        "summary": "一家只有14个座位的餐厅关门，谁会怀念它？",
+        "steps": [
+          "选定一群人，说明他们什么时候会再来。",
+          "明确你能为他们做好的事。",
+          "将复购和转介绍带来的收入与服务成本对照。"
+        ],
+        "limit": "忠实客户可能仍不足以覆盖成本。",
+        "exercise": "固定成本600，每个座位扣除可变成本后贡献50，需售出几个座位？"
+      },
+      "ru": {
+        "title": "Найти аудиторию, способную поддержать проект",
+        "summary": "Кому будет не хватать закрывшегося ресторана на 14 мест?",
+        "steps": [
+          "Выберите группу и повод для повторного визита.",
+          "Опишите, что вы делаете для неё особенно хорошо.",
+          "Сопоставьте выручку от повторных визитов и рекомендаций с затратами."
+        ],
+        "limit": "Даже лояльных клиентов может быть мало.",
+        "exercise": "Постоянные расходы равны 600. Каждое место даёт 50 после переменных затрат. Сколько мест нужно продать?"
+      },
+      "fr": {
+        "title": "Choisir un petit public qui fait vivre le projet",
+        "summary": "À qui manquerait un restaurant de 14 places s’il fermait ?",
+        "steps": [
+          "Décrivez un groupe et une occasion de revenir.",
+          "Précisez ce que vous faites particulièrement bien pour lui.",
+          "Comparez les recettes des retours et recommandations aux coûts du service."
+        ],
+        "limit": "Un public fidèle peut rester trop restreint.",
+        "exercise": "Avec 600 de frais fixes et 50 par place après coûts variables, combien de places vendre ?"
+      },
+      "es": {
+        "title": "Elegir un público pequeño que sostenga el proyecto",
+        "summary": "¿Quién echaría de menos un restaurante de 14 plazas si cerrara?",
+        "steps": [
+          "Elige un grupo y una ocasión para volver.",
+          "Define qué puedes hacer especialmente bien para ese grupo.",
+          "Compara los ingresos de visitas repetidas y recomendaciones con los costes."
+        ],
+        "limit": "Incluso un público fiel podría ser insuficiente.",
+        "exercise": "Con 600 de gastos fijos y 50 por plaza tras los costes variables, ¿cuántas plazas necesitas?"
+      }
+    }
+  },
+  {
+    "id": "identify-real-alternatives",
+    "person": "april-dunford",
+    "level": 1,
+    "topic": "Marketing",
+    "source": {
+      "url": "https://www.aprildunford.com/post/positioning-and-competition",
+      "date": "2020-12-28",
+      "title": "Positioning and Competition",
+      "locator": "Positioning Against Competitors vs. Competitive Alternatives · Not Every Competitor is an Alternative",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "A Quickstart Guide to Positioning",
+        "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning"
+      },
+      {
+        "label": "Sales Pitch",
+        "url": "https://aprildunford.substack.com/p/sales-pitch-book-available-today"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Identify the alternatives buyers actually consider",
+        "summary": "What would the buyer do tomorrow if your product disappeared?",
+        "steps": [
+          "Reconstruct how the last buyer handled the task before the demo.",
+          "Keep that workflow and the options the buyer seriously considered.",
+          "Show one improvement that would justify switching from each option."
+        ],
+        "limit": "An alternative absent from one deal may matter in another segment.",
+        "exercise": "A team renewed its spreadsheet template after a demo. What comparison would you show next?"
+      },
+      "vi": {
+        "title": "Tìm phương án khách thật sự cân nhắc",
+        "summary": "Ngày mai khách sẽ làm gì nếu sản phẩm của bạn biến mất?",
+        "steps": [
+          "Dựng lại cách người mua gần nhất làm việc trước buổi giới thiệu.",
+          "Giữ lại quy trình đó và những lựa chọn họ đã cân nhắc nghiêm túc.",
+          "Với mỗi lựa chọn, chỉ ra một cải thiện đáng công chuyển đổi."
+        ],
+        "limit": "Phương án vắng mặt trong thương vụ này có thể quan trọng với nhóm khách khác.",
+        "exercise": "Khách vừa gia hạn mẫu bảng tính sau buổi demo. Lần tới bạn sẽ so sánh điều gì?"
+      },
+      "zh": {
+        "title": "识别买家真正考虑的替代方案",
+        "summary": "如果你的产品明天消失，买家会怎么办？",
+        "steps": [
+          "还原上一位买家看演示前的工作流程。",
+          "保留原流程和买家认真考虑过的选择。",
+          "为每种选择展示一个值得切换的改进。"
+        ],
+        "limit": "在另一个客户群体中，备选方案可能不同。",
+        "exercise": "演示后买家续订了表格模板，下次你会比较什么？"
+      },
+      "ru": {
+        "title": "Выявить реальные варианты покупателя",
+        "summary": "Как клиент будет работать завтра, если ваш продукт исчезнет?",
+        "steps": [
+          "Восстановите его процесс до демонстрации.",
+          "Оставьте этот процесс и варианты, которые он всерьёз рассматривал.",
+          "Для каждого покажите одно улучшение, ради которого стоит перейти."
+        ],
+        "limit": "У другого сегмента список может отличаться.",
+        "exercise": "После показа клиент продлил подписку на шаблон таблицы. Что вы сравните в следующий раз?"
+      },
+      "fr": {
+        "title": "Cerner les vraies options du client",
+        "summary": "Que ferait le client demain si votre produit disparaissait ?",
+        "steps": [
+          "Reconstituez sa façon de travailler avant la démonstration.",
+          "Gardez cette méthode et les options sérieusement envisagées.",
+          "Montrez pour chacune un gain qui justifie de changer."
+        ],
+        "limit": "Les solutions envisagées peuvent varier selon le segment.",
+        "exercise": "Le client a renouvelé son abonnement à un modèle de tableur. Que comparerez-vous la prochaine fois ?"
+      },
+      "es": {
+        "title": "Identifica las alternativas reales del comprador",
+        "summary": "¿Qué haría el cliente mañana si tu producto desapareciera?",
+        "steps": [
+          "Reconstruye cómo trabajaba antes de la demostración.",
+          "Conserva ese método y las opciones que evaluó en serio.",
+          "Para cada opción, muestra una mejora que justifique el cambio."
+        ],
+        "limit": "Otro segmento puede considerar alternativas distintas.",
+        "exercise": "Tras la demo, el cliente renovó su plantilla de cálculo. ¿Qué compararías la próxima vez?"
+      }
+    }
+  },
+  {
+    "id": "onboard-users-manually",
+    "person": "paul-graham",
+    "level": 1,
+    "topic": "Business",
+    "source": {
+      "url": "https://www.paulgraham.com/ds.html",
+      "date": null,
+      "title": "Do Things that Don't Scale",
+      "locator": "July 2013 · Recruit (Stripe) and Consult (Viaweb)",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "The Airbnbs",
+        "url": "https://www.ycombinator.com/blog/the-airbnbs"
+      },
+      {
+        "label": "How to Get Startup Ideas",
+        "url": "https://www.paulgraham.com/startupideas.html"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Help the first user finish a real task",
+        "summary": "What blocked the first customer after they agreed to try your product?",
+        "steps": [
+          "With permission, help one customer complete a real task.",
+          "Write down every step that still needs your intervention.",
+          "Change the product and observe the next customer trying it unaided."
+        ],
+        "limit": "Paid custom work can turn a product team into a consultancy.",
+        "exercise": "Which step did you complete on behalf of the last customer?"
+      },
+      "vi": {
+        "title": "Cùng khách đầu tiên làm xong một việc thật",
+        "summary": "Sau khi đồng ý dùng thử, khách đầu tiên vướng ở đâu?",
+        "steps": [
+          "Xin phép cùng một khách hoàn thành công việc họ cần.",
+          "Ghi từng bước còn cần bạn can thiệp.",
+          "Sửa sản phẩm rồi quan sát người tiếp theo tự làm."
+        ],
+        "limit": "Công việc đặt riêng có trả phí dễ biến nhóm sản phẩm thành đội tư vấn.",
+        "exercise": "Lần gần nhất bạn đã làm hộ khách bước nào?"
+      },
+      "zh": {
+        "title": "陪首位用户做完一项真实任务",
+        "summary": "客户答应试用后，在哪一步卡住了？",
+        "steps": [
+          "征得同意后，帮助一位客户完成实际工作。",
+          "记录仍需你介入的每一步。",
+          "改进产品后，观察下一位客户独自尝试。"
+        ],
+        "limit": "收费定制可能让产品团队变成咨询公司。",
+        "exercise": "上次你替客户完成了哪一步？"
+      },
+      "ru": {
+        "title": "Помочь первому клиенту выполнить реальную задачу",
+        "summary": "Где застрял клиент после согласия попробовать продукт?",
+        "steps": [
+          "С согласия клиента помогите ему завершить задачу.",
+          "Запишите каждый шаг, потребовавший вашей помощи.",
+          "Измените продукт и дайте следующему клиенту попробовать самому."
+        ],
+        "limit": "Платные доработки под заказ могут превратить команду в консультантов.",
+        "exercise": "Какой шаг вы в последний раз сделали за клиента?"
+      },
+      "fr": {
+        "title": "Aider le premier client à réaliser une tâche réelle",
+        "summary": "Où le client a-t-il bloqué après avoir accepté un essai ?",
+        "steps": [
+          "Avec son accord, aidez-le à terminer une tâche réelle.",
+          "Notez chaque étape où vous avez dû intervenir.",
+          "Modifiez le produit et observez le client suivant essayer seul."
+        ],
+        "limit": "Les prestations sur mesure payantes risquent de transformer l’équipe en cabinet de conseil.",
+        "exercise": "Quelle étape avez-vous faite à la place du dernier client ?"
+      },
+      "es": {
+        "title": "Ayuda al primer cliente a completar una tarea real",
+        "summary": "¿Dónde se atascó el cliente tras aceptar la prueba?",
+        "steps": [
+          "Con su permiso, ayúdalo a terminar una tarea real.",
+          "Anota cada paso en el que tuviste que intervenir.",
+          "Modifica el producto y observa cómo lo intenta el siguiente cliente sin ayuda."
+        ],
+        "limit": "Los encargos a medida pueden convertir al equipo en una consultora.",
+        "exercise": "¿Qué paso hiciste en lugar del último cliente?"
+      }
+    }
+  },
+  {
+    "id": "compare-income-distributions",
+    "person": "hans-rosling",
+    "topic": "Public Health",
+    "level": 1,
+    "source": {
+      "title": "The best stats you've ever seen",
+      "url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen?view=transcript",
+      "date": null,
+      "locator": "TED2006 · world distribution of income of people · China in 1970",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Gapminder · Income Mountains",
+        "url": "https://www.gapminder.org/fw/income-mountains/"
+      },
+      {
+        "label": "Gapminder · World Health Chart",
+        "url": "https://www.gapminder.org/fw/world-health-chart/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Look beyond average income",
+        "summary": "Can two places with the same mean have different living standards?",
+        "steps": [
+          "Fix the year, income unit and population.",
+          "Plot people in equal income bands for both places.",
+          "Compare the shares below one stated threshold."
+        ],
+        "limit": "A national mean cannot establish an individual’s circumstances.",
+        "exercise": "Compare [2,2,2,34] and [10,10,10,10]. What share earns less than 5?"
+      },
+      "vi": {
+        "title": "Đọc phân bố phía sau thu nhập bình quân",
+        "summary": "Hai nơi có cùng mức bình quân thì đời sống có giống nhau?",
+        "steps": [
+          "Chốt năm, đơn vị thu nhập và dân số xét đến.",
+          "Chia người ở cả hai nơi theo cùng các khoảng thu nhập.",
+          "So tỷ lệ người dưới một ngưỡng đã nêu."
+        ],
+        "limit": "Số bình quân quốc gia không xác định được hoàn cảnh từng người.",
+        "exercise": "So [2,2,2,34] với [10,10,10,10]. Bao nhiêu phần trăm có thu nhập dưới 5?"
+      },
+      "zh": {
+        "title": "看清平均收入背后的分布",
+        "summary": "两个地方的平均收入相等，生活水平会一样吗？",
+        "steps": [
+          "确定年份、收入单位和统计人群。",
+          "用相同的收入区间统计两地人数。",
+          "比较低于同一门槛的人口比例。"
+        ],
+        "limit": "全国均值无法说明每个人的处境。",
+        "exercise": "比较 [2,2,2,34] 和 [10,10,10,10]。各有多少人收入低于 5？"
+      },
+      "ru": {
+        "title": "Изучите распределение доходов",
+        "summary": "Одинаков ли уровень жизни при равных средних доходах?",
+        "steps": [
+          "Задайте год, единицу дохода и состав населения.",
+          "Разбейте доходы в обоих местах на одинаковые интервалы.",
+          "Сравните доли людей с доходом ниже выбранного порога."
+        ],
+        "limit": "Среднее по стране не определяет положение человека.",
+        "exercise": "Сравните [2,2,2,34] и [10,10,10,10]. Какая доля получает меньше 5?"
+      },
+      "fr": {
+        "title": "Lire la distribution des revenus",
+        "summary": "Deux régions au même revenu moyen ont-elles le même niveau de vie ?",
+        "steps": [
+          "Fixer l’année, l’unité de revenu et la population.",
+          "Compter les personnes par tranches identiques de revenu.",
+          "Comparer les proportions sous un seuil commun."
+        ],
+        "limit": "La moyenne nationale ne décrit pas la situation de chacun.",
+        "exercise": "Comparer [2,2,2,34] et [10,10,10,10]. Quelle part gagne moins de 5 ?"
+      },
+      "es": {
+        "title": "Examinar la distribución del ingreso",
+        "summary": "¿Dos regiones con el mismo ingreso medio tienen el mismo nivel de vida?",
+        "steps": [
+          "Fija el año, la unidad de ingreso y la población.",
+          "Agrupa a las personas en los mismos intervalos de ingreso.",
+          "Compara las proporciones por debajo de un umbral común."
+        ],
+        "limit": "La media nacional no determina la situación de una persona.",
+        "exercise": "Compara [2,2,2,34] y [10,10,10,10]. ¿Qué proporción gana menos de 5?"
+      }
+    }
+  },
+  {
+    "id": "check-before-after-evidence",
+    "person": "atul-gawande",
+    "topic": "Medicine",
+    "level": 2,
+    "source": {
+      "title": "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19144931/",
+      "date": "2009-01-29",
+      "locator": "Haynes et al. · NEJM 360, 491–499 · abstract, Methods and Results",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Urbach et al. · Ontario, 2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24620866/"
+      },
+      {
+        "label": "The New Yorker · The Checklist",
+        "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Read a before-and-after study",
+        "summary": "What else may have changed when a checklist arrived?",
+        "steps": [
+          "Record the sites, dates and denominators for each period.",
+          "Subtract the two rates in percentage points.",
+          "Check for a concurrent comparison group and other changes."
+        ],
+        "limit": "A time trend alone cannot identify a cause.",
+        "exercise": "A rate falls from 1.5% to 0.8%. What is the absolute change?"
+      },
+      "vi": {
+        "title": "Đọc nghiên cứu trước và sau triển khai",
+        "summary": "Điều gì khác có thể đã thay đổi khi bảng kiểm được đưa vào dùng?",
+        "steps": [
+          "Ghi cơ sở, thời gian và mẫu số từng giai đoạn.",
+          "Trừ hai tỷ lệ để tính thay đổi theo điểm phần trăm.",
+          "Tìm nhóm so sánh cùng thời kỳ và những thay đổi đi kèm."
+        ],
+        "limit": "Riêng diễn biến theo thời gian chưa xác định được nguyên nhân.",
+        "exercise": "Tỷ lệ giảm từ 1,5% xuống 0,8%. Mức giảm tuyệt đối là bao nhiêu?"
+      },
+      "zh": {
+        "title": "读懂实施前后研究",
+        "summary": "引入核对表时，还有什么可能发生了变化？",
+        "steps": [
+          "记录每个时段的机构、日期和分母。",
+          "将两个比率相减，算出相差几个百分点。",
+          "查找同期对照组和其他变化。"
+        ],
+        "limit": "仅凭时间趋势无法确定原因。",
+        "exercise": "比率从 1.5% 降到 0.8%，绝对降幅是多少？"
+      },
+      "ru": {
+        "title": "Как читать исследования «до и после»",
+        "summary": "Что ещё могло измениться при внедрении чек-листа?",
+        "steps": [
+          "Запишите учреждения, даты и знаменатели для обоих периодов.",
+          "Вычтите показатели и выразите разницу в процентных пунктах.",
+          "Ищите одновременную группу сравнения и сопутствующие изменения."
+        ],
+        "limit": "Одна лишь динамика не определяет причину.",
+        "exercise": "Показатель снизился с 1,5% до 0,8%. Каково абсолютное снижение?"
+      },
+      "fr": {
+        "title": "Lire une étude avant-après",
+        "summary": "Qu’est-ce qui a pu changer lors de l’adoption de la liste de contrôle ?",
+        "steps": [
+          "Relever sites, dates et dénominateurs de chaque période.",
+          "Soustraire les taux en points de pourcentage.",
+          "Chercher un groupe témoin contemporain et les autres changements."
+        ],
+        "limit": "La tendance temporelle seule ne permet pas d’identifier la cause.",
+        "exercise": "Le taux passe de 1,5 % à 0,8 %. Quelle est la baisse absolue ?"
+      },
+      "es": {
+        "title": "Leer un estudio de antes y después",
+        "summary": "¿Qué más pudo cambiar al adoptar la lista de verificación?",
+        "steps": [
+          "Anota los centros, fechas y denominadores de cada periodo.",
+          "Resta las tasas en puntos porcentuales.",
+          "Busca un grupo de comparación simultáneo y otros cambios."
+        ],
+        "limit": "La tendencia temporal por sí sola no identifica la causa.",
+        "exercise": "La tasa baja del 1,5 % al 0,8 %. ¿Cuál es el descenso absoluto?"
+      }
+    }
+  },
+  {
+    "id": "distinguish-detection-outcomes",
+    "person": "eric-topol",
+    "topic": "Medicine",
+    "level": 2,
+    "source": {
+      "title": "Effect of a Home-Based Wearable Continuous ECG Monitoring Patch on Detection of Undiagnosed Atrial Fibrillation: The mSToPS Randomized Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29998336/",
+      "date": "2018-07-10",
+      "locator": "Steinhubl et al. · JAMA 320, 146–155 · Main Outcomes and Measures, Results",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "mSToPS · Full study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583518/"
+      },
+      {
+        "label": "Eric Topol · TEDMED",
+        "url": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Separate detection from clinical benefit",
+        "summary": "What did the trial actually count when monitoring began earlier?",
+        "steps": [
+          "Name the endpoint and the time window.",
+          "Check which groups were randomly assigned at that time.",
+          "Calculate the absolute difference for that endpoint alone."
+        ],
+        "limit": "More recorded diagnoses alone cannot show that fewer strokes occurred.",
+        "exercise": "What does 3.9% versus 0.9% tell us about detection after four months?"
+      },
+      "vi": {
+        "title": "Phân biệt phát hiện thêm với lợi ích sức khỏe",
+        "summary": "Thử nghiệm thực sự đếm điều gì khi bắt đầu theo dõi sớm hơn?",
+        "steps": [
+          "Ghi rõ chỉ tiêu và khoảng thời gian.",
+          "Kiểm tra hai nhóm được chia ngẫu nhiên ở phép so sánh nào.",
+          "Tính chênh lệch tuyệt đối cho đúng chỉ tiêu đó."
+        ],
+        "limit": "Số chẩn đoán tăng chưa cho biết số ca đột quỵ có giảm hay không.",
+        "exercise": "Tỷ lệ 3,9% và 0,9% sau bốn tháng cho biết gì về phát hiện ca bệnh?"
+      },
+      "zh": {
+        "title": "区分检出率与健康获益",
+        "summary": "提前监测的试验究竟统计了什么？",
+        "steps": [
+          "明确终点与时间范围。",
+          "查明哪两组通过随机分配进行比较。",
+          "仅计算该终点的绝对差值。"
+        ],
+        "limit": "诊断增多本身无法说明卒中是否减少。",
+        "exercise": "四个月时 3.9% 与 0.9% 的差异说明了怎样的检出情况？"
+      },
+      "ru": {
+        "title": "Отличайте выявление от клинической пользы",
+        "summary": "Что измеряли при более раннем начале наблюдения?",
+        "steps": [
+          "Назовите показатель и срок.",
+          "Проверьте, какие группы сформированы случайным образом.",
+          "Вычислите абсолютную разницу только для этого показателя."
+        ],
+        "limit": "Рост числа диагнозов сам по себе не говорит о снижении числа инсультов.",
+        "exercise": "Что говорят 3,9% и 0,9% через четыре месяца о выявлении?"
+      },
+      "fr": {
+        "title": "Distinguer détection et bénéfice clinique",
+        "summary": "Que mesurait l’essai en avançant la surveillance ?",
+        "steps": [
+          "Préciser le critère et la période.",
+          "Repérer les groupes constitués par tirage au sort.",
+          "Calculer la différence absolue pour ce seul critère."
+        ],
+        "limit": "Davantage de diagnostics ne prouve pas une baisse des AVC.",
+        "exercise": "Que disent 3,9 % et 0,9 % sur la détection à quatre mois ?"
+      },
+      "es": {
+        "title": "Distinguir detección y beneficio clínico",
+        "summary": "¿Qué midió el ensayo al adelantar el seguimiento?",
+        "steps": [
+          "Identifica el resultado y el plazo.",
+          "Comprueba qué grupos se asignaron al azar.",
+          "Calcula la diferencia absoluta solo para ese resultado."
+        ],
+        "limit": "Más diagnósticos por sí solos no demuestran que hubiera menos ictus.",
+        "exercise": "¿Qué revelan el 3,9 % y el 0,9 % sobre la detección a cuatro meses?"
+      }
+    }
   }
 ]

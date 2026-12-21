@@ -1,0 +1,105 @@
+{
+  "person": "april-dunford",
+  "intro": [
+    "April Dunford nghiên cứu cách người mua hiểu một sản phẩm mới. Cùng một cơ sở dữ liệu có thể là lựa chọn tồi khi dùng trên máy để bàn và là thứ khó thay thế với đội bán hàng làm việc ngoài văn phòng. Kinh nghiệm này trở thành điểm khởi đầu cho cách bà dạy định vị."
+  ],
+  "early": {
+    "text": "Sau khi học kỹ thuật, Dunford vào một công ty khởi nghiệp ở vị trí tiếp thị sản phẩm. Bà được giao gọi cho khách trước khi nhóm ngừng bán một cơ sở dữ liệu. Nhóm khách ít ỏi vẫn dùng sản phẩm hóa ra có chung một khó khăn mà cách giới thiệu ban đầu bỏ sót. Bà kể lại trải nghiệm trong bài hướng dẫn năm 2021.",
+    "sources": [
+      {
+        "label": "April Dunford · Quickstart",
+        "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning"
+      },
+      {
+        "label": "Business of Software",
+        "url": "https://businessofsoftware.org/talks/positioning-for-growth-april-dunford/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "Trước 2019",
+      "title": "Tìm ra giá trị từ cách khách dùng sản phẩm",
+      "story": "Dunford làm việc ở các công ty phần mềm bán cho doanh nghiệp. Khi qua những cuộc mua lại, bà có cơ hội quan sát cả cách nhóm khởi nghiệp mô tả sản phẩm lẫn cách tập đoàn tổ chức bán hàng.",
+      "from": 0
+    },
+    {
+      "period": "2019–2021",
+      "title": "Viết thành phương pháp có thể thảo luận trong nhóm",
+      "story": "Khi đưa phương pháp lên sân khấu và vào sách, bà bắt đầu từ cách khách đang làm việc. Những sản phẩm na ná nhau trên mạng chưa chắc đã là đối thủ trong lần mua cụ thể.",
+      "from": 2
+    },
+    {
+      "period": "2023–2026",
+      "title": "Từ định vị đến cuộc gặp người mua",
+      "story": "Sau khi nhóm thống nhất lý do khách nên đổi, vấn đề kế tiếp là tổ chức một cuộc trò chuyện bán hàng để người mua tự cân nhắc sự đánh đổi.",
+      "from": 5
+    }
+  ],
+  "events": [
+    {
+      "date": "Đầu sự nghiệp",
+      "track": "career",
+      "title": "Gọi cho người đã mua cơ sở dữ liệu",
+      "detail": "Bà kể đã tiếp xúc với 100 khách hàng. Trong khi đa số hầu như quên sản phẩm, sáu người đã thay đổi cách làm việc nhờ nó.",
+      "impact": "Điểm chung của nhóm nhỏ gợi ra một thị trường cho cơ sở dữ liệu nhúng dùng trên thiết bị di động.",
+      "label": "April Dunford",
+      "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning"
+    },
+    {
+      "date": "Trước khi tư vấn",
+      "track": "career",
+      "title": "Điều hành nhóm sản phẩm, bán hàng và marketing",
+      "detail": "Theo tiểu sử tự thuật, bà từng lãnh đạo đội ngũ tại bảy công ty công nghệ B2B, trong đó có DataMirror và Janna Systems. Bà cũng từng phụ trách các nhóm ở IBM và Sybase.",
+      "impact": "Bà ghi nhận 16 lần ra mắt sản phẩm trong quá trình xây dựng cách làm của mình.",
+      "label": "April Dunford",
+      "url": "https://www.aprildunford.com/about"
+    },
+    {
+      "date": "05/2019",
+      "track": "tech",
+      "title": "Phát hành Obviously Awesome",
+      "detail": "Cuốn sách đầu tay hướng dẫn cả nhóm cùng định vị một sản phẩm.",
+      "impact": "Các bộ phận có thể thảo luận chung một tập giả định về người mua.",
+      "label": "April Dunford",
+      "url": "https://www.aprildunford.com/post/my-positioning-book-obviously-awesome-launches-today"
+    },
+    {
+      "date": "2019",
+      "track": "career",
+      "title": "Trình bày tại Traction ở Vancouver",
+      "detail": "Bà bàn về bối cảnh cần thiết để người mua hiểu một sản phẩm mới.",
+      "impact": "Cách gọi tên sản phẩm ảnh hưởng đến những tính năng và mức giá người mua kỳ vọng.",
+      "label": "Traction",
+      "url": "https://www.youtube.com/watch?v=ZLi5q7Ln1jE"
+    },
+    {
+      "date": "12/2020",
+      "track": "tech",
+      "title": "Tách đối thủ cùng loại khỏi phương án thực tế",
+      "detail": "Bài Positioning and Competition xem cả bảng tính và công việc thủ công là những lựa chọn cần khảo sát.",
+      "impact": "Nhóm bán hàng có thể thử lại thông điệp trên những thương vụ kết thúc mà khách chưa mua gì.",
+      "label": "April Dunford",
+      "url": "https://www.aprildunford.com/post/positioning-and-competition",
+      "related": "dunford-alternatives"
+    },
+    {
+      "date": "10/2023",
+      "track": "tech",
+      "title": "Ra mắt Sales Pitch",
+      "detail": "Cuốn sách thứ hai đưa cách định vị vào trình tự một buổi giới thiệu giải pháp.",
+      "impact": "Người mua có thể thảo luận về lựa chọn trước khi đi sâu từng tính năng.",
+      "label": "April Dunford",
+      "url": "https://aprildunford.substack.com/p/sales-pitch-book-available-today"
+    },
+    {
+      "date": "02/2026",
+      "track": "tech",
+      "title": "Giới thiệu bản thứ hai của Obviously Awesome",
+      "detail": "Bà công bố thêm phần chuẩn bị trước buổi làm việc và chương riêng về giá trị.",
+      "impact": "Đội ngũ ở công ty lớn có thêm hướng dẫn cho bối cảnh của mình.",
+      "label": "April Dunford",
+      "url": "https://aprildunford.substack.com/p/new-book-available-early-announcement"
+    }
+  ]
+}

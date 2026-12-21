@@ -1,0 +1,118 @@
+{
+  "person": "jeff-bezos",
+  "intro": [
+    "Jeff Bezos bắt đầu Amazon bằng việc bán sách qua mạng. Khi danh mục hàng hóa, đội ngũ và số người bán cùng tăng lên, câu hỏi ông đặt ra trong thư cổ đông chuyển dần từ nên đầu tư vào đâu sang làm sao để người ở gần khách hàng vẫn tự quyết được.",
+    "Lời kể của Bezos về quyết định rời công việc ở New York có thể đọc trong bài phát biểu tại Princeton. Các thư cổ đông cho thấy cách ông lý giải quyết định ở quy mô công ty. Hai nguồn có đối tượng nghe và mục đích khác nhau."
+  ],
+  "early": {
+    "place": "Albuquerque, New Mexico, Hoa Kỳ",
+    "text": "Jeffrey Preston Bezos lớn lên ở Houston và Miami. Trong bài phát biểu tại Princeton năm 2010, ông kể về những mùa hè ở trang trại của ông bà tại Texas, nơi ông từng giúp sửa cối xay gió. Một lần khoe tài tính nhẩm đã khiến bà khóc. Ông lấy ký ức đó để giải thích khác biệt giữa khả năng sẵn có và lựa chọn cách dùng nó.",
+    "sources": [
+      {
+        "label": "Princeton University",
+        "url": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      }
+    ],
+    "born": "1964-01-12"
+  },
+  "phases": [
+    {
+      "period": "1986–1994",
+      "title": "Rời tài chính để bán sách qua mạng",
+      "story": "Sau một số công việc ở Phố Wall, Bezos nhìn thấy tốc độ mở rộng của web. Bài toán cá nhân là có nên bỏ một công việc tốt để thử mở hiệu sách trên mạng.",
+      "from": 0
+    },
+    {
+      "period": "1997–2010",
+      "title": "Những khoản đầu tư dài hạn",
+      "story": "Sau khi Amazon lên sàn, Bezos phải giải thích cho cổ đông vì sao công ty dành nguồn lực cho tăng trưởng. Ông cũng lập doanh nghiệp riêng trong lĩnh vực hàng không vũ trụ.",
+      "from": 2
+    },
+    {
+      "period": "2017–2023",
+      "title": "Phân quyền khi công ty lớn lên",
+      "story": "Trong thư gửi cổ đông và phỏng vấn sau khi rời ghế điều hành, ông mô tả loại quyết định nào đội nhỏ nên tự xử lý và khi nào lãnh đạo cần dành thêm thời gian thẩm định.",
+      "from": 5
+    }
+  ],
+  "events": [
+    {
+      "date": "1986",
+      "track": "study",
+      "title": "Tốt nghiệp Princeton",
+      "detail": "Bezos học kỹ thuật điện và khoa học máy tính.",
+      "impact": "Ông bắt đầu làm việc ở giao điểm giữa công nghệ và các dịch vụ tài chính.",
+      "label": "Princeton University",
+      "url": "https://www.youtube.com/watch?v=Duml1SHJqNE"
+    },
+    {
+      "date": "1994",
+      "track": "career",
+      "title": "Thành lập Amazon",
+      "detail": "Ông rời công việc tại New York để theo đuổi ý tưởng bán sách trên web.",
+      "impact": "Cửa hàng có thể giới thiệu lượng đầu sách lớn hơn số sách chứa được trên kệ của một cửa hàng địa phương.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+      "date": "1997",
+      "track": "career",
+      "title": "Amazon trở thành công ty đại chúng",
+      "detail": "Trong thư cuối cùng trên cương vị CEO, Bezos nhắc lại mốc hơn 1,5 triệu tài khoản khách hàng năm 1997.",
+      "impact": "Dữ liệu ban đầu cho người đọc mốc so sánh khi ông tổng kết hai thập kỷ sau đó.",
+      "label": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders"
+    },
+    {
+      "date": "2000",
+      "track": "career",
+      "title": "Thành lập Blue Origin",
+      "detail": "Bezos lập một doanh nghiệp hàng không vũ trụ tách biệt với Amazon.",
+      "impact": "Các quyết định kỹ thuật trên phương tiện chở người đặt ra chi phí sửa sai khác hẳn thử nghiệm trên một trang bán hàng.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+      "date": "30/05/2010",
+      "track": "career",
+      "title": "Trở lại Princeton",
+      "detail": "Ông kể lại cuộc trao đổi với cấp trên trước lúc bỏ việc để khởi nghiệp.",
+      "impact": "Người nghe biết thêm phương án mà Bezos có thể đã chọn nếu ở lại New York.",
+      "label": "Princeton",
+      "url": "https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks"
+    },
+    {
+      "date": "04/2017",
+      "track": "tech",
+      "title": "Viết về tốc độ ra quyết định",
+      "detail": "Bezos dùng chuyện mời người bán bên ngoài lên trang sản phẩm Amazon để giải thích xung đột mục tiêu.",
+      "impact": "Bất đồng giữa các bộ phận có khi đòi hỏi người chịu trách nhiệm chung phân xử.",
+      "label": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+      "related": "bezos-speed"
+    },
+    {
+      "date": "07/2021",
+      "track": "career",
+      "title": "Bàn giao chức CEO cho Andy Jassy",
+      "detail": "Bezos chuyển sang vai trò chủ tịch điều hành.",
+      "impact": "Khi đọc thư về sau cần kiểm tra đúng người ký của từng năm.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+      "date": "12/2023",
+      "track": "tech",
+      "title": "Giải thích lại cách phân quyền",
+      "detail": "Trong cuộc trò chuyện với Lex Fridman, Bezos mô tả lúc người lãnh đạo cần chủ động làm chậm một quyết định.",
+      "impact": "Nhóm có thể cân nhắc mức khó khôi phục trước khi lựa chọn người phê duyệt.",
+      "label": "Lex Fridman",
+      "url": "https://lexfridman.com/jeff-bezos-transcript/",
+      "related": "bezos-speed"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 
 **課題から探す。専門家の取り組み方を知る。出典を確かめる。**
 
-Experz は、技術分野の講演や記事、実践的な手法を集めた独立運営のウィキです。読者は講演の見たい場面に直接移動できます。AI エージェントも、同じ情報の根拠をバージョン付きの小さなファイルから取得できます。
+Experz は、技術・金融・ビジネス・医療分野の講演や記事、実践的な手法を集めた独立運営のウィキです。読者は講演の見たい場面に直接移動できます。AI エージェントも、同じ情報の根拠をバージョン付きの小さなファイルから取得できます。
 
 [ウィキを見る](https://dankezo.github.io/experz/ja/) · [▶ 32秒の紹介動画 · EN](https://dankezo.github.io/experz/media/) · [最新の投稿](https://dankezo.github.io/experz/ja/#news) · [エージェント向けガイド](https://dankezo.github.io/experz/llms.txt) · [出典の調査状況](../../research/video-backlog.md)
 

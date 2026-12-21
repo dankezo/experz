@@ -10,5 +10,10 @@
   ["evans-misadventures", "evans-debug"],
   ["tan-forget-memo", "tan-compiler"],
   ["boris-mastering", "boris-setup"],
-  ["karpathy-state-gpt", "karpathy-pretraining-corpus"]
+  ["karpathy-state-gpt", "karpathy-pretraining-corpus"],
+  ["schneier-perception","moody-transition"],
+  ["preskill-depth","hotz-scheduling"],
+  ["buffett-sees","damodaran-hurdle"],
+  ["godin-viable-audience","dunford-alternatives"],
+  ["graham-manual","dunford-alternatives"]
 ]

@@ -1,0 +1,118 @@
+{
+  "person": "warren-buffett",
+  "intro": [
+    "Khi một hãng kẹo kiếm thêm một đô la, nó có thể chuyển bao nhiêu về công ty mẹ? Câu hỏi đó nối thời Warren Buffett nghiên cứu từng cổ phiếu với công việc sau này ở Berkshire Hathaway. Ông phải chọn giữa đầu tư trở lại chính doanh nghiệp, mua một công ty khác và giữ tiền chờ cơ hội.",
+    "Bộ thư cổ đông cho phép lần theo các quyết định qua nhiều thập kỷ. Đọc thư của đúng năm giúp phân biệt con số khi mua, dự tính lúc ấy và kết quả mà ông chỉ biết nhiều năm sau."
+  ],
+  "early": {
+    "place": "Omaha, Nebraska, Hoa Kỳ",
+    "text": "Warren Edward Buffett sinh tại Omaha. Ông trải qua những năm trung học ở Washington, D.C. khi cha là nghị sĩ đại diện Nebraska. Ông từng giao báo rồi theo học kinh doanh ở Wharton và hoàn thành bằng cử nhân tại Đại học Nebraska. Ở Columbia, ông học với Benjamin Graham, người sau này trở thành chủ sử dụng lao động của ông.",
+    "sources": [
+      {
+        "label": "University of Nebraska–Lincoln",
+        "url": "https://news.unl.edu/article/buffett-to-provide-send-off-for-nebraska-s-december-graduates"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      }
+    ],
+    "born": "1930-08-30"
+  },
+  "phases": [
+    {
+      "period": "1950–1956",
+      "title": "Từ giảng đường đến quản lý vốn",
+      "story": "Giữa lúc đọc báo cáo để tự chọn khoản đầu tư và khi nhận quản lý tiền cho người khác có thêm một nghĩa vụ. Người góp vốn cần hiểu người quản lý mua gì, vì sao mua và so kết quả với mốc nào.",
+      "from": 0
+    },
+    {
+      "period": "1965–1972",
+      "title": "Từ nhà máy dệt đến tập đoàn",
+      "story": "Sau khi nắm quyền ở Berkshire, Buffett có thêm một lựa chọn ngoài mua chứng khoán. Ông có thể sử dụng tiền từ một hoạt động kinh doanh để sở hữu cả một hoạt động khác.",
+      "from": 3
+    },
+    {
+      "period": "2008–2026",
+      "title": "Nhìn lại các thương vụ",
+      "story": "Các bức thư về sau có đủ khoảng cách để kiểm tra một doanh nghiệp có thật sự giữ được lợi thế hay chỉ gặp thuận lợi trong năm đầu tiên.",
+      "from": 5
+    }
+  ],
+  "events": [
+    {
+      "date": "1950",
+      "track": "study",
+      "title": "Tốt nghiệp Đại học Nebraska",
+      "detail": "Buffett lấy bằng cử nhân quản trị kinh doanh tại Nebraska.",
+      "impact": "Ông tiếp tục đi sâu vào kinh tế học và phân tích chứng khoán ở Columbia.",
+      "label": "University of Nebraska",
+      "url": "https://news.unl.edu/article/buffett-to-provide-send-off-for-nebraska-s-december-graduates"
+    },
+    {
+      "date": "1951–1954",
+      "track": "career",
+      "title": "Từ học trò đến đồng nghiệp của Graham",
+      "detail": "Sau bằng thạc sĩ kinh tế năm 1951, Buffett gia nhập Graham-Newman năm 1954.",
+      "impact": "Ông có dịp áp dụng phương pháp tìm khoảng cách giữa giá và giá trị vào danh mục thật.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+    },
+    {
+      "date": "1956",
+      "track": "career",
+      "title": "Lập nhóm đầu tư tại Omaha",
+      "detail": "Trở về Nebraska, Buffett bắt đầu quản lý tiền của những người cùng góp vốn.",
+      "impact": "Đây là phương tiện để ông tích lũy cổ phần chi phối tại một nhà máy dệt.",
+      "label": "University of Nebraska",
+      "url": "https://news.unl.edu/article/buffett-to-provide-send-off-for-nebraska-s-december-graduates"
+    },
+    {
+      "date": "1965",
+      "track": "career",
+      "title": "Nắm quyền kiểm soát Berkshire Hathaway",
+      "detail": "Doanh nghiệp mà Buffett tiếp quản khi ấy sản xuất hàng dệt.",
+      "impact": "Cái tên của công ty dệt dần trở thành tên chung của nhiều doanh nghiệp độc lập.",
+      "label": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+    },
+    {
+      "date": "1972",
+      "track": "career",
+      "title": "Mua See’s qua Blue Chip Stamps",
+      "detail": "Blue Chip Stamps, do Buffett và Charlie Munger kiểm soát, trả 25 triệu USD cho See’s.",
+      "impact": "Giá mua lớn hơn nhiều số vốn hữu hình cần để vận hành hãng kẹo.",
+      "label": "Thư cổ đông 2007",
+      "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+      "related": "buffett-sees"
+    },
+    {
+      "date": "02/2008",
+      "track": "tech",
+      "title": "Đối chiếu hãng kẹo với mô phỏng bay",
+      "detail": "Buffett đặt See’s bên cạnh FlightSafety trong thư tổng kết năm 2007.",
+      "impact": "Đặt hai mô hình cạnh nhau cho thấy cùng tăng lợi nhuận có thể cần lượng vốn rất khác nhau.",
+      "label": "Thư cổ đông 2007",
+      "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+      "related": "buffett-sees"
+    },
+    {
+      "date": "02/2025",
+      "track": "career",
+      "title": "Viết về trách nhiệm nhận sai",
+      "detail": "Trong thư tổng kết 2024, Buffett nhắc tới cách mình báo cáo các sai lầm cho cổ đông.",
+      "impact": "Độc giả có thể kiểm tra ông giải thích một thương vụ sai như thế nào sau khi biết kết quả.",
+      "label": "Thư cổ đông 2024",
+      "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf"
+    },
+    {
+      "date": "01/12/2026",
+      "track": "career",
+      "title": "Berkshire thông báo Warren Buffett qua đời",
+      "detail": "Công ty xác nhận ông qua đời ở tuổi 96, sau khi rời ghế chủ tịch vào tháng 9.",
+      "impact": "Khi đọc các công bố mới của Berkshire, cần phân biệt thư do Buffett ký với phát biểu của ban lãnh đạo kế nhiệm.",
+      "label": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+    }
+  ]
+}

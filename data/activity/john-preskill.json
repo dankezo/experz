@@ -1,0 +1,30 @@
+[
+  {
+    "id": "preskill-depth",
+    "person": "john-preskill",
+    "kind": "post",
+    "notes": {
+      "en": "A qubit count hides how many steps a device must complete to run a circuit.",
+      "vi": "Số qubit không cho biết mạch phải đi qua bao nhiêu bước trên từng máy.",
+      "zh": "量子比特数无法显示运行电路所需的步骤。",
+      "ru": "Число кубитов не показывает, сколько шагов потребует схема.",
+      "fr": "Le nombre de qubits ne révèle pas le nombre d’étapes du circuit.",
+      "es": "El número de cúbits oculta los pasos necesarios para ejecutar el circuito."
+    },
+    "resources": [
+      {
+        "label": "Caltech lecture notes",
+        "url": "https://preskill.caltech.edu/ph229/"
+      },
+      {
+        "label": "Quantum Science Explained",
+        "url": "https://scienceexchange.caltech.edu/topics/quantum-science-explained"
+      }
+    ],
+    "lesson": "compare-quantum-workloads",
+    "url": "https://quantum-journal.org/papers/q-2018-08-06-79/",
+    "title": "Quantum Computing in the NISQ era and beyond",
+    "date": "2018-08-06",
+    "locator": "Abstract and discussion of connectivity, measurement errors and circuit depth (footnote 2)"
+  }
+]

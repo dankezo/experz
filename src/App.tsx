@@ -63,6 +63,14 @@ import {
   Wrench,
   Bot,
   Cpu,
+  ShieldCheck,
+  Atom,
+  KeyRound,
+  ChartNoAxesCombined,
+  BriefcaseBusiness,
+  Megaphone,
+  HeartPulse,
+  Stethoscope,
   Share2,
   Rss,
   BookMarked,
@@ -78,6 +86,7 @@ import {
   type Lang,
   type Link,
 } from "./ui";
+import { fieldName, fieldTerms } from "./fields";
 import { submit } from "./send";
 
 import { Ticker, CopyAgent, News, Story, words, type Activity } from "./News";
@@ -147,8 +156,32 @@ const styleFor = (id: string) =>
 const uniq = <T,>(items: T[]) => [...new Set(items)];
 const nav = ["discover", "techniques", "news", "saved"];
 const icons = [Compass, Layers3, Flame, Bookmark];
-const topics = ["AI Agents", "Deep Learning", "Engineering"];
-const topicIcons = [LayoutGrid, Bot, BrainCircuit, Wrench];
+const topics = [
+  "AI Agents",
+  "Finance",
+  "Cybersecurity",
+  "Business",
+  "Medicine",
+  "Marketing",
+  "Quantum Computing",
+  "Cryptography",
+  "Public Health",
+  "Deep Learning",
+  "Engineering",
+];
+const topicIcons = [
+  Bot,
+  ChartNoAxesCombined,
+  ShieldCheck,
+  BriefcaseBusiness,
+  Stethoscope,
+  Megaphone,
+  Atom,
+  KeyRound,
+  HeartPulse,
+  BrainCircuit,
+  Wrench,
+];
 const external = { target: "_blank", rel: "noreferrer noopener" };
 export default function App({ experts, cards, lang, base, items }: Props) {
   const t = strings(lang),
@@ -299,7 +332,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <h2>{p.name}</h2>
                 <p>{p.role}</p>
                 <div className="stat">
-                  <span className="tag">{p.topics[0]}</span>
+                  <span className="tag">{fieldName(p.topics[0], lang)}</span>
                   <span>
                     <BookOpen size={14} />
                     {libraryCount(p.id, items, cards)}
@@ -334,6 +367,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         : page === "read"
           ? 2
           : nav.indexOf(page);
+  const fields = uniq([...topics, ...experts.map((p) => p.topics[0])]);
   const toolbar = (
     <div className="view">
       <label>
@@ -405,7 +439,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         author(c).name,
         c.title,
         c.summary,
-        c.topic,
+        ...fieldTerms(c.topic),
         c.id,
         ...c.tools.map((l) => l.label),
         ...c.steps,
@@ -444,7 +478,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
       (match(query, [
         p.name,
         p.role,
-        ...p.topics,
+        ...p.topics.flatMap(fieldTerms),
         ...(p.life?.events.map((e) => e.title) ?? []),
       ]) ||
         filtered.some((c) => c.person === p.id) ||
@@ -453,7 +487,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   );
   if (sort === 0 && query.trim()) {
     const direct = (p: Person) =>
-      Number(match(query, [p.name, p.role, ...p.topics]));
+      Number(match(query, [p.name, p.role, ...p.topics.flatMap(fieldTerms)]));
     plist.sort((a, b) => direct(b) - direct(a));
   }
   if (sort === 1) plist.sort((a, b) => byName(a.name, b.name));
@@ -482,7 +516,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               <div>
                 <small>
                   {page === "person" ? levels[c.level - 1] : author(c).name}{" "}
-                  <i /> {c.topic}
+                  <i /> {fieldName(c.topic, lang)}
                 </small>
                 <h3>
                   {done.includes(c.id) && <CheckCircle2 size={15} />} {c.title}
@@ -522,10 +556,14 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         value={value}
         onChange={(e) => action(e.target.value)}
       >
-        <option value="">{title}</option>
+        <option value="">{page === "discover" ? t.all : title}</option>
         {values.map((v) => (
           <option key={v} value={v}>
-            {isLevel ? levels[Number(v) - 1] : v}
+            {isLevel
+              ? levels[Number(v) - 1]
+              : title === t.topic
+                ? fieldName(v, lang)
+                : v}
           </option>
         ))}
       </select>
@@ -620,8 +658,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     return (
       <div className="content" style={styleFor(c.person)}>
         <small>
-          {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
-          {t.single}
+          {author(c).name} <i /> {fieldName(c.topic, lang)} <i />{" "}
+          {levels[c.level - 1]} <i /> {t.single}
           {c.locale !== lang && " · " + c.locale.toUpperCase()}
         </small>
         <h1 lang={c.locale}>{c.title}</h1>
@@ -709,7 +747,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <span className="scan" aria-hidden="true" />
               </div>
               <div>
-                <small>{p.topics.join(" / ")}</small>
+                <small>
+                  {p.topics.map((key) => fieldName(key, lang)).join(" / ")}
+                </small>
                 <h1>
                   {p.name} {bookmark(p.id)}
                 </h1>
@@ -959,24 +999,36 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               viewKey={JSON.stringify([grid, sort, query, topic])}
               filters={
                 <>
+                  <div className="fieldPicker">
+                    <label>
+                      <LayoutGrid size={16} />
+                      <span>{topic ? fieldName(topic, lang) : t.all}</span>
+                      <small>{plist.length}</small>
+                      <ChevronDown size={14} />
+                      {selection(t.topic, fields, topic, filter)}
+                    </label>
+                    {topic && (
+                      <button
+                        type="button"
+                        aria-label={t.clear}
+                        onClick={() => filter("")}
+                      >
+                        <X size={16} />
+                      </button>
+                    )}
+                  </div>
                   <div className="pills">
-                    {[
-                      "",
-                      ...topics,
-                      ...uniq(experts.map((p) => p.topics[0])).filter(
-                        (a) => !topics.includes(a),
-                      ),
-                    ].map((x, i) => {
+                    {fields.map((x, i) => {
                       const Icon = topicIcons[i] || Cpu;
                       return (
                         <button
                           key={x}
+                          aria-pressed={topic === x}
                           className={topic === x ? "selected" : ""}
-                          onClick={() => filter(x)}
+                          onClick={() => filter(topic === x ? "" : x)}
                         >
                           <Icon size={16} />
-                          {x || t.all}
-                          {i === 0 && <small>{experts.length}</small>}
+                          {fieldName(x, lang)}
                         </button>
                       );
                     })}

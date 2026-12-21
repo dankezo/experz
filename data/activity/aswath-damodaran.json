@@ -1,0 +1,30 @@
+[
+  {
+    "id": "damodaran-hurdle",
+    "person": "aswath-damodaran",
+    "kind": "post",
+    "notes": {
+      "en": "Whose return are you measuring when a project clears one hurdle but misses another?",
+      "vi": "Một dự án vượt ngưỡng này nhưng trượt ngưỡng kia. Bạn đang đo lợi suất của ai?",
+      "zh": "同一项目超过一个门槛却低于另一个，你在衡量谁的回报？",
+      "fr": "Un projet franchit un seuil mais manque l’autre. De qui mesure-t-on le rendement ?",
+      "es": "Un proyecto supera un umbral pero no otro. ¿De quién mides el rendimiento?",
+      "ru": "Проект проходит один порог, но не другой. Чью доходность вы считаете?"
+    },
+    "resources": [
+      {
+        "label": "NYU · Approaches to Valuation",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html"
+      },
+      {
+        "label": "Damodaran Online",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home1.htm"
+      }
+    ],
+    "lesson": "match-cash-flows",
+    "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-5-for-2026-risk-and-hurdle.html",
+    "title": "Data Update 5 for 2026: Risk and Hurdle Rates",
+    "date": "2026-02-05",
+    "locator": "Paragraph beginning “As to the question of which of these hurdle rates”"
+  }
+]

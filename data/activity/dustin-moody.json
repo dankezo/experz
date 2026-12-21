@@ -1,0 +1,30 @@
+[
+  {
+    "id": "moody-transition",
+    "person": "dustin-moody",
+    "kind": "post",
+    "notes": {
+      "en": "A vendor supports a new connection mode. Does that cover signed updates too?",
+      "vi": "Nhà cung cấp hỗ trợ kết nối mới. Điều đó nói gì về chữ ký của bản cập nhật?",
+      "zh": "支持新连接模式是否也涵盖更新签名？",
+      "ru": "Новый режим соединения поддерживается. А подпись обновлений?",
+      "fr": "Le nouveau mode de connexion couvre-t-il aussi les mises à jour signées ?",
+      "es": "¿El nuevo modo de conexión cubre las actualizaciones firmadas?"
+    },
+    "resources": [
+      {
+        "label": "NIST announcement",
+        "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+      },
+      {
+        "label": "NCCoE migration project",
+        "url": "https://www.nccoe.nist.gov/projects/migration-post-quantum-cryptography"
+      }
+    ],
+    "lesson": "separate-migration-evidence",
+    "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+    "title": "Transition to Post-Quantum Cryptography Standards",
+    "date": "2026-10-27",
+    "locator": "NIST IR 8547 final · §§ 3, 4.1.1 Digital Signatures, 4.1.2 Key Establishment"
+  }
+]
