@@ -68,7 +68,7 @@ def parser():
         c = sub.add_parser(command)
         c.add_argument("--base", default="dist")
         if command != "eval":
-            c.add_argument("--lang", choices=LANGS, default="vi")
+            c.add_argument("--lang", choices=LANGS, default="en")
         if command == "get":
             c.add_argument("id")
             c.add_argument("--version")

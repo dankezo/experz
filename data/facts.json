@@ -6,7 +6,11 @@
     "zh": "Lauren Tan 学金融时用 Excel 学会了循环。",
     "ru": "Лорен Тан изучала циклы в Excel на занятиях по финансам.",
     "fr": "Lauren Tan a appris les boucles sur Excel en étudiant la finance.",
-    "es": "Lauren Tan aprendió bucles en Excel al estudiar finanzas."
+    "es": "Lauren Tan aprendió bucles en Excel al estudiar finanzas.",
+    "fil": "Natutong gumamit ng mga loop sa Excel si Lauren Tan habang nag-aaral ng pananalapi.",
+    "th": "Lauren Tan เรียนรู้การเขียนลูปใน Excel ระหว่างเรียนการเงิน",
+    "ja": "Lauren Tan は金融を学びながら Excel でループを覚えました。",
+    "ko": "로런 탄은 금융을 공부하다 엑셀로 반복문을 배웠어요."
   },
   {
     "person": "linus-torvalds",
@@ -15,7 +19,11 @@
     "zh": "Linus 在外公的 VIC-20 上学编程。",
     "ru": "Линус учился писать код на дедушкином VIC-20.",
     "fr": "Linus a appris à coder sur le VIC-20 de son grand-père.",
-    "es": "Linus aprendió a programar en el VIC-20 de su abuelo."
+    "es": "Linus aprendió a programar en el VIC-20 de su abuelo.",
+    "fil": "Sa VIC-20 ng lolo niya natutong magprograma si Linus.",
+    "th": "Linus หัดเขียนโปรแกรมด้วยเครื่อง VIC-20 ของคุณตา",
+    "ja": "リーナスは祖父の VIC-20 でプログラミングを覚えました。",
+    "ko": "리누스는 할아버지의 VIC-20으로 코딩을 배웠어요."
   },
   {
     "person": "bill-gates",
@@ -24,7 +32,11 @@
     "zh": "比尔·盖茨曾为学校写排课软件。",
     "ru": "Билл Гейтс писал программу для школьного расписания.",
     "fr": "Bill Gates a codé les emplois du temps de son école.",
-    "es": "Bill Gates creó software para organizar el horario escolar."
+    "es": "Bill Gates creó software para organizar el horario escolar.",
+    "fil": "Sumulat si Bill Gates ng programang pang-iskedyul para sa paaralan niya.",
+    "th": "Bill Gates เขียนโปรแกรมจัดตารางเรียนให้โรงเรียนของตนเอง",
+    "ja": "ビル・ゲイツは学校の時間割を組むソフトを作りました。",
+    "ko": "빌 게이츠는 학교 시간표를 짜는 프로그램을 만들었어요."
   },
   {
     "person": "andrej-karpathy",
@@ -33,7 +45,11 @@
     "zh": "Karpathy 比起玩游戏更喜欢写游戏机器人。",
     "ru": "Карпати больше любил писать игровых ботов, чем играть.",
     "fr": "Karpathy préférait coder des bots plutôt que jouer.",
-    "es": "Karpathy prefería programar bots a jugar."
+    "es": "Karpathy prefería programar bots a jugar.",
+    "fil": "Mas gusto ni Karpathy na gumawa ng mga bot kaysa maglaro mismo.",
+    "th": "Karpathy ชอบเขียนบอตเล่นเกมมากกว่าเล่นเกมเอง",
+    "ja": "カルパシーはゲームで遊ぶより、ゲーム用ボットを作るのが好きでした。",
+    "ko": "카파시는 게임을 직접 하기보다 봇을 만드는 걸 더 좋아했어요."
   },
   {
     "person": "tim-berners-lee",
@@ -42,7 +58,11 @@
     "zh": "Tim 的第一个浏览器也能编辑网页。",
     "ru": "Первый браузер Тима умел редактировать страницы.",
     "fr": "Le premier navigateur de Tim servait aussi à éditer les pages.",
-    "es": "El primer navegador de Tim también editaba páginas."
+    "es": "El primer navegador de Tim también editaba páginas.",
+    "fil": "Puwede ring mag-edit ng mga web page sa unang browser ni Tim.",
+    "th": "เบราว์เซอร์ตัวแรกของ Tim ใช้แก้ไขหน้าเว็บได้ด้วย",
+    "ja": "ティムの最初のブラウザーではページの編集もできました。",
+    "ko": "팀이 만든 첫 브라우저는 웹페이지 편집도 가능했어요."
   },
   {
     "person": "boris-cherny",
@@ -51,7 +71,11 @@
     "zh": "Boris Cherny 在 TI-83 计算器上自学 BASIC。",
     "ru": "Борис Черни освоил BASIC на калькуляторе TI-83.",
     "fr": "Boris Cherny a appris le BASIC sur une calculatrice TI-83.",
-    "es": "Boris Cherny aprendió BASIC en una calculadora TI-83."
+    "es": "Boris Cherny aprendió BASIC en una calculadora TI-83.",
+    "fil": "Mag-isang inaral ni Boris Cherny ang BASIC sa calculator na TI-83.",
+    "th": "Boris Cherny เรียนภาษา BASIC ด้วยตัวเองบนเครื่องคิดเลข TI-83",
+    "ja": "ボリス・チャーニーは TI-83 電卓で BASIC を独学しました。",
+    "ko": "보리스 처니는 TI-83 계산기로 BASIC을 독학했어요."
   },
   {
     "person": "mark-zuckerberg",
@@ -60,7 +84,11 @@
     "zh": "Mark 用 ZuckNet 将家与父亲的牙医诊所连接。",
     "ru": "ZuckNet связал дом Марка с кабинетом его отца-стоматолога.",
     "fr": "ZuckNet reliait la maison de Mark au cabinet dentaire de son père.",
-    "es": "ZuckNet conectó la casa de Mark con la clínica dental de su padre."
+    "es": "ZuckNet conectó la casa de Mark con la clínica dental de su padre.",
+    "fil": "Ikinonekta ng ZuckNet ni Mark ang bahay sa klinika ng tatay niyang dentista.",
+    "th": "ZuckNet ของ Mark เชื่อมบ้านกับคลินิกทันตกรรมของพ่อ",
+    "ja": "マークの ZuckNet は自宅と父の歯科医院をつなぎました。",
+    "ko": "마크의 ZuckNet은 집과 아버지의 치과를 연결했어요."
   },
   {
     "person": "tibo-louis-lucas",
@@ -69,7 +97,11 @@
     "zh": "Tibo 和搭档在 4 个月内试了 11 款产品。",
     "ru": "Тибо с партнёром испытали 11 продуктов за 4 месяца.",
     "fr": "Tibo et son associé ont testé 11 produits en 4 mois.",
-    "es": "Tibo y su socio probaron 11 productos en 4 meses."
+    "es": "Tibo y su socio probaron 11 productos en 4 meses.",
+    "fil": "Sumubok si Tibo at ang kasama niyang tagapagtatag ng 11 produkto sa 4 na buwan.",
+    "th": "Tibo กับผู้ร่วมก่อตั้งทดลองผลิตภัณฑ์ 11 ตัวใน 4 เดือน",
+    "ja": "Tibo と共同創業者は4か月で11の製品を試しました。",
+    "ko": "티보와 공동 창업자는 4개월 동안 제품 11개를 시험했어요."
   },
   {
     "person": "matt-deitke",
@@ -78,7 +110,11 @@
     "zh": "Matt 的团队教 AI 逐个指物计数。",
     "ru": "Команда Мэтта научила ИИ считать, указывая на предметы.",
     "fr": "L’équipe de Matt a appris à l’IA à compter en pointant les objets.",
-    "es": "El equipo de Matt enseñó a la IA a contar señalando objetos."
+    "es": "El equipo de Matt enseñó a la IA a contar señalando objetos.",
+    "fil": "Tinuruan ng team ni Matt ang AI na magbilang sa pamamagitan ng pagturo sa mga bagay.",
+    "th": "ทีมของ Matt สอน AI ให้นับด้วยการชี้ทีละชิ้น",
+    "ja": "マットのチームは物を指し示すことで AI に数え方を教えました。",
+    "ko": "맷의 팀은 사물을 가리키는 방식으로 AI에 수 세기를 가르쳤어요."
   },
   {
     "person": "alexandr-wang",
@@ -87,7 +123,11 @@
     "zh": "Wang 解释了积雪为何让 AI 难以识别停放的车。",
     "ru": "Ван объяснил, как снег мешает ИИ распознать стоящие авто.",
     "fr": "Wang explique pourquoi la neige masque les voitures pour l’IA.",
-    "es": "Wang explica cómo la nieve oculta coches aparcados a la IA."
+    "es": "Wang explica cómo la nieve oculta coches aparcados a la IA.",
+    "fil": "Ipinaliwanag ni Wang kung bakit hindi makita ng AI ang ilang kotseng natabunan ng niyebe.",
+    "th": "Wang อธิบายว่าหิมะทำให้ AI มองไม่เห็นรถที่จอดอยู่ได้อย่างไร",
+    "ja": "ワンは雪で駐車中の車が AI に見えなくなる理由を説明しました。",
+    "ko": "왕은 눈이 쌓이면 AI가 주차된 차를 놓치는 이유를 설명했어요."
   },
   {
     "person": "elon-musk",
@@ -96,7 +136,11 @@
     "zh": "Elon 曾把太空游戏 Blastar 的代码卖给杂志。",
     "ru": "Илон продал журналу код своей игры Blastar.",
     "fr": "Elon a vendu le code de son jeu Blastar à un magazine.",
-    "es": "Elon vendió el código del juego Blastar a una revista."
+    "es": "Elon vendió el código del juego Blastar a una revista.",
+    "fil": "Ibinenta ni Elon sa isang magasin ang code ng laro niyang Blastar.",
+    "th": "Elon ขายโค้ดเกมอวกาศ Blastar ให้นิตยสารฉบับหนึ่ง",
+    "ja": "イーロンは自作の宇宙ゲーム Blastar のコードを雑誌に売りました。",
+    "ko": "일론은 자신이 만든 우주 게임 블래스타의 코드를 잡지에 팔았어요."
   },
   {
     "person": "ryan-lopopolo",
@@ -105,7 +149,11 @@
     "zh": "Ryan 曾做过一个方便民众联系议员的网站原型。",
     "ru": "Райан создал прототип сайта для связи с депутатами.",
     "fr": "Ryan a prototypé un site pour contacter les élus.",
-    "es": "Ryan hizo un prototipo web para contactar con representantes."
+    "es": "Ryan hizo un prototipo web para contactar con representantes.",
+    "fil": "Gumawa si Ryan ng prototype ng site para makontak ng mga tao ang kanilang kinatawan.",
+    "th": "Ryan สร้างเว็บต้นแบบเพื่อให้ประชาชนติดต่อผู้แทนของตนได้",
+    "ja": "ライアンは市民が議員に連絡できるサイトを試作しました。",
+    "ko": "라이언은 시민이 지역 의원에게 연락할 수 있는 사이트를 시범 제작했어요."
   },
   {
     "person": "jacky-zhao",
@@ -114,7 +162,11 @@
     "zh": "Jacky Zhao 为自己的笔记网站写了一个模拟树叶间阳光的着色器。",
     "ru": "Джэки Чжао написал шейдер, чтобы на сайте с заметками сквозь листву пробивалось солнце.",
     "fr": "Jacky Zhao a écrit un shader pour faire filtrer le soleil à travers les feuilles sur son site de notes.",
-    "es": "Jacky Zhao programó un shader para que la luz se filtrara entre las hojas en su sitio de notas."
+    "es": "Jacky Zhao programó un shader para que la luz se filtrara entre las hojas en su sitio de notas.",
+    "fil": "Sumulat si Jacky Zhao ng shader para magmukhang may sinag ng araw sa pagitan ng mga dahon sa site niya.",
+    "th": "Jacky Zhao เขียนเชดเดอร์จำลองแสงแดดลอดใบไม้บนเว็บจดบันทึก",
+    "ja": "Jacky Zhao はノートサイトに木漏れ日を描くシェーダーを書きました。",
+    "ko": "재키 자오는 노트 사이트에 나뭇잎 사이로 햇살이 비치는 셰이더를 만들었어요."
   },
   {
     "person": "anthony-fu",
@@ -123,7 +175,11 @@
     "zh": "Anthony Fu 在拖延做幻灯片时，写出了让代码在幻灯片之间移动的工具。",
     "ru": "Откладывая подготовку слайдов, Энтони Фу написал инструмент для анимации кода между ними.",
     "fr": "En repoussant la préparation de ses diapositives, Anthony Fu a créé un outil pour animer le code entre elles.",
-    "es": "Mientras posponía sus diapositivas, Anthony Fu creó una herramienta para animar el código entre ellas."
+    "es": "Mientras posponía sus diapositivas, Anthony Fu creó una herramienta para animar el código entre ellas.",
+    "fil": "Habang ipinagpapaliban ni Anthony Fu ang mga slide, gumawa siya ng tool para igalaw ang code sa pagitan ng mga ito.",
+    "th": "Anthony Fu ผัดวันทำสไลด์ไปสร้างเครื่องมือทำแอนิเมชันโค้ดระหว่างสไลด์",
+    "ja": "Anthony Fu はスライド作りを後回しにして、ページ間でコードを動かすツールを作りました。",
+    "ko": "앤서니 푸는 발표 준비를 미루다가 슬라이드 사이에서 코드를 움직이는 도구를 만들었어요."
   },
   {
     "person": "julia-evans",
@@ -132,7 +188,11 @@
     "zh": "Julia Evans 曾写程序把圆周率的数字变成 MIDI 音乐。",
     "ru": "Джулия Эванс превратила цифры числа π в музыку MIDI.",
     "fr": "Julia Evans a transformé les chiffres de π en musique MIDI.",
-    "es": "Julia Evans convirtió los dígitos de π en música MIDI."
+    "es": "Julia Evans convirtió los dígitos de π en música MIDI.",
+    "fil": "Ginawang musikang MIDI ni Julia Evans ang mga numero ng π.",
+    "th": "Julia Evans เคยเปลี่ยนตัวเลขของ π ให้เป็นเพลง MIDI",
+    "ja": "ジュリア・エバンスは円周率の数字を MIDI 音楽にしました。",
+    "ko": "줄리아 에번스는 원주율의 숫자를 MIDI 음악으로 바꿨어요."
   },
   {
     "person": "george-hotz",
@@ -141,6 +201,10 @@
     "zh": "George Hotz 在创办 tiny corp 两年多以前就开始了 tinygrad 项目。",
     "ru": "Джордж Хотц начал tinygrad более чем за два года до основания tiny corp.",
     "fr": "George Hotz a lancé tinygrad plus de deux ans avant de fonder tiny corp.",
-    "es": "George Hotz empezó tinygrad más de dos años antes de fundar tiny corp."
+    "es": "George Hotz empezó tinygrad más de dos años antes de fundar tiny corp.",
+    "fil": "Mahigit dalawang taon bago itatag ang tiny corp, sinimulan ni George Hotz ang tinygrad.",
+    "th": "George Hotz เริ่มทำ tinygrad กว่า 2 ปีก่อนก่อตั้ง tiny corp",
+    "ja": "ジョージ・ホッツは tiny corp 設立の2年以上前に tinygrad を始めました。",
+    "ko": "조지 호츠는 tiny corp 창립 2년여 전에 tinygrad를 시작했어요."
   }
 ]

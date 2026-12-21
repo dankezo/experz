@@ -73,6 +73,22 @@
           "es": {
             "type": "string",
             "pattern": "\\S"
+          },
+          "fil": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "th": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "ja": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "ko": {
+            "type": "string",
+            "pattern": "\\S"
           }
         },
         "required": [],

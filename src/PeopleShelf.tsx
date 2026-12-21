@@ -4,6 +4,10 @@ import { strings, type Lang } from "./ui";
 
 const labels = {
   vi: ["Xem nhóm trước", "Xem nhóm tiếp theo"],
+  fil: ["Mga naunang eksperto", "Mga susunod na eksperto"],
+  th: ["ผู้เชี่ยวชาญกลุ่มก่อนหน้า", "ผู้เชี่ยวชาญกลุ่มถัดไป"],
+  ja: ["前の専門家を見る", "次の専門家を見る"],
+  ko: ["이전 전문가", "다음 전문가"],
   en: ["Previous experts", "Next experts"],
   fr: ["Experts précédents", "Experts suivants"],
   es: ["Expertos anteriores", "Expertos siguientes"],

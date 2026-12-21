@@ -1,6 +1,6 @@
 ---
 import App from '../App'
-import {locales, type Lang} from '../ui'
+import {locales, localePath, contentLanguage, type Lang} from '../ui'
 import people from '../../data/people.json'
 import techniques from '../../data/techniques.json'
 import {revision} from '../../scripts/version.mjs'
@@ -14,16 +14,31 @@ import '../news.css'
 import '../depth.css'
 import '../studio.css'
 export function getStaticPaths(){
- return Object.keys(locales).map(lang=>({params:{lang:lang==='vi'?undefined:lang}}))
+ // Keep /en/ links from previous releases working alongside the English root.
+ return [undefined, ...Object.keys(locales)].map(lang=>({params:{lang}}))
 }
-const lang=(Astro.params.lang||'vi') as Lang
-const items=loadActivity().map(({notes,...entry})=>({...entry,note:notes[lang]}))
+const lang=(Astro.params.lang||'en') as Lang
+const contentLang = contentLanguage(lang)
+const metadata = {
+  en:['Expert knowledge archive','Search the techniques, talks and writing of people who build technology. Follow each idea to its source.'],
+  vi:['Khám phá chuyên gia','Học kỹ thuật qua bài viết, video và dự án của từng chuyên gia.'],
+  zh:['专家知识库','查找技术、访谈与文章，追溯每个观点的原始出处。'],
+  ru:['База знаний экспертов','Изучайте методы, статьи и выступления специалистов и переходите к первоисточникам.'],
+  fr:['Les savoirs des experts','Explorez les méthodes, les conférences et les articles des experts, avec un accès direct aux sources.'],
+  es:['Archivo de expertos','Explora técnicas, charlas y artículos de expertos y consulta las fuentes originales.'],
+  ja:['専門家の知識を探す','専門家の手法や講演、記事を検索し、発言の出典を確認できます。'],
+  ko:['전문가 지식 아카이브','전문가의 기술과 강연, 글을 찾아보고 각 아이디어의 출처를 확인하세요.'],
+  fil:['Kaalaman ng mga eksperto','Tuklasin ang mga teknik, talakayan at artikulo ng mga eksperto. Tingnan ang orihinal na sanggunian ng bawat ideya.'],
+  th:['คลังความรู้จากผู้เชี่ยวชาญ','ค้นหาเทคนิค บทสัมภาษณ์ และบทความของผู้เชี่ยวชาญ พร้อมลิงก์ไปยังแหล่งต้นฉบับ'],
+}[lang]
+const items=loadActivity().map(({notes,...entry})=>({...entry,note:notes[contentLang]}))
 const base=import.meta.env.BASE_URL.replace(/\/?$/, '/')
+const pageURL=(code:Lang)=>new URL(base+localePath(code),Astro.site).href
 const lives=loadLives(items)
-const experts=people.map(p=>({...p,life:lives[p.id],bio:p.bio[lang]||p.bio.en}))
+const experts=people.map(p=>({...p,life:lives[p.id],bio:p.bio[lang]||p.bio.en,bioLang:p.bio[lang]?lang:"en"}))
 const cards=techniques.map(({text,...t})=>{
  const {version,updated,translations}=revision({text,...t})
- const locale=translations[lang]?.current ? lang : t.source.lang as Lang
+ const locale=translations[contentLang]?.current ? contentLang : t.source.lang as typeof contentLang
  return {...t,...text[locale],locale,version,updated}
 })
 ---
@@ -36,7 +51,19 @@ const cards=techniques.map(({text,...t})=>{
 <link rel="icon" href={base+'icon.svg'}/>
 <link rel="alternate" type="application/rss+xml" href={base+'rss.xml'}/>
 <link rel="alternate" type="application/rss+xml" title="Experz News" href={base+'activity.xml'}/>
-<title>EXPERZ — {lang==='vi'?'Khám phá chuyên gia':'Expert knowledge archive'}</title>
-<meta name="description" content={lang==='vi'?'Học kỹ thuật qua bài viết, video và dự án của từng chuyên gia.':'A searchable, source-linked field guide to expert techniques.'}/>
+<link rel="canonical" href={pageURL(lang)}/>
+<link rel="alternate" hreflang="x-default" href={pageURL('en')}/>
+{(Object.keys(locales) as Lang[]).map(code=><link rel="alternate" hreflang={code} href={pageURL(code)}/>)}
+<title>EXPERZ — {metadata[0]}</title>
+<meta name="description" content={metadata[1]}/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Experz"/>
+<meta property="og:url" content={pageURL(lang)}/>
+<meta property="og:title" content={'Experz · '+metadata[0]}/>
+<meta property="og:description" content={metadata[1]}/>
+<meta property="og:image" content={new URL(base+'media/share.png',Astro.site).href}/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
 </head>
 <body><App client:load lang={lang} base={base} experts={experts} cards={cards} items={items}/></body></html>

@@ -87,7 +87,7 @@ const labels = {
   ],
 };
 const langs = Object.keys(labels);
-const localeRoot = (lang) => root + (lang === "vi" ? "" : lang + "/");
+const localeRoot = (lang) => root + (lang === "en" ? "" : lang + "/");
 function view(card, requested) {
   const lang = card.translations[requested]?.current
     ? requested
@@ -414,7 +414,9 @@ const profiles = people.map((person) => {
     version,
     checked: speech.checked,
     items: Object.fromEntries(
-      Object.entries(speech.items).filter(([, row]) => row.person === person.id),
+      Object.entries(speech.items).filter(
+        ([, row]) => row.person === person.id,
+      ),
     ),
   });
   emit(path + "profile.json", {
@@ -440,7 +442,7 @@ const profiles = people.map((person) => {
       context += section;
     }
     emit(path + "context." + lang + ".md", context);
-    if (lang === "vi") emit(path + "context.md", context);
+    if (lang === "en") emit(path + "context.md", context);
   }
   return {
     id: person.id,
@@ -636,7 +638,7 @@ const daily = digest(
 emit(
   "bulletin.xml",
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz · Bản tin</title><link>${xml(root)}#news</link><description>Bài đăng và video chọn lọc theo ngày gốc</description><language>vi</language>
+<rss version="2.0"><channel><title>Experz · Bản tin</title><link>${xml(localeRoot("vi"))}#news</link><description>Bài đăng và video chọn lọc theo ngày gốc</description><language>vi</language>
 ${daily
   .slice(0, 60)
   .map(({ person, post, story, date, href }) => {
@@ -647,7 +649,7 @@ ${daily
       post.title ||
       post.preview ||
       post.text;
-    return `<item><title>${xml(names[person] + " · " + title)}</title><link>${xml(root + href)}</link><guid>${xml(source)}</guid><pubDate>${new Date(date).toUTCString()}</pubDate></item>`;
+    return `<item><title>${xml(names[person] + " · " + title)}</title><link>${xml(localeRoot("vi") + href)}</link><guid>${xml(source)}</guid><pubDate>${new Date(date).toUTCString()}</pubDate></item>`;
   })
   .join("\n")}
 </channel></rss>`,
@@ -655,7 +657,7 @@ ${daily
 emit(
   "activity.xml",
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz · Tin mới</title><link>${xml(root)}#news</link><description>Nguồn công khai do Experz chọn lọc</description><language>vi</language>
+<rss version="2.0"><channel><title>Experz · Tin mới</title><link>${xml(localeRoot("vi"))}#news</link><description>Nguồn công khai do Experz chọn lọc</description><language>vi</language>
 ${activity
   .filter((item) => item.date)
   .slice(0, 60)
@@ -670,12 +672,12 @@ const lookup = new Map(cards.map((t) => [t.id, t]));
 const items = latest.slice(0, 50).map((entry) => {
   const card = lookup.get(entry.id),
     { text } = view(card, "vi");
-  return `<item><title>${xml(names[card.person] + " · " + text.title)}</title><link>${xml(root + "#lesson/" + card.id)}</link><guid isPermaLink="false">${entry.id}-${entry.version}</guid><pubDate>${new Date(entry.updated).toUTCString()}</pubDate><description>${xml(text.summary)}</description></item>`;
+  return `<item><title>${xml(names[card.person] + " · " + text.title)}</title><link>${xml(localeRoot("vi") + "#lesson/" + card.id)}</link><guid isPermaLink="false">${entry.id}-${entry.version}</guid><pubDate>${new Date(entry.updated).toUTCString()}</pubDate><description>${xml(text.summary)}</description></item>`;
 });
 emit(
   "rss.xml",
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Experz</title><link>${xml(root)}</link><description>Kỹ thuật mới cập nhật</description><language>vi</language>
+<rss version="2.0"><channel><title>Experz</title><link>${xml(localeRoot("vi"))}</link><description>Kỹ thuật mới cập nhật</description><language>vi</language>
 ${items.join("\n")}
 </channel></rss>\n`,
 );

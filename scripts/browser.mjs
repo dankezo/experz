@@ -90,8 +90,23 @@ try {
   });
   page.setDefaultTimeout(6000);
   const facts = JSON.parse(await readFile("data/facts.json", "utf8"));
-  for (const locale of ["en/", "ru/", "zh/", "fr/", "es/", ""]) {
+  for (const locale of [
+    "",
+    "ru/",
+    "zh/",
+    "fr/",
+    "es/",
+    "ja/",
+    "ko/",
+    "fil/",
+    "th/",
+    "vi/",
+  ]) {
     await page.goto(base + locale);
+    const code = locale.slice(0, -1) || "en";
+    assert.equal(await page.locator("html").getAttribute("lang"), code);
+    assert.equal(await page.locator(".language select").inputValue(), code);
+    assert.equal(await page.locator(".language option").count(), 10);
     await page.locator(".persona").first().waitFor();
     for (const width of [320, 360, 390, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 860 });
@@ -133,7 +148,7 @@ try {
     const who = (await tip.getAttribute("href")).split("/")[1];
     assert.ok(
       (await tip.innerText()).includes(
-        facts.find((f) => f.person === who)[locale.slice(0, 2) || "vi"],
+        facts.find((f) => f.person === who)[code],
       ),
     );
     assert.ok(
@@ -191,7 +206,7 @@ try {
     }
   }
   // A documentary belongs in Video, never in first-person talks.
-  await page.goto(base + "#person/matt-deitke");
+  await page.goto(base + "vi/#person/matt-deitke");
   await page.locator(".quickFilms").click();
   const profileVideo = page.locator(
     '.filmLink[href="#original/deitke-knowvia-profile"]',
@@ -255,7 +270,7 @@ try {
       },
     });
   });
-  await page.goto(base + "#person/lauren-tan/10");
+  await page.goto(base + "vi/#person/lauren-tan/10");
   const card = page.locator(".postCard").first();
   await card.locator(".nativeSheet.ready .nativeX").waitFor();
   assert.equal(await card.locator(".postPaper").count(), 0);
@@ -318,7 +333,7 @@ try {
   await card.locator('time[datetime="' + today + '"]').waitFor();
   assert.equal(requests.length, 2);
   await page.unroute(feedURL + "*.json");
-  await page.goto(base + "#discover");
+  await page.goto(base + "vi/#discover");
   const rail = page.locator(".shelf");
   await page.locator(".shelfArrows button").last().click();
   await page.waitForFunction(
@@ -334,7 +349,7 @@ try {
   await page.locator('.eventSpot[data-status="ongoing"]').click();
   await page.waitForURL("**/#person/tim-berners-lee/9");
   await page.locator('.events [data-status="ongoing"]').waitFor();
-  await page.goto(base + "#read/musk-tomorrowx-training");
+  await page.goto(base + "vi/#read/musk-tomorrowx-training");
   const experiment = page.locator(".gpuExperiment");
   await experiment.locator("input").fill("50");
   assert.match(await experiment.innerText(), /Cùng tốc độ/);
@@ -357,7 +372,7 @@ try {
   await page.locator('.relatedStudies a[href="#read/hotz-scheduling"]').click();
   await page.locator(".studyText h3").first().waitFor();
   await page.setViewportSize({ width: 360, height: 760 });
-  await page.goto(base + "#person/tibo-louis-lucas/7");
+  await page.goto(base + "vi/#person/tibo-louis-lucas/7");
   const revid = page.locator(
     'a.archiveRow[href="#original/tibo-f50b9aba6db3"]',
   );
@@ -374,7 +389,7 @@ try {
   );
   await page.locator(".archiveDetail .studyTop a").click();
   await revid.waitFor();
-  await page.goto(base + "#discover");
+  await page.goto(base + "vi/#discover");
   await page.locator(".search input").first().fill("Revid");
   await revid.waitFor();
   const queryBox = page.locator(".search input").first();
@@ -386,6 +401,8 @@ try {
   await chapterLink.click();
   await page.waitForSelector('iframe[src*="start=299&"]');
   const player = page.locator('iframe[src*="start=299&"]').first();
+  // Lazy players only start the ready handshake near the viewport.
+  await player.scrollIntoViewIfNeeded();
   await page.waitForFunction(
     () => document.querySelector("iframe.video")?.style.opacity === "1",
   );
@@ -407,7 +424,7 @@ try {
   assert.equal(await queryBox.inputValue(), phrase);
   await queryBox.fill("");
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto(base + "#person/tibo-louis-lucas/1");
+  await page.goto(base + "vi/#person/tibo-louis-lucas/1");
   const libraryFilter = page.locator(".libraryTools select").first();
   await libraryFilter.selectOption("source");
   await page.locator(".loadMore").first().click();
@@ -427,7 +444,7 @@ try {
       ) < 3,
     before,
   );
-  await page.goto(base + "#person/tibo-louis-lucas/10");
+  await page.goto(base + "vi/#person/tibo-louis-lucas/10");
   const picker = page.locator(".olderPosts select");
   await picker.selectOption("2025");
   const inside = page.locator('.postCard a[href^="#original/"]').first();
@@ -435,7 +452,7 @@ try {
   await page.locator(".archiveDetail .studyTop a").click();
   await inside.waitFor();
   assert.equal(await picker.inputValue(), "2025");
-  await page.goto(base + "#discover");
+  await page.goto(base + "vi/#discover");
   await page.setViewportSize({ width: 1440, height: 860 });
   const el = (s) => page.locator(s).first();
   assert.match(
@@ -548,7 +565,7 @@ try {
     const life = JSON.parse(
       await readFile("data/lives/" + id + ".json", "utf8"),
     );
-    await page.goto(base + "#person/" + id + "/8");
+    await page.goto(base + "vi/#person/" + id + "/8");
     await page
       .locator(".journey .sectionTitle")
       .getByText(life.person.split("-")[0], { exact: false })
@@ -610,7 +627,7 @@ try {
       },
     }),
   );
-  await page.goto(base + "#read/tan-blind-controls");
+  await page.goto(base + "vi/#read/tan-blind-controls");
   await page.locator(".sourceBody p").first().waitFor();
   assert.match(await el(".sourceBody").innerText(), /New source text/);
   assert.equal(
@@ -645,7 +662,7 @@ try {
     "https://api.github.com/repos/cursor/plugins/pulls/1326",
     (r) => r.abort(),
   );
-  await page.goto(base + "#read/tan-reframe");
+  await page.goto(base + "vi/#read/tan-reframe");
   await el(".outsideSource .publication").waitFor();
   assert.equal(await page.locator(".outsideSource .readingBar").count(), 0);
   assert.match(await el(".publication a").getAttribute("href"), /pull\/1326$/);
@@ -655,7 +672,7 @@ try {
       body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
     }),
   );
-  await page.goto(base + "#original/tan-palmer-factory");
+  await page.goto(base + "vi/#original/tan-palmer-factory");
   const beforeChapters = page.viewportSize();
   await page.setViewportSize({ width: 390, height: 844 });
   const chapterNav = page.locator(".channelChapters");
@@ -676,15 +693,21 @@ try {
     await el('.videoDetail .playBar a[href^="https:"]').getAttribute("href"),
     /t=1944s/,
   );
-  await page.goto(base + "#original/tan-palmer-factory/999999");
+  await page.goto(base + "vi/#original/tan-palmer-factory/999999");
   await el('iframe.video[src*="start=0&"]').waitFor({ state: "attached" });
-  await page.goto(base + "#original/tan-forget-memo");
+  const copyOriginal = () => el(".archiveDetail .agentCopy").click();
+  await copyOriginal();
+  assert.doesNotMatch(await clipboard(), /999999/);
+  assert.match(await clipboard(), /Ghi chú Experz · VI/);
+  await page.goto(base + "vi/#original/tan-forget-memo");
   await el(".studyPage .studyText").waitFor();
-  await page.goto(base + "#person/lauren-tan/4");
+  await page.goto(base + "vi/#person/lauren-tan/4");
   await el(".libraryTools select").selectOption("timed");
   await el(".libraryTools input").fill("fuzzing");
   await el('.filmLink[href="#original/tan-palmer-factory/1944"]').waitFor();
-  await page.goto(base + "#lesson/anchor-large-diffs");
+  await el(".libraryTools input").fill("UI testing");
+  await el('.filmLink[href="#original/tan-palmer-factory/2168"]').waitFor();
+  await page.goto(base + "vi/#lesson/anchor-large-diffs");
   await el(".lessonColumns .studyText section").waitFor();
   assert.match(await el(".lessonColumns .studyText").innerText(), /4.262/);
   assert.equal(await page.locator(".lessonColumns .readingBar").count(), 0);
@@ -703,7 +726,7 @@ try {
       },
     }),
   );
-  await page.goto(base + "#person/andrej-karpathy/10");
+  await page.goto(base + "vi/#person/andrej-karpathy/10");
   await el(".postCard").waitFor();
   await page.evaluate(() => window.scrollTo(0, 1250));
   await page.waitForTimeout(300);
@@ -721,7 +744,7 @@ try {
   assert.match(await blog.innerText(), /Hacker News/);
   assert.equal(await blog.getAttribute("href"), "#read/karpathy-hackertube");
   await page.unroute(profileIndex);
-  await page.goto(base + "#lesson/inspect-training-data");
+  await page.goto(base + "vi/#lesson/inspect-training-data");
   await page.getByText("Last paragraph.").waitFor();
   assert.ok(
     await page.evaluate(
@@ -790,10 +813,46 @@ try {
   await el("dialog input").waitFor();
   await page.keyboard.press("Escape");
   await el(".language select").selectOption("en");
-  await page.waitForURL(base + "en/#compare");
+  await page.waitForURL(base + "#compare");
+  await page.goto(base);
+  await el(".search input").fill("UI testing");
+  const passage = el('.archiveRow[href="#original/tan-palmer-factory/2168"]');
+  assert.match(
+    await passage.innerText(),
+    /36:08 · How many ways can a search box break/,
+  );
+  await passage.click();
+  await el('iframe.video[src*="start=2168&"]').waitFor({ state: "attached" });
+  assert.match(
+    await el('.speechNote[lang="en"] a[aria-current]').innerText(),
+    /Experz notes · EN/,
+  );
+  await copyOriginal();
+  const note = await clipboard();
+  assert.match(note, /7_kbBlaCQ9k&t=2168s/);
+  assert.match(note, /#original\/tan-palmer-factory\/2168/);
+  assert.match(note, /36:08/);
+  assert.match(note, /Try this on the Experz search box/);
+  assert.doesNotMatch(note, /Bombadil|2221s|1944s/);
+  await page.goto(base + "#original/deitke-knowvia-profile");
+  await page
+    .locator(".archiveDetail h1")
+    .filter({ hasText: "Matt Deitke" })
+    .waitFor();
+  await copyOriginal();
+  assert.match(await clipboard(), /For discovery only/);
+  await page.goto(base + "en/#compare");
+  assert.equal(await el(".language select").inputValue(), "en");
+  for (const lang of ["ja", "ko", "fil", "th", "vi"]) {
+    // The server renders the language control before the client restores the hash route.
+    await el(".compare select").waitFor();
+    await el(".language select").selectOption(lang);
+    await page.waitForURL(base + lang + "/#compare");
+    assert.equal(await el(".language select").inputValue(), lang);
+  }
   assert.deepEqual(errors, []);
   console.log(
-    "Passed 36 responsive combinations, language, search, saved, lessons, compare, agent links and modal.",
+    "Passed 60 responsive combinations, language, search, saved, lessons, compare, agent links and modal.",
   );
 } finally {
   await browser.close();

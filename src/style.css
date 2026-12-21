@@ -1590,3 +1590,16 @@ form p {
     --shelf-rows: repeat(2, auto);
   }
 }
+
+/* Leave room for Thai vowel marks and keep Korean words together. */
+:lang(th) :is(h1, h2, h3, a, button, label, strong, b) {
+  letter-spacing: normal;
+}
+html:lang(th) .hero h1 {
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+html:lang(ko) :is(h1, h2, h3, p) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

@@ -70,6 +70,7 @@ import {
 } from "lucide-react";
 import {
   locales,
+  localePath,
   strings,
   accent,
   type Person,
@@ -486,7 +487,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <h3>
                   {done.includes(c.id) && <CheckCircle2 size={15} />} {c.title}
                 </h3>
-                <p>{c.summary}</p>
+                <p lang={c.locale}>{c.summary}</p>
               </div>
               <span className="level">
                 <Level n={c.level} />
@@ -597,17 +598,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         <h3>{t.steps}</h3>
         <ol>
           {c.steps.map((s, i) => (
-            <li key={i}>{s}</li>
+            <li lang={c.locale} key={i}>
+              {s}
+            </li>
           ))}
         </ol>
         <h3>{t.limits}</h3>
-        <p>{c.limit}</p>
+        <p lang={c.locale}>{c.limit}</p>
         <div className="exercise">
           <h3>
             <SquareDashedMousePointer size={18} />
             {t.exercise}
           </h3>
-          {c.exercise}
+          <span lang={c.locale}>{c.exercise}</span>
         </div>
         {links(c.tools)}
         <h3>{t.sources}</h3>
@@ -619,8 +622,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         <small>
           {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
           {t.single}
+          {c.locale !== lang && " · " + c.locale.toUpperCase()}
         </small>
-        <h1>{c.title}</h1>
+        <h1 lang={c.locale}>{c.title}</h1>
         {comparing ? (
           <>
             <Sprite
@@ -631,7 +635,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               path={"lessons/" + c.id + ".svg"}
               alt=""
             />
-            <p>{c.summary}</p>
+            <p lang={c.locale}>{c.summary}</p>
             <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
             {practice}
           </>
@@ -660,7 +664,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                       </span>
                       <ArrowRight size={16} />
                     </a>
-                    <Guide item={related} />
+                    <Guide item={related} lang={lang} />
                   </>
                 )}
               </section>
@@ -679,7 +683,19 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   function profile(p: Person) {
     const all = cards.filter((c) => c.person === p.id),
       feed = items.filter((a) => a.person === p.id);
-    const names = ["Learn", "Posts", depth(lang)[0], eventLabels[lang][0]];
+    const names = [
+      ...(lang === "fil"
+        ? ["Aral", "Post"]
+        : lang === "th"
+          ? ["เรียนรู้", "โพสต์"]
+          : lang === "ja"
+            ? ["学び", "投稿"]
+            : lang === "ko"
+              ? ["학습", "게시물"]
+              : ["Learn", "Posts"]),
+      depth(lang)[0],
+      eventLabels[lang][0],
+    ];
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
@@ -700,7 +716,10 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 <b>{p.role}</b>
               </div>
               <div className="profileIntro">
-                <p>{p.bio}</p>
+                <p lang={p.bioLang}>
+                  {p.bioLang !== lang && <span>EN · </span>}
+                  {p.bio}
+                </p>
 
                 <div className="bioLinks">
                   <CopyAgent lang={lang} base={base} person={p} lessons={all} />
@@ -806,12 +825,12 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             {lang.toUpperCase()}
             <ChevronDown size={14} />
             <select
-              aria-label="Language"
+              aria-label={locales[lang]}
               value={lang}
               onChange={(e) => {
-                let l = e.target.value;
+                const l = e.target.value as Lang;
                 location.assign(
-                  base + (l === "vi" ? "" : l + "/") + location.hash,
+                  base + localePath(l) + location.search + location.hash,
                 );
               }}
             >
@@ -894,7 +913,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         >
           <div className="wrap">
             <h1>
-              {t.verb} <em>{t.experts}</em>
+              {t.verb}
+              {lang === "th" || lang === "zh" || lang === "ja" ? "" : " "}
+              <em>{t.experts}</em>
               <span className="sparkle" aria-hidden="true">
                 ✦
               </span>
@@ -972,6 +993,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                   <ArchiveMatches
                     key={query + ":" + topic}
                     results={archiveHits}
+                    query={query}
+                    match={match}
                     lang={lang}
                     experts={experts}
                   />
@@ -1118,6 +1141,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             <ArchiveReader
               key={original.id}
               entry={original}
+              base={base}
               offset={route.split("/")[2]}
               p={experts.find((p) => p.id === original.person)!}
               lang={lang}

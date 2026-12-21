@@ -31,7 +31,11 @@
       "zh": "在参观星舰基地时，马斯克讲解了工程师如何在生产线自动化之前逐项审视需求。",
       "ru": "Во время экскурсии по Starbase Маск объяснил, как проверять требования до автоматизации производства.",
       "fr": "Lors d’une visite de Starbase, Musk a expliqué comment réexaminer les exigences avant d’automatiser la production.",
-      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción."
+      "es": "En una visita a Starbase, Musk explicó cómo revisar los requisitos antes de automatizar la producción.",
+      "fil": "Sa paglilibot sa Starbase, ipinaliwanag ni Musk kung paano sinusuri ng mga inhinyero ang pangangailangan ng bawat hakbang bago gawing awtomatiko ang linya ng produksyon.",
+      "th": "ระหว่างพาชม Starbase มัสก์อธิบายวิธีที่วิศวกรตั้งคำถามกับข้อกำหนดก่อนเปลี่ยนสายการผลิตเป็นระบบอัตโนมัติ",
+      "ja": "マスクはスターベースの案内中、製造ラインの自動化に先立ち、技術者が要件をどう問い直すかを説明しました。",
+      "ko": "머스크는 스타베이스를 안내하며 생산 라인을 자동화하기 전에 엔지니어가 요구 사항을 검토하는 방법을 설명했습니다."
     }
   },
   {
@@ -66,7 +70,11 @@
       "zh": "Grok Bot 工程师。她分享了如何给多个智能体分工，以及如何判断新技能是否有效。",
       "ru": "Инженер Grok Bot. Тан рассказывает, как распределяет задачи между агентами и проверяет пользу новых навыков.",
       "fr": "Ingénieure sur Grok Bot, Tan explique comment elle répartit le travail entre agents et évalue l’utilité d’une compétence.",
-      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil."
+      "es": "Ingeniera de Grok Bot. Tan explica cómo reparte tareas entre agentes y comprueba si una habilidad nueva resulta útil.",
+      "fil": "Inhinyero sa Grok Bot si Tan. Ikinukuwento niya kung paano siya nag-aatas ng trabaho sa mga agent at sumusubok kung nakatutulong ang bagong skill.",
+      "th": "วิศวกรทีม Grok Bot เธอเล่าวิธีมอบหมายงานให้เอเจนต์และทดสอบว่าสกิลใหม่ช่วยให้งานดีขึ้นจริงหรือไม่",
+      "ja": "Grok Bot のエンジニア。エージェントへの作業の任せ方や、新しいスキルの効果を確かめる方法を紹介しています。",
+      "ko": "Grok Bot 엔지니어로, 에이전트에 작업을 맡기고 새 스킬이 도움이 되는지 검증하는 방법을 소개합니다."
     }
   },
   {
@@ -101,7 +109,11 @@
       "zh": "人工智能研究者和教育者。他教你用少量样本和简单的手算发现训练错误。",
       "ru": "Исследователь и преподаватель в области ИИ. Карпаты показывает, как найти ошибки обучения на нескольких примерах с помощью простого расчёта.",
       "fr": "Chercheur et enseignant en IA, Karpathy montre comment repérer les erreurs d’entraînement avec quelques exemples et un calcul à la main.",
-      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano."
+      "es": "Investigador y docente de IA. Karpathy enseña a detectar errores de entrenamiento con pocos ejemplos y un cálculo a mano.",
+      "fil": "Mananaliksik at guro sa AI si Karpathy. Ipinapakita niya kung paano matutukoy ang bug sa pagsasanay gamit ang ilang halimbawa at pagkukuwenta sa kamay.",
+      "th": "นักวิจัยและผู้สอนด้าน AI สอนวิธีหาบั๊กในการฝึกโมเดลด้วยตัวอย่างไม่กี่ชุดและการคำนวณด้วยมือ",
+      "ja": "AI 研究者・教育者。少数の例と手計算でモデルの学習中に起きるバグを見つける方法を教えています。",
+      "ko": "AI 연구자이자 교육자로, 몇 가지 예제와 손계산을 활용해 모델 학습 과정의 버그를 찾는 방법을 가르칩니다."
     }
   },
   {
@@ -136,7 +148,11 @@
       "zh": "Google Cloud 工程师。他曾在 OpenAI 整理代码、文档与测试，让 Codex 能自行检查改动。",
       "ru": "Инженер Google Cloud. В OpenAI он организовал код, документацию и тесты так, чтобы Codex сам проверял изменения.",
       "fr": "Ingénieur chez Google Cloud. Chez OpenAI, il a organisé le code, la documentation et les tests pour que Codex vérifie ses modifications.",
-      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios."
+      "es": "Ingeniero de Google Cloud. En OpenAI organizó el código, la documentación y las pruebas para que Codex verificara sus cambios.",
+      "fil": "Inhinyero sa Google Cloud. Sa OpenAI, inayos niya ang code, dokumentasyon at mga test para masuri ng Codex ang sarili nitong mga pagbabago.",
+      "th": "วิศวกร Google Cloud เมื่อครั้งอยู่ที่ OpenAI เขาจัดระเบียบโค้ด เอกสาร และชุดทดสอบเพื่อให้ Codex ตรวจงานที่แก้ไขเองได้",
+      "ja": "Google Cloud のエンジニア。OpenAI では Codex が自分の変更を検証できるようにコード、文書、テストを整理しました。",
+      "ko": "Google Cloud 엔지니어입니다. OpenAI에서 Codex가 변경 사항을 스스로 검증할 수 있도록 코드와 문서, 테스트를 정리했습니다."
     }
   },
   {
@@ -167,7 +183,11 @@
       "zh": "Claude Code 的创建者。他分享了自己和团队如何规划改动、并行运行会话并验证结果。",
       "ru": "Создатель Claude Code. Черни рассказывает, как он и его коллеги планируют изменения, ведут параллельные сеансы и проверяют результаты.",
       "fr": "Créateur de Claude Code, Cherny présente les méthodes de son équipe pour planifier les modifications, mener plusieurs sessions et vérifier les résultats.",
-      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados."
+      "es": "Creador de Claude Code. Cherny comparte cómo su equipo planifica cambios, trabaja en sesiones paralelas y verifica los resultados.",
+      "fil": "Lumikha ng Claude Code. Ibinabahagi ni Cherny kung paano nagpaplano ang team niya, nagpapatakbo ng sabay-sabay na session at nagsusuri ng resulta.",
+      "th": "ผู้สร้าง Claude Code เล่าวิธีที่เขาและทีมวางแผนแก้ไขโค้ด ทำงานหลายเซสชันพร้อมกัน และตรวจผลลัพธ์",
+      "ja": "Claude Code の開発者。チームで変更を計画し、複数のセッションを並行して実行し、結果を検証する方法を紹介しています。",
+      "ko": "Claude Code를 만든 개발자입니다. 팀에서 변경 사항을 계획하고 여러 세션을 병렬로 실행한 뒤 결과를 검증하는 방법을 공유합니다."
     }
   },
   {
@@ -202,7 +222,11 @@
       "zh": "Microsoft 联合创始人，关注个人计算与公益成效。",
       "ru": "Сооснователь Microsoft. Работает над оценкой результатов благотворительных программ.",
       "fr": "Cofondateur de Microsoft, il étudie aussi les effets des programmes philanthropiques.",
-      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos."
+      "es": "Cofundador de Microsoft, trabaja también en medir el impacto de proyectos filantrópicos.",
+      "fil": "Kapwa tagapagtatag ng Microsoft. Kabilang sa gawain niya ang personal computing at pagsukat ng epekto ng mga proyektong pangkawanggawa.",
+      "th": "ผู้ร่วมก่อตั้ง Microsoft งานของเขาครอบคลุมทั้งคอมพิวเตอร์ส่วนบุคคลและการวัดผลของโครงการการกุศล",
+      "ja": "Microsoft 共同創業者。パーソナルコンピューティングから慈善活動の効果測定まで幅広く取り組んでいます。",
+      "ko": "Microsoft 공동 창업자입니다. 개인용 컴퓨터부터 자선 사업의 성과 측정까지 여러 분야에서 활동합니다."
     }
   },
   {
@@ -237,7 +261,11 @@
       "zh": "Facebook 联合创始人，在 Meta 推进社交平台、混合现实和 Llama。",
       "ru": "Сооснователь Facebook. В Meta развивает соцсети, смешанную реальность и Llama.",
       "fr": "Cofondateur de Facebook, il développe les réseaux sociaux, la réalité mixte et Llama chez Meta.",
-      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta."
+      "es": "Cofundador de Facebook, impulsa las redes sociales, la realidad mixta y Llama en Meta.",
+      "fil": "Kapwa tagapagtatag ng Facebook. Sa Meta, nakatuon siya sa mga social platform, mixed reality at mga teknolohiyang nakapaligid sa Llama.",
+      "th": "ผู้ร่วมก่อตั้ง Facebook ทำงานด้านแพลตฟอร์มสังคมออนไลน์ ความเป็นจริงผสม และระบบนิเวศ Llama ที่ Meta",
+      "ja": "Facebook 共同創業者。Meta でソーシャルプラットフォーム、複合現実、Llama のエコシステムに携わっています。",
+      "ko": "Facebook 공동 창업자로, Meta에서 소셜 플랫폼과 혼합 현실, Llama 생태계를 다룹니다."
     }
   },
   {
@@ -268,7 +296,11 @@
       "zh": "Scale AI 联合创始人，关注训练数据、评估和 Meta 的 AI 系统。",
       "ru": "Сооснователь Scale AI, занимается обучающими данными, оценкой и системами ИИ в Meta.",
       "fr": "Cofondateur de Scale AI, il travaille sur les données, les évaluations et les systèmes IA chez Meta.",
-      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta."
+      "es": "Cofundador de Scale AI, trabaja en datos, evaluación y sistemas de IA en Meta.",
+      "fil": "Kapwa tagapagtatag ng Scale AI. Gumagawa siya sa Meta sa larangan ng datos para sa pagsasanay, pagsusuri at mga sistemang AI.",
+      "th": "ผู้ร่วมก่อตั้ง Scale AI ทำงานด้านข้อมูลฝึกโมเดล การประเมินผล และระบบ AI ที่ Meta",
+      "ja": "Scale AI 共同創業者。Meta で学習データ、評価、AI システムに取り組んでいます。",
+      "ko": "Scale AI 공동 창업자로, Meta에서 학습 데이터와 평가, AI 시스템을 다룹니다."
     }
   },
   {
@@ -303,7 +335,11 @@
       "zh": "ProcTHOR、Objaverse 和 Molmo 的共同作者，研究视觉、模拟环境和多模态数据。",
       "ru": "Соавтор ProcTHOR, Objaverse и Molmo. Изучает зрение и мультимодальные данные.",
       "fr": "Coauteur de ProcTHOR, Objaverse et Molmo, il étudie la vision et les données multimodales.",
-      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales."
+      "es": "Coautor de ProcTHOR, Objaverse y Molmo, investiga la visión y los datos multimodales.",
+      "fil": "Kasamang may-akda ng ProcTHOR, Objaverse at Molmo. Pinag-aaralan niya ang computer vision, mga simulasyon at datos mula sa iba’t ibang uri ng media para sa pagsasanay.",
+      "th": "ผู้ร่วมเขียนงานวิจัย ProcTHOR, Objaverse และ Molmo ศึกษาการมองเห็นของคอมพิวเตอร์ สภาพแวดล้อมจำลอง และข้อมูลฝึกหลายรูปแบบ",
+      "ja": "ProcTHOR、Objaverse、Molmo の共著者。コンピュータービジョン、シミュレーション環境、マルチモーダル学習データを研究しています。",
+      "ko": "ProcTHOR, Objaverse, Molmo의 공동 저자입니다. 컴퓨터 비전과 시뮬레이션 환경, 멀티모달 학습 데이터를 연구합니다."
     }
   },
   {
@@ -338,7 +374,11 @@
       "zh": "Tweet Hunter 和 Taplio 联合创始人，分享小团队获客经验。",
       "ru": "Сооснователь Tweet Hunter и Taplio. Пишет о привлечении клиентов в небольших командах.",
       "fr": "Cofondateur de Tweet Hunter et Taplio, il partage ses expériences de distribution en petite équipe.",
-      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños."
+      "es": "Cofundador de Tweet Hunter y Taplio, escribe sobre captación de clientes con equipos pequeños.",
+      "fil": "Kapwa tagapagtatag ng Tweet Hunter at Taplio. Nagsusulat siya tungkol sa pag-abot sa merkado, mga nagbabayad na customer at maliliit na team ng developer.",
+      "th": "ผู้ร่วมก่อตั้ง Tweet Hunter และ Taplio เขียนเรื่องการเข้าถึงตลาด ลูกค้าที่จ่ายเงิน และทีมซอฟต์แวร์ขนาดเล็ก",
+      "ja": "Tweet Hunter と Taplio の共同創業者。販路の開拓、有料顧客、小規模なソフトウェア開発チームについて書いています。",
+      "ko": "Tweet Hunter와 Taplio의 공동 창업자입니다. 제품 유통과 유료 고객, 소규모 소프트웨어 개발팀에 관해 글을 씁니다."
     }
   },
   {
@@ -373,7 +413,11 @@
       "zh": "Linux 和 Git 创始人，分享代码设计和内核维护经验。",
       "ru": "Создатель Linux и Git. Говорит о проектировании кода и сопровождении ядра.",
       "fr": "Créateur de Linux et de Git, il parle de conception du code et de maintenance du noyau.",
-      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo."
+      "es": "Creador de Linux y Git, habla de diseño de código y mantenimiento del núcleo.",
+      "fil": "Lumikha ng Linux at Git. Tinatalakay niya ang disenyo ng code, distributed development at pagpapanatili ng kernel.",
+      "th": "ผู้สร้าง Linux และ Git บรรยายเรื่องการออกแบบโค้ด การพัฒนาแบบกระจาย และการดูแลเคอร์เนล",
+      "ja": "Linux と Git の開発者。講演ではコードの設計、分散開発、カーネルの保守を取り上げています。",
+      "ko": "Linux와 Git을 만들었습니다. 강연에서 코드 설계와 분산 개발, 커널 유지보수를 다룹니다."
     }
   },
   {
@@ -408,7 +452,11 @@
       "zh": "万维网发明者，关注持久标识符、关联数据与数据控制权。",
       "ru": "Изобретатель Всемирной паутины. Пишет о постоянных адресах и связанных данных.",
       "fr": "Inventeur du Web, il étudie les adresses durables et les données liées.",
-      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados."
+      "es": "Inventor de la Web, estudia los identificadores persistentes y los datos enlazados.",
+      "fil": "Imbentor ng World Wide Web. Nagsusulat siya tungkol sa mga permanenteng identifier, linked data at pagkontrol sa sariling datos.",
+      "th": "ผู้คิดค้นเวิลด์ไวด์เว็บ เขียนเรื่องตัวระบุถาวร ข้อมูลเชื่อมโยง และการควบคุมข้อมูลส่วนบุคคล",
+      "ja": "World Wide Web の発明者。永続識別子、リンクトデータ、個人データを自分で管理する権利について書いています。",
+      "ko": "월드 와이드 웹을 발명했습니다. 영구 식별자와 연결 데이터, 개인 데이터 통제권에 관해 글을 씁니다."
     }
   },
   {
@@ -456,7 +504,11 @@
       "zh": "Quartz 作者，用 Markdown 笔记生成网站。在 Replit 参与编程智能体基础设施建设，记录了智能体编辑文件后的处理过程。",
       "ru": "Автор Quartz, генератора сайтов из заметок Markdown. В Replit работал над инфраструктурой агентов и описал, как обрабатываются правки кода.",
       "fr": "Créateur de Quartz, qui transforme des notes Markdown en sites web. Chez Replit, il a travaillé sur les outils des agents de programmation et décrit le traitement de leurs modifications.",
-      "es": "Creador de Quartz, que convierte notas Markdown en sitios web. En Replit trabajó en la infraestructura de agentes de programación y explicó cómo se procesan sus cambios."
+      "es": "Creador de Quartz, que convierte notas Markdown en sitios web. En Replit trabajó en la infraestructura de agentes de programación y explicó cómo se procesan sus cambios.",
+      "fil": "Gumawa si Zhao ng Quartz para gawing website ang mga tala sa Markdown. Sa Replit, bumuo siya ng imprastraktura para sa coding agent at nagsulat tungkol sa bawat pagbabago sa code.",
+      "th": "ผู้สร้าง Quartz ที่เปลี่ยนบันทึก Markdown เป็นเว็บไซต์ เขาพัฒนาโครงสร้างพื้นฐานสำหรับเอเจนต์เขียนโค้ดที่ Replit และเขียนถึงสิ่งที่เกิดขึ้นหลังแก้โค้ดแต่ละครั้ง",
+      "ja": "Markdown のノートをウェブサイトに変える Quartz の開発者。Replit でコーディングエージェントの基盤を構築し、編集後の処理を解説しています。",
+      "ko": "Markdown 노트를 웹사이트로 바꾸는 Quartz를 만들었습니다. Replit에서 코딩 에이전트의 인프라를 구축하고 코드 수정 후 일어나는 일에 관해 썼습니다."
     }
   },
   {
@@ -512,7 +564,11 @@
       "zh": "Vue、Vite 和 Nuxt 核心团队成员。他开发了测试工具 Vitest 和演示代码变化的幻灯片工具 Slidev。",
       "ru": "Участник основных команд Vue, Vite и Nuxt. Создал Vitest для тестирования и Slidev для показа изменений кода в презентациях.",
       "fr": "Membre des équipes principales de Vue, Vite et Nuxt, il a créé Vitest pour les tests et Slidev pour présenter les changements de code.",
-      "es": "Miembro de los equipos principales de Vue, Vite y Nuxt. Creó Vitest para hacer pruebas y Slidev para mostrar cambios de código en presentaciones."
+      "es": "Miembro de los equipos principales de Vue, Vite y Nuxt. Creó Vitest para hacer pruebas y Slidev para mostrar cambios de código en presentaciones.",
+      "fil": "Miyembro ng pangunahing team ng Vue, Vite at Nuxt. Binuo ni Fu ang Vitest para sa pagsusuri ng code at ang Slidev para maipakita ang mga pagbabago sa code sa mga presentasyon.",
+      "th": "สมาชิกทีมหลักของ Vue, Vite และ Nuxt สร้าง Vitest สำหรับทดสอบโค้ด และ Slidev สำหรับแสดงการเปลี่ยนแปลงของโค้ดในงานนำเสนอ",
+      "ja": "Vue、Vite、Nuxt のコアメンバー。コードをテストする Vitest や、スライドでコードの変更を見せる Slidev を開発しました。",
+      "ko": "Vue, Vite, Nuxt의 핵심 팀원입니다. 코드 테스트 도구 Vitest와 슬라이드에서 코드 변경을 보여 주는 Slidev를 만들었습니다."
     }
   },
   {
@@ -531,7 +587,11 @@
       "zh": "Wizard Zines 和 Ruby 性能分析工具 rbspy 的作者。她用小实验讲解 Git、Linux 和调试。",
       "ru": "Создательница Wizard Zines и профилировщика Ruby rbspy. Объясняет Git, Linux и отладку на небольших опытах.",
       "fr": "Créatrice de Wizard Zines et du profileur Ruby rbspy. Elle explique Git, Linux et le débogage par de petites expériences.",
-      "es": "Creadora de Wizard Zines y del perfilador de Ruby rbspy. Explica Git, Linux y la depuración con pequeños experimentos."
+      "es": "Creadora de Wizard Zines y del perfilador de Ruby rbspy. Explica Git, Linux y la depuración con pequeños experimentos.",
+      "fil": "Lumikha ng Wizard Zines at ng Ruby profiler na rbspy. Sa maliliit na eksperimento, ipinapaliwanag ni Evans ang Git, Linux at pag-debug.",
+      "th": "ผู้สร้าง Wizard Zines และ rbspy เครื่องมือวิเคราะห์ประสิทธิภาพของ Ruby อธิบาย Git, Linux และการดีบักผ่านการทดลองเล็ก ๆ",
+      "ja": "Wizard Zines と Ruby プロファイラー rbspy の作者。小さな実験を通じて Git、Linux、デバッグを解説しています。",
+      "ko": "Wizard Zines와 Ruby 프로파일러 rbspy를 만들었습니다. 작은 실험을 통해 Git, Linux, 디버깅을 설명합니다."
     },
     "links": [
       {
@@ -575,7 +635,11 @@
       "zh": "又名 geohot，创办了 comma.ai 和 tiny corp。他撰文讨论 tinygrad、GPU 调度和软件复杂性。",
       "ru": "Основатель comma.ai и tiny corp, известный как geohot. Пишет о tinygrad, планировании вычислений на GPU и сложности ПО.",
       "fr": "Aussi connu sous le nom de geohot, il a fondé comma.ai et tiny corp. Il écrit sur tinygrad, l’ordonnancement sur GPU et la complexité du logiciel.",
-      "es": "Conocido como geohot, fundó comma.ai y tiny corp. Escribe sobre tinygrad, la planificación de tareas en GPU y la complejidad del software."
+      "es": "Conocido como geohot, fundó comma.ai y tiny corp. Escribe sobre tinygrad, la planificación de tareas en GPU y la complejidad del software.",
+      "fil": "Kilala rin bilang geohot. Itinatag niya ang comma.ai at tiny corp. Nagsusulat siya tungkol sa tinygrad, pag-iskedyul ng mga gawain sa GPU at pagiging kumplikado ng software.",
+      "th": "รู้จักกันในชื่อ geohot ผู้ก่อตั้ง comma.ai และ tiny corp เขียนเรื่อง tinygrad การจัดตารางงานบน GPU และความซับซ้อนของซอฟต์แวร์",
+      "ja": "geohot の名でも知られる comma.ai と tiny corp の創業者。tinygrad、GPU のスケジューリング、ソフトウェアの複雑さについて書いています。",
+      "ko": "geohot으로도 알려진 comma.ai와 tiny corp의 창업자입니다. tinygrad와 GPU 스케줄링, 소프트웨어 복잡성에 관해 글을 씁니다."
     },
     "links": [
       {
