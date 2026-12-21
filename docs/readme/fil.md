@@ -8,7 +8,7 @@
 
 Ang Experz ay isang independiyenteng wiki ng mga talakayan, artikulo at pamamaraan sa engineering. Puwedeng dumiretso ang mambabasa sa eksaktong bahagi ng isang talakayan. Makukuha rin ng AI agent ang mga sangguniang iyon sa isang maliit na file na may numero ng bersyon.
 
-[Tuklasin ang wiki](https://dankezo.github.io/experz/fil/) · [▶ Panoorin ang 24-segundong trailer · EN](https://dankezo.github.io/experz/media/) · [Mga pinakabagong post](https://dankezo.github.io/experz/fil/#news) · [Gabay para sa mga agent](https://dankezo.github.io/experz/llms.txt) · [Saklaw ng mga sanggunian](../../research/video-backlog.md)
+[Tuklasin ang wiki](https://dankezo.github.io/experz/fil/) · [▶ Panoorin ang 32-segundong trailer · EN](https://dankezo.github.io/experz/media/) · [Mga pinakabagong post](https://dankezo.github.io/experz/fil/#news) · [Gabay para sa mga agent](https://dankezo.github.io/experz/llms.txt) · [Saklaw ng mga sanggunian](../../research/video-backlog.md)
 
 ## Subukan sa isang tunay na problema
 

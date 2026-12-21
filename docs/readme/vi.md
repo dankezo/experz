@@ -8,7 +8,7 @@
 
 Experz là wiki độc lập tập hợp các bài nói chuyện, bài viết và phương pháp làm việc trong ngành kỹ thuật. Người đọc có thể mở đúng đoạn cần xem trong video. Agent có thể lấy cùng dẫn chứng ấy từ một tệp nhỏ có ghi phiên bản.
 
-[Khám phá wiki](https://dankezo.github.io/experz/vi/) · [▶ Xem trailer 24 giây · EN](https://dankezo.github.io/experz/media/) · [Bài đăng mới](https://dankezo.github.io/experz/vi/#news) · [Hướng dẫn cho agent](https://dankezo.github.io/experz/llms.txt) · [Báo cáo độ phủ nguồn](../../research/video-backlog.md)
+[Khám phá wiki](https://dankezo.github.io/experz/vi/) · [▶ Xem trailer 32 giây · EN](https://dankezo.github.io/experz/media/) · [Bài đăng mới](https://dankezo.github.io/experz/vi/#news) · [Hướng dẫn cho agent](https://dankezo.github.io/experz/llms.txt) · [Báo cáo độ phủ nguồn](../../research/video-backlog.md)
 
 ## Thử với một bài toán thực tế
 

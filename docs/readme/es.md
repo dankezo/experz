@@ -8,7 +8,7 @@
 
 Experz es una wiki independiente que reúne charlas, artículos y métodos de trabajo en ingeniería. Los lectores pueden saltar al momento exacto de una charla. Los agentes pueden consultar las mismas referencias en un archivo pequeño con su número de versión.
 
-[Explorar la wiki](https://dankezo.github.io/experz/es/) · [▶ Ver el vídeo de 24 segundos · EN](https://dankezo.github.io/experz/media/) · [Últimas publicaciones](https://dankezo.github.io/experz/es/#news) · [Acceso para agentes](https://dankezo.github.io/experz/llms.txt) · [Cobertura de las fuentes](../../research/video-backlog.md)
+[Explorar la wiki](https://dankezo.github.io/experz/es/) · [▶ Ver el vídeo de 32 segundos · EN](https://dankezo.github.io/experz/media/) · [Últimas publicaciones](https://dankezo.github.io/experz/es/#news) · [Acceso para agentes](https://dankezo.github.io/experz/llms.txt) · [Cobertura de las fuentes](../../research/video-backlog.md)
 
 ## Empieza con un problema real
 

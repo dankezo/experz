@@ -8,7 +8,7 @@
 
 Experz เป็นวิกิอิสระที่รวบรวมวิดีโอบรรยาย บทความ และวิธีทำงานด้านวิศวกรรม ผู้อ่านข้ามไปยังช่วงที่สนใจในวิดีโอได้ทันที ส่วนเอเจนต์ AI ก็ดึงหลักฐานชุดเดียวกันได้จากไฟล์ขนาดเล็กที่ระบุเวอร์ชันไว้
 
-[สำรวจวิกิ](https://dankezo.github.io/experz/th/) · [▶ ชมตัวอย่าง 24 วินาที · EN](https://dankezo.github.io/experz/media/) · [โพสต์ล่าสุด](https://dankezo.github.io/experz/th/#news) · [จุดเริ่มต้นสำหรับเอเจนต์](https://dankezo.github.io/experz/llms.txt) · [ขอบเขตของแหล่งข้อมูล](../../research/video-backlog.md)
+[สำรวจวิกิ](https://dankezo.github.io/experz/th/) · [▶ ชมตัวอย่าง 32 วินาที · EN](https://dankezo.github.io/experz/media/) · [โพสต์ล่าสุด](https://dankezo.github.io/experz/th/#news) · [จุดเริ่มต้นสำหรับเอเจนต์](https://dankezo.github.io/experz/llms.txt) · [ขอบเขตของแหล่งข้อมูล](../../research/video-backlog.md)
 
 ## ลองแก้ปัญหาที่เจอจริง
 

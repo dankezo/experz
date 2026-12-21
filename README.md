@@ -8,7 +8,7 @@
 
 Experz is an independent wiki of engineering talks, articles and working methods. People can jump to a moment in a talk. Agents can fetch the same evidence in a small, versioned file.
 
-[Explore the wiki](https://dankezo.github.io/experz/) · [▶ Watch the 24-second trailer](https://dankezo.github.io/experz/media/) · [Latest posts](https://dankezo.github.io/experz/#news) · [Agent entry point](https://dankezo.github.io/experz/llms.txt) · [Source coverage](research/video-backlog.md)
+[Explore the wiki](https://dankezo.github.io/experz/) · [▶ Watch the 32-second trailer](https://dankezo.github.io/experz/media/) · [Latest posts](https://dankezo.github.io/experz/#news) · [Agent entry point](https://dankezo.github.io/experz/llms.txt) · [Source coverage](research/video-backlog.md)
 
 ## Try it on a real problem
 

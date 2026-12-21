@@ -8,7 +8,7 @@
 
 Experz — независимая вики с техническими докладами, статьями и практическими методами работы инженеров. Читатель может сразу перейти к нужному моменту выступления, а ИИ-агент — получить те же материалы в небольшом файле с указанием версии.
 
-[Открыть вики](https://dankezo.github.io/experz/ru/) · [▶ Смотреть ролик за 24 секунды · EN](https://dankezo.github.io/experz/media/) · [Свежие публикации](https://dankezo.github.io/experz/ru/#news) · [Вход для агентов](https://dankezo.github.io/experz/llms.txt) · [Обзор источников](../../research/video-backlog.md)
+[Открыть вики](https://dankezo.github.io/experz/ru/) · [▶ Смотреть ролик за 32 секунды · EN](https://dankezo.github.io/experz/media/) · [Свежие публикации](https://dankezo.github.io/experz/ru/#news) · [Вход для агентов](https://dankezo.github.io/experz/llms.txt) · [Обзор источников](../../research/video-backlog.md)
 
 ## Попробуйте на реальной задаче
 

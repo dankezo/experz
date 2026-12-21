@@ -8,7 +8,7 @@
 
 Experz는 기술 강연, 글, 실무 기법을 모아 독립적으로 운영하는 위키입니다. 독자는 강연에서 원하는 대목으로 바로 이동할 수 있습니다. AI 에이전트는 같은 근거 자료를 버전이 명시된 작은 파일로 받아 볼 수 있습니다.
 
-[위키 둘러보기](https://dankezo.github.io/experz/ko/) · [▶ 24초 소개 영상 · EN](https://dankezo.github.io/experz/media/) · [최신 게시물](https://dankezo.github.io/experz/ko/#news) · [에이전트용 안내](https://dankezo.github.io/experz/llms.txt) · [출처 조사 현황](../../research/video-backlog.md)
+[위키 둘러보기](https://dankezo.github.io/experz/ko/) · [▶ 32초 소개 영상 · EN](https://dankezo.github.io/experz/media/) · [최신 게시물](https://dankezo.github.io/experz/ko/#news) · [에이전트용 안내](https://dankezo.github.io/experz/llms.txt) · [출처 조사 현황](../../research/video-backlog.md)
 
 ## 실제 문제로 시작하기
 

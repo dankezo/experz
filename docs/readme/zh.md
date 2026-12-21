@@ -8,7 +8,7 @@
 
 Experz 是一个独立的技术知识库，收录工程领域的演讲、文章和工作方法。读者可以直接跳到演讲中的相关片段，智能体也能通过一个带版本号的小文件获取同样的依据。
 
-[浏览知识库](https://dankezo.github.io/experz/zh/) · [▶ 观看 24 秒预告片 · EN](https://dankezo.github.io/experz/media/) · [最新发布](https://dankezo.github.io/experz/zh/#news) · [智能体入口](https://dankezo.github.io/experz/llms.txt) · [来源覆盖情况](../../research/video-backlog.md)
+[浏览知识库](https://dankezo.github.io/experz/zh/) · [▶ 观看 32 秒预告片 · EN](https://dankezo.github.io/experz/media/) · [最新发布](https://dankezo.github.io/experz/zh/#news) · [智能体入口](https://dankezo.github.io/experz/llms.txt) · [来源覆盖情况](../../research/video-backlog.md)
 
 ## 从实际问题入手
 
