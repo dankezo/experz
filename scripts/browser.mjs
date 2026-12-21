@@ -151,13 +151,27 @@ try {
         facts.find((f) => f.person === who)[code],
       ),
     );
-    assert.ok(
-      await tip.evaluate(
-        (e) =>
-          e.getBoundingClientRect().top >=
-          e.closest(".hero").getBoundingClientRect().top,
-      ),
+    // The robot chooses a random fact. Check every translation in the same
+    // rendered bubble, including the space occupied by its optional audio button.
+    const clipped = await tip.evaluate(
+      (link, rows) => {
+        const bubble = link.parentElement;
+        const hero = link.closest(".hero").getBoundingClientRect();
+        const text = link.firstChild;
+        const original = text.nodeValue;
+        const failures = [];
+        for (const [id, sentence] of rows) {
+          text.nodeValue = sentence;
+          const box = bubble.getBoundingClientRect();
+          if (box.top < hero.top || box.left < hero.left || box.right > hero.right)
+            failures.push(id);
+        }
+        text.nodeValue = original;
+        return failures;
+      },
+      facts.map((fact) => [fact.person, fact[code]]),
     );
+    assert.deepEqual(clipped, [], code + " fact bubble at 320px");
     await page.keyboard.press("Escape");
     await tip.waitFor({ state: "hidden" });
     for (const [hash, selector] of [
