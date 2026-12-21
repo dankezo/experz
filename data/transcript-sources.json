@@ -1,0 +1,6724 @@
+{
+  "checked": "2026-12-20",
+  "items": {
+    "wang-agents": {
+      "person": "alexandr-wang",
+      "video": "5noIKN8t69U",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://videotobe.com/play/youtube/5noIKN8t69U",
+        "lang": "en",
+        "cues": 151,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "alexandr-cheeky": {
+      "person": "alexandr-wang",
+      "video": "XfdIhd1g6EI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://cheekypint.substack.com/p/muse-wonder-zuckerberg-and-wangs",
+        "lang": "en",
+        "cues": 666
+      },
+      "status": "text_ready"
+    },
+    "wang-summit": {
+      "person": "alexandr-wang",
+      "video": "eRYP2arKkk0",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "wang-bartlett": {
+      "person": "alexandr-wang",
+      "video": "gDMemWgEJak",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "wang-robbins": {
+      "person": "alexandr-wang",
+      "video": "slkbcSPInZw",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "wang-squawk-box": {
+      "person": "alexandr-wang",
+      "video": "x9Ekl9Izd38",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-stanford-knn": {
+      "person": "andrej-karpathy",
+      "video": "8inugqHkfvE",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-software": {
+      "person": "andrej-karpathy",
+      "video": "LCEmiRjPEtQ",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://videotobe.com/play/youtube/LCEmiRjPEtQ",
+        "lang": "en",
+        "cues": 71,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "andrej-autonomy": {
+      "person": "andrej-karpathy",
+      "video": "Ucp0TTmvqOE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://elonmuskarchive.org/video/tesla-autonomy-day-2019",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "karpathy-cuda": {
+      "person": "andrej-karpathy",
+      "video": "aR6CzM0x-g0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-wad": {
+      "person": "andrej-karpathy",
+      "video": "g6bOwQdCJrc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-no-priors": {
+      "person": "andrej-karpathy",
+      "video": "hM_h0UA7upI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://transcript.baribarilab.com/video/hM_h0UA7upI/",
+        "lang": "en",
+        "timing": "source",
+        "cues": 793
+      },
+      "status": "text_ready"
+    },
+    "karpathy-scaledml": {
+      "person": "andrej-karpathy",
+      "video": "hx7BXih7zx8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-np-loops": {
+      "person": "andrej-karpathy",
+      "video": "kwSVtQ7dziU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://realalpha.app/v/kwSVtQ7dziU/",
+        "lang": "en",
+        "cues": 45,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "karpathy-autopilot": {
+      "person": "andrej-karpathy",
+      "video": "oBklltKXtDE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-stanford-rnn": {
+      "person": "andrej-karpathy",
+      "video": "yCC09vCHzF8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-85cddced296b": {
+      "person": "anthony-fu",
+      "video": "12njGF7etuo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-7133555a45f1": {
+      "person": "anthony-fu",
+      "video": "67Pha7sZ6l0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-f67695678e43": {
+      "person": "anthony-fu",
+      "video": "7JRa9S4aEEI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-bf2d2bcac7ef": {
+      "person": "anthony-fu",
+      "video": "8z2ZZFEsnQk",
+      "tracks": [
+        {
+          "lang": "ja",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-devtools": {
+      "person": "anthony-fu",
+      "video": "At91HkUmAY0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-91ba2eb3dc4d": {
+      "person": "anthony-fu",
+      "video": "CyaJLrqE9tc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-b70a202d36b8": {
+      "person": "anthony-fu",
+      "video": "E6kTiIbU3N8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-f1b5e130a319": {
+      "person": "anthony-fu",
+      "video": "GpRzKOjckoU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-4147e446d6d4": {
+      "person": "anthony-fu",
+      "video": "Hx4ubZxxQJg",
+      "reason": "no_tracks",
+      "status": "find_transcript"
+    },
+    "fu-197c14d8a05e": {
+      "person": "anthony-fu",
+      "video": "IMJjP6edHd0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "author_notes",
+        "url": "https://antfu.me/posts/composable-vue-vueday-2021",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "fu-54eb23f29d80": {
+      "person": "anthony-fu",
+      "video": "NJbCfAKtxUI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-vueuse": {
+      "person": "anthony-fu",
+      "video": "S8rRfOlCNEc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-0c8a56c5b58b": {
+      "person": "anthony-fu",
+      "video": "W26P4ss059E",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-da8f8f80ff8d": {
+      "person": "anthony-fu",
+      "video": "W6hhU-Ws2Rg",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "written",
+        "url": "https://antfu.me/posts/nuxt-dx-2023",
+        "lang": "en"
+      },
+      "status": "written_only"
+    },
+    "fu-6fcc3337dfe9": {
+      "person": "anthony-fu",
+      "video": "YbyXsi4TPtc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-c7f053c01658": {
+      "person": "anthony-fu",
+      "video": "brXZw4HQBGY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-74bceef14d1b": {
+      "person": "anthony-fu",
+      "video": "gu-0b6KCf80",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "written",
+        "url": "https://antfu.me/posts/manage-github-notifications-2023",
+        "lang": "en"
+      },
+      "status": "written_only"
+    },
+    "fu-71596ec7bfb9": {
+      "person": "anthony-fu",
+      "video": "qXZzXvyqPpc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-d7a0b50c2111": {
+      "person": "anthony-fu",
+      "video": "tVd0JeSr8kg",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "fu-f577e7d78863": {
+      "person": "anthony-fu",
+      "video": "xx8gEHet6n8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "author_notes",
+        "url": "https://antfu.me/posts/vue-beijing-2021",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-2015": {
+      "person": "bill-gates",
+      "video": "6Af6b_wyiwI",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "da",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "gl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "kk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "my",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr-CA",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-HK",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uz",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready?view=transcript",
+        "lang": "en",
+        "cues": 137,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-2013": {
+      "person": "bill-gates",
+      "video": "81Ub0SMxZQo",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hy",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "et",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ka",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "kk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ckb",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "my",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ur",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_teachers_need_real_feedback?view=transcript",
+        "lang": "en",
+        "cues": 209,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ezra": {
+      "person": "bill-gates",
+      "video": "A_156w0aYtU",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gates-ted-2022": {
+      "person": "bill-gates",
+      "video": "B5smctuV7-Q",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "gl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-HK",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_we_can_make_covid_19_the_last_pandemic?view=transcript",
+        "lang": "en",
+        "cues": 262,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-microsoft-smith": {
+      "person": "bill-gates",
+      "video": "H1PgccykclM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gates-ted-2010": {
+      "person": "bill-gates",
+      "video": "JaF-fq2Zn7I",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hy",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ca",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "gu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ms",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ur",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_innovating_to_zero?view=transcript",
+        "lang": "en",
+        "cues": 517,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-response": {
+      "person": "bill-gates",
+      "video": "Xe8fIjxicoo",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_how_we_must_respond_to_the_coronavirus_pandemic?view=transcript",
+        "lang": "en",
+        "cues": 978,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-2014": {
+      "person": "bill-gates",
+      "video": "aSL-iIskEFU",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_and_melinda_gates_why_giving_away_our_wealth_has_been_the_most_satisfying_thing_we_ve_done?view=transcript",
+        "lang": "en",
+        "cues": 655,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-circuit-microsoft": {
+      "person": "bill-gates",
+      "video": "egeqfUGiETY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gates-ted-2011": {
+      "person": "bill-gates",
+      "video": "jiUKpX09zo4",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "da",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "no",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr-CA",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_how_state_budgets_are_breaking_us_schools?view=transcript",
+        "lang": "en",
+        "cues": 247,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-2020": {
+      "person": "bill-gates",
+      "video": "jmQWOPDqxWA",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_how_the_pandemic_will_shape_the_near_future?view=transcript",
+        "lang": "en",
+        "cues": 781,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-interview": {
+      "person": "bill-gates",
+      "video": "pNOmNVzCl38",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gates-ted-2021": {
+      "person": "bill-gates",
+      "video": "rhNxDp8e7p8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_the_innovations_we_need_to_avoid_a_climate_disaster?view=transcript",
+        "lang": "en",
+        "cues": 846,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "gates-ted-2009": {
+      "person": "bill-gates",
+      "video": "tsgvhP07BC8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hy",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "az",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "gl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ms",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ta",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ur",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/bill_gates_mosquitos_malaria_and_education?view=transcript",
+        "lang": "en",
+        "cues": 350,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "boris-career": {
+      "person": "boris-cherny",
+      "video": "AmdLVWMdjOk",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "lang": "en",
+        "url": "https://www.developing.dev/p/boris-cherny-creator-of-claude-code",
+        "cues": 290,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "boris-world": {
+      "person": "boris-cherny",
+      "video": "Lue8K2jqfKk",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "text_ready",
+      "text": {
+        "kind": "publisher",
+        "lang": "en",
+        "url": "https://ai.engineer/talks/Lue8K2jqfKk-claude-code-evolution-agentic-coding",
+        "cues": 118,
+        "timing": "source"
+      }
+    },
+    "boris-sequoia": {
+      "person": "boris-cherny",
+      "video": "SlGRN8jh2RI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://www.usetranscribe.io/yt/SlGRN8jh2RI/coding-democratization-ai",
+        "lang": "en",
+        "cues": 50,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "boris-origin": {
+      "person": "boris-cherny",
+      "video": "Yf_1w00qIKc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://www.usetranscribe.io/yt/Yf_1w00qIKc/claude-code-conversation",
+        "lang": "en",
+        "cues": 47,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "boris-fireside": {
+      "person": "boris-cherny",
+      "video": "Z47vatpsGPI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "boris-chm": {
+      "person": "boris-cherny",
+      "video": "djDt8J2_YVs",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lex-fridman-252": {
+      "person": "elon-musk",
+      "video": "DxREm3s1scA",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_DxREm3s1scA.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "musk-ted13": {
+      "person": "elon-musk",
+      "video": "IgKWPdJWuBQ",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "be",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "da",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ku",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "mn",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity?view=transcript",
+        "lang": "en",
+        "cues": 430,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "musk-baron-2026": {
+      "person": "elon-musk",
+      "video": "IjWbvz95w08",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06",
+        "lang": "en",
+        "edition": "other_cut"
+      },
+      "status": "text_ready"
+    },
+    "lex-fridman-400": {
+      "person": "elon-musk",
+      "video": "JN3KPFbWCy8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://lexfridman.com/elon-musk-4-transcript/",
+        "lang": "en",
+        "cues": 549,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "elon-autonomy": {
+      "person": "elon-musk",
+      "video": "Ucp0TTmvqOE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://elonmuskarchive.org/video/tesla-autonomy-day-2019",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "musk-ted22": {
+      "person": "elon-musk",
+      "video": "cdZZpaB2kDM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/elon_musk_elon_musk_talks_twitter_tesla_and_how_his_brain_works_live_at_ted2022?view=transcript",
+        "lang": "en",
+        "cues": 990,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "musk-frontline-twitter": {
+      "person": "elon-musk",
+      "video": "d6z4H_geX5A",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lex-fridman-18": {
+      "person": "elon-musk",
+      "video": "dEv99vxKjVI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_dEv99vxKjVI.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "lex-fridman-49": {
+      "person": "elon-musk",
+      "video": "smK9dgdTl40",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_smK9dgdTl40.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "musk-spacex-offices": {
+      "person": "elon-musk",
+      "video": "yFbrK_sRV9Q",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://www.elonmuskarchive.org/video/spacex-hawthorne-factory-tour-2010",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "musk-ted17": {
+      "person": "elon-musk",
+      "video": "zIwLWfaAg-8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/elon_musk_the_future_we_re_building_and_boring?view=transcript",
+        "lang": "en",
+        "cues": 789,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "hotz-tour": {
+      "person": "george-hotz",
+      "video": "-MhwhiReY-s",
+      "chat_excluded": true,
+      "reason": "chat_only",
+      "status": "find_transcript"
+    },
+    "hotz-debate": {
+      "person": "george-hotz",
+      "video": "6yQEA18C-XI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-matmul": {
+      "person": "george-hotz",
+      "video": "7RZOrhQGVXE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-drive": {
+      "person": "george-hotz",
+      "video": "Lks97-GLElk",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-lex-2": {
+      "person": "george-hotz",
+      "video": "_L3gNaAVjQ4",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript__L3gNaAVjQ4.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "hotz-lex-3": {
+      "person": "george-hotz",
+      "video": "dNrTrx42DGQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://lexfridman.com/george-hotz-3-transcript/",
+        "lang": "en",
+        "cues": 1365,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "hotz-lex-1": {
+      "person": "george-hotz",
+      "video": "iwcYp-XT7UI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_iwcYp-XT7UI.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "hotz-value": {
+      "person": "george-hotz",
+      "video": "mFE-Frsi6Uw",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "translation",
+        "url": "https://imlauera.github.io/georgehotz_ai_gdp/",
+        "lang": "es"
+      },
+      "status": "translation_only"
+    },
+    "hotz-update": {
+      "person": "george-hotz",
+      "video": "uDhu5Asklu8",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-teeny": {
+      "person": "george-hotz",
+      "video": "yyHU5SJ-BPA",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-torch": {
+      "person": "george-hotz",
+      "video": "zDwRrhQ9PDc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zhao-f4de6dbaf291": {
+      "person": "jacky-zhao",
+      "video": "1PFXBpJjjoc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zhao-b5774c42ac8f": {
+      "person": "jacky-zhao",
+      "video": "ONNQ5EDhXUk",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zhao-cloudcannon": {
+      "person": "jacky-zhao",
+      "video": "YCvV7Izqggc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-GB",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zhao-boswell": {
+      "person": "jacky-zhao",
+      "video": "v5LGaczJaf0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-ac548f48e848": {
+      "person": "julia-evans",
+      "video": "0IQlpFWTFbM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "written_only",
+      "text": {
+        "kind": "written",
+        "lang": "en",
+        "url": "https://jvns.ca/blog/2014/09/18/you-can-be-a-kernel-hacker/"
+      }
+    },
+    "evans-38bbb3d0a9fd": {
+      "person": "julia-evans",
+      "video": "30YWsGDr8mA",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "author_notes",
+        "url": "https://jvns.ca/blog/2023/10/06/new-talk--making-hard-things-easy/",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "evans-4c7b229cf975": {
+      "person": "julia-evans",
+      "video": "4pEHfGKB-OE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-47eaf1bea804": {
+      "person": "julia-evans",
+      "video": "5v6o-VsLAew",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-net": {
+      "person": "julia-evans",
+      "video": "7_DX1EGKZXY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-b4f89ca9a059": {
+      "person": "julia-evans",
+      "video": "HfD9IMZ9rKY",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "text_ready",
+      "text": {
+        "kind": "author_notes",
+        "lang": "en",
+        "url": "https://jvns.ca/blog/2016/09/17/strange-loop-talk/"
+      }
+    },
+    "evans-63c3829cdca5": {
+      "person": "julia-evans",
+      "video": "ftQfpAeyxPo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "text_ready",
+      "text": {
+        "kind": "author_notes",
+        "lang": "en",
+        "url": "https://jvns.ca/blog/2016/09/11/rustconf-keynote/"
+      }
+    },
+    "evans-misadventures": {
+      "person": "julia-evans",
+      "video": "fuQhh8hMd2s",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-vim": {
+      "person": "julia-evans",
+      "video": "mFKrw_zTbpc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-3c77545b1241": {
+      "person": "julia-evans",
+      "video": "o6wWSPxYueU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-23c99bf41e0a": {
+      "person": "julia-evans",
+      "video": "obB2IvCv-K0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-5f644f90d960": {
+      "person": "julia-evans",
+      "video": "qj2j93L9564",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "text_ready",
+      "text": {
+        "kind": "author_notes",
+        "lang": "en",
+        "url": "https://jvns.ca/blog/so-you-want-to-be-a-wizard/"
+      }
+    },
+    "evans-08317c8ffac1": {
+      "person": "julia-evans",
+      "video": "rEalbu8UGeo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-4ec8d846eec1": {
+      "person": "julia-evans",
+      "video": "tsxjNsFu_2g",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "author_notes",
+        "url": "https://jvns.ca/blog/2023/05/08/new-talk-learning-dns-in-10-years/",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "evans-3ed09285d308": {
+      "person": "julia-evans",
+      "video": "vimeo:290376045",
+      "reason": "vimeo",
+      "status": "text_ready",
+      "text": {
+        "kind": "publisher",
+        "lang": "en",
+        "url": "https://www.deconstructconf.com/2018/julia-evans-build-impossible-programs"
+      }
+    },
+    "tan-react-conf": {
+      "person": "lauren-tan",
+      "video": "-LAv5EwBUBo",
+      "tracks": [
+        {
+          "lang": "sv",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-bd170740233e": {
+      "person": "lauren-tan",
+      "video": "5_Xj7okmauc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tan-palmer-factory": {
+      "person": "lauren-tan",
+      "video": "7_kbBlaCQ9k",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://youtube2text.diguardia.org/v/software-factories-the-future-of-engineering-and-mindset-with-lauren-tan-7_kbBlaCQ9k",
+        "lang": "en",
+        "cues": 2917,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "tan-mts-agents": {
+      "person": "lauren-tan",
+      "video": "A63sedG-p5Q",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "translation",
+        "url": "https://youtube-distilled.com/watch/A63sedG-p5Q",
+        "lang": "ar",
+        "cues": 1257,
+        "timing": "source"
+      },
+      "status": "translation_only"
+    },
+    "lauren-d1a5f9f5ba11": {
+      "person": "lauren-tan",
+      "video": "CPECnlUwk-c",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-ef47339f3305": {
+      "person": "lauren-tan",
+      "video": "LtrXwX81CPE",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "tan-pocock-pstack": {
+      "person": "lauren-tan",
+      "video": "MN9dGgmLyso",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-64e2a382aebb": {
+      "person": "lauren-tan",
+      "video": "TlU0m18Pr-Y",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-3d4a76de9a87": {
+      "person": "lauren-tan",
+      "video": "ZWhrlOWjbqU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-d873e547d08a": {
+      "person": "lauren-tan",
+      "video": "ZpM4cV7rfj0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-5191f05b07fd": {
+      "person": "lauren-tan",
+      "video": "cj07Fwzamy0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-9b2e33dd9f78": {
+      "person": "lauren-tan",
+      "video": "g2ATsmnkjbs",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-8cefa7d18abc": {
+      "person": "lauren-tan",
+      "video": "lP9ap-AKBAM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-e6ccfa5bb23b": {
+      "person": "lauren-tan",
+      "video": "ln_DvmQsvis",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tan-forget-memo": {
+      "person": "lauren-tan",
+      "video": "lvhPq5chokM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-4924cce9b3e3": {
+      "person": "lauren-tan",
+      "video": "p5Hwb1YbNMY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-641a88d9754f": {
+      "person": "lauren-tan",
+      "video": "r4ulu8wo_GI",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-4bca902bbcac": {
+      "person": "lauren-tan",
+      "video": "vimeo:190951820",
+      "reason": "vimeo",
+      "status": "find_transcript"
+    },
+    "lauren-9a53f3a70336": {
+      "person": "lauren-tan",
+      "video": "vimeo:191064998",
+      "reason": "vimeo",
+      "status": "find_transcript"
+    },
+    "lauren-fd6e335bd318": {
+      "person": "lauren-tan",
+      "video": "y3uXazpAdwo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lauren-678cda3dd5fe": {
+      "person": "lauren-tan",
+      "video": "zlZdOwAWcbo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-foundation-keynote": {
+      "person": "linus-torvalds",
+      "video": "0PSA2LFFlvk",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-aalto-qa": {
+      "person": "linus-torvalds",
+      "video": "MShbP3OpASA",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-lf-2024-09-16": {
+      "person": "linus-torvalds",
+      "video": "OM_8UOPFpqE",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-bloomberg-first-line": {
+      "person": "linus-torvalds",
+      "video": "S5S9LIT-hdc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-lf-2024-04-26": {
+      "person": "linus-torvalds",
+      "video": "cPvRIWXNgaM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "linus-git": {
+      "person": "linus-torvalds",
+      "video": "sCr_gb8rdEI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://github.blog/open-source/git/git-turns-20-a-qa-with-linus-torvalds/",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "zuck-connect-23": {
+      "person": "mark-zuckerberg",
+      "video": "-dJu9VyIw64",
+      "reason": "no_tracks",
+      "text": {
+        "kind": "catalog",
+        "url": "https://epublications.marquette.edu/zuckerberg_files_transcripts/1763/",
+        "lang": "en",
+        "edition": "other_cut"
+      },
+      "status": "catalog_only"
+    },
+    "zuck-game-changers": {
+      "person": "mark-zuckerberg",
+      "video": "5WiDIhIkPoM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "lex-fridman-267": {
+      "person": "mark-zuckerberg",
+      "video": "5zOHSysMmH0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_5zOHSysMmH0.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "zuck-harvard": {
+      "person": "mark-zuckerberg",
+      "video": "BmYv8XGl-YU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "written",
+        "url": "https://news.harvard.edu/gazette/story/2017/05/mark-zuckerbergs-speech-as-written-for-harvards-class-of-2017/",
+        "lang": "en"
+      },
+      "status": "written_only"
+    },
+    "lex-fridman-383": {
+      "person": "mark-zuckerberg",
+      "video": "Ff4fRgnuFgQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://lawwu.github.io/transcripts/transcript_Ff4fRgnuFgQ.html",
+        "lang": "en"
+      },
+      "status": "text_ready"
+    },
+    "zuck-bloomberg-essay": {
+      "person": "mark-zuckerberg",
+      "video": "Fp_b1Hz9CEc",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zuck-connect-24": {
+      "person": "mark-zuckerberg",
+      "video": "I7JyydkqDeI",
+      "reason": "no_tracks",
+      "text": {
+        "kind": "catalog",
+        "url": "https://epublications.marquette.edu/zuckerberg_files_transcripts/2060/",
+        "lang": "en"
+      },
+      "status": "catalog_only"
+    },
+    "zuck-yc-future": {
+      "person": "mark-zuckerberg",
+      "video": "Lb4IcGF5iTQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "catalog",
+        "url": "https://epublications.marquette.edu/zuckerberg_files_transcripts/171/",
+        "lang": "en"
+      },
+      "status": "catalog_only"
+    },
+    "lex-fridman-398": {
+      "person": "mark-zuckerberg",
+      "video": "MVYrJJNdrEg",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://lexfridman.com/mark-zuckerberg-3-transcript/",
+        "lang": "en",
+        "cues": 130,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "mark-cheeky": {
+      "person": "mark-zuckerberg",
+      "video": "XfdIhd1g6EI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://cheekypint.substack.com/p/muse-wonder-zuckerberg-and-wangs",
+        "lang": "en",
+        "cues": 666
+      },
+      "status": "text_ready"
+    },
+    "zuck-circuit-llama": {
+      "person": "mark-zuckerberg",
+      "video": "YuIc4mq7zMU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "catalog",
+        "url": "https://epublications.marquette.edu/zuckerberg_files_transcripts/2058/",
+        "lang": "en"
+      },
+      "status": "catalog_only"
+    },
+    "zuck-siggraph": {
+      "person": "mark-zuckerberg",
+      "video": "u7-M8SBI158",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://thinkersarchive.com/mark-zuckerberg/open-source-ai-siggraph-keynote-2024/",
+        "lang": "en",
+        "edition": "full_event"
+      },
+      "status": "text_ready"
+    },
+    "deitke-ben-le": {
+      "person": "matt-deitke",
+      "video": "Bgx1eEwRRPk",
+      "tracks": [
+        {
+          "lang": "vi",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "deitke-knowvia-profile": {
+      "person": "matt-deitke",
+      "video": "u24r4tkr4Zg",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "ryan-agent-factory": {
+      "person": "ryan-lopopolo",
+      "video": "F8EZJAm9iO8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "ryan-unprompted": {
+      "person": "ryan-lopopolo",
+      "video": "U2O14Jd3MBU",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tibo-peter-yang-pricing": {
+      "person": "tibo-louis-lucas",
+      "video": "0UnZnonMN9o",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "url": "https://www.usetranscribe.io/yt/0UnZnonMN9o/solo-ai-founder-success",
+        "lang": "en",
+        "cues": 69,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "tibo-kinner": {
+      "person": "tibo-louis-lucas",
+      "video": "1T078YmfySo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tibo-indie": {
+      "person": "tibo-louis-lucas",
+      "video": "TSW-6je0Nyo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tibo-le-trilliard": {
+      "person": "tibo-louis-lucas",
+      "video": "eJJM2JH6Nts",
+      "tracks": [
+        {
+          "lang": "en-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tibo-authority": {
+      "person": "tibo-louis-lucas",
+      "video": "nJlseXk5mck",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en-US",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tibo-exit": {
+      "person": "tibo-louis-lucas",
+      "video": "wlFut-SOaOo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tim-ted-2010": {
+      "person": "tim-berners-lee",
+      "video": "3YcZ3Zqk0a8",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "kk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/tim_berners_lee_the_year_open_data_went_worldwide?view=transcript",
+        "lang": "en",
+        "cues": 132,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "tim-leading": {
+      "person": "tim-berners-lee",
+      "video": "3dWBeOoLZ38",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tim-bbc-hardtalk": {
+      "person": "tim-berners-lee",
+      "video": "BOHyLkp7TpE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tim-ted-2009": {
+      "person": "tim-berners-lee",
+      "video": "OM6XIICm_qo",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sq",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ms",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/tim_berners_lee_the_next_web?view=transcript",
+        "lang": "en",
+        "cues": 347,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "tim-bloomberg": {
+      "person": "tim-berners-lee",
+      "video": "_0GWG0yCu-w",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "tim-ted-2014": {
+      "person": "tim-berners-lee",
+      "video": "rCplocVemjo",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ca",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "lv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sv",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "text": {
+        "kind": "publisher",
+        "url": "https://www.ted.com/talks/tim_berners_lee_a_magna_carta_for_the_web?view=transcript",
+        "lang": "en",
+        "cues": 155,
+        "timing": "source"
+      },
+      "status": "text_ready"
+    },
+    "karpathy-dalle": {
+      "person": "andrej-karpathy",
+      "video": "gMc90bqHMSM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-tesla-vision": {
+      "person": "andrej-karpathy",
+      "video": "j0z4FweCy4M",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "text": {
+        "kind": "third_party",
+        "lang": "en",
+        "url": "https://elonmuskarchive.org/video/tesla-ai-day-2021-08-19"
+      },
+      "status": "text_ready"
+    },
+    "karpathy-lstm": {
+      "person": "andrej-karpathy",
+      "video": "qPcCk1V1JO8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-pong": {
+      "person": "andrej-karpathy",
+      "video": "tqrcjHuNdmQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-skydeck": {
+      "person": "andrej-karpathy",
+      "video": "tsTeEkzO9xc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-vision-school": {
+      "person": "andrej-karpathy",
+      "video": "u6aEYuemt0M",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-heroes": {
+      "person": "andrej-karpathy",
+      "video": "xxu4IqwKw0w",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "karpathy-software-stack": {
+      "person": "andrej-karpathy",
+      "video": "y57wwucbXR8",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "evans-pycon-opening": {
+      "person": "julia-evans",
+      "video": "N_H6JpkgM8s",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "zuckerberg-deposition": {
+      "person": "mark-zuckerberg",
+      "video": "C7UC2ie0XIE",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "wang-profile": {
+      "person": "alexandr-wang",
+      "video": "e9TgL8GyOSA",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "wang-gov-summit": {
+      "person": "alexandr-wang",
+      "video": "rnVQICBZg54",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-amd-stage": {
+      "person": "george-hotz",
+      "video": "QyrQeeDZUG4",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-comma-con": {
+      "person": "george-hotz",
+      "video": "werrvv0MVXQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-alignment": {
+      "person": "george-hotz",
+      "video": "iFUmWho7fBE",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-lex-openai": {
+      "person": "george-hotz",
+      "video": "1v-qvVIje4Y",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-whisper": {
+      "person": "george-hotz",
+      "video": "Mr0rWJhv9jU",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-sxsw": {
+      "person": "george-hotz",
+      "video": "ESXOAJRdcwQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-llama": {
+      "person": "george-hotz",
+      "video": "0kRDs9BW2NU",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-sed": {
+      "person": "george-hotz",
+      "video": "Yi6kwUZDtkw",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-twitter-architecture": {
+      "person": "george-hotz",
+      "video": "z6xslDMimME",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-openpilot-model": {
+      "person": "george-hotz",
+      "video": "LhIaDbF0X6o",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-nvidia-driver": {
+      "person": "george-hotz",
+      "video": "oVUK1ychsb4",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-reason": {
+      "person": "george-hotz",
+      "video": "XpUyL3IuULo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-comma-three": {
+      "person": "george-hotz",
+      "video": "jJn2OzOLIzo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-dave-lee": {
+      "person": "george-hotz",
+      "video": "q6iagfjs83U",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-beginners": {
+      "person": "george-hotz",
+      "video": "N2bXEUSAiTI",
+      "chat_excluded": true,
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-neural-engine": {
+      "person": "george-hotz",
+      "video": "JAyw7OAcXDE",
+      "chat_excluded": true,
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-bythebay": {
+      "person": "george-hotz",
+      "video": "IxuU5L2MEII",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-agentic": {
+      "person": "george-hotz",
+      "video": "erBX3gTZqJI",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-gas-town-3": {
+      "person": "george-hotz",
+      "video": "KSwXGmeDja8",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-gas-town-2": {
+      "person": "george-hotz",
+      "video": "VBMUMuZBxw0",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-gas-town-1": {
+      "person": "george-hotz",
+      "video": "awOxxHnsiv0",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-laptop": {
+      "person": "george-hotz",
+      "video": "M96O0Sn1LXA",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-framework": {
+      "person": "george-hotz",
+      "video": "XqX8USYNc84",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-comma-four": {
+      "person": "george-hotz",
+      "video": "oLVt9qia5Q0",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-4090": {
+      "person": "george-hotz",
+      "video": "1hIx3cx_6Y4",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-clip-compression": {
+      "person": "george-hotz",
+      "video": "nNMDlZPdFZY",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-hiring": {
+      "person": "george-hotz",
+      "video": "BDhyOZzwwYo",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-clip-simulator": {
+      "person": "george-hotz",
+      "video": "zrd6oMzvglI",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "hotz-clip-ai-code": {
+      "person": "george-hotz",
+      "video": "dFA-wCFA_ek",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-phone-speed": {
+      "person": "george-hotz",
+      "video": "h4efYrq35gc",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-limits": {
+      "person": "george-hotz",
+      "video": "XuLIEKKKAYQ",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-jira": {
+      "person": "george-hotz",
+      "video": "WVX3Mv5MW3I",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-driving-data": {
+      "person": "george-hotz",
+      "video": "npd33neTb0Y",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-translation": {
+      "person": "george-hotz",
+      "video": "PXQ2ZtrO-hg",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-gpu-choice": {
+      "person": "george-hotz",
+      "video": "NLg0kfU4yAk",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-loc": {
+      "person": "george-hotz",
+      "video": "sqgTSa_leuQ",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-cache": {
+      "person": "george-hotz",
+      "video": "CTucVmpct2Y",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-amd": {
+      "person": "george-hotz",
+      "video": "vltHIuIXdVg",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-robotaxi": {
+      "person": "george-hotz",
+      "video": "DO3CCI9h0cM",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-cube": {
+      "person": "george-hotz",
+      "video": "LcD8-ulz4Ic",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-kit": {
+      "person": "george-hotz",
+      "video": "QIGY3o000xs",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-kernels": {
+      "person": "george-hotz",
+      "video": "-6AwNZ4G9aY",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-forecast": {
+      "person": "george-hotz",
+      "video": "LhirmMK-CcU",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-mini": {
+      "person": "george-hotz",
+      "video": "bXsMY6KXtyM",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-adoption": {
+      "person": "george-hotz",
+      "video": "awQXwv09BEk",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-chips": {
+      "person": "george-hotz",
+      "video": "ouL2-7If4_w",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-levels": {
+      "person": "george-hotz",
+      "video": "yCiPk7wU-GE",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-stack": {
+      "person": "george-hotz",
+      "video": "9IpaZZ5zJIs",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-sequence": {
+      "person": "george-hotz",
+      "video": "0HTK1LyIT74",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-numpy": {
+      "person": "george-hotz",
+      "video": "J4hzgDPgz7A",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-bandwidth": {
+      "person": "george-hotz",
+      "video": "-ElWi5dJRv8",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-android": {
+      "person": "george-hotz",
+      "video": "JS_54gbm2RA",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-pytorch": {
+      "person": "george-hotz",
+      "video": "WVXvloG8VdY",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    },
+    "hotz-clip-slow": {
+      "person": "george-hotz",
+      "video": "VdCLSj1Zw2g",
+      "reason": "unconfirmed",
+      "status": "find_transcript"
+    }
+  }
+}

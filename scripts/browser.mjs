@@ -1,3 +1,4 @@
+import { collectPosts } from "./posts.mjs";
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
@@ -61,6 +62,27 @@ try {
       body: `<script>parent.postMessage({"twttr.embed":{method:"twttr.private.resize",params:[{height:656}]}}, "*")</script>`,
     }),
   );
+  let wrongAuthor = true;
+  await page.route("https://publish.x.com/oembed**", (r) =>
+    r.fulfill({
+      json: {
+        url: "https://x.com/poteto/status/2133398629218210138",
+        author_url: "https://x.com/poteto",
+        html: `<blockquote class="twitter-tweet"><p lang="en">Line one<br><br>Line two <a href="https://example.org/post">link</a></p> &mdash; <a href="https://x.com/${wrongAuthor ? "different" : "poteto"}/status/2133398629218210138?ref_src=twsrc">Date</a></blockquote>`,
+      },
+    }),
+  );
+  await page.route("https://public.api.bsky.app/**", (r) =>
+    r.fulfill({ json: { posts: [] } }),
+  );
+  for (const host of [
+    "www.facebook.com",
+    "www.threads.com",
+    "www.instagram.com",
+  ])
+    await page.route("https://" + host + "/**", (r) =>
+      r.fulfill({ contentType: "text/html", body: "ok" }),
+    );
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -168,6 +190,35 @@ try {
       );
     }
   }
+  // A documentary belongs in Video, never in first-person talks.
+  await page.goto(base + "#person/matt-deitke");
+  await page.locator(".quickFilms").click();
+  const profileVideo = page.locator(
+    '.filmLink[href="#original/deitke-knowvia-profile"]',
+  );
+  await profileVideo.waitFor();
+  assert.match(await profileVideo.innerText(), /The Knowvia/);
+  await profileVideo.click();
+  await page.locator(".videoDetail iframe").waitFor();
+  assert.match(
+    await page.locator(".videoDetail .studyLabel").innerText(),
+    /Phim về nhân vật/,
+  );
+  await page.locator('.videoDetail .playBar a[href$="/222"]').click();
+  await page.locator('iframe[src*="u24r4tkr4Zg?start=222&"]').waitFor();
+  await page.locator(".videoDetail .studyTop a").click();
+  await profileVideo.waitFor();
+  assert.equal(
+    await page.locator(".libraryTools select").inputValue(),
+    "video",
+  );
+  await page.locator(".libraryTools select").selectOption("talk");
+  assert.equal(
+    await page
+      .locator('.library a[href="#original/deitke-knowvia-profile"]')
+      .count(),
+    0,
+  );
   // Use fixed post dates so the archive switch is testable after any release.
   const requests = [];
   const feedURL = base + "posts/lauren-tan/";
@@ -206,21 +257,12 @@ try {
   });
   await page.goto(base + "#person/lauren-tan/10");
   const card = page.locator(".postCard").first();
-  const text = card.locator(".postText");
-  assert.equal(await text.textContent(), sample.translations.vi);
-  assert.match(
-    await card.locator(".postActions button").first().innerText(),
-    /Bản gốc · EN/,
-  );
-  const target = await text.locator("a").getAttribute("href");
-  assert.equal(target, "https://t.co/UeV4pJ4NFx");
-  await card.locator(".postActions button").first().click();
-  assert.equal(await text.textContent(), sample.text);
-  assert.equal(await text.locator("a").getAttribute("href"), target);
-  await page.locator(".postCard button[aria-expanded]").nth(1).click();
-  await page.waitForFunction(
-    () => document.querySelectorAll(".nativeX")[1]?.clientHeight === 656,
-  );
+  await card.locator(".nativeSheet.ready .nativeX").waitFor();
+  assert.equal(await card.locator(".postPaper").count(), 0);
+  const next = page.locator(".postCard").nth(1);
+  await next.scrollIntoViewIfNeeded();
+  await next.locator(".nativeSheet.ready .nativeX").waitFor();
+  assert.equal(await next.locator(".postText").count(), 0);
   await page.evaluate(() =>
     window.postMessage(
       {
@@ -237,13 +279,37 @@ try {
       new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
   );
   assert.equal(
-    await page
-      .locator(".nativeX")
-      .nth(1)
-      .evaluate((el) => el.clientHeight),
+    await next.locator(".nativeX").evaluate((el) => el.clientHeight),
     656,
   );
-  await page.locator(".postCard button[aria-expanded]").nth(1).click();
+  await card.locator(".readTranslation").click();
+  await card.locator(".postPaper").waitFor();
+  assert.ok(
+    (await card.locator(".postAuthor img").getAttribute("src")).endsWith(
+      "art/lauren-tan.webp",
+    ),
+  );
+  const text = card.locator(".postText");
+  assert.equal(await text.textContent(), sample.translations.vi);
+  const target = await text.locator("a").getAttribute("href");
+  assert.equal(target, "https://t.co/UeV4pJ4NFx");
+  await card.locator(".readTranslation").click();
+  assert.equal(await text.textContent(), sample.text);
+  assert.equal(await text.locator("a").getAttribute("href"), target);
+  await next.locator(".postActions button").first().click();
+  await next.locator('small[role="status"]').waitFor();
+  assert.equal(await next.locator(".postText").count(), 0);
+  wrongAuthor = false;
+  await next.locator(".postActions button").first().click();
+  await next.locator(".postText").waitFor();
+  assert.equal(
+    await next.locator(".postText").textContent(),
+    "Line one\n\nLine two link",
+  );
+  assert.equal(
+    await next.locator(".postText a").getAttribute("href"),
+    "https://example.org/post",
+  );
   assert.deepEqual(requests, ["index.json"]);
   await page.locator(".olderPosts select").selectOption("2021");
   await card.locator('time[datetime="2021-04-04"]').waitFor();
@@ -580,7 +646,8 @@ try {
     (r) => r.abort(),
   );
   await page.goto(base + "#read/tan-reframe");
-  await page.getByText("Không tải được bài tại đây.").waitFor();
+  await el(".outsideSource .publication").waitFor();
+  assert.equal(await page.locator(".outsideSource .readingBar").count(), 0);
   assert.match(await el(".publication a").getAttribute("href"), /pull\/1326$/);
   await page.route("https://karpathy.github.io/2019/04/25/recipe/**", (r) =>
     r.fulfill({
@@ -588,6 +655,72 @@ try {
       body: '<div class="post-content"><p>First paragraph.</p><p>Last paragraph.</p></div>',
     }),
   );
+  await page.goto(base + "#original/tan-palmer-factory");
+  const beforeChapters = page.viewportSize();
+  await page.setViewportSize({ width: 390, height: 844 });
+  const chapterNav = page.locator(".channelChapters");
+  await chapterNav.waitFor();
+  assert.notEqual(
+    await chapterNav.evaluate((el) => getComputedStyle(el).position),
+    "fixed",
+  );
+  assert.ok(
+    await chapterNav.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  );
+  await page.setViewportSize(beforeChapters);
+  const stamp = page.locator('.channelChapters a[href$="/1944"]');
+  await stamp.click();
+  await el('iframe.video[src*="start=1944&"]').waitFor({ state: "attached" });
+  assert.equal(await stamp.getAttribute("aria-current"), "true");
+  assert.match(
+    await el('.videoDetail .playBar a[href^="https:"]').getAttribute("href"),
+    /t=1944s/,
+  );
+  await page.goto(base + "#original/tan-palmer-factory/999999");
+  await el('iframe.video[src*="start=0&"]').waitFor({ state: "attached" });
+  await page.goto(base + "#original/tan-forget-memo");
+  await el(".studyPage .studyText").waitFor();
+  await page.goto(base + "#person/lauren-tan/4");
+  await el(".libraryTools select").selectOption("timed");
+  await el(".libraryTools input").fill("fuzzing");
+  await el('.filmLink[href="#original/tan-palmer-factory/1944"]').waitFor();
+  await page.goto(base + "#lesson/anchor-large-diffs");
+  await el(".lessonColumns .studyText section").waitFor();
+  assert.match(await el(".lessonColumns .studyText").innerText(), /4.262/);
+  assert.equal(await page.locator(".lessonColumns .readingBar").count(), 0);
+  // Keep the sticky feed test independent of the rolling 12-month archive.
+  const profileIndex = base + "posts/andrej-karpathy/index.json";
+  const feedSample = collectPosts().filter(
+    (p) => p.person === "andrej-karpathy" && p.platform === "Blog",
+  );
+  assert.ok(feedSample.some((p) => p.title === "HackerTube"));
+  await page.route(profileIndex, (route) =>
+    route.fulfill({
+      json: {
+        version: "demo",
+        person: "andrej-karpathy",
+        items: feedSample.map((p) => ({ ...p, date: today })),
+      },
+    }),
+  );
+  await page.goto(base + "#person/andrej-karpathy/10");
+  await el(".postCard").waitFor();
+  await page.evaluate(() => window.scrollTo(0, 1250));
+  await page.waitForTimeout(300);
+  if (page.viewportSize().width >= 980) {
+    for (const selector of [".tabs", ".profileSide", ".postControls"]) {
+      const top = await el(selector).evaluate(
+        (e) => e.getBoundingClientRect().top,
+      );
+      assert.ok(top >= 68 && top < 145, selector + " displaced: " + top);
+    }
+  }
+  await page.locator(".postFilters button").filter({ hasText: "Blog" }).click();
+  const blog = page.locator(".blogLead").filter({ hasText: "HackerTube" });
+  await blog.waitFor();
+  assert.match(await blog.innerText(), /Hacker News/);
+  assert.equal(await blog.getAttribute("href"), "#read/karpathy-hackertube");
+  await page.unroute(profileIndex);
   await page.goto(base + "#lesson/inspect-training-data");
   await page.getByText("Last paragraph.").waitFor();
   assert.ok(

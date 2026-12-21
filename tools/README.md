@@ -113,3 +113,19 @@ Mỗi hồ sơ có `#person/{id}/10`. Khi mở tab, trang lấy `posts/{id}/inde
 - `scripts/posts.mjs` nối thêm bài viết đã biết ngày từ Learn và loại bỏ liên kết trùng. `data/post-titles.json` chỉ dịch tiêu đề nếu bản nguồn vẫn khớp. Các nhánh thu thập đưa ứng viên vào artifact riêng của workflow, mọi thay đổi dữ liệu xuất bản đi qua PR.
 
 Mỗi mục có `person`, `url`, `date`, `lang` và đúng một trường nội dung. `text` là nguyên văn bài ngắn. `preview` là trích đoạn. `title` ghi chủ đề hoặc tên tài liệu. `translations` chỉ dịch phần hiện có. Duy trì nhãn, đích của từng liên kết trong `links` và xuống dòng. Đừng trích chủ đề như lời tác giả. Phương tiện nhúng chỉ tải sau thao tác mở. Trang có thể cần đăng nhập hoặc bài có thể bị gỡ. Đây là danh mục nguồn công khai đã tìm thấy, không bảo đảm toàn bộ lịch sử tài khoản.
+
+### Video phỏng vấn và phim về nhân vật
+
+Lệnh `python tools/video_queue.py --third-party` bổ sung các đường dẫn YouTube được chia sẻ trên Hacker News vào hàng chờ. Workflow hằng ngày kiểm tra tối đa 100 bài chia sẻ mới khớp với tên của mỗi người, gộp theo người và mã video. Lỗi từng truy vấn nằm trong `errors` của tệp kết quả. Các dòng `verify_identity` chưa đủ điều kiện xuất bản. Một kênh khác có thể ghi hình người nói hoặc làm phóng sự về họ. Xác minh người nói hoặc chủ đề chính bằng nguồn phát hành, phân vai theo [hướng dẫn biên tập](../.agents/skills/experz-study/SKILL.md), rồi gửi qua PR. Đừng gán lời bình của nhà sản xuất cho nhân vật.
+
+### Theo dõi video cho toàn bộ hồ sơ
+
+GitHub Actions chạy Daily source discovery theo lịch 23:17 UTC (06:17 giờ Việt Nam ngày kế tiếp). Giờ bắt đầu thực tế có thể trễ. Chạy thủ công bằng `python tools/video_queue.py --third-party --channels`. Mỗi kênh trong [danh sách](video_channels.json) được kiểm tra bằng mã kênh. Tên của mọi người trong people.json và các bí danh công khai được so với tiêu đề và mô tả có sẵn. Feed và trang video chỉ trả về một cửa sổ gần đây. Tiếp tục dùng archives.py và tìm kiếm theo tên để bổ sung bản ghi cũ, buổi phát trực tiếp và kênh ngoài danh sách.
+
+Xem báo cáo từng người trong Actions, sau đó tải discovery-review. Trong channel-review.json, kiểm tra số video, cảnh báo theo kênh và ngày đầu/cuối gặp ứng viên. Trong video-queue.json, xác minh người nói, kênh, vai trò và khả năng phát trước khi xếp nguồn. Nếu kênh lỗi, ứng viên cũ vẫn được giữ trong bộ nhớ đệm. Bản ghi không có bản chép lời đã đối chiếu chỉ có mô tả nguồn. Người duyệt quyết định nhập PR. Xem [đợt kiểm tra toàn bộ hồ sơ](../research/video-round.md).
+
+### Đối chiếu tiêu đề video và mốc điều hướng
+
+Chạy `python tools/video_queue.py --third-party --channels --metadata-limit 16` để thực hiện đúng bước dò video hằng ngày. Tối đa 16 mã được đối chiếu mỗi lượt, luân phiên giữa các hồ sơ có đầu mối. Công cụ chỉ đọc thông tin công khai của trang xem, giữ tiêu đề do người chia sẻ đặt riêng với tiêu đề của kênh ở `metadata_review.publisher.title`. Lỗi được ghi lại và công cụ dừng truy vấn khi gặp mã 429. Mã video đã kiểm tra được lưu trong bộ nhớ đệm để ưu tiên mã mới vào lần sau.
+
+`possible_chapters` chỉ gợi ý vị trí tính theo giây. Mở video, kiểm tra đơn vị và ý nghĩa từng mục trước khi biên tập tiêu đề tiếng Việt vào `data/video-markers.json`. Các mốc này đi vào `library.json` dưới dạng `markers` với hai đường dẫn, một đến Experz, một đến YouTube. Chỉ sử dụng để tìm đoạn. Không dùng tiêu đề chương làm trích dẫn lời diễn giả. Báo cáo `coverage.json` tách riêng số mốc nhà phát hành và số ghi chú biên tập.

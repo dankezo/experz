@@ -1,3 +1,4 @@
+import { localDay } from "./bulletinRows.mjs";
 import { useState, useEffect } from "react";
 import type { Post } from "./PostBody";
 import type { Activity } from "./News";
@@ -78,7 +79,7 @@ export function useBulletin(file: string, base: string) {
     error?: boolean;
   }>();
   const [attempt, retry] = useState(0);
-  const [today, tick] = useState(() => new Date().toISOString().slice(0, 10));
+  const [today, tick] = useState(() => localDay());
   useEffect(() => {
     if (!file) return;
     const c = new AbortController();
@@ -97,10 +98,7 @@ export function useBulletin(file: string, base: string) {
           if (!c.signal.aborted) save({ file, items: [], error: true });
         });
     load();
-    const interval = window.setInterval(
-      () => tick(new Date().toISOString().slice(0, 10)),
-      60000,
-    );
+    const interval = window.setInterval(() => tick(localDay()), 60000);
     return () => {
       c.abort();
       clearInterval(interval);

@@ -1,0 +1,714 @@
+{
+  "musk-ted22": [
+    {
+      "time": 1922,
+      "title": "Nhìn lại quyết định cũ"
+    },
+    {
+      "time": 2024,
+      "title": "Xe điện và sản xuất"
+    }
+  ],
+  "karpathy-software": [
+    {
+      "time": 879,
+      "title": "Hình dung cách LLM phản hồi"
+    },
+    {
+      "time": 1102,
+      "title": "Mức tự chủ của ứng dụng"
+    },
+    {
+      "time": 1420,
+      "title": "Phối hợp giữa người và AI"
+    }
+  ],
+  "mark-cheeky": [
+    {
+      "time": 1496,
+      "title": "Xây mô hình tiên tiến"
+    },
+    {
+      "time": 2906,
+      "title": "Quyết định đầu tư"
+    },
+    {
+      "time": 4041,
+      "title": "Mua bán qua agent"
+    }
+  ],
+  "alexandr-cheeky": [
+    {
+      "time": 1496,
+      "title": "Xây mô hình tiên tiến"
+    },
+    {
+      "time": 2906,
+      "title": "Quyết định đầu tư"
+    },
+    {
+      "time": 4041,
+      "title": "Mua bán qua agent"
+    }
+  ],
+  "wang-agents": [
+    {
+      "time": 624,
+      "title": "Đo tiến bộ của mô hình"
+    },
+    {
+      "time": 1158,
+      "title": "Công việc trong tương lai"
+    },
+    {
+      "time": 1667,
+      "title": "Những bước ngoặt của Scale"
+    }
+  ],
+  "tibo-indie": [
+    {
+      "time": 329,
+      "title": "Tăng doanh thu định kỳ qua người có ảnh hưởng"
+    },
+    {
+      "time": 818,
+      "title": "Sau khi bán Tweet Hunter"
+    },
+    {
+      "time": 1135,
+      "title": "Có bán dự án tiếp theo?"
+    }
+  ],
+  "tibo-kinner": [
+    {
+      "time": 69,
+      "title": "Tibo Louis-Lucas"
+    },
+    {
+      "time": 207,
+      "title": "Điều học được qua 11 sản phẩm"
+    }
+  ],
+  "tibo-exit": [
+    {
+      "time": 688,
+      "title": "Tự bỏ vốn"
+    },
+    {
+      "time": 832,
+      "title": "Nhu cầu cấp thiết và tiện ích bổ sung"
+    },
+    {
+      "time": 985,
+      "title": "Giải quyết vấn đề của chính mình"
+    }
+  ],
+  "lex-fridman-267": [
+    {
+      "time": 2530,
+      "title": "The Social Dilemma"
+    },
+    {
+      "time": 3856,
+      "title": "Công bố nội bộ về Instagram"
+    },
+    {
+      "time": 4141,
+      "title": "Mạng xã hội và sức khỏe tinh thần"
+    }
+  ],
+  "lex-fridman-383": [
+    {
+      "time": 4722,
+      "title": "Kiểm duyệt nội dung"
+    },
+    {
+      "time": 5603,
+      "title": "Mạng xã hội mới của Meta"
+    },
+    {
+      "time": 6010,
+      "title": "Elon Musk"
+    }
+  ],
+  "lex-fridman-398": [
+    {
+      "time": 927,
+      "title": "Kính Quest 3"
+    },
+    {
+      "time": 1816,
+      "title": "Cảm nhận về thực tại"
+    },
+    {
+      "time": 2094,
+      "title": "AI trong thế giới ảo"
+    }
+  ],
+  "lex-fridman-18": [
+    {
+      "time": 241,
+      "title": "Màn hình nhận diện môi trường"
+    },
+    {
+      "time": 431,
+      "title": "Thuật toán và phần cứng"
+    },
+    {
+      "time": 623,
+      "title": "Tình huống hiếm gặp"
+    },
+    {
+      "time": 738,
+      "title": "Điều hướng Autopilot"
+    }
+  ],
+  "lex-fridman-49": [
+    {
+      "time": 579,
+      "title": "Neuralink và cách não hoạt động"
+    },
+    {
+      "time": 713,
+      "title": "Khả năng mở rộng"
+    },
+    {
+      "time": 1071,
+      "title": "Những trở ngại tiếp theo"
+    }
+  ],
+  "lex-fridman-252": [
+    {
+      "time": 2479,
+      "title": "Quản trị trên Sao Hỏa"
+    },
+    {
+      "time": 2902,
+      "title": "Hợp đồng thông minh"
+    },
+    {
+      "time": 2992,
+      "title": "Dogecoin"
+    }
+  ],
+  "lex-fridman-400": [
+    {
+      "time": 2037,
+      "title": "Grok của xAI"
+    },
+    {
+      "time": 2695,
+      "title": "Sự sống ngoài Trái Đất"
+    },
+    {
+      "time": 3175,
+      "title": "Niềm tin"
+    }
+  ],
+  "musk-baron-2026": [
+    {
+      "time": 104,
+      "title": "Musk bắt đầu nói"
+    },
+    {
+      "time": 294,
+      "title": "Quy mô nhà máy dự kiến"
+    },
+    {
+      "time": 402,
+      "title": "Thời gian chờ trong dây chuyền chip"
+    }
+  ],
+  "hotz-lex-1": [
+    {
+      "time": 1605,
+      "title": "Xe tự hành của comma.ai"
+    },
+    {
+      "time": 4650,
+      "title": "Dự định kinh doanh bảo hiểm"
+    },
+    {
+      "time": 4770,
+      "title": "Quan điểm của Hotz về LiDAR"
+    }
+  ],
+  "hotz-lex-2": [
+    {
+      "time": 1647,
+      "title": "Rò rỉ bộ nhớ trong mô phỏng"
+    },
+    {
+      "time": 1798,
+      "title": "Các lý thuyết thống nhất"
+    },
+    {
+      "time": 1903,
+      "title": "Câu chuyện khởi nghiệp Ethereum"
+    }
+  ],
+  "hotz-lex-3": [
+    {
+      "time": 1958,
+      "title": "AI làm bạn đồng hành"
+    },
+    {
+      "time": 2403,
+      "title": "Tiny Corp"
+    },
+    {
+      "time": 3204,
+      "title": "NVIDIA và AMD"
+    }
+  ],
+  "hotz-tour": [
+    {
+      "time": 695,
+      "title": "Các bộ thực thi tinygrad"
+    },
+    {
+      "time": 710,
+      "title": "Trì hoãn tính toán"
+    },
+    {
+      "time": 780,
+      "title": "Tensor trong tinygrad"
+    }
+  ],
+  "hotz-teeny": [
+    {
+      "time": 1380,
+      "title": "Giới thiệu đồ thị"
+    },
+    {
+      "time": 1413,
+      "title": "Một tệp Hotz thích trong tinygrad"
+    },
+    {
+      "time": 1485,
+      "title": "Những tệp khó đọc"
+    }
+  ],
+  "hotz-update": [
+    {
+      "time": 60,
+      "title": "Apple M3 Max"
+    },
+    {
+      "time": 140,
+      "title": "Thực tập tại Tiny Corp"
+    },
+    {
+      "time": 1210,
+      "title": "Thiết kế tinybox"
+    }
+  ],
+  "karpathy-no-priors": [
+    {
+      "time": 626,
+      "title": "Vì sao robot có hình người?"
+    },
+    {
+      "time": 802,
+      "title": "Khó khăn của ngành robot"
+    },
+    {
+      "time": 972,
+      "title": "Nút thắt của AI"
+    }
+  ],
+  "tibo-peter-yang-pricing": [
+    {
+      "time": 788,
+      "title": "Thu phí từ đầu"
+    },
+    {
+      "time": 1250,
+      "title": "Kênh thu hút khách hàng"
+    },
+    {
+      "time": 1618,
+      "title": "Vận hành năm doanh nghiệp"
+    }
+  ],
+  "tibo-le-trilliard": [
+    {
+      "time": 1060,
+      "title": "Bán cho Lemlist và rủi ro khi nhận tiền theo kết quả"
+    },
+    {
+      "time": 1583,
+      "title": "Phối hợp phát triển và phân phối"
+    },
+    {
+      "time": 1885,
+      "title": "Chi phí AI trên doanh thu"
+    }
+  ],
+  "gates-circuit-microsoft": [
+    {
+      "time": 612,
+      "title": "Cuộc đua trình duyệt"
+    },
+    {
+      "time": 622,
+      "title": "Vụ kiện chống độc quyền"
+    },
+    {
+      "time": 809,
+      "title": "Giai đoạn Steve Ballmer"
+    }
+  ],
+  "deitke-knowvia-profile": [
+    {
+      "time": 142,
+      "title": "Từ Photoshop đến AI"
+    },
+    {
+      "time": 222,
+      "title": "Những căn nhà ảo trong ProcTHOR"
+    },
+    {
+      "time": 372,
+      "title": "Kho vật thể 3D Objaverse"
+    }
+  ],
+  "tan-palmer-factory": [
+    {
+      "time": 174,
+      "title": "Công việc kỹ sư thay đổi ra sao?"
+    },
+    {
+      "time": 642,
+      "title": "Học nhanh và hình thành gu kỹ thuật"
+    },
+    {
+      "time": 1133,
+      "title": "Chọn quy trình để tự động hóa"
+    },
+    {
+      "time": 1944,
+      "title": "Fuzzing và kiểm thử thuộc tính giao diện"
+    },
+    {
+      "time": 2365,
+      "title": "Chi phí token khi dùng skill"
+    },
+    {
+      "time": 2859,
+      "title": "Quan sát hoạt động của Grok Bot"
+    },
+    {
+      "time": 5096,
+      "title": "Agent chạy trên đám mây"
+    },
+    {
+      "time": 5271,
+      "title": "Ngôn ngữ lập trình giúp giới hạn agent"
+    }
+  ],
+  "gates-microsoft-smith": [
+    {
+      "time": 658,
+      "title": "Nhìn về tác động tiếp theo"
+    },
+    {
+      "time": 871,
+      "title": "Công việc ở quỹ từ thiện"
+    },
+    {
+      "time": 1133,
+      "title": "Nhìn lại cách lãnh đạo"
+    }
+  ],
+  "deitke-ben-le": [
+    {
+      "time": 190,
+      "title": "Nhận xét về nghiên cứu AI"
+    },
+    {
+      "time": 224,
+      "title": "Cơ hội học tiến sĩ"
+    },
+    {
+      "time": 270,
+      "title": "Ảnh đen trắng và bướm Monarch"
+    }
+  ],
+  "tibo-authority": [
+    {
+      "time": 901,
+      "title": "Vượt trội ở một việc"
+    },
+    {
+      "time": 1180,
+      "title": "Gabe trình bày ý tưởng"
+    },
+    {
+      "time": 1491,
+      "title": "Khoản đầu tư 15.000 đô"
+    }
+  ],
+  "zhao-boswell": [
+    {
+      "time": 802,
+      "title": "Ví phần mềm với một ngôi nhà"
+    },
+    {
+      "time": 820,
+      "title": "Markdown trong Obsidian và HTML"
+    },
+    {
+      "time": 956,
+      "title": "Thay đổi trong Quartz 4"
+    }
+  ],
+  "fu-devtools": [
+    {
+      "time": 645,
+      "title": "Duy trì nhiều dự án"
+    },
+    {
+      "time": 1056,
+      "title": "Từ WindiCSS đến UnoCSS"
+    },
+    {
+      "time": 1667,
+      "title": "Vitest"
+    }
+  ],
+  "hotz-matmul": [
+    {
+      "time": 130,
+      "title": "Không gian tìm kiếm kernel"
+    },
+    {
+      "time": 222,
+      "title": "Ví dụ nhân ma trận nhỏ"
+    },
+    {
+      "time": 312,
+      "title": "Gom công việc thành khối"
+    }
+  ],
+  "karpathy-np-loops": [
+    {
+      "time": 175,
+      "title": "Giới hạn hiện tại"
+    },
+    {
+      "time": 375,
+      "title": "Kỹ năng dùng agent viết mã"
+    },
+    {
+      "time": 676,
+      "title": "Viết mã bằng ngôn ngữ tự nhiên"
+    },
+    {
+      "time": 951,
+      "title": "Lý do làm AutoResearch"
+    },
+    {
+      "time": 1365,
+      "title": "Kỹ năng trong thời AI"
+    },
+    {
+      "time": 1705,
+      "title": "Mô hình chuyên biệt"
+    }
+  ],
+  "boris-origin": [
+    {
+      "time": 22,
+      "title": "Nguồn gốc Claude Code"
+    },
+    {
+      "time": 94,
+      "title": "Lần sử dụng đầu tiên"
+    },
+    {
+      "time": 178,
+      "title": "Phản hồi cộng đồng"
+    },
+    {
+      "time": 289,
+      "title": "Ai dùng Claude Code?"
+    },
+    {
+      "time": 380,
+      "title": "Trải nghiệm lập trình"
+    },
+    {
+      "time": 560,
+      "title": "Thay đổi ở Claude 4"
+    }
+  ],
+  "boris-sequoia": [
+    {
+      "time": 159,
+      "title": "Khởi đầu Claude Code"
+    },
+    {
+      "time": 215,
+      "title": "Từ gợi ý khi gõ đến agent"
+    },
+    {
+      "time": 307,
+      "title": "Viết mã đã được giải quyết?"
+    },
+    {
+      "time": 410,
+      "title": "Quy trình cá nhân của Cherny"
+    }
+  ],
+  "boris-career": [
+    {
+      "time": 59,
+      "title": "Gia nhập Facebook"
+    },
+    {
+      "time": 583,
+      "title": "Dự án ngoài giờ"
+    },
+    {
+      "time": 1025,
+      "title": "Bậc công việc và năng lực"
+    },
+    {
+      "time": 1135,
+      "title": "Lên Staff Engineer"
+    },
+    {
+      "time": 1519,
+      "title": "Làm việc gần lãnh đạo"
+    },
+    {
+      "time": 1776,
+      "title": "Chia việc cho hàng trăm kỹ sư"
+    },
+    {
+      "time": 2131,
+      "title": "Lên Senior Staff"
+    }
+  ],
+  "gates-ezra": [
+    {
+      "time": 119,
+      "title": "Quan điểm trước đây của Gates"
+    },
+    {
+      "time": 270,
+      "title": "Năng lực AI vượt người"
+    },
+    {
+      "time": 628,
+      "title": "Cuộc đua AI và an toàn"
+    },
+    {
+      "time": 1623,
+      "title": "Biến động việc làm"
+    },
+    {
+      "time": 2148,
+      "title": "Thuế đối với lao động AI"
+    }
+  ],
+  "zuck-yc-future": [
+    {
+      "time": 12,
+      "title": "Những ngày đầu Facebook"
+    },
+    {
+      "time": 196,
+      "title": "Điểm khác với dự án trước"
+    },
+    {
+      "time": 577,
+      "title": "Quyết định xây gì"
+    },
+    {
+      "time": 714,
+      "title": "News Feed và các quyết định lớn"
+    },
+    {
+      "time": 875,
+      "title": "Lập nhóm tăng trưởng"
+    },
+    {
+      "time": 1044,
+      "title": "Nhận ra tiềm năng khi tuyển người"
+    }
+  ],
+  "wang-bartlett": [
+    {
+      "time": 55,
+      "title": "So sánh dữ liệu với dầu mỏ"
+    },
+    {
+      "time": 156,
+      "title": "Dữ liệu định hình hành vi mô hình"
+    },
+    {
+      "time": 461,
+      "title": "Khó khăn khi thuê ngoài"
+    },
+    {
+      "time": 628,
+      "title": "Học tăng cường và AI tạo sinh"
+    },
+    {
+      "time": 1704,
+      "title": "Điều Wang lo ngại"
+    }
+  ],
+  "tim-leading": [
+    {
+      "time": 384,
+      "title": "Học vật lý ở Oxford"
+    },
+    {
+      "time": 409,
+      "title": "Internet thời kỳ đầu"
+    },
+    {
+      "time": 535,
+      "title": "Hai mặt của Web"
+    },
+    {
+      "time": 764,
+      "title": "Lợi ích kinh tế và mạng Internet"
+    }
+  ],
+  "hotz-drive": [
+    {
+      "time": 30,
+      "title": "Trình diễn trên đường"
+    },
+    {
+      "time": 494,
+      "title": "Thăm văn phòng comma.ai"
+    }
+  ],
+  "hotz-value": [
+    {
+      "time": 93,
+      "title": "Cạnh tranh kinh tế với máy móc"
+    },
+    {
+      "time": 304,
+      "title": "Lợi thế so sánh"
+    },
+    {
+      "time": 502,
+      "title": "Con người phối hợp với máy"
+    },
+    {
+      "time": 872,
+      "title": "Quyền sở hữu trí tuệ"
+    },
+    {
+      "time": 1056,
+      "title": "Khả năng và mục đích của AI"
+    }
+  ]
+}

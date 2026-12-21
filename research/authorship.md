@@ -1,15 +1,17 @@
 # Ai đã viết bài trong Posts?
 
-Đối chiếu ngày 20/12/2026 theo UTC trên 16 hồ sơ. Posts có **1.545 mục riêng biệt**, trong đó 368 mục từ 20/12/2025 đến hết 20/12/2026. Các năm lưu trữ có 1.177 mục. Đây là số liên kết đã chọn, bao gồm bản ghi chỉ có tên chủ đề. Không dùng con số này để suy ra số bài toàn văn, số bài đã dịch hoặc toàn bộ lịch sử đăng của từng người.
+Đối chiếu ngày 20/12/2026 theo UTC trên 16 hồ sơ. Posts có **1.544 mục riêng biệt**, trong đó 367 mục từ 20/12/2025 đến hết 20/12/2026. Các năm lưu trữ có 1.177 mục. Đây là số liên kết đã chọn, bao gồm bản ghi chỉ có tên chủ đề. Không dùng con số này để suy ra số bài toàn văn, số bài đã dịch hoặc toàn bộ lịch sử đăng của từng người.
 
 | Tập dữ liệu | Số mục | Cách xử lý |
 | --- | ---: | --- |
-| Sáu tệp `data/posts-*.json` | 1.194 | 86 social, 190 open, 28 refresh, 819 X, 53 LKML và 18 GitHub |
+| Sáu tệp `data/posts-*.json` | 1.193 | 85 social, 190 open, 28 refresh, 819 X, 53 LKML và 18 GitHub |
 | Bài viết đủ ngày tháng trong thư viện, đã loại các mục sự kiện | 316 | 315 đạt điều kiện tác giả và loại bài |
 | Hoạt động loại post có ngày và không gắn video | 44 | 39 đạt điều kiện |
 | Bài đã xuất hiện ở cả nguồn trực tiếp và Learn | 3 | Giữ một thẻ, bổ sung đích đọc trong Experz |
 
-Tổng theo nền tảng gồm 899 X, 350 Blog, 194 Bluesky, 53 LKML, 24 GitHub, 15 Facebook, 6 Threads, 3 Instagram và 1 YouTube. Ngày đăng cho biết lúc phát hành tài liệu. Bài có nhiều tác giả chỉ chứng minh người trong hồ sơ có tham gia, không xác lập người đó là tác giả duy nhất.
+Tổng theo nền tảng gồm 898 X, 350 Blog, 194 Bluesky, 53 LKML, 24 GitHub, 15 Facebook, 6 Threads, 3 Instagram và 1 YouTube. Ngày đăng cho biết lúc phát hành tài liệu. Bài có nhiều tác giả chỉ chứng minh người trong hồ sơ có tham gia, không xác lập người đó là tác giả duy nhất.
+
+Khi kiểm tra 142 liên kết X trong Bản tin, một thẻ có tài khoản chia sẻ ở phần thông tin chung nhưng chữ ký dưới nội dung thuộc về [Sawyer Merritt](https://x.com/SawyerMerritt/status/2134040401988227159). Đã loại thẻ này khỏi hồ sơ Musk. Khi nhập bài X và đọc lại nguyên văn, kiểm tra cả tài khoản lẫn mã bài ở chữ ký.
 
 ## Sáu mục không chuyển từ Learn sang Posts
 

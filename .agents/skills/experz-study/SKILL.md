@@ -45,3 +45,7 @@ Trong data/guides.json mỗi ID chứa các cặp tiêu đề và nội dung VI.
 Trong data/activity ghi locator có thể tra lại và tóm tắt ngắn sáu ngôn ngữ. Dùng lesson bằng null khi chưa có kỹ thuật phù hợp. Giữ cùng ID khi chuyển từ tài liệu gốc sang bài có ghi chú hoặc lưu ánh xạ cho link cũ. Không đăng toàn văn tài liệu bên thứ ba chỉ vì đã trích được cục bộ.
 
 Chạy npm run build, npm test và python tools/experz.py validate --dist dist. Đọc lại studies/{id}.md và thử bản điện thoại. Kiểm tra ví dụ, phép tính, liên kết, giới hạn, nhãn bản dịch và nguồn được đặt trước phần phân tích. Chuyển PR cho chủ kho duyệt.
+
+## Video từ kênh khác
+
+Kiểm tra người đăng, nội dung mô tả, chương hoặc bản ghi để xác nhận vai trò. Tên xuất hiện trong kết quả tìm kiếm chỉ là đầu mối. Trong `data/library.json`, dùng `kind=video`, ghi `recording.channel` theo kênh phát hành, `duration` và mốc `start` tùy chọn theo giây. Ghi `recording.role` là `interview` khi người đó trả lời phỏng vấn, `speaker` khi trực tiếp phát biểu hoặc `subject` khi tác phẩm tập trung vào họ. Với `subject`, giữ nhận định thuộc về kênh, không đưa vào Posts, phát biểu hay lịch tham dự. Nếu nhà phát hành chặn nhúng, đặt `external=true`. Đối chiếu trùng theo người và ID video với cả các bài đã có ghi chú trước khi thêm.

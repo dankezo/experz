@@ -195,3 +195,96 @@ test("each profile has localized facts and all appearances link to the same sour
     if (e.evidence) assert.equal(new URL(e.evidence).protocol, "https:");
   }
 });
+
+test("third-party films keep publisher credits and never imply attendance or authorship", () => {
+  const library = JSON.parse(readFileSync("data/library.json", "utf8"));
+  const events = JSON.parse(readFileSync("data/appearances.json", "utf8"));
+  const seen = new Set(
+    items
+      .filter((a) => a.study.video)
+      .map((a) => a.person + "/" + a.study.video),
+  );
+  for (const item of library.filter((a) => a.kind === "video")) {
+    const { id, recording: r, person, url, brief } = item;
+    const video = new URL(url).searchParams.get("v") || url;
+    assert.ok(!seen.has(person + "/" + video), id);
+    seen.add(person + "/" + video);
+    if (!r) continue;
+    assert.ok(r.channel.trim(), id);
+    if (!r.external)
+      assert.ok(Number.isInteger(r.duration) && r.duration > 0, id);
+    if (r.start !== undefined)
+      assert.ok(
+        Number.isInteger(r.start) && r.start >= 0 && r.start < r.duration,
+        id,
+      );
+    if (r.role) {
+      assert.ok(["subject", "interview", "speaker"].includes(r.role), id);
+      assert.notEqual(brief.basis, "title", id);
+    }
+    if (r.role === "subject") assert.equal(events[id], undefined, id);
+  }
+});
+
+test("each technique opens a distinct case and a full study by the same person", () => {
+  const cards = JSON.parse(readFileSync("data/techniques.json", "utf8"));
+  const cases = JSON.parse(readFileSync("data/lesson-reads.json", "utf8"));
+  assert.equal(
+    new Set(Object.values(cases).map((c) => c.vi)).size,
+    cards.length,
+  );
+  for (const card of cards) {
+    const pair = cases[card.id];
+    assert.ok(pair.vi.length > 130, card.id);
+    const article = items.find((a) => a.id === pair.read);
+    assert.equal(article?.person, card.person, card.id);
+    assert.ok(article.study.guide.length >= 2, card.id);
+  }
+});
+
+test("publisher timestamps stay distinct from editorial notes and point inside videos", () => {
+  const sources = JSON.parse(readFileSync("data/library.json", "utf8"));
+  const markers = JSON.parse(readFileSync("data/video-markers.json", "utf8"));
+  for (const [id, segments] of Object.entries(markers)) {
+    const clip = sources.find((x) => x.id === id);
+    assert.ok(
+      clip?.kind === "video" &&
+        clip.url.startsWith("https://www.youtube.com/watch?v="),
+      id,
+    );
+    assert.ok(segments.length, id);
+    for (const [i, seg] of segments.entries()) {
+      assert.ok(
+        Number.isInteger(seg.time) &&
+          seg.time > (segments[i - 1]?.time ?? -1) &&
+          seg.time < clip.recording.duration,
+        id,
+      );
+      assert.ok(seg.title.trim(), id);
+    }
+  }
+});
+
+test("editorial passages and clip links are traceable to distinct recordings", () => {
+  const sources = JSON.parse(readFileSync("data/transcript-sources.json")).items;
+  const notes = JSON.parse(readFileSync("data/transcript-notes.json"));
+  const library = JSON.parse(readFileSync("data/library.json"));
+  for (const [id, passages] of Object.entries(notes)) {
+    const entry = library.find((a) => a.id === id);
+    assert.equal(sources[id].status, "text_ready");
+    assert.equal(sources[id].text.timing, "source");
+    assert.equal(new URL(entry.url).searchParams.get("v"), sources[id].video);
+    for (const [i, passage] of passages.entries()) {
+      assert.ok(passage.application.trim() && passage.context.trim());
+      assert.ok(Number.isInteger(passage.time));
+      assert.ok(passage.time > (passages[i - 1]?.time ?? -1));
+      assert.ok(passage.time < entry.recording.duration);
+    }
+  }
+  for (const item of library.filter((a) => a.recording?.clip)) {
+    const parent = new URL(item.via);
+    assert.equal(parent.hostname, "www.youtube.com");
+    assert.match(parent.searchParams.get("v"), /^[A-Za-z0-9_-]{11}$/);
+    assert.notEqual(parent.searchParams.get("v"), sources[item.id].video);
+  }
+});

@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,6 +29,8 @@ jobs:
             .experz/state.json
             .experz/archives.json
             .experz/health-cache.json
+            .experz/channel-review.json
+            .experz/video-metadata.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             watch-v1-${{ github.ref_name }}-
@@ -53,7 +55,7 @@ jobs:
         run: python tools/post_indexes.py
       - name: Reconcile video sources and missing transcript work
         if: always()
-        run: python tools/video_queue.py
+        run: python tools/video_queue.py --third-party --channels --catalogs --metadata-limit 16
       - name: Check published source health
         if: always()
         run: python tools/health.py
@@ -72,6 +74,8 @@ jobs:
             .experz/x-review.json
             .experz/post-index-review.json
             .experz/video-queue.json
+            .experz/channel-review.json
+            .experz/video-metadata.json
             .experz/health.json
           include-hidden-files: true
           if-no-files-found: error
@@ -83,4 +87,6 @@ jobs:
             .experz/state.json
             .experz/archives.json
             .experz/health-cache.json
+            .experz/channel-review.json
+            .experz/video-metadata.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}

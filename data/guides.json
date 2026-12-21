@@ -1272,5 +1272,95 @@
       "Khi nào nên dừng việc rút gọn?",
       "Hãy thử thêm hội thoại nhiều lượt, tin nhắn rỗng và một ứng dụng cũ vẫn gửi turns. Nếu có khách hàng bên ngoài phụ thuộc vào tên trường cũ, lớp chuyển đổi chính là nơi giữ lời hứa tương thích. Bạn có thể dời nó ra rìa hệ thống để phần còn lại chỉ dùng một định dạng.\n\nĐể quyết định có triển khai, đo thời gian xử lý và bộ nhớ trên cùng tập yêu cầu rồi tính cả chi phí duy trì hai phiên bản. Nếu chỉ tiết kiệm được một hàm đổi tên nhưng buộc vài khách hàng cập nhật đồng loạt, giữ hàm đó có thể rẻ hơn. Bài học hữu ích từ tinygrad ở đây là cách truy lại nguồn gốc của một yêu cầu. Số dòng đã xóa tự nó chưa chứng minh hệ thống tốt hơn.\n\nCó một cách phát hiện tầng trung gian vẫn còn làm việc quan trọng. Xem [cách Anthony Fu tách các loại phụ thuộc](#read/fu-deps), rồi đánh dấu thư viện nào tham gia lúc tạo bản phát hành và thư viện nào còn được gọi khi khách sử dụng. Thời điểm phát sinh lỗi cho biết bạn cần thử nhánh nào."
     ]
+  ],
+  "tan-code-memory": [
+    [
+      "Lỗi trở lại trong một pull request hoàn toàn hợp lý",
+      "Thứ Hai, khách bấm “Theo dõi đơn” và tới một trang trắng. Lần theo đường dẫn, bạn thấy phần cuối là `/undefined`. Đơn hàng đã được đánh dấu là gửi đi, nhưng không có mã vận chuyển. Người sửa đầu tiên thêm một câu vào tài liệu rồi vá nút bấm. Thứ Sáu, một agent khác làm tính năng nhập đơn hàng loạt. Nó không chạm vào nút bấm, kiểm thử giao diện vẫn xanh, còn dữ liệu lỗi lại xuất hiện.\n\nĐây là tình huống minh họa của Experz. Nó đặt ra câu hỏi trong [cuộc trò chuyện của Tan với Syntax](@source) ở phút 04:13. Nếu người hoặc agent nhận việc tiếp theo chưa từng đọc cuộc trò chuyện hôm nay, điều gì trong dự án sẽ giúp họ nhận ra mình vừa lặp lại lỗi cũ?"
+    ],
+    [
+      "Hai cách mô tả một đơn hàng",
+      "Giả sử hệ thống chỉ có một đường gửi hàng và luôn cấp mã ngay khi gửi. Ban đầu, nhóm lưu `status` và trường tùy chọn `trackingId?: string`. Trình kiểm tra TypeScript chấp nhận cả đơn nháp chưa có mã lẫn đơn đã gửi chưa có mã. Máy đang làm đúng hợp đồng mà nhóm viết ra. Chính hợp đồng đó rộng hơn quy tắc kinh doanh.\n\nThử thay nó bằng `type Order = { status: \"draft\" } | { status: \"sent\", trackingId: string }`. Khi một nhánh trả về `{ status: \"sent\" }` ở vị trí cần một `Order`, lỗi xuất hiện ngay lúc kiểm tra kiểu. Ở chiều đọc, kiểm tra `order.status === \"sent\"` cũng cho TypeScript biết có thể dùng mã vận chuyển. Một thay đổi ở nơi mô tả trạng thái đã tác động lên cả hai đầu của luồng dữ liệu."
+    ],
+    [
+      "Thử phá bản sửa trước khi tin nó",
+      "Chạy lại chính thao tác nhập đơn hàng loạt. Nếu dữ liệu đến từ CSV rồi bị ép kiểu bằng `as Order`, trình biên dịch vẫn có thể cho qua. Thử thêm một dòng có trạng thái đã gửi và ô mã bỏ trống. Kết quả mong đợi là thông báo đúng số dòng, không ghi đơn sai vào kho, và vẫn xử lý được dòng hợp lệ theo chính sách nhập liệu của nhóm.\n\nBây giờ thay đổi giả định. Một hãng vận chuyển chỉ cấp mã sau vài phút. Nếu ép lập trình viên điền mã ngay, rất có thể họ sẽ nhập chuỗi rỗng cho qua. Hãy thêm trạng thái `awaitingTracking` và quyết định giao diện cần hiện gì khi chờ. Một quy tắc tốt phải mô tả đúng điều thực sự xảy ra ngoài hệ thống."
+    ],
+    [
+      "Vì sao vẫn cần để lại một đoạn văn?",
+      "Ở [phút 07:20 trong bản chép lời](https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai/transcript), Tan chỉ ra giới hạn của việc tự động đánh giá tài liệu. Máy biết một dòng có phải bình luận hay không. Nó khó biết liệu câu đó có giải thích được một ngoại lệ quan trọng cho người tiếp theo hay không.\n\nTrong ví dụ này, hãy ghi lại lý do hãng vận chuyển cấp mã muộn và đường dẫn tới hợp đồng tích hợp. Để kiểu dữ liệu và kiểm thử chịu trách nhiệm phát hiện trạng thái sai. Sau đó [giao cùng một lỗi cho hai phiên agent độc lập](#read/tan-blind-controls) và quan sát xem phiên nào còn có thể tạo đơn sai mà vượt qua toàn bộ kiểm tra."
+    ]
+  ],
+  "evans-misadventures": [
+    [
+      "Lần theo 40 mili giây bị mất",
+      "Một đồng nghiệp nhắn lên Slack rằng lần nào gửi tin vào NSQ cũng mất 40 mili giây. Khi công việc chậm thất thường, ta dễ nghĩ đến giờ cao điểm. Khi cùng một khoảng chờ cứ lặp đi lặp lại, đáng thử một câu hỏi khác. Có bộ hẹn giờ nào đang đếm ngược trước khi chương trình được phép làm tiếp?\n\n[Cuộc trò chuyện với Evans](@source) nhắc đến hai lỗi ở Stripe. Để dựng lại cơ chế, có thể đọc hai bài chị viết mà [trang của chương trình](https://softwaremisadventures.com/p/julia-evans-on-kubernetes-scheduler) dẫn tới. Ở [bài về TCP](https://jvns.ca/blog/2015/11/21/why-you-should-understand-a-little-about-tcp/), điều giúp Evans chọn được phép thử là một ca khác có độ trễ tới 200 mili giây."
+    ],
+    [
+      "Hai phía đều muốn tiết kiệm một gói tin",
+      "Trong ca 200 mili giây mà Evans đọc được, thư viện HTTP gửi tiêu đề và nội dung thành hai phần nhỏ. Phía gửi đã đẩy phần đầu đi. Khi chưa nhận xác nhận, thuật toán Nagle có thể giữ phần nhỏ tiếp theo lại để gom thêm dữ liệu.\n\nỞ đầu bên kia, cơ chế xác nhận trễ cũng cố tiết kiệm. Nếu sắp nhận thêm dữ liệu, bên nhận có thể chờ một chút rồi xác nhận chung. Kết quả là phần thứ hai vẫn nằm ở máy gửi trong lúc máy nhận đợi chính phần đó. Khi đồng hồ hết hạn, gói xác nhận mới đi và công việc tiếp tục.\n\nỞ hệ thống NSQ của mình, Evans bật `TCP_NODELAY` phía ứng dụng. Phần trễ 40 mili giây biến mất. Hai con số khác nhau đến từ hai hệ thống khác nhau. Kết quả thử giúp thu hẹp nguyên nhân, còn đường đi chính xác của từng gói ở hệ thống mới vẫn cần đo."
+    ],
+    [
+      "Khi chẳng còn ai đặt đồng hồ",
+      "Trong [bài về bộ lập lịch Kubernetes năm 2017](https://jvns.ca/blog/2017/07/27/how-does-the-kubernetes-scheduler-work/), Evans xét trường hợp một pod được lấy khỏi hàng đợi nhưng lần xếp chỗ đầu tiên thất bại. Nếu nhánh xử lý lỗi quên đưa việc trở lại hàng, và chẳng có sự kiện cập nhật nào khác, pod có thể nằm chờ mãi. Khởi động lại làm hàng đợi được nạp lại nên dấu vết của lỗi cũng biến mất.\n\nMột bài thử nhỏ của Experz là cho bộ xử lý thất bại đúng lần đầu rồi giữ nguyên đầu vào. Ghi lại lúc lấy việc, lúc báo lỗi và lần thử kế tiếp. Nếu lần thứ hai chỉ xuất hiện khi bạn chủ động sửa dữ liệu, hãy kiểm tra nhánh đưa việc trở lại hàng trước khi tăng số máy chạy. Đó là cách tìm [điểm đầu tiên mà diễn biến thực tế khác dự kiến](#read/evans-debug)."
+    ],
+    [
+      "?Khi nào nên dừng thử nghiệm với TCP_NODELAY?",
+      "Nếu thời gian chờ nằm trước lần ghi đầu tiên lên kết nối, thay đổi cách ghép gói ở kết nối ấy khó giải thích được khoảng trễ. Đo lại thời gian chờ lấy kết nối và thời gian xếp hàng trong ứng dụng. Với lưu lượng gồm nhiều bản tin nhỏ, cũng cần so số gói và chi phí CPU trước khi giữ thay đổi."
+    ]
+  ],
+  "tan-forget-memo": [
+    [
+      "Một cú bấm đi qua cả danh mục",
+      "Ví dụ của Experz bắt đầu ở một trang bán hàng. Người mua đã tìm thấy mấy đôi giày, chuyển sang nền tối và thấy màn hình khựng lại. Trong nhật ký hiệu năng, đoạn chiếm nhiều thời gian nhất là bộ lọc sản phẩm. Người mua chẳng hề sửa từ khóa. Vì sao bộ lọc chạy?\n\nGiả sử thành phần trang đang giữ cả màu nền lẫn từ khóa. Khi màu thay đổi, React có thể gọi lại hàm của thành phần ấy. Nếu mỗi lần hàm chạy đều tính `filterProducts(products, query)`, cả danh mục phải đi qua bộ lọc lần nữa. Cuối cùng danh sách trên màn hình có thể giống hệt lần trước, dù máy vừa làm lại công việc đắt nhất."
+    ],
+    [
+      "Chỗ nào có thể dùng lại kết quả?",
+      "[Bài nói của Lauren Tan tại React Conf](@source) giới thiệu hướng tự động hóa việc ghi nhớ kết quả. Ở thời điểm [hội nghị năm 2024](https://conf2024.react.dev/talks/5), trình biên dịch còn ở giai đoạn thử nghiệm. Ví dụ dưới đây dựa trên [tài liệu React Compiler](https://react.dev/learn/react-compiler/introduction) để phân biệt cơ chế với hành vi của từng phiên bản.\n\nHãy coi lần chạy trước là một phiếu có ba ô, đầu vào là danh sách và từ khóa, đầu ra là tập đã lọc. Nếu hai đầu vào vẫn dùng được để đối chiếu và phép tính là thuần, có cơ hội lấy lại đầu ra cũ. Nếu gõ thêm chữ vào từ khóa, phiếu cũ hết giá trị. Trình biên dịch phân tích mã để chọn nơi có thể giữ lại giá trị hoặc một phần giao diện."
+    ],
+    [
+      "Một thay đổi nhỏ làm hỏng phép đo",
+      "Bạn thêm dòng `products.map(normalize)` ở thành phần cha. Mỗi lần chạy nó có thể tạo một mảng mới. Nếu mảng mới thực sự tới chỗ so sánh theo tham chiếu, bộ lọc phải coi đây là đầu vào khác. Ngược lại, sửa trực tiếp mảng cũ rồi trông chờ React nhận ra thay đổi cũng có thể làm giao diện hiển thị dữ liệu cũ.\n\nVới cùng một danh mục, ghi lại hai thao tác trong công cụ đo hiệu năng. Lần đầu đổi giao diện, lần thứ hai đổi từ khóa. So thời gian tự chạy của hàm lọc và kiểm tra danh sách sau mỗi lần. Đo trên bản dựng và thiết bị giống nhau. Nếu thời gian lọc đã gần bằng không mà cuộn vẫn giật, hãy xem chi phí bố trí và vẽ các hàng trên màn hình."
+    ],
+    [
+      "Hai nơi cùng cần một kết quả",
+      "Một thanh bên đếm số đôi giày còn hàng, phần chính lại lọc để hiển thị. Nếu mỗi nơi gọi hàm riêng, cơ chế ghi nhớ của từng thành phần chưa chắc chia sẻ được công việc giữa hai nơi. Đưa phép lọc lên cha chung rồi truyền kết quả xuống là một phương án có thể đo trực tiếp.\n\nGiữ các tối ưu thủ công đang có cho đến khi kiểm thử xác nhận việc bỏ chúng là an toàn. Khi trình biên dịch phải bỏ qua một thành phần, [xem chẩn đoán trong công cụ lint](#read/tan-compiler) để tìm nguyên nhân trước khi thêm tiếp một lớp ghi nhớ."
+    ]
+  ],
+  "boris-mastering": [
+    [
+      "Ảnh chụp đẹp nhất thường được lấy quá sớm",
+      "Một nhóm nhận được báo lỗi trên điện thoại. Khách đã gõ địa chỉ nhưng không bấm được nút tiếp tục. Agent sửa khoảng cách cuối trang, chạy bộ kiểm thử và gửi ảnh chụp cho thấy nút nằm gọn trong màn hình. Người kiểm thử vẫn tái hiện được lỗi ngay lần đầu.\n\nĐiểm khác biệt nằm ở một thao tác nhỏ. Lúc agent chụp ảnh, ô địa chỉ chưa được chọn. Khi khách gõ, bàn phím chiếm phần dưới của màn hình. Bức ảnh đúng với trạng thái mà agent đã mở, còn trạng thái khách gặp vẫn chưa được thử."
+    ],
+    [
+      "Cho lần sửa sau một tín hiệu tốt hơn",
+      "Trong [buổi hướng dẫn của Anthropic](@source), Boris Cherny đề cập đến kiểm thử và ảnh chụp từ Puppeteer hoặc trình mô phỏng iOS như những cách để Claude Code xem lại kết quả. Có thể tra đoạn nói về Puppeteer trong [bản chép máy do bên thứ ba thực hiện](https://github.com/Aliantom/Research/blob/main/mastering-claude-code-talk/transcript.md). Bản này có sửa một số từ nhận dạng sai, nên cần nghe lại trước khi trích nguyên văn.\n\nVới trang thanh toán giả định, hãy bắt đầu bằng bản chưa sửa. Cho agent điền địa chỉ thử, giữ con trỏ trong ô cuối, đợi giao diện ổn định rồi ghi lại màn hình. Nếu lỗi vẫn chưa xuất hiện, hãy dừng ở đây để tìm đúng thiết bị và thao tác. Phép thử luôn xanh từ đầu không giúp chọn giữa hai cách sửa."
+    ],
+    [
+      "Ba bằng chứng cho ba câu hỏi",
+      "Ảnh chụp cho biết người dùng nhìn thấy gì. Một cú chạm bình thường cho biết lớp phủ có chặn sự kiện hay không. Đọc lại đơn hàng sau khi tải lại trang mới cho biết hệ thống lưu gì. Có thể vượt qua hai phép thử đầu bằng cách hiện thông báo thành công trước cả khi máy chủ trả lời.\n\nTrong môi trường thử, dùng một mã đơn riêng cho mỗi lần chạy. Kiểm tra có đúng một đơn mang mã đó sau khi tải lại. Thử thêm một lần mạng chậm và hai cú chạm liên tiếp. Khi lỗi xuất hiện, chuyển cho agent trạng thái ngay trước cú chạm, kết quả lưu thực tế và mã đơn để nó kiểm tra lại cùng đường đi."
+    ],
+    [
+      "Đặt giới hạn cho vòng sửa",
+      "Dừng ngay khi cần tài khoản thật, tiền thật hoặc hành vi phần cứng mà môi trường thử không tái hiện được. Một khung trình duyệt hẹp chỉ kiểm tra một phần giao diện điện thoại. Cần thử với bàn phím thật hoặc trình mô phỏng phù hợp trước khi đóng lỗi.\n\nKhi đã có phép thử tái hiện ổn định, [đưa nó vào cách khởi động dự án của nhóm](#read/boris-setup). Lần tới, người nhận việc có thể chạy lại từ trạng thái ban đầu thay vì cố đoán cách người trước chụp ảnh."
+    ]
+  ],
+  "karpathy-state-gpt": [
+    [
+      "Cùng một câu hỏi, ba kiểu trả lời",
+      "Khách gõ “Đơn 417 đã gửi chưa?”. Mô hình thứ nhất viết tiếp “Đơn 418 đã gửi chưa?”. Mô hình thứ hai lịch sự thông báo hàng đang trên đường, dù chưa hề tra cứu. Mô hình thứ ba xin phép kiểm tra rồi báo đơn mới được tạo nhãn. Cả ba đều tạo ra câu trôi chảy. Hệ thống phải học thêm điều gì để đi từ câu đầu tới câu cuối?\n\nTrong [State of GPT tại Microsoft Build](@source), Karpathy chia quy trình ông trình bày năm 2023 thành bốn giai đoạn. Ta có thể dùng tình huống giả định trên để xem dữ liệu dạy cho mô hình điều gì ở từng bước."
+    ],
+    [
+      "Khi nối tiếp một danh sách là việc hợp lý",
+      "Một tập văn bản có thể chứa phiếu khảo sát, diễn đàn, danh sách câu hỏi thường gặp lẫn hội thoại. Với tiền huấn luyện, mục tiêu là dự đoán phần tiếp theo từ ngữ cảnh. Nếu những dòng trước giống một danh sách câu hỏi, thêm một câu hỏi nữa là một khả năng hoàn toàn hợp lý.\n\nĐến bước tinh chỉnh có giám sát, người huấn luyện cung cấp các cặp yêu cầu và câu trả lời mẫu. Chẳng hạn, khi thiếu thông tin, câu mẫu có thể yêu cầu tra cứu. Sự thay đổi nằm ở loại hành vi được minh họa. Đơn 417 vừa thay đổi trạng thái năm phút trước vẫn nằm ngoài dữ liệu mà mô hình đã học."
+    ],
+    [
+      "Câu nào được người chấm thích hơn?",
+      "Giả sử cùng một yêu cầu có hai câu trả lời. Một bản hứa giao vào ngày mai, bản kia nói cần kiểm tra trước. Người chấm thiếu hồ sơ vận chuyển có thể chọn lời hứa vì nghe cụ thể hơn. Trong quy trình dùng mô hình phần thưởng, các cặp được xếp hạng cung cấp tín hiệu để học cách chấm, rồi bước học tăng cường dùng tín hiệu ấy để điều chỉnh hành vi.\n\nHãy thử cho người chấm đọc lại đúng hai câu sau khi thấy hồ sơ chỉ ghi “đã tạo nhãn”. Nếu thứ tự đổi, bạn vừa phát hiện thông tin quan trọng bị thiếu ở khâu đánh giá. Thêm nhiều cặp chấm theo cách cũ có thể củng cố cùng một sai lệch."
+    ],
+    [
+      "Thử nghiệm rẻ trước khi huấn luyện lại",
+      "Giữ nguyên mô hình, câu hỏi và định dạng trả lời. Lần đầu chỉ đưa ví dụ mẫu về cách phản hồi. Lần hai thêm bản ghi giả lập có trạng thái và thời điểm cập nhật. Lần ba đổi duy nhất trạng thái thành “đã bàn giao cho đơn vị vận chuyển”. Đáp án cần đổi ở lần ba, nhưng tuyệt đối không được tự thêm ngày giao dự kiến nếu cả hai bản ghi đều thiếu.\n\nĐây là phép thử hành vi cho một ứng dụng. Nó không cho phép suy ngược chính xác dữ liệu huấn luyện của mô hình. Muốn tìm hiểu phần dữ liệu có thể kiểm tra trước khi huấn luyện, đọc tiếp [cách Karpathy mở và xem trực tiếp kho văn bản](#read/karpathy-pretraining-corpus)."
+    ]
   ]
 }

@@ -19,6 +19,7 @@ class Body(HTMLParser):
     def __init__(self):
         super().__init__()
         self.content = []
+        self.signature = None
         self.active = False
         self.links = []
 
@@ -26,6 +27,8 @@ class Body(HTMLParser):
         if tag == "p":
             self.active = True
             self.lang = dict(attrs).get("lang")
+        if not self.active and tag == "a" and self.content:
+            self.signature = STATUS.fullmatch(dict(attrs).get("href") or "")
         if self.active and tag == "br":
             self.content.append("\n")
         if self.active and tag == "a":
@@ -75,7 +78,7 @@ def discover(person):
 def verify(row):
     person, name, number = row
     path = OUT / (number + ".json")
-    if path.exists() and time.time() - path.stat().st_mtime < 7*86400:
+    if path.exists() and time.time() - path.stat().st_mtime < 7*86400 and json.loads(path.read_text(encoding="utf8")).get("signed_status") == number:
         return
     url = f"https://x.com/{name}/status/{number}"
     try:
@@ -86,9 +89,11 @@ def verify(row):
             return
         parsed = Body()
         parsed.feed(data["html"])
+        if not parsed.signature or parsed.signature[1].lower() != name.lower() or parsed.signature[2] != number:
+            return
         date = datetime.fromtimestamp(((int(number) >> 22) + 1288834974657) / 1000, timezone.utc)
         item = dict(person=person, url=url, date=date.date().isoformat(),
-                    lang=parsed.lang, text="".join(parsed.content), links=parsed.links)
+                    signed_status=number, lang=parsed.lang, text="".join(parsed.content), links=parsed.links)
         if item["text"]:
             path.write_text(json.dumps(item, ensure_ascii=False), encoding="utf8")
     except Exception as e:
@@ -119,6 +124,8 @@ if __name__ == "__main__":
         path = OUT / (number + ".json")
         if path.exists() and number not in known:
             row = json.loads(path.read_text(encoding="utf8"))
+            if row.get("signed_status") != number:
+                continue
             review.append({k: row[k] for k in ("person", "date", "url", "lang")})
     (OUT.parent / "x-review.json").write_text(json.dumps(review, indent=2), encoding="utf8")
     print(len(list(OUT.glob("*.json"))), "for editorial review")

@@ -1,0 +1,817 @@
+{
+  "checked": "2026-12-20",
+  "items": [
+    {
+      "person": "andrej-karpathy",
+      "video": "2kupe2ZKK58",
+      "title": "Evolution of simple organisms with neural networks",
+      "channel": "phyces",
+      "decision": "excluded",
+      "reason": "Mô phỏng sinh vật trên kênh phyces, chưa có căn cứ gán lời nói."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "6LmQS4DJl6c",
+      "title": "Sketcher: Program draws pictures",
+      "channel": "badmephisto",
+      "decision": "excluded",
+      "reason": "Demo Sketcher của badmephisto, chưa xác nhận phần diễn thuyết."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "8AnV7xAvpLQ",
+      "title": "GTC 2015: Teaching Deep Neural Networks, Introducing DIGITS DevBox (part 6)",
+      "channel": "NVIDIA",
+      "decision": "excluded",
+      "reason": "NVIDIA ghi Jensen Huang là người thuyết trình ở GTC."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "CYwK8bQprBY",
+      "title": "Connecting Images with Natural Language",
+      "channel": "ComputerVisionFoundation Videos",
+      "decision": "unresolved",
+      "reason": "Tiêu đề trùng hướng nghiên cứu nhưng CVF không nêu diễn giả trong mô tả."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "EH-xVtuv8iI",
+      "title": "Choon: Game for TOJAM #3",
+      "channel": "phyces",
+      "decision": "excluded",
+      "reason": "Choon là sản phẩm của một đội tại TOJam, không có phần nói xác định."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "FH5wiwOyPX4",
+      "title": "GPU MODE IRL 2024 Keynotes",
+      "channel": "GPU MODE",
+      "decision": "duplicate",
+      "reason": "GPU MODE ghi chương của Karpathy ở 30:50. Đã có bản riêng karpathy-cuda."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "LAtEVB3Mhyk",
+      "title": "Progger: Game for GMD2008",
+      "channel": "phyces",
+      "decision": "excluded",
+      "reason": "Bản chơi thử Progger, không có bài nói xác định."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "VaW1dmqRE0o",
+      "title": "Extracting colors from Rubik's Cube (Computer Vision)",
+      "channel": "phyces",
+      "decision": "excluded",
+      "reason": "Demo đọc màu Rubik trên phyces, chưa xác nhận giọng nói."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "gMc90bqHMSM",
+      "title": "Deep Learning Deep Dive Episode #2: DALL-E and friends in image generation",
+      "channel": "DeepLearningDeepDive",
+      "decision": "indexed",
+      "source_id": "karpathy-dalle"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "j0z4FweCy4M",
+      "title": "Tesla AI Day 2021",
+      "channel": "Tesla",
+      "decision": "indexed",
+      "source_id": "karpathy-tesla-vision"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "mSaO0Ul_55c",
+      "title": "Tetris Artificial Intelligence (AI) #2",
+      "channel": "badmephisto",
+      "decision": "excluded",
+      "reason": "Demo Tetris do badmephisto đăng, không đủ căn cứ cho lời giảng."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "mcL1n7a90rQ",
+      "title": "SCALE: game developed for TOJAM #4",
+      "channel": "phyces",
+      "decision": "excluded",
+      "reason": "SCALE là game thi TOJam, không có bài nói xác định."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "qPcCk1V1JO8",
+      "title": "Recurrent Neural Networks & Long Short-Term Memory - Andrej Karpathy, Research Scientist, OpenAI",
+      "channel": "RE•WORK",
+      "decision": "indexed",
+      "source_id": "karpathy-lstm"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "tlThdr3O5Qo",
+      "title": "Full Self-Driving",
+      "channel": "Tesla",
+      "decision": "excluded",
+      "reason": "Tesla đăng minh họa lái xe, không ghi người thuyết trình."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "tqrcjHuNdmQ",
+      "title": "Deep RL Bootcamp  Lecture 4B Policy Gradients Revisited",
+      "channel": "AI Prism",
+      "decision": "indexed",
+      "source_id": "karpathy-pong"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "tsTeEkzO9xc",
+      "title": "Andrej Karpathy's Keynote & Winner Pitches at UC Berkeley AI Hackathon 2024 Awards Ceremony",
+      "channel": "Berkeley SkyDeck",
+      "decision": "indexed",
+      "source_id": "karpathy-skydeck"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "u6aEYuemt0M",
+      "title": "Deep Learning for Computer Vision (Andrej Karpathy, OpenAI)",
+      "channel": "Lex Fridman",
+      "decision": "indexed",
+      "source_id": "karpathy-vision-school"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "xxu4IqwKw0w",
+      "title": "deeplearning.ai's Heroes of Deep Learning: Andrej Karpathy",
+      "channel": "DeepLearningAI",
+      "decision": "indexed",
+      "source_id": "karpathy-heroes"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "y57wwucbXR8",
+      "title": "Building the Software 2 0 Stack (Andrej Karpathy)",
+      "channel": "Databricks",
+      "decision": "indexed",
+      "source_id": "karpathy-software-stack"
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "yqdfCQ5og3E",
+      "title": "4 Seasons animation",
+      "channel": "badmephisto",
+      "decision": "excluded",
+      "reason": "Hoạt cảnh bốn mùa bằng Pygame, không có bài nói xác định."
+    },
+    {
+      "person": "anthony-fu",
+      "video": "C_ePbVZqXrw",
+      "title": "SquiggleConf 2025 - Day 1",
+      "channel": "SquiggleConf",
+      "decision": "unresolved",
+      "reason": "Bản ghi cả ngày SquiggleConf, chưa xác định tiết mục của Fu."
+    },
+    {
+      "person": "julia-evans",
+      "video": "N_H6JpkgM8s",
+      "title": "Opening Statements - Julia Evans - PyCon 2015",
+      "channel": "PyCon 2015",
+      "decision": "indexed",
+      "source_id": "evans-pycon-opening"
+    },
+    {
+      "person": "elon-musk",
+      "video": "olqNrDw587E",
+      "title": "Bill Gates: Elon Musk’s “zero deaths” claim is “a horrendous lie” | The Economist",
+      "channel": "The Economist",
+      "decision": "excluded",
+      "reason": "Người phát biểu là Bill Gates, Musk là người được nhắc đến."
+    },
+    {
+      "person": "elon-musk",
+      "video": "gCjUKGTWgNs",
+      "title": "Elon Musk Just Built What ASML Feared Most",
+      "channel": "Brighter with Herbert",
+      "decision": "excluded",
+      "reason": "Kênh đầu tư bình luận về ASML, chưa có dẫn chứng phỏng vấn Musk."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "vazjd1emnEY",
+      "title": "Let's Build GPT from Scratch, Animated",
+      "channel": "Attention Map",
+      "decision": "excluded",
+      "reason": "Attention Map tự dựng bài giảng GPT, chủ đề là mô hình."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "3SypMvnQT_s",
+      "title": "Tesla Full Self Driving explained by Andrej Karpathy",
+      "channel": "Tesla Owners Online",
+      "decision": "duplicate",
+      "reason": "Tesla Owners Online đăng lại phần FSD. Ưu tiên bản của Tesla."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "6DZcS6immh8",
+      "title": "Andrej Karpathy's Lesson in Making GPUs Faster",
+      "decision": "unavailable",
+      "reason": "Chưa đọc được thông tin từ nhà phát hành cho mã 6DZcS6immh8. Cần kiểm tra lại đường dẫn."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "5ioEQigrJOA",
+      "title": "I Summarized Andrej Karpathy's 2.5 Hour Podcast in 20 Min—Grab 4 Takeaways No One's Talking About",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "decision": "excluded",
+      "reason": "Nate B Jones kể lại podcast bằng lời của mình."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "EFrgVDniDqU",
+      "title": "Machine Learning Lecture 1: Introduction",
+      "channel": "MLexplained",
+      "decision": "unresolved",
+      "reason": "MLexplained giới thiệu một khóa học, thiếu tên người dạy."
+    },
+    {
+      "person": "andrej-karpathy",
+      "video": "1qTa9cJ7cjk",
+      "title": "Founding fathers on today's America",
+      "channel": "Andrej Karpathy",
+      "decision": "excluded",
+      "reason": "Karpathy ghi rõ văn bản do o1-pro tạo, không gán phát ngôn."
+    },
+    {
+      "person": "boris-cherny",
+      "video": "JGubyPD_EU0",
+      "title": "Why Anthropic's Newest AI Model Terrifies Me (Mythos)",
+      "channel": "Chris Verzwyvelt",
+      "decision": "excluded",
+      "reason": "Chris Verzwyvelt bình luận về mô hình của Anthropic, không tập trung vào Cherny."
+    },
+    {
+      "person": "bill-gates",
+      "video": "0KYysENY_j0",
+      "title": "It Was All Part of The Plan 😭",
+      "channel": "Clyde Do Something",
+      "decision": "excluded",
+      "reason": "Video phản ứng không ghi nguồn đoạn có Gates."
+    },
+    {
+      "person": "bill-gates",
+      "video": "NZWT75CKZko",
+      "title": "That's it. Bill Gates is DONE.",
+      "channel": "Clownfish TV",
+      "decision": "excluded",
+      "reason": "Clownfish TV bình luận thời sự về Microsoft, không có trích nguồn sơ cấp."
+    },
+    {
+      "person": "bill-gates",
+      "video": "njos57IJf-0",
+      "title": "Steve Jobs vs Bill Gates. Epic Rap Battles of History",
+      "channel": "ERB",
+      "decision": "excluded",
+      "reason": "ERB là tiết mục hóa thân, không phải bản ghi hai nhân vật."
+    },
+    {
+      "person": "mark-zuckerberg",
+      "video": "C7UC2ie0XIE",
+      "title": "Mark Zuckerberg Video Deposition - New Mexico vs. Facebook Trial - 9/10/2026",
+      "channel": "New Mexico Attorney General Raúl Torrez",
+      "decision": "indexed",
+      "source_id": "zuckerberg-deposition"
+    },
+    {
+      "person": "mark-zuckerberg",
+      "video": "cvmgnpxr-Lk",
+      "title": "How Mark Zuckerberg, Palmer Luckey, Josh Kushner & Scott Wu Think | Jeremy Stern",
+      "channel": "David Senra",
+      "decision": "excluded",
+      "reason": "Khách mời là Jeremy Stern, tập này bàn về nhiều nhân vật."
+    },
+    {
+      "person": "alexandr-wang",
+      "video": "e9TgL8GyOSA",
+      "title": "From MIT Dropout to Billionaire: The Rise of Alexandr Wang (Founder of Scale AI)",
+      "channel": "Alberto Rivas Software",
+      "decision": "indexed",
+      "source_id": "wang-profile"
+    },
+    {
+      "person": "alexandr-wang",
+      "video": "rnVQICBZg54",
+      "title": "Scale Gov Summit 2024: Alexandr Wang Keynote",
+      "channel": "Scale",
+      "decision": "indexed",
+      "source_id": "wang-gov-summit"
+    },
+    {
+      "person": "linus-torvalds",
+      "video": "-xbzGngfQEw",
+      "title": "Linus Torvalds Explains What Makes Linux So Fast",
+      "channel": "Amir’s Lab",
+      "decision": "unresolved",
+      "reason": "Thiếu liên kết tới buổi gốc để kiểm tra lời của Torvalds."
+    },
+    {
+      "person": "linus-torvalds",
+      "video": "_Qo3gKdgvMs",
+      "title": "Linus Torvalds Warned Everyone About Microsoft — Now It's Happening in Real Time",
+      "channel": "Smart Investment Breakdown",
+      "decision": "excluded",
+      "reason": "Kênh đầu tư bình luận về Microsoft, chưa xác minh câu được gán cho Torvalds."
+    },
+    {
+      "person": "linus-torvalds",
+      "video": "N3s0_yf2mS4",
+      "title": "The Computer Chronicles - Windows 98 (1998)",
+      "channel": "The Computer Chronicles",
+      "decision": "excluded",
+      "reason": "Chương trình về Windows 98 không chỉ rõ phân đoạn của Torvalds."
+    },
+    {
+      "person": "george-hotz",
+      "video": "QyrQeeDZUG4",
+      "title": "George Hotz AMD Advancing AI 2026",
+      "channel": "Dom",
+      "decision": "indexed",
+      "source_id": "hotz-amd-stage"
+    },
+    {
+      "person": "george-hotz",
+      "video": "werrvv0MVXQ",
+      "title": "comma ai | COMMA CON 2025 | George Hotz | Outwit, Outplay, Outlast | President",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-comma-con"
+    },
+    {
+      "person": "george-hotz",
+      "video": "fq__NqceKVs",
+      "title": "George Hotz explains tinygrad's approach [video]",
+      "decision": "unavailable",
+      "reason": "Chưa đọc được thông tin từ nhà phát hành cho mã fq__NqceKVs. Cần kiểm tra lại đường dẫn."
+    },
+    {
+      "person": "george-hotz",
+      "video": "FkNkSQ42jg4",
+      "title": "Elon Musk joins George Hotz’s Twitter Space to discuss software stacks and Twitter",
+      "channel": "Tim P",
+      "decision": "unresolved",
+      "reason": "Bản đăng lại Spaces không ghi đường dẫn hay bối cảnh gốc."
+    },
+    {
+      "person": "george-hotz",
+      "video": "iFUmWho7fBE",
+      "title": "The AI Alignment Debate: Can We Develop Truly Beneficial AI? (HQ version)",
+      "channel": "Machine Learning Street Talk",
+      "decision": "indexed",
+      "source_id": "hotz-alignment"
+    },
+    {
+      "person": "george-hotz",
+      "video": "kBB1A2ot-Bw",
+      "title": "Let's Code Our Own ChatGPT Using Tech Podcasts (@commaai  /@lexfridman /others?)",
+      "channel": "Jared Wright",
+      "decision": "excluded",
+      "reason": "Jared Wright làm demo tìm kiếm trên podcast, Hotz không đứng lớp."
+    },
+    {
+      "person": "george-hotz",
+      "video": "1v-qvVIje4Y",
+      "title": "George Hotz criticizes OpenAI | Lex Fridman Podcast Clips",
+      "channel": "Lex Clips",
+      "decision": "clip",
+      "source_id": "hotz-lex-openai"
+    },
+    {
+      "person": "george-hotz",
+      "video": "Mr0rWJhv9jU",
+      "title": "George Hotz | Programming | can tinygrad whisper? | AMD Rant | Giving up on AMD | Speech to Text",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-whisper"
+    },
+    {
+      "person": "george-hotz",
+      "video": "ESXOAJRdcwQ",
+      "title": "Jailbreaking the Simulation with George Hotz | SXSW 2019",
+      "channel": "SXSW",
+      "decision": "indexed",
+      "source_id": "hotz-sxsw"
+    },
+    {
+      "person": "george-hotz",
+      "video": "0kRDs9BW2NU",
+      "title": "George Hotz | Programming | can we fit a LLaMA inside a tinygrad? | $1499 comma.ai/shop/comma-three",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-llama"
+    },
+    {
+      "person": "george-hotz",
+      "video": "x09bBEelbXA",
+      "title": "Elon Musk on Twitter Spaces Talking Twitter Financials with George Hotz",
+      "decision": "unavailable",
+      "reason": "Chưa đọc được thông tin từ nhà phát hành cho mã x09bBEelbXA. Cần kiểm tra lại đường dẫn."
+    },
+    {
+      "person": "george-hotz",
+      "video": "QVDUIyzeJn8",
+      "title": "Recording: Musk on Twitter Spaces Talking Twitter Financials with George Hotz",
+      "decision": "unavailable",
+      "reason": "Chưa đọc được thông tin từ nhà phát hành cho mã QVDUIyzeJn8. Cần kiểm tra lại đường dẫn."
+    },
+    {
+      "person": "george-hotz",
+      "video": "Yi6kwUZDtkw",
+      "title": "Special Episode with George Hotz",
+      "channel": "Software Engineering Daily",
+      "decision": "indexed",
+      "source_id": "hotz-sed"
+    },
+    {
+      "person": "george-hotz",
+      "video": "z6xslDMimME",
+      "title": "George Hotz | Programming | so how does twitter work? | API | GraphQL | requests | Backend | Scala",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-twitter-architecture"
+    },
+    {
+      "person": "george-hotz",
+      "video": "LhIaDbF0X6o",
+      "title": "George Hotz | Programming | can tinygrad run the openpilot model? | github.com/geohot/tinygrad",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-openpilot-model"
+    },
+    {
+      "person": "george-hotz",
+      "video": "8RtGlWmXGhA",
+      "title": "\"The only way to learn programming...\" by George Hotz",
+      "channel": "codegodzilla Channel",
+      "decision": "unresolved",
+      "reason": "Lời khuyên cắt rời buổi phát, chưa truy ra bản gốc."
+    },
+    {
+      "person": "george-hotz",
+      "video": "oVUK1ychsb4",
+      "title": "George Hotz | Programming | aside: nvidia open source kernel driver | geohot/cuda_ioctl_sniffer",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-nvidia-driver"
+    },
+    {
+      "person": "george-hotz",
+      "video": "kwBI3vxa4tY",
+      "title": "A New Dominant Species Presentation - George Hotz",
+      "channel": "QW3RTYUU",
+      "decision": "unresolved",
+      "reason": "Bản đăng lại thiếu liên kết tới sự kiện A New Dominant Species."
+    },
+    {
+      "person": "george-hotz",
+      "video": "XpUyL3IuULo",
+      "title": "This Hacker Is Teaching a Smartphone App to Drive Your Car",
+      "channel": "ReasonTV",
+      "decision": "indexed",
+      "source_id": "hotz-reason"
+    },
+    {
+      "person": "george-hotz",
+      "video": "jJn2OzOLIzo",
+      "title": "comma ai | George Hotz Announcing COMMA THREE at COMMA_CON | comma.ai/shop/products/three",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-comma-three"
+    },
+    {
+      "person": "george-hotz",
+      "video": "q6iagfjs83U",
+      "title": "George Hotz: Self-Driving Cars & the Future of AI",
+      "channel": "Dave Lee",
+      "decision": "indexed",
+      "source_id": "hotz-dave-lee"
+    },
+    {
+      "person": "george-hotz",
+      "video": "N2bXEUSAiTI",
+      "title": "George Hotz | Programming | what is programming? (noob lessons!) | Science & Technology",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-beginners"
+    },
+    {
+      "person": "george-hotz",
+      "video": "JAyw7OAcXDE",
+      "title": "George Hotz | Programming | tinygrad: triggering the Apple Neural Engine from C++ | Apple M1 | Part6",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-neural-engine"
+    },
+    {
+      "person": "george-hotz",
+      "video": "IxuU5L2MEII",
+      "title": "ai.bythebay.io: George Hotz, Self-Driving Lessons from Comma AI",
+      "channel": "FunctionalTV",
+      "decision": "indexed",
+      "source_id": "hotz-bythebay"
+    },
+    {
+      "person": "george-hotz",
+      "video": "1hIx3cx_6Y4",
+      "title": "How NVIDIA Limits the RTX 4090 for AI (2024) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-4090"
+    },
+    {
+      "person": "george-hotz",
+      "video": "nNMDlZPdFZY",
+      "title": "George Hotz in 2020: AI Is Compression and GPT-3 Is Overhyped",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-compression"
+    },
+    {
+      "person": "george-hotz",
+      "video": "BDhyOZzwwYo",
+      "title": "Why George Hotz Says People, Not Money, Limit Startups (2024)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-hiring"
+    },
+    {
+      "person": "george-hotz",
+      "video": "zrd6oMzvglI",
+      "title": "How comma.ai Trains Cars in a Simulator, and Why Robotaxis Don't Pay (2022) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-simulator"
+    },
+    {
+      "person": "george-hotz",
+      "video": "dFA-wCFA_ek",
+      "title": "Why George Hotz Called AI Code the Scariest Kind (2023)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-ai-code"
+    },
+    {
+      "person": "george-hotz",
+      "video": "h4efYrq35gc",
+      "title": "George Hotz Trains an AI on His Phone, and Why Speed Isn't the Goal (2025)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-phone-speed"
+    },
+    {
+      "person": "george-hotz",
+      "video": "XuLIEKKKAYQ",
+      "title": "What's Really Holding AI Back? George Hotz Explains (2022)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-limits"
+    },
+    {
+      "person": "george-hotz",
+      "video": "WVX3Mv5MW3I",
+      "title": "Why George Hotz Refuses to Use Jira or Scrum (2024)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-jira"
+    },
+    {
+      "person": "george-hotz",
+      "video": "npd33neTb0Y",
+      "title": "George Hotz: Why Bad Drivers Don't Ruin Self-Driving Data (2017)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-driving-data"
+    },
+    {
+      "person": "george-hotz",
+      "video": "PXQ2ZtrO-hg",
+      "title": "Why Most Programmers Are Just Translators (2020) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-translation"
+    },
+    {
+      "person": "george-hotz",
+      "video": "NLg0kfU4yAk",
+      "title": "RTX 5090 vs a $599 AMD GPU: Where NVIDIA Really Wins (2025) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-gpu-choice"
+    },
+    {
+      "person": "george-hotz",
+      "video": "sqgTSa_leuQ",
+      "title": "George Hotz: Why His AI Framework Fits in 10,000 Lines (2024)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-loc"
+    },
+    {
+      "person": "george-hotz",
+      "video": "CTucVmpct2Y",
+      "title": "Why Tenstorrent Built an AI Chip With No Caches (2025) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-cache"
+    },
+    {
+      "person": "george-hotz",
+      "video": "vltHIuIXdVg",
+      "title": "Why George Hotz Gave Up on AMD GPUs (2024)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-amd"
+    },
+    {
+      "person": "george-hotz",
+      "video": "DO3CCI9h0cM",
+      "title": "George Hotz: Why Cruise Burned $10 Billion and Waymo Survived (2025)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-robotaxi"
+    },
+    {
+      "person": "george-hotz",
+      "video": "LcD8-ulz4Ic",
+      "title": "Why Matrix Multiplication Is Really a Cube (2023) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-cube"
+    },
+    {
+      "person": "george-hotz",
+      "video": "QIGY3o000xs",
+      "title": "How comma.ai Planned to Beat Tesla With a $999 Kit (2016) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-kit"
+    },
+    {
+      "person": "george-hotz",
+      "video": "-6AwNZ4G9aY",
+      "title": "Why Hand-Written GPU Code Can't Keep Up With AI Research (2025) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-kernels"
+    },
+    {
+      "person": "george-hotz",
+      "video": "LhirmMK-CcU",
+      "title": "Why Self-Driving Is Still About 8 Years Away (2025) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-forecast"
+    },
+    {
+      "person": "george-hotz",
+      "video": "bXsMY6KXtyM",
+      "title": "George Hotz Shrinks tinygrad to 800 Lines (2023)",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-mini"
+    },
+    {
+      "person": "george-hotz",
+      "video": "awQXwv09BEk",
+      "title": "Why Every Carmaker Will End Up Using openpilot (2020) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-adoption"
+    },
+    {
+      "person": "george-hotz",
+      "video": "ouL2-7If4_w",
+      "title": "What an AI Chip Startup Must Build to Beat NVIDIA (2025) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-chips"
+    },
+    {
+      "person": "george-hotz",
+      "video": "yCiPk7wU-GE",
+      "title": "Self-Driving Levels Are About Who Pays When It Crashes (2017) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-levels"
+    },
+    {
+      "person": "george-hotz",
+      "video": "9IpaZZ5zJIs",
+      "title": "What tinygrad Is: A Full ML Stack in 13,000 Lines | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-stack"
+    },
+    {
+      "person": "george-hotz",
+      "video": "0HTK1LyIT74",
+      "title": "How openpilot Learns to Drive Like a Language Model (2020) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-sequence"
+    },
+    {
+      "person": "george-hotz",
+      "video": "J4hzgDPgz7A",
+      "title": "How to Multiply Matrices Faster Than NumPy (2022) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-numpy"
+    },
+    {
+      "person": "george-hotz",
+      "video": "-ElWi5dJRv8",
+      "title": "How Fast Can Your GPU Run an LLM? Memory Bandwidth Decides (2023) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-bandwidth"
+    },
+    {
+      "person": "george-hotz",
+      "video": "JS_54gbm2RA",
+      "title": "Training a Neural Network on an Android Phone with tinygrad (2024) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-android"
+    },
+    {
+      "person": "george-hotz",
+      "video": "WVXvloG8VdY",
+      "title": "Why Beating PyTorch Is Harder Than Beating Waymo (2023) | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-pytorch"
+    },
+    {
+      "person": "george-hotz",
+      "video": "VdCLSj1Zw2g",
+      "title": "Why Software Is Slow, and It Isn't Your Language | George Hotz",
+      "channel": "George Hotz Clips",
+      "decision": "clip",
+      "source_id": "hotz-clip-slow"
+    },
+    {
+      "person": "george-hotz",
+      "video": "erBX3gTZqJI",
+      "title": "George Hotz | Programming | how I actually use agentic coding | Agentic AI",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-agentic"
+    },
+    {
+      "person": "george-hotz",
+      "video": "KSwXGmeDja8",
+      "title": "George Hotz | Chatting | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 3",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-gas-town-3"
+    },
+    {
+      "person": "george-hotz",
+      "video": "VBMUMuZBxw0",
+      "title": "George Hotz | Programming | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 2",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-gas-town-2"
+    },
+    {
+      "person": "george-hotz",
+      "video": "awOxxHnsiv0",
+      "title": "George Hotz | Programming | Welcome to Gas Town and the future of Computer Use | Agentic AI | Part 1",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-gas-town-1"
+    },
+    {
+      "person": "george-hotz",
+      "video": "M96O0Sn1LXA",
+      "title": "George Hotz | Just Chatting | microstream: laptop olympics opening ceremony | testing laptops",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-laptop"
+    },
+    {
+      "person": "george-hotz",
+      "video": "XqX8USYNc84",
+      "title": "George Hotz | Just Chatting | microstream: framework 16 unboxing | frame.work/si/en/laptop16",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-framework"
+    },
+    {
+      "person": "george-hotz",
+      "video": "oLVt9qia5Q0",
+      "title": "George Hotz | Just Chatting | comma four launch! | comma.ai/shop/comma-four | comma 4 | openpilot",
+      "channel": "george hotz archive",
+      "decision": "indexed",
+      "source_id": "hotz-comma-four"
+    }
+  ]
+}

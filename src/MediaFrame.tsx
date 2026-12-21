@@ -16,6 +16,7 @@ type Props = {
   lang: Lang;
   title: string;
   className?: string;
+  onStatus?: (state: "loading" | "ready" | "failed") => void;
 };
 export function MediaFrame(props: Props) {
   const [attempt, retry] = useState(0);
@@ -35,10 +36,14 @@ function Attempt({
   title,
   className = "nativePost",
   retry,
+  onStatus,
 }: Props & { retry: () => void }) {
   const ref = useRef<HTMLIFrameElement>(null);
   const [height, resize] = useState<number>();
   const [state, set] = useState<"loading" | "ready" | "failed">("loading");
+  useEffect(() => {
+    onStatus?.(state);
+  }, [state, onStatus]);
   const [waiting, buffer] = useState(false);
   const [slow, hint] = useState(false);
   useEffect(() => {
@@ -135,7 +140,8 @@ function Attempt({
       } else if (origin === "https://www.threads.com") {
         if (!Number.isFinite(data)) return;
       } else return;
-      if (Number.isFinite(h) && h > 0) resize(Math.min(1600, Math.max(180, h)));
+      if (Number.isFinite(h) && h > 0)
+        resize(Math.min(x ? 4800 : 1600, Math.max(180, Math.ceil(h))));
       stop();
       set("ready");
     }

@@ -95,8 +95,10 @@ export function SourceReader({
   lang,
   title,
   hasNotes = true,
+  preferTranslation = false,
 }: {
   hasNotes?: boolean;
+  preferTranslation?: boolean;
   url: string;
   lang: Lang;
   title: string;
@@ -128,6 +130,7 @@ export function SourceReader({
         if (!job.signal.aborted) {
           setBody(text);
           setEdition(edition);
+          if (preferTranslation && edition?.text) toggle(true);
         }
       })
       .catch(() => {
@@ -137,7 +140,7 @@ export function SourceReader({
       job.abort();
       task.current?.abort();
     };
-  }, [url, lang]);
+  }, [url, lang, preferTranslation]);
   async function local() {
     if (!api || !root.current || busy) return;
 
@@ -198,12 +201,30 @@ export function SourceReader({
     "&u=" +
     encodeURIComponent(url);
   const isTranslation = translated && !!edition?.text;
+  if (failed || plan.kind === "external")
+    return (
+      <div className="sourceReader outsideSource">
+        <div className="publication">
+          <a href={url} {...external}>
+            {w[2]} · {host}
+            <ArrowUpRight size={14} />
+          </a>
+          {lang !== "en" && (
+            <a
+              className="translateExternal"
+              href={official || translation}
+              {...external}
+            >
+              <Languages size={15} />
+              {official ? w[1] : w[8]}
+              <ArrowUpRight size={13} />
+            </a>
+          )}
+        </div>
+      </div>
+    );
   return (
-    <div
-      className={
-        "sourceReader" + (failed || plan.kind === "external" ? " offsite" : "")
-      }
-    >
+    <div className="sourceReader">
       <div className="readingBar">
         {body && edition?.text ? (
           <>
@@ -214,10 +235,9 @@ export function SourceReader({
               {edition.version ? w[1] : w[7]} · {lang.toUpperCase()}
             </button>
           </>
-        ) : (
-          <strong>{w[0]} · EN</strong>
-        )}
-        {lang !== "en" &&
+        ) : null}
+        {body &&
+          lang !== "en" &&
           !body.startsWith("~~~~python") &&
           !edition?.text &&
           (official ? (
@@ -235,7 +255,7 @@ export function SourceReader({
               <ArrowUpRight size={14} />
             </a>
           ))}
-        {hasNotes && (
+        {hasNotes && body && (
           <button
             className="toNotes"
             onClick={() =>

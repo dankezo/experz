@@ -769,5 +769,11 @@
     "title": "George Hotz Archive · Programming",
     "date": "2025-02-22",
     "evidence": "https://www.youtube.com/watch?v=zDwRrhQ9PDc"
+  },
+  "linus-aalto-qa": {
+    "title": "Aalto Talk with Linus Torvalds",
+    "date": "2012-06-14",
+    "place": "Otaniemi",
+    "evidence": "https://www.youtube.com/watch?v=MShbP3OpASA"
   }
 }

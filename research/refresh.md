@@ -2,7 +2,7 @@
 
 [Đợt bổ sung ngoài GitHub](../data/posts-refresh.json) có 28 bài của 7 người trong khoảng 20/11–20/12. Theo ngày ghi trên thẻ, 12 bài thuộc tuần 14–20/12. Đây là số bài mới đưa vào kho sau khi đối chiếu, không phải tổng lượng bài các tài khoản đã đăng. Ngày bài X tính theo UTC từ ID bài. Bài blog dùng ngày do nơi phát hành ghi.
 
-Có 4 bài giữ đủ phần chữ ngắn, 16 đoạn mở đầu cắt tại dấu … và 8 tiêu đề hoặc nhãn chủ đề. Mỗi mục có bản dịch VI, ZH, ES, FR và RU cho đúng phần chữ đang hiển thị. Bài dài và phương tiện nhúng xem tại URL gốc. Bài [Grok Bot](https://x.com/elonmusk/status/2134430783687499789) dùng nhãn chủ đề để tránh cắt đôi hai điều kiện tác giả nêu.
+Có 5 bài giữ đủ phần chữ, 16 đoạn mở đầu cắt tại dấu … và 7 tiêu đề hoặc nhãn chủ đề. Mỗi mục có bản dịch VI, ZH, ES, FR và RU cho đúng phần chữ đang hiển thị. Bài dài và phương tiện nhúng xem tại URL gốc. Bài [Grok Bot](https://x.com/elonmusk/status/2134430783687499789) được đối chiếu với ảnh chụp do chủ kho cung cấp. Bản gốc và năm bản dịch giữ cả hai đoạn, bao gồm cả điều kiện hòa vốn và quyền dùng dữ liệu huấn luyện.
 
 ## Nguồn và giới hạn
 

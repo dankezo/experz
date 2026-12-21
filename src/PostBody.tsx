@@ -1,9 +1,13 @@
+import { displayDay } from "./bulletinRows.mjs";
 import { MediaFrame } from "./MediaFrame";
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef, type ReactNode } from "react";
 import type { Lang } from "./ui";
 import { strings } from "./ui";
 import {
   Languages,
+  Link2,
+  Check,
+  BookOpen,
   ArrowUpRight,
   PanelTopOpen,
   LoaderCircle,
@@ -23,6 +27,7 @@ export type Post = {
   text?: string;
   title?: string;
   preview?: string;
+  intro?: Partial<Record<Lang, string>>;
   links?: LinkSpan[];
   reader?: string;
   uri?: string;
@@ -189,14 +194,70 @@ async function bluesky(p: Post, signal: AbortSignal) {
   return chunks;
 }
 
-const topic = {
-  vi: "Chủ đề",
-  en: "Topic",
-  zh: "主题",
-  fr: "Sujet",
-  es: "Tema",
-  ru: "Тема",
+const actions = {
+  vi: ["Chép liên kết", "Đã chép", "Đọc nguyên văn"],
+  en: ["Copy link", "Copied", "Read full text"],
+  zh: ["复制链接", "已复制", "阅读原文"],
+  fr: ["Copier le lien", "Copié", "Lire le texte intégral"],
+  es: ["Copiar enlace", "Copiado", "Leer texto completo"],
+  ru: ["Копировать ссылку", "Скопировано", "Читать оригинал"],
 };
+// Use only the public text and link nodes. Never mount third-party HTML or scripts.
+async function xText(p: Post, signal: AbortSignal): Promise<Chunk[]> {
+  const path = new URL(p.url).pathname.match(/^\/(\w+)\/status\/(\d+)\/?$/);
+  if (!path) throw Error();
+  const user = "https://x.com/" + path[1].toLowerCase();
+  const canonical = user + "/status/" + path[2];
+  const response = await fetch(
+    "https://publish.x.com/oembed?omit_script=true&url=" +
+      encodeURIComponent(canonical),
+    { signal, credentials: "omit", referrerPolicy: "no-referrer" },
+  );
+  if (!response.ok) throw Error();
+  const data = await response.json();
+  if (
+    data.url?.toLowerCase() !== canonical ||
+    data.author_url?.toLowerCase() !== user ||
+    typeof data.html !== "string"
+  )
+    throw Error();
+  const template = document.createElement("template");
+  template.innerHTML = data.html;
+  const body = template.content.querySelector("blockquote.twitter-tweet > p");
+  if (
+    !body ||
+    (body.getAttribute("lang") && body.getAttribute("lang") !== p.lang)
+  )
+    throw Error();
+  // A repost can keep the reposter's ID and username in the envelope.
+  // The signature after the paragraph identifies who actually wrote it.
+  const signature = body.parentElement
+    ?.querySelector(":scope > a:last-child")
+    ?.getAttribute("href");
+  const signer = signature
+    ?.split(/[?#]/)[0]
+    .replace(/^https:\/\/twitter\.com\//, "https://x.com/");
+  if (signer?.toLowerCase() !== canonical) throw Error();
+  const chunks: Chunk[] = [];
+  for (const node of body.childNodes) {
+    if (node.nodeType === Node.TEXT_NODE)
+      chunks.push({ text: node.textContent || "" });
+    else if (node instanceof HTMLBRElement) chunks.push({ text: "\n" });
+    else if (node instanceof HTMLAnchorElement) {
+      const href = hrefOf(node.getAttribute("href") || "");
+      if (!href) throw Error();
+      chunks.push({ text: node.textContent || href, href });
+    } else throw Error();
+  }
+  const prose = chunks
+    .filter((c) => !c.href)
+    .map((c) => c.text)
+    .join("")
+    .trim();
+  if (!prose || /(?:…|\.\.\.)$/.test(prose)) throw Error();
+  return chunks;
+}
+type Status = "loading" | "ready" | "failed";
 const showEmbed = {
   vi: "Mở bài nhúng",
   en: "Show embed",
@@ -214,7 +275,15 @@ const closeLabel = {
   fr: "Réduire",
 };
 const external = { target: "_blank", rel: "noreferrer" };
-function Facebook({ url, lang }: { url: string; lang: Lang }) {
+function Facebook({
+  url,
+  lang,
+  onStatus,
+}: {
+  url: string;
+  lang: Lang;
+  onStatus: (s: Status) => void;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const [width, resize] = useState(0);
   useEffect(() => {
@@ -228,6 +297,7 @@ function Facebook({ url, lang }: { url: string; lang: Lang }) {
     <div ref={ref} className="fbViewport">
       {width > 0 && (
         <MediaFrame
+          onStatus={onStatus}
           lang={lang}
           url={url}
           className="nativePost"
@@ -243,13 +313,14 @@ function Facebook({ url, lang }: { url: string; lang: Lang }) {
     </div>
   );
 }
-function embed(p: Post, lang: Lang) {
+function embed(p: Post, lang: Lang, onStatus: (s: Status) => void) {
   const path = new URL(p.url).pathname;
   if (p.platform === "X" || p.platform === "GitHub" || p.platform === "Blog") {
     const plan = sourcePlan(p.url, lang);
     if (p.platform === "X" && plan.kind === "embed")
       return (
         <MediaFrame
+          onStatus={onStatus}
           className="nativePost nativeX"
           url={p.url}
           lang={lang}
@@ -264,6 +335,7 @@ function embed(p: Post, lang: Lang) {
           lang={lang}
           title={p.title || p.platform}
           hasNotes={false}
+          preferTranslation
         />
       );
   }
@@ -272,6 +344,7 @@ function embed(p: Post, lang: Lang) {
     if (id && /^[a-zA-Z0-9_-]{11}$/.test(id))
       return (
         <MediaFrame
+          onStatus={onStatus}
           url={p.url}
           lang={lang}
           className="nativePost nativeVideo"
@@ -284,11 +357,13 @@ function embed(p: Post, lang: Lang) {
   if (p.platform === "Instagram" && /^\/(?:p|reel)\/[\w-]+/.test(path))
     src =
       "https://www.instagram.com" + path.replace(/\/?$/, "/embed/captioned/");
-  if (p.platform === "Facebook") return <Facebook url={p.url} lang={lang} />;
+  if (p.platform === "Facebook")
+    return <Facebook url={p.url} lang={lang} onStatus={onStatus} />;
   if (p.platform === "Threads" && /^\/@[\w.]+\/post\/[\w-]+/.test(path))
     src = "https://www.threads.com" + path.replace(/\/?$/, "/embed");
   return src ? (
     <MediaFrame
+      onStatus={onStatus}
       url={p.url}
       lang={lang}
       title={p.platform}
@@ -315,18 +390,22 @@ type TranslatorApi = {
 export function Body({
   p,
   lang,
-  autoEmbed = false,
+  near,
+  byline,
 }: {
   p: Post;
   lang: Lang;
-  autoEmbed?: boolean;
+  near: boolean;
+  byline: ReactNode;
 }) {
   const t = strings(lang),
     w = phrases[lang];
   const social = ["X", "Threads", "Instagram", "Facebook", "YouTube"].includes(
     p.platform,
   );
-  const [opened, open] = useState(autoEmbed && social);
+  const native = social && p.platform !== "YouTube";
+  const [opened, open] = useState(native);
+  const [status, statusChange] = useState<Status>("loading");
   const [original, set] = useState(false);
   const [busy, wait] = useState(false);
   const [failed, fail] = useState<"load" | "translation" | null>(null);
@@ -337,27 +416,24 @@ export function Body({
   const local = (
     globalThis as typeof globalThis & { Translator?: TranslatorApi }
   ).Translator;
-  const source = live ?? split(p.text || p.preview || p.title || "", p.links);
-  const translatedText = live ? undefined : p.translations?.[lang];
+  const source = live ?? split(p.text || p.title || p.preview || "", p.links);
+  const translatedText =
+    live || (p.translations?.[lang] === p.title && !p.text)
+      ? undefined
+      : p.translations?.[lang];
   const translation =
     machine ?? (translatedText ? split(translatedText, p.links) : null);
   const active = !!translation && !original;
   const full = !!p.text || !!live;
-  const widget = embed(p, lang);
-  const canExpand = (!!widget && (social || !full)) || (!!p.uri && !p.text);
+  const widget = embed(p, lang, statusChange);
   const linkOnly = source.every((c) => !!c.href || !c.text.trim());
-  function togglePost() {
-    if (live) {
-      open(false);
-      show(undefined);
-      translated(undefined);
-      set(false);
-      fail(null);
-    } else if (p.uri) void run(true);
-    else open(!opened);
-  }
+  useEffect(() => {
+    const recoverX = p.platform === "X" && status === "failed";
+    if (near && !full && (p.uri || recoverX)) void run(true);
+  }, [near, p.url, status, full]);
   const otherLanguage = lang !== p.lang;
   const canTranslate =
+    full &&
     otherLanguage &&
     !translation &&
     !linkOnly &&
@@ -400,14 +476,14 @@ export function Body({
     fail(null);
     try {
       if (load) {
-        const chunks = await bluesky(
+        const chunks = await (p.platform === "X" ? xText : bluesky)(
           p,
           AbortSignal.any([task.signal, AbortSignal.timeout(10000)]),
         );
         show(chunks);
         translated(undefined);
         set(false);
-        open(true);
+        open(false);
         return;
       }
       const tr = await local!.create({
@@ -448,76 +524,244 @@ export function Body({
       if (!task.signal.aborted) wait(false);
     }
   }
-  const label = [
-    !full &&
-      (p.preview
-        ? w[5]
-        : p.reader || p.platform === "LKML"
-          ? w[6]
-          : topic[lang]),
-    active ? (machine ? w[2] : t.translated) : full ? t.original : null,
-    (active ? lang : p.lang).toUpperCase(),
-  ]
-    .filter(Boolean)
-    .join(" · ");
-  return (
-    <>
-      <div className="postStamp">{label}</div>
-      <p className="postText" lang={active ? lang : p.lang} dir="auto">
-        {(active ? translation! : source).map((chunk, i) =>
-          chunk.href ? (
-            <a key={i} href={chunk.href} {...external}>
-              {chunk.text}
-            </a>
-          ) : (
-            chunk.text
-          ),
-        )}
-      </p>
-      {failed && <small role="status">{w[3]}</small>}
-      <div className="postActions">
-        {translation && (
-          <button onClick={() => set(!original)}>
-            <Languages size={15} />
-            {active
-              ? (full ? t.original + " · " : "") + p.lang.toUpperCase()
-              : (machine ? w[2] : t.translated) + " · " + lang.toUpperCase()}
-          </button>
-        )}
-        {canTranslate && (
-          <button disabled={busy} onClick={() => run(false)}>
-            <Languages size={15} />
-            {w[1]}
-          </button>
-        )}
-        {canExpand && (
-          <button aria-expanded={opened} disabled={busy} onClick={togglePost}>
-            <PanelTopOpen size={14} />
-            {opened ? closeLabel[lang] : widget ? showEmbed[lang] : w[0]}
-          </button>
-        )}
-        {busy && <LoaderCircle className="spinner" size={16} />}
-        {otherLanguage &&
-          !translation &&
-          !canTranslate &&
-          !linkOnly &&
-          p.platform !== "LKML" && (
-            <a href={google} {...external}>
-              {w[7]}
-              <ArrowUpRight size={14} />
-            </a>
+  const showNative = native && opened && !!widget;
+  const paper = !showNative || status === "failed";
+  const visibleText = full || (!native && !p.uri && !!p.title);
+  const label = full
+    ? active
+      ? machine
+        ? w[2]
+        : t.translated
+      : t.original
+    : active
+      ? w[6] + " · " + t.translated
+      : w[6];
+  const locale = (active ? lang : p.lang).toUpperCase();
+  const day = displayDay(p);
+  const date = new Date(day).toLocaleDateString(lang, {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  const canReadLive = !full && (p.platform === "X" || !!p.uri);
+  const showLocal = () => {
+    open(false);
+    set(false);
+  };
+  const nativeAction = () => {
+    statusChange("loading");
+    open(true);
+  };
+  const [copied, copy] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const id = setTimeout(() => copy(false), 1800);
+    return () => clearTimeout(id);
+  }, [copied]);
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(p.url);
+      copy(true);
+    } catch {
+      window.prompt(actions[lang][0], p.url);
+    }
+  };
+  if (p.platform === "Blog" && !full) {
+    const intro = p.intro?.[lang] || p.intro?.vi;
+    const localTitle = p.translations?.[lang];
+    const more = {
+      vi: "Đọc tiếp",
+      en: "Read more",
+      zh: "继续阅读",
+      fr: "Lire la suite",
+      ru: "Читать дальше",
+      es: "Leer más",
+    }[lang];
+    return (
+      <div className="postPaper blogCard">
+        {byline}
+        <a
+          className="blogLead"
+          href={p.reader || p.url}
+          {...(!p.reader ? external : {})}
+        >
+          <h3 lang={localTitle ? lang : p.lang}>{localTitle || p.title}</h3>
+          {intro && (
+            <p lang={p.intro?.[lang] ? lang : "vi"}>
+              {!p.intro?.[lang] && <small>VI · </small>}
+              {intro}
+            </p>
           )}
-        {(social || !canExpand || failed === "load" || opened) && (
+          <span>
+            {more} <ArrowUpRight size={15} />
+          </span>
+        </a>
+        <div className="postFoot">
           <a href={p.url} {...external}>
-            {p.platform === "Blog"
-              ? new URL(p.url).hostname.replace(/^www\./, "")
-              : p.platform}
+            <time dateTime={day}>{date}</time>
+            <ArrowUpRight size={14} />
+          </a>
+          <button
+            onClick={copyLink}
+            aria-label={copied ? actions[lang][1] : actions[lang][0]}
+          >
+            {copied ? <Check size={16} /> : <Link2 size={16} />}
+          </button>
+        </div>
+      </div>
+    );
+  }
+  const targetLanguage = paper && active ? p.lang : lang;
+  const translationLabel =
+    paper && active
+      ? t.original + " · " + p.lang.toUpperCase()
+      : translation
+        ? (machine ? w[2] : t.translated) + " · " + lang.toUpperCase()
+        : w[1];
+  const control =
+    visibleText && (translation || (!linkOnly && canTranslate)) ? (
+      <button
+        className="readTranslation"
+        title={translationLabel}
+        aria-label={translationLabel}
+        disabled={busy}
+        onClick={() => {
+          if (showNative && status !== "failed") {
+            showLocal();
+            if (!translation) void run(false);
+          } else if (translation) set(!original);
+          else void run(false);
+        }}
+      >
+        <Languages size={16} />
+        {translation && !full ? targetLanguage.toUpperCase() : translationLabel}
+      </button>
+    ) : null;
+  const menu = (
+    <div className="postActions">
+      {control}
+      {canReadLive && (
+        <button disabled={busy} onClick={() => run(true)}>
+          <BookOpen size={15} />
+          {actions[lang][2]}
+        </button>
+      )}
+      {full && !paper && !control && (
+        <button onClick={showLocal}>
+          <BookOpen size={15} />
+          {actions[lang][2]}
+        </button>
+      )}
+      {native && !opened && (
+        <button onClick={nativeAction}>
+          <PanelTopOpen size={15} />
+          {showEmbed[lang]}
+        </button>
+      )}
+      {!social && widget && (
+        <button aria-expanded={opened} onClick={() => open(!opened)}>
+          <BookOpen size={15} />
+          {opened
+            ? closeLabel[lang]
+            : p.platform === "GitHub" && p.url.includes("/pull/")
+              ? {
+                  vi: "Đọc PR",
+                  en: "Read PR",
+                  es: "Leer PR",
+                  fr: "Lire la PR",
+                  zh: "阅读 PR",
+                  ru: "Читать PR",
+                }[lang]
+              : w[0]}
+        </button>
+      )}
+      {full &&
+        otherLanguage &&
+        !translation &&
+        !canTranslate &&
+        !linkOnly &&
+        p.platform !== "LKML" && (
+          <a href={google} {...external}>
+            {w[7]}
             <ArrowUpRight size={14} />
           </a>
         )}
-        {p.reader && <a href={p.reader}>{w[4]}</a>}
-      </div>
-      {opened && !live && widget}
+      {busy && <LoaderCircle className="spinner" size={16} />}
+      {p.reader && <a href={p.reader}>{w[4]}</a>}
+      {!paper && (
+        <a
+          className="sourceLink"
+          href={p.url}
+          {...external}
+          aria-label={t.original + " · " + p.platform + " · " + date}
+        >
+          <time dateTime={day}>{date}</time>
+          <ArrowUpRight size={14} />
+        </a>
+      )}
+    </div>
+  );
+  return (
+    <>
+      {showNative && (
+        <div className={"nativeSheet " + status}>
+          {status === "loading" && (
+            <div className="postPending" aria-hidden="true" inert>
+              {byline}
+              {full ? (
+                <p lang={active ? lang : p.lang}>
+                  {(active ? translation! : source).map((c) => c.text).join("")}
+                </p>
+              ) : (
+                <div className="loadingLines" />
+              )}
+            </div>
+          )}
+          {near && widget}
+        </div>
+      )}
+      {paper && (
+        <div className="postPaper">
+          {byline}
+          {visibleText && (
+            <>
+              <div className="postStamp">
+                {label} · {locale}
+              </div>
+              <p className="postText" lang={active ? lang : p.lang} dir="auto">
+                {(active ? translation! : source).map((chunk, i) =>
+                  chunk.href ? (
+                    <a key={i} href={chunk.href} {...external}>
+                      {chunk.text}
+                    </a>
+                  ) : (
+                    chunk.text
+                  ),
+                )}
+              </p>
+            </>
+          )}
+          {p.platform === "YouTube" && near && widget}
+          {!social && opened && widget}
+          <div className="postFoot">
+            <a href={p.url} {...external}>
+              <time dateTime={day}>{date}</time>
+              <ArrowUpRight size={14} />
+            </a>
+            {menu}
+            <button
+              onClick={copyLink}
+              title={actions[lang][0]}
+              aria-label={copied ? actions[lang][1] : actions[lang][0]}
+            >
+              {copied ? <Check size={16} /> : <Link2 size={16} />}
+            </button>
+          </div>
+        </div>
+      )}
+      {!paper && menu}
+      {failed && <small role="status">{w[3]}</small>}
     </>
   );
 }

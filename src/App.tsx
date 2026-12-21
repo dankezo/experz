@@ -22,7 +22,8 @@ import {
 import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
-import { depth, Study, Journey, LessonVideo, videoFrom } from "./Depth";
+import readings from "../data/lesson-reads.json";
+import { depth, Guide, Study, Journey, LessonVideo, videoFrom } from "./Depth";
 import {
   useEffect,
   useRef,
@@ -210,17 +211,10 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           "#" + next.split("/").slice(0, 2).join("/")
       )
         return;
-      if (next.startsWith("person/") && next.split("/").length > 2) {
-        requestAnimationFrame(() =>
-          document
-            .querySelector(
-              matchMedia("(min-width: 980px)").matches
-                ? ".profileLayout"
-                : ".tabs",
-            )
-            ?.scrollIntoView({ block: "start" }),
-        );
-      } else if (next.startsWith("read/") && next.split("/").length > 2) {
+      if (
+        (next.startsWith("read/") || next.startsWith("original/")) &&
+        next.split("/").length > 2
+      ) {
         requestAnimationFrame(() =>
           document.querySelector(".video")?.scrollIntoView({ block: "start" }),
         );
@@ -593,52 +587,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     );
   }
   function content(c: Lesson) {
-    return (
-      <div className="content" style={styleFor(c.person)}>
-        <small>
-          {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
-          {t.single}
-        </small>
-
-        {page !== "compare" && (
-          <>
-            <h1 lang="en">{c.source.title}</h1>
-            {videoFrom(c.source.url) ? (
-              <LessonVideo card={c} lang={lang} items={items} />
-            ) : (
-              <SourceReader
-                key={c.source.url}
-                title={c.source.title}
-                url={c.source.url}
-                lang={lang}
-              />
-            )}
-          </>
-        )}
-        <div className={page === "compare" ? "" : "editorial"}>
-          {page === "compare" ? (
-            <>
-              <h1>{c.title}</h1>
-              <Sprite
-                base={base}
-                className="lessonHero"
-                width={432}
-                height={288}
-                path={"lessons/" + c.id + ".svg"}
-                alt=""
-              />
-            </>
-          ) : (
-            <>
-              <small>EXPERZ　/　{depth(lang)[4]}</small>
-              <h2>{c.title}</h2>
-            </>
-          )}
-          <p>{c.summary}</p>
-        </div>
-        {page === "compare" && (
-          <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
-        )}
+    const pairing = readings[c.id as keyof typeof readings];
+    const related = items.find(
+      (a) => a.id === pairing.read && a.person === c.person,
+    );
+    const comparing = page === "compare";
+    const practice = (
+      <>
         <h3>{t.steps}</h3>
         <ol>
           {c.steps.map((s, i) => (
@@ -657,6 +612,62 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {links(c.tools)}
         <h3>{t.sources}</h3>
         {evidence(c)}
+      </>
+    );
+    return (
+      <div className="content" style={styleFor(c.person)}>
+        <small>
+          {author(c).name} <i /> {c.topic} <i /> {levels[c.level - 1]} <i />{" "}
+          {t.single}
+        </small>
+        <h1>{c.title}</h1>
+        {comparing ? (
+          <>
+            <Sprite
+              base={base}
+              className="lessonHero"
+              width={432}
+              height={288}
+              path={"lessons/" + c.id + ".svg"}
+              alt=""
+            />
+            <p>{c.summary}</p>
+            <CopyAgent lang={lang} base={base} person={author(c)} card={c} />
+            {practice}
+          </>
+        ) : (
+          <div className="lessonColumns">
+            <article>
+              <p className="lessonLead">{c.summary}</p>
+              {videoFrom(c.source.url) ? (
+                <LessonVideo card={c} lang={lang} items={items} />
+              ) : (
+                <SourceReader
+                  key={c.source.url}
+                  title={c.source.title}
+                  url={c.source.url}
+                  lang={lang}
+                />
+              )}
+              <section className="editorial">
+                <small>EXPERZ　/　{depth(lang)[4]} · VI</small>
+                <p lang="vi">{pairing.vi}</p>
+                {related && (
+                  <>
+                    <a className="lessonCompanion" href={"#read/" + related.id}>
+                      <span>
+                        {lang === "vi" ? related.headline : related.title}
+                      </span>
+                      <ArrowRight size={16} />
+                    </a>
+                    <Guide item={related} />
+                  </>
+                )}
+              </section>
+            </article>
+            <aside className="lessonChecklist">{practice}</aside>
+          </div>
+        )}
         <small className="meta">
           {t.edited} Experz ·{" "}
           {c.locale === c.source.lang ? t.original : t.translated} (
@@ -672,7 +683,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
     return (
       <section style={styleFor(p.id)}>
         {back("discover", t.discover)}
-        <div className="profileLayout">
+        <div
+          className={"profileLayout" + (tab === "10" ? " readingPosts" : "")}
+        >
           <div className="profileSide">
             <div className="profile">
               <div className="portrait">
@@ -685,6 +698,8 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                   {p.name} {bookmark(p.id)}
                 </h1>
                 <b>{p.role}</b>
+              </div>
+              <div className="profileIntro">
                 <p>{p.bio}</p>
 
                 <div className="bioLinks">
@@ -890,7 +905,11 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         </section>
       )}
       <main
-        key={page === "read" || page === "person" ? page + id : route}
+        key={
+          page === "read" || page === "person" || page === "original"
+            ? page + id
+            : route
+        }
         className={"wrap " + page}
         onClick={(e) => {
           if (
@@ -1097,7 +1116,9 @@ export default function App({ experts, cards, lang, base, items }: Props) {
         {page === "original" && original && (
           <div style={styleFor(original.person)}>
             <ArchiveReader
+              key={original.id}
               entry={original}
+              offset={route.split("/")[2]}
               p={experts.find((p) => p.id === original.person)!}
               lang={lang}
             />

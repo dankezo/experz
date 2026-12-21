@@ -6,10 +6,24 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from archives import links, normalize, review_lanes, scan, sitemap
 from read_archive import segments
-from video_queue import reconcile
+from video_queue import reconcile, third_party
 
 
 class Archives(unittest.TestCase):
+    def test_external_recordings_are_only_leads(self):
+        rows = []
+        people = [{"id": "demo", "name": "Jane Doe"}]
+        hits = [{"title": title, "url": url, "objectID": "101"} for title, url in [
+            ("Jane Doe interviewed", "https://youtu.be/0123456789A"),
+            ("Jane Doe keynote", "https://www.youtube.com/watch?v=0123456789A&t=33"),
+            ("Jane Doe Jr", "https://example.com/watch?v=0123456789B"),
+            ("Jane Does", "https://youtu.be/0123456789C"),
+        ]]
+        self.assertEqual(third_party(rows, people, lambda _: hits), [])
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["status"], "verify_identity")
+        self.assertEqual(rows[0]["video"], "0123456789A")
+
     def test_podcast_directory_only_matches_guest(self):
         raw = b'<a href="/guest-3/">Episode</a><a href="/unrelated/">Wrong</a><a href="https://youtu.be/wyM8cSv85hk">Other video</a>'
         rows = list(

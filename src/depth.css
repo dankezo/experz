@@ -2290,3 +2290,50 @@ button,
     padding: 16px;
   }
 }
+
+.speechSource {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  align-items: center;
+  margin: 10px 0;
+  color: var(--sub, #bbbcd2);
+  font-size: 14px;
+}
+.speechSource a,
+.speechSource span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.speechSource a {
+  color: var(--accent);
+  font-weight: 650;
+}
+.speechSource a:hover {
+  text-decoration: underline;
+}
+
+.speechNote {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding: 22px 0 0;
+  line-height: 1.72;
+  font-size: clamp(16px, 1.25vw, 19px);
+}
+.speechNote h2 {
+  font-size: 1.35em;
+  line-height: 1.28;
+  margin: 8px 0 12px;
+}
+.speechNote p {
+  margin: 0 0 0.9em;
+}
+.speechNote a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 650;
+}

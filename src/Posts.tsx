@@ -1,5 +1,11 @@
 import { useListField, usePostPosition, useResultLimit } from "./visit";
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import {
   ArrowUpRight,
   Archive,
@@ -76,6 +82,12 @@ const colors: Record<string, string> = {
 };
 export function Brand({ name }: { name: string }) {
   const paths: Record<string, ReactNode> = {
+    YouTube: (
+      <path
+        fillRule="evenodd"
+        d="M4 4h16q4 0 4 8t-4 8H4q-4 0-4-8t4-8Zm5 4v8l7-4Z"
+      />
+    ),
     X: (
       <path
         d="M2 2h6.2l5 6.7L19 2h2.4l-7 8.2L22.8 22h-6.4l-5.6-7.7L4.1 22H1.6l8-9.2ZM5.4 3.8l12 16.4h2L7.3 3.8Z"
@@ -260,40 +272,42 @@ export function Posts({
   );
   return (
     <div className="postFeed">
-      <div className="postTools">
-        {search}
-        {historyPicker}
-      </div>
-      {current && (
-        <div className="postFilters">
-          <button
-            className="postPeriod"
-            aria-pressed={part === "index"}
-            disabled={part === "index"}
-            onClick={() => choose("index")}
-          >
-            <CalendarDays size={15} />
-            {w[0]}
-          </button>
-          {platforms.length > 0 &&
-            ["", ...platforms].map((name) => (
-              <button
-                key={name}
-                style={ink(name)}
-                onClick={() => filter(name)}
-                aria-pressed={network === name}
-              >
-                {name && <Brand name={name} />}
-                {name || t.all}{" "}
-                <span>
-                  {name
-                    ? rows.filter((p) => p.platform === name).length
-                    : rows.length}
-                </span>
-              </button>
-            ))}
+      <div className="postControls">
+        <div className="postTools">
+          {search}
+          {historyPicker}
         </div>
-      )}
+        {current && (
+          <div className="postFilters">
+            <button
+              className="postPeriod"
+              aria-pressed={part === "index"}
+              disabled={part === "index"}
+              onClick={() => choose("index")}
+            >
+              <CalendarDays size={15} />
+              {w[0]}
+            </button>
+            {platforms.length > 0 &&
+              ["", ...platforms].map((name) => (
+                <button
+                  key={name}
+                  style={ink(name)}
+                  onClick={() => filter(name)}
+                  aria-pressed={network === name}
+                >
+                  {name && <Brand name={name} />}
+                  {name || t.all}{" "}
+                  <span>
+                    {name
+                      ? rows.filter((p) => p.platform === name).length
+                      : rows.length}
+                  </span>
+                </button>
+              ))}
+          </div>
+        )}
+      </div>
       {active && (query.trim() || network) && (
         <small className="postHitCount" role="status">
           {t.feed} · {hits.length} / {rows.length}
@@ -341,13 +355,13 @@ export function Posts({
         </div>
       ) : (
         <>
-          {hits.slice(0, limit).map((p, i) => (
+          {hits.slice(0, limit).map((p) => (
             <PostCard
               key={network + p.url}
               p={p}
               lang={lang}
               person={person}
-              autoEmbed={i === 0}
+              base={base}
             />
           ))}
           {hits.length > limit ? (
@@ -366,58 +380,90 @@ export function PostCard({
   p,
   lang,
   person,
-  autoEmbed = false,
+  base,
 }: {
   p: Post;
   lang: Lang;
   person: Person;
-  autoEmbed?: boolean;
+  base: string;
 }) {
   const t = strings(lang);
+  const host = new URL(p.url),
+    parts = host.pathname.split("/");
+  const handle =
+    p.platform === "X"
+      ? "@" + parts[1]
+      : p.platform === "Bluesky"
+        ? "@" + parts[2]
+        : p.platform === "Threads"
+          ? parts[1]
+          : p.platform === "GitHub" && parts[3] === "pull"
+            ? parts.slice(1, 3).join("/") + " #" + parts[4]
+            : p.platform === "Blog"
+              ? host.hostname.replace(/^www\./, "")
+              : p.platform;
+  const ref = useRef<HTMLElement>(null);
+  const [near, activate] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || near) return;
+    if (!("IntersectionObserver" in window)) {
+      activate(true);
+      return;
+    }
+    const watch = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          activate(true);
+          watch.disconnect();
+        }
+      },
+      { rootMargin: "480px 0px" },
+    );
+    watch.observe(el);
+    return () => watch.disconnect();
+  }, [near]);
+  const byline = (
+    <div className="postByline">
+      <a className="postAuthor" href={"#person/" + person.id + "/10"}>
+        <img
+          src={base + "art/" + person.id + ".webp"}
+          alt=""
+          width="46"
+          height="46"
+          loading="lazy"
+        />
+        <span>
+          <b>{person.name}</b>
+          <small>{handle}</small>
+        </span>
+      </a>
+      <a
+        className="postPlatform"
+        href={p.url}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={t.original + " · " + p.platform}
+      >
+        <Brand name={p.platform} />
+      </a>
+    </div>
+  );
   return (
     <article
+      ref={ref}
       className="postCard"
       data-platform={p.platform}
       data-version={p.version}
       style={ink(p.platform)}
-      key={p.url}
     >
-      <div className="postByline">
-        <span className="brandIcon">
-          <Brand name={p.platform} />
-        </span>
-        <div>
-          <a className="postAuthor" href={"#person/" + person.id + "/10"}>
-            {person.name}
-          </a>
-          <span>
-            {p.platform === "Blog"
-              ? new URL(p.url).hostname.replace(/^www\./, "")
-              : p.platform === "GitHub" && p.url.includes("/pull/")
-                ? new URL(p.url).pathname.split("/").slice(1, 3).join("/") +
-                  " #" +
-                  p.url.split("/").at(-1)
-                : p.platform}
-          </span>
-        </div>
-        <a
-          href={p.url}
-          target="_blank"
-          rel="noreferrer"
-          aria-label={t.original + " · " + p.platform + " · " + p.date}
-        >
-          <time dateTime={p.date}>
-            {new Date(p.date).toLocaleDateString(lang, {
-              day: "numeric",
-              month: "short",
-              year: "numeric",
-              timeZone: "UTC",
-            })}
-          </time>
-          <ArrowUpRight size={16} />
-        </a>
-      </div>
-      <Body p={p} lang={lang} autoEmbed={autoEmbed} />
+      <Body
+        key={p.version + lang}
+        p={p}
+        lang={lang}
+        byline={byline}
+        near={near}
+      />
     </article>
   );
 }
