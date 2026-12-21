@@ -9,7 +9,7 @@ import { Posts } from "./Posts";
 import { PeopleShelf } from "./PeopleShelf";
 import { EventSpotlight } from "./EventCalendar";
 import {
-  archive,
+  archiveFor,
   archiveTerms,
   ArchiveMatches,
   ArchiveReader,
@@ -22,6 +22,7 @@ import {
 import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
+import examples from "../data/english/examples.json";
 import readings from "../data/lesson-reads.json";
 import { depth, Guide, Study, Journey, LessonVideo, videoFrom } from "./Depth";
 import {
@@ -79,6 +80,9 @@ import {
 import {
   locales,
   localePath,
+  rssFeed,
+  editorialLanguage,
+  editorialBadge,
   strings,
   accent,
   type Person,
@@ -209,6 +213,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
   const modal = useRef<HTMLDialogElement>(null);
   const [page, id, tab = "0"] = route.split("/");
   useListPosition(route);
+  const archive = archiveFor(lang);
   const original = archive.find((a) => a.id === id);
   const person = experts.find((p) => p.id === id);
   const lesson = cards.find((c) => c.id === id);
@@ -699,8 +704,15 @@ export default function App({ experts, cards, lang, base, items }: Props) {
                 />
               )}
               <section className="editorial">
-                <small>EXPERZ　/　{depth(lang)[4]} · VI</small>
-                <p lang="vi">{pairing.vi}</p>
+                <small>
+                  EXPERZ　/　{depth(lang)[4]}
+                  {editorialBadge(lang)}
+                </small>
+                <p lang={editorialLanguage(lang)}>
+                  {lang === "vi"
+                    ? pairing.vi
+                    : examples[c.id as keyof typeof examples]}
+                </p>
                 {related && (
                   <>
                     <a className="lessonCompanion" href={"#read/" + related.id}>
@@ -1140,7 +1152,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             {back("discover", t.discover)}
             {heading(
               t.latest,
-              <a href={base + "rss.xml"}>
+              <a href={base + rssFeed("rss", lang)}>
                 <Rss size={16} />
                 RSS
               </a>,
@@ -1318,7 +1330,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
           <Code2 size={16} />
           Agent
         </a>
-        <a href={base + "rss.xml"}>
+        <a href={base + rssFeed("rss", lang)}>
           <Rss size={14} />
           RSS
         </a>

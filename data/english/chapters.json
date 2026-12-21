@@ -1,0 +1,1404 @@
+{
+  "tan-code-memory": [
+    [
+      253,
+      "Where do rules live after the chat ends?",
+      "Tan uses types as an example. Encode a business rule in the data model and the next edit must satisfy it to pass the type checker."
+    ],
+    [
+      303,
+      "How a project remembers decisions",
+      "Code preserves team decisions through constraints that tools can enforce. Before adding instructions, identify one condition a tool could check."
+    ],
+    [
+      422,
+      "Spotting comments by syntax",
+      "Tan distinguishes recognizing a well-defined syntactic structure from judging what someone wrote in free text."
+    ],
+    [
+      440,
+      "What a linter struggles to judge",
+      "A tool can spot a new Markdown file. Deciding whether it adds essential information or repeats existing material is much harder to automate."
+    ],
+    [
+      516,
+      "Comments shape future edits",
+      "An explanation of a workaround may become context for the next agent. Compare the rule with the running code to catch contradictions."
+    ]
+  ],
+  "tan-judges": [
+    [
+      442,
+      "One bot, many speakers",
+      "A group bot needs to know who made a request, who replied and which thread holds the final decision. Try two conflicting requests to expose missing context."
+    ],
+    [
+      929,
+      "What PR counts hide",
+      "Much of the work Tan describes involves fixes, reliability and polish. Compare the mix of changes and revert rates across teams before treating PR volume as productivity."
+    ],
+    [
+      1044,
+      "Ask the bot to restate the task",
+      "Read its short paraphrase before it acts. If it identifies the right object but misses an acceptance criterion, add that criterion to the request."
+    ],
+    [
+      1462,
+      "Extract a skill from past runs",
+      "The speakers compare ways to build skills. Pick several completed sessions for the same task, mark recurring steps and try the shorter procedure on a new task."
+    ],
+    [
+      1618,
+      "Separate the writer and the judge",
+      "Tan describes building a rubric and checking it against a judge from another model family. Where they disagree, review the evidence for each criterion."
+    ],
+    [
+      1894,
+      "What should the surrounding software handle?",
+      "In a group chat, the model needs speaker identities and task boundaries. Inspect what actually reaches it before revising the prompt."
+    ],
+    [
+      2642,
+      "Give the bot a place to test",
+      "A browser and a dedicated workspace let the bot interact with the product. Ask it to capture the final state so reviewers can see exactly what it tested."
+    ]
+  ],
+  "tan-webhooks": [
+    [
+      39,
+      "Ask during the meeting",
+      "Lauren introduces a bot that joins meetings. Host Matt Palmer suggests asking it questions on the spot. With everyone's consent, ask what the group just decided and check with the person responsible."
+    ],
+    [
+      234,
+      "Let an event wake the bot",
+      "Matt uses a Linear webhook to explain how a change can trigger a bot. Lauren suggests checking schedules that burn tokens even when nothing changes, such as an hourly calendar check."
+    ],
+    [
+      364,
+      "Share a setup through a template",
+      "Matt explains how to publish a template others can try. Lauren discusses learning from one another. Test it in an empty account to identify required connections and avoid sharing private data."
+    ],
+    [
+      694,
+      "Measure work per run",
+      "Matt notes that even a daily task can be expensive if it reads too much. Check usage by bot, find the costliest run and try narrowing the range of data it reads."
+    ],
+    [
+      1069,
+      "Keep skills outside the chat",
+      "Lauren suggests saving recurring procedures as skill files with version history on GitHub or Origin. If results drift, compare the file with the last good version and rerun the same input."
+    ],
+    [
+      1178,
+      "Which bots are worth keeping?",
+      "Lauren keeps a dedicated writing assistant because she uses it often. Other bots serve a single occasion. Before creating another, list what you actually need to carry into the next session."
+    ],
+    [
+      1385,
+      "Give coding its own session",
+      "Lauren describes Cursor Cloud Agent as an assistant with its own machine that finishes one job and exits. Matt stresses separate contexts. Assign one task with clear completion criteria and bring only the necessary results back to the main chat."
+    ]
+  ],
+  "musk-tomorrowx-training": [
+    [
+      132,
+      "Measure time to fly again",
+      "Musk links his projected savings from Starship recovery to rapid reuse of the whole vehicle. Test the forecast by tracking each component's reuse count, maintenance time and cost per flight."
+    ],
+    [
+      299,
+      "Trace a supply chain from one object",
+      "Musk uses a pencil to illustrate the industrial capacity a city far from Earth would need. Pick an essential item and work backward through the materials, machines and energy each stage requires."
+    ],
+    [
+      684,
+      "Where software hides processing costs",
+      "Musk says xAI rewrote training software because layers of libraries obscured what was happening. Before replacing a system, time one training step and separate computation, reads and transfers."
+    ],
+    [
+      982,
+      "Treat a GPU cluster as a networking problem",
+      "Musk connects GPU coordination to the Starlink team's networking experience. Hold the training task fixed, add GPUs and measure how long each waits for data from other machines."
+    ],
+    [
+      1194,
+      "Did the user finish the job?",
+      "Musk says the team wants to know whether Grok helps people finish their tasks. For an installation fix, count success only when the user can run the app."
+    ],
+    [
+      1319,
+      "Move the objects to test the robot",
+      "Musk suggests moving the apple and table to see whether the robot still follows the request. Ask what changed between trials and whether the robot had seen that layout before."
+    ],
+    [
+      1524,
+      "Break a chore into actions",
+      "Gavin Baker asks when a robot could put dishes away. Musk walks through handling a dirty plate. Score scraping, washing, drying and shelving separately to find the step that breaks the sequence."
+    ],
+    [
+      2148,
+      "Try an installation step yourself",
+      "Musk recalls plugging in fiber cables during a data center build. To shorten deployment, observe an assembly shift with technicians and record delays, tool searches and rework."
+    ]
+  ],
+  "tan-slack-thread": [
+    [
+      409,
+      "When to split the work across bots",
+      "Lauren says the split depends on how you group tasks. List three recurring jobs and check how much conversation history they share before assigning a bot to each."
+    ],
+    [
+      886,
+      "Owners, managers and collaborators",
+      "Lauren describes these bot roles and notes that many permission questions remain open. Before inviting the whole team, check what each role can see and ask the bot to do."
+    ],
+    [
+      1117,
+      "Make bot handoffs traceable",
+      "Each of Lauren's bots has a Slack identity, so teammates can follow their exchanges. If a task goes off track, trace the messages to the first misunderstanding."
+    ],
+    [
+      1355,
+      "Keep the request and fix in one thread",
+      "Lauren describes shipping a feature through a Slack thread teammates could revisit. Link the pull request there so reviewers can find the decision behind the change."
+    ],
+    [
+      1560,
+      "Store shared skills in the project",
+      "Lauren uses PStack skills so cloud bots can follow team practices. Save a familiar workflow in the repository and try it in a fresh environment to uncover dependencies on someone's machine."
+    ],
+    [
+      2413,
+      "Have the agent test what it built",
+      "Lauren describes progressing from writing code to running and checking the app, then coordinating several tasks. For a UI feature, specify the user action and a visible sign of success."
+    ],
+    [
+      2636,
+      "When code review goes too far",
+      "Lauren warns that repeated reviews by different models can steer a patch toward pleasing reviewers. If feedback keeps recurring, encode it in a type, API design or static check."
+    ],
+    [
+      2853,
+      "Block cross-layer imports in Electron",
+      "Grok Bot separates main-process code from renderer code. Write a lint rule for forbidden imports and add a violating example to prove the rule runs."
+    ],
+    [
+      3389,
+      "Write to check your understanding",
+      "While moving from finance into programming, Lauren wrote about what she learned and later accepted an invitation to speak at an Ember conference. Turn a recent bug fix into a small example someone else can run."
+    ]
+  ],
+  "tan-aie-constraints": [
+    [
+      3807,
+      "Fix the mistake where it starts",
+      "Lauren ranks ways to guide agents by how well they prevent errors in the project itself. After a mistake, first ask whether an API change could make the misuse invalid."
+    ],
+    [
+      3977,
+      "Build React conventions into a shared library",
+      "In the Dune example, Lauren's team limits useEffect to specific library internals. Provide a standard way to do common tasks and use linting to catch workarounds."
+    ],
+    [
+      4103,
+      "Question the rationale for a temporary fix",
+      "Lauren shows how a plausible comment can lead the next agent to repeat a timer workaround. Vary execution speed to reproduce the bug and identify the event the code should await."
+    ],
+    [
+      4278,
+      "Ask for evidence of each change",
+      "Lauren's team reviews behavior through videos, screenshots and diagrams. A recording from mouse-down to release can expose drag-and-drop bugs that a final screenshot misses."
+    ],
+    [
+      4303,
+      "Map features in the user's language",
+      "Lauren's team maps visible parts of the app. For each name, such as the sidebar, include how to reach it and an action that confirms the agent found the right screen."
+    ],
+    [
+      4601,
+      "Turn the fix into a check",
+      "Lauren closes by suggesting a change to project guidance whenever you have to correct an agent's output. Run a lint rule on the old code to prove it catches the bug, then rerun after the fix."
+    ]
+  ],
+  "tan-bot-audit": [
+    [
+      83,
+      "Link purchasing to inventory",
+      "Peng Zheng asked a bot to buy 3D printing materials and update inventory in Notion. Define exactly when items enter stock so orders stay distinct from deliveries."
+    ],
+    [
+      391,
+      "Three perspectives in one meeting",
+      "Peng shared an app idea with product, design and engineering bots in a group chat. Ask each for one obstacle in its area, then choose which assumption to test first."
+    ],
+    [
+      856,
+      "Test installation on the target OS",
+      "Lauren Tan had a bot install the app on the Linux version she wanted to support. Record the screen from opening the package through launch to find where users get stuck."
+    ],
+    [
+      1079,
+      "Find recurring problems in past work",
+      "Lauren's Dr. Eggbot reviews conversations it has permission to read and suggests fixes for annoying behavior. Before adopting a change, retest a request the bot previously mishandled."
+    ],
+    [
+      1287,
+      "Require approval before spending",
+      "Lauren shared a conference link and asked her assistant to find flights and nearby hotels. She wanted to review the options first and authorized booking only after approval."
+    ],
+    [
+      1522,
+      "Separate intake from delegation",
+      "Lauren talks to a primary assistant while an engineering bot coordinates coding tasks. For a large project, request a plan showing which parts can run independently before starting sessions."
+    ],
+    [
+      2339,
+      "Turn a successful run into a skill",
+      "Lauren suggests completing a task such as an expense report with the bot, then saving the procedure as a skill. Try another batch of receipts and note where manual reminders remain necessary before automating more."
+    ]
+  ],
+  "ryan-agent-factory": [
+    [
+      30,
+      "Separate the model from orchestration",
+      "Google Cloud's recap describes a software layer that supplies tools, context and feedback to the model. When a task fails, inspect each layer separately."
+    ],
+    [
+      215,
+      "Put documentation within reach",
+      "Give the agent a short request and see whether it finds the project conventions. If it misses them, add a link near the starting point."
+    ],
+    [
+      300,
+      "Check changes as they take shape",
+      "Pick an error reviewers have flagged repeatedly. Add a lint rule or test so the agent gets local feedback before opening a PR."
+    ],
+    [
+      410,
+      "Use familiar tools and nearby links",
+      "Ryan mentions placing Markdown links just below the relevant passage. The agent can read a brief explanation before opening more documentation."
+    ],
+    [
+      585,
+      "Extend one work cycle at a time",
+      "Start with a small change whose result you can observe. Once each step has a reliable stopping condition, try combining them into a longer task."
+    ],
+    [
+      718,
+      "Pool the team's expertise",
+      "Have each teammate add a good example from their field to the shared docs. Check whether the agent chooses the right guidance for an unfamiliar request."
+    ]
+  ],
+  "musk-economist-forecast": [
+    [
+      0,
+      "Define the test for a forecast",
+      "In a 2026 interview, Musk guessed that AI might surpass humanity's combined intelligence in about five years. First define which capabilities to measure and how to compare AI with a group of people."
+    ],
+    [
+      730,
+      "Who tests a model before release?",
+      "Musk proposes letting rival labs evaluate new models early. Zanny Minton Beddoes asks whether they trust one another enough. Who sees the results, and who can delay release if they uncover risks?"
+    ],
+    [
+      920,
+      "Check AI forecasts against infrastructure",
+      "When Beddoes asks whether China could lead in AI, Musk points to chips and electricity as constraints. Compare how many chips can run simultaneously and how much power each site can supply."
+    ],
+    [
+      1543,
+      "Can cooperation survive a dispute?",
+      "Beddoes questions whether rival AI leaders can oversee one another during a conflict. Musk cites disagreements around OpenAI. A joint evaluation would need a clear dispute resolution process."
+    ],
+    [
+      1880,
+      "Distinguish a task from an occupation",
+      "Beddoes asks how quickly jobs might disappear. Musk predicts computer-only tasks will change early. Break a workday into digital tasks, field work and decisions requiring human accountability, then assess each separately."
+    ],
+    [
+      2467,
+      "Does the organization depend on one person?",
+      "Beddoes asks what happens if a leader suddenly becomes unavailable. Musk points to existing Tesla and SpaceX roadmaps. For a critical project, identify who can authorize the next step if the plan hits an obstacle."
+    ]
+  ],
+  "boris-prompt-rebuild": [
+    [
+      201,
+      "Retest instructions when switching models",
+      "Boris says the team removed over 80% of Claude Code's system prompt during one model change. Run the same tasks with both versions and compare actual failures to see which instructions still matter."
+    ],
+    [
+      397,
+      "Which customizations still help?",
+      "On a test build, disable one optional skill or hook at a time and repeat the task. Keep safety and permission controls intact to isolate the effect of each change."
+    ],
+    [
+      440,
+      "Add rules back for a reason",
+      "Every line of shared instructions takes up space in every session. When an error recurs, write the shortest instruction that could prevent it and rerun the failing case."
+    ],
+    [
+      630,
+      "Where does the interface limit the model?",
+      "A command-line completion box reveals little about a model's ability to edit a whole file. Let it make a complete change in a project copy and see what the user still has to connect."
+    ],
+    [
+      866,
+      "Choose a hard task you can grade",
+      "In the Zig-to-Rust example, the existing test suite checks whether the new version preserves behavior. Port one module first and record the cases the tests miss."
+    ],
+    [
+      1172,
+      "What can the agent verify on its own?",
+      "For an Electron-to-Swift experiment, Boris first checked whether the agent could read the repo and use a macOS machine. He then asked it to run both versions and compare screenshots pixel by pixel."
+    ],
+    [
+      1317,
+      "Keep evidence across long runs",
+      "During a roughly two-week experiment, Boris tracked progress through screenshots sent to Slack. After each revision, ask which screens match and where differences remain so you can intervene."
+    ],
+    [
+      1482,
+      "Match delegation to the task",
+      "When the work is hard to size, one agent can investigate, delegate to others and combine the results. For recurring tasks such as spotting dead code, a scheduled workflow is easier to track."
+    ],
+    [
+      1940,
+      "Learn through a concrete task",
+      "Boris started with BASIC on a TI-83 calculator and wrote instructions for others. Program a calculation you often do by hand and write directions someone else can follow."
+    ]
+  ],
+  "ryan-devcon": [
+    [
+      86,
+      "Use an on-call shift as a test",
+      "Ryan says early Codex couldn't read the Slack alert channel and triage incidents as he expected. Try a past alert stripped of sensitive data and compare the agent's proposal with the team's response."
+    ],
+    [
+      209,
+      "Revisit the workflow after upgrades",
+      "Ryan recommends reassessing tools and processes when the model changes. Keep some difficult tasks from the previous version and measure which steps still require human help."
+    ],
+    [
+      357,
+      "Reduce waits for live replies",
+      "Ryan found that waiting for his answer at every step limited parallel work. Collect recurring questions and separate instructions you can write in advance from decisions that still require review."
+    ],
+    [
+      576,
+      "Document why React Suspense matters",
+      "Ryan describes UI components that needed Suspense to meet performance goals. Place a working example and the rationale beside those components so future sessions know where the convention applies."
+    ],
+    [
+      729,
+      "Turn a better prompt into shared knowledge",
+      "Discarding a bad patch and changing the prompt can fix one task while leaving teammates exposed to the same error. Document the condition that made the retry succeed and test it in a fresh session."
+    ],
+    [
+      800,
+      "Match checks to the consequences",
+      "Ryan contrasts experimenting with a model in Jupyter and adding a database index type. For the new index, verify query correctness and update costs before approval."
+    ],
+    [
+      873,
+      "Show the agent a canonical example",
+      "If a repo logs the same metric several ways, the agent must guess which one is current. Mark the recommended approach and gradually migrate old examples so the code points future edits in the right direction."
+    ],
+    [
+      1179,
+      "Turn a performance discussion into a review check",
+      "Ryan describes short checklists for code review roles. Once the team settles a performance regression in Slack, add the case to the checklist so future reviewers know what to measure."
+    ]
+  ],
+  "ryan-quality-loops": [
+    [
+      106,
+      "Let agents demonstrate completion",
+      "Ryan says the workspace should surface criteria when needed and provide a way to check results. Can the agent find a reproducing test from the initial bug report and run it again after the fix?"
+    ],
+    [
+      265,
+      "Read errors as input to the next step",
+      "Ryan explains that tool output informs the model's next decision. Trim repetitive logs while retaining the failure location, violated rule and remedy."
+    ],
+    [
+      467,
+      "Record what humans do for the agent",
+      "Early in his Codex trials, Ryan still ran dependency setup commands himself. Log each request for human help and turn one safe, repeated action into a command with a verifiable result."
+    ],
+    [
+      780,
+      "Review plans that steer days of work",
+      "Ryan says the team still asks someone else to review complex plans because they can guide a week of agent work. Check assumptions and acceptance milestones early to avoid carrying one bad decision through multiple patches."
+    ],
+    [
+      1355,
+      "Separate merging from releasing",
+      "Ryan's team creates releases manually, leaving time for checks after merging. Before adopting that practice, identify errors that could reach users immediately and block them earlier."
+    ],
+    [
+      1626,
+      "Extract a specification from an approved prototype",
+      "For some rules and UI flows, Ryan found that prototyping exposed ambiguous choices. Once the team agrees, record which behaviors the next version must preserve."
+    ]
+  ],
+  "ryan-product-growth": [
+    [
+      198,
+      "Count the cost of keeping a feature",
+      "When Aakash Gupta asks how code becomes a liability, Ryan explains how easy it is to generate multiple implementations. Before keeping one, list what the team will have to operate, test and update."
+    ],
+    [
+      790,
+      "Learn from the first time the agent stalls",
+      "While building an internal tool from an empty repo, Ryan's team investigated each time Codex stalled. Reproduce one failure and check for missing information, tool permissions or a way to observe the result."
+    ],
+    [
+      1204,
+      "Find gaps through small tasks",
+      "Ryan describes using varied tasks to uncover missing tools and checks. Try three requests in different product areas and prioritize obstacles that recur."
+    ],
+    [
+      1243,
+      "Give product managers a realistic test",
+      "In Ryan's example, the team simulated business components closely enough for product managers to build useful tests. Run the same scenario in the simulation and staging environment to spot discrepancies."
+    ],
+    [
+      1674,
+      "Test demand before building the backend",
+      "Ryan's team built an interactive interface before implementing the action behind it. In a clearly disclosed trial, measure whether users find and choose the feature before funding the full implementation."
+    ],
+    [
+      1896,
+      "Surface documentation at the right stage",
+      "Ryan separates planning, implementation and evaluation because each needs different information. Keep a short index in AGENTS.md with links to logs, UI testing instructions and review criteria."
+    ]
+  ],
+  "karpathy-sequoia-ascent": [
+    [
+      289,
+      "Try a prompt before building an app",
+      "In the menu example, Karpathy asks which parts still need custom software once a model can handle raw data. Compare a direct request with the same request inside a workflow."
+    ],
+    [
+      581,
+      "Why do model capabilities vary?",
+      "Tasks with verifiable outcomes provide clearer feedback for learning. Separate ease of verification from the resources a training team actually invested."
+    ],
+    [
+      819,
+      "Find measurable parts of a hard-to-grade task",
+      "In writing, check numbers and proper names for consistency first. Ask a reader familiar with the subject to judge nuance."
+    ],
+    [
+      946,
+      "From prototyping to managing agents",
+      "Once a product needs maintenance, the person delegating still sets the quality bar and judges results. Choose a workflow you can repeat, log failures and compare outcomes."
+    ]
+  ],
+  "ryan-aie-quality": [
+    [
+      114,
+      "Where is human attention needed?",
+      "Ryan found that as agents code faster, human guidance and review can become bottlenecks. Mark each wait for a decision and look for repeated questions."
+    ],
+    [
+      270,
+      "Remove a blocker for the whole team",
+      "Ryan compares supporting many agents to helping teammates get unstuck as a senior engineer. If several sessions stall at setup, standardize the startup command and retest in a clean environment."
+    ],
+    [
+      416,
+      "Preserve the reasoning behind technical decisions",
+      "Architecture docs and past requests help future sessions understand implementation choices. Record the key constraint, the chosen approach and a link to example code so the agent can read just the relevant part."
+    ],
+    [
+      556,
+      "Write down what makes a patch mergeable",
+      "Feature descriptions can overlook maintainability and reliability. Take a frequent reviewer reminder and turn it into a criterion you can check on the patch itself."
+    ],
+    [
+      746,
+      "Make network calls hard to misuse",
+      "Ryan describes an incident that timeouts and retries might have prevented. Give a shared network helper a default timeout, then check which operations are safe to repeat after a lost response."
+    ],
+    [
+      803,
+      "Test code structure too",
+      "Ryan mentions checking for files over 350 lines to limit how much code an agent reads at once. Before choosing a threshold, identify which file types tend to require excessive reading in your project."
+    ],
+    [
+      885,
+      "Make error messages explain the fix",
+      "A useful lint rule tells both humans and agents what to do next. If untyped input reaches deep into the app, identify where to parse it into a valid type."
+    ],
+    [
+      1023,
+      "Start a test plan with user journeys",
+      "Ryan suggests describing the feature and its critical user paths so the agent can plan tests. For each path, record the starting state, user action and visible result so reviewers can check coverage."
+    ]
+  ],
+  "ryan-latent-space": [
+    [
+      528,
+      "Where do people have to wait?",
+      "Track when an agent needs human input or has to wait to observe the system. Missing logs can cost more time than writing the code."
+    ],
+    [
+      634,
+      "Make the outcome observable",
+      "A backend change should be visible in the running interface. Supply known input so the agent can compare observed behavior with the expected result."
+    ],
+    [
+      1264,
+      "Make business rules reusable",
+      "Ryan describes packaging business operations as commands. When several interfaces need an action, have them call the same implementation."
+    ],
+    [
+      1467,
+      "Run parallel sessions with worktrees",
+      "Each branch gets its own directory, so an agent can keep testing while another PR awaits review. Check for conflicts when syncing changes."
+    ],
+    [
+      1495,
+      "Delegate the wait for CI",
+      "Ryan describes a skill that follows a PR through feedback, tests and branch updates. Where the owner must approve, leave the merge to them."
+    ],
+    [
+      1559,
+      "Make engineering judgment explicit",
+      "Take a missed performance decision and define a measurable threshold. Put it in a test, guide or review step as appropriate."
+    ],
+    [
+      2623,
+      "Extract a skill from a completed session",
+      "Trace the agent's path for detours and repeated actions. Write a short guide and try it in a new session without the old history."
+    ],
+    [
+      2675,
+      "Learn from PR comments",
+      "Feedback reveals where the result fell short of reviewer expectations. When a comment recurs, add a correct example to the shared docs."
+    ]
+  ],
+  "boris-pragmatic": [
+    [
+      1388,
+      "Test an idea with a small command",
+      "Boris started with a tool that called the Anthropic API for terminal chats. When testing a developer tool, see whether people can complete their first task in their current environment."
+    ],
+    [
+      1975,
+      "Adapt the workflow to the team",
+      "Asked about Claude Code, Boris notes that engineers have different habits. Change one step and see whether people have to stop and redirect the work less often."
+    ],
+    [
+      2187,
+      "Start several plans before editing code",
+      "Boris has each Claude session plan in its own tab and returns when notified. Compare plans to catch two sessions targeting the same file before they proceed."
+    ],
+    [
+      2425,
+      "Count recurring review comments",
+      "Boris used to track feedback in a spreadsheet and consider a lint rule after three or four instances of a mistake. Group last week's comments by cause to pick your first rule."
+    ],
+    [
+      2838,
+      "Keep the main loop easy to test",
+      "Boris describes a loop that calls the model and a set of tools the team often changes. Run the same tasks with and without one tool to measure its contribution."
+    ],
+    [
+      3158,
+      "Base permissions on command behavior",
+      "Boris explains how arguments can change what a familiar utility does. When allowing automatic execution, check which files each invocation can touch and what side effects it has."
+    ]
+  ],
+  "boris-lenny": [
+    [
+      521,
+      "Explore limits before choosing a product",
+      "Cherny recalls early prototypes, many of which never shipped. Each should answer one small question about what the model can do."
+    ],
+    [
+      901,
+      "Retest past failures",
+      "As models change, a discarded approach may become useful. Keep the original input and rerun it after upgrades."
+    ],
+    [
+      977,
+      "Where does a human need to review?",
+      "Distinguish disposable prototypes from changes others will use. Choose the review depth based on the consequences of a mistake."
+    ],
+    [
+      2441,
+      "Watch which tools users choose",
+      "Designers and engineers may access the same capability through different interfaces. Record when they switch tools and which ones they choose."
+    ],
+    [
+      2792,
+      "Look for unexpected uses",
+      "If many people open a complex tool just to complete one simple task, try giving that task its own entry point."
+    ],
+    [
+      3015,
+      "Test whether the interface gets in the way",
+      "The terminal discussion suggests demand may exist even when people avoid the current interface. Try the task in a familiar interface and measure completion rates."
+    ]
+  ],
+  "boris-lightcone": [
+    [
+      158,
+      "Try the idea in a terminal",
+      "Boris began with a simple chat loop that called an API. To see how a model handles a new tool, build just enough to send a request and inspect the response."
+    ],
+    [
+      338,
+      "Who comes back on their own?",
+      "Boris saw colleagues coding with his prototype within days of sharing it. Give the tool to people with real tasks and watch whether they return and recommend it to others."
+    ],
+    [
+      540,
+      "Separate personal habits from team conventions",
+      "Boris keeps only two PR-opening actions in his personal CLAUDE.md. Shared guidance lives in the project repo. Ask whether a new teammate would also need each rule."
+    ],
+    [
+      689,
+      "Show enough for users to intervene",
+      "The team condensed file reads and searches into operation counts. Watch a run go off course to decide which signals must stay visible and which details can collapse."
+    ],
+    [
+      1428,
+      "Investigate hypotheses in parallel",
+      "Boris varies the number of subagents with the difficulty of the research. For a mysterious bug, assign one hypothesis per investigation and ask what evidence would support or rule it out."
+    ],
+    [
+      1512,
+      "Find features in repeated actions",
+      "Plan mode grew out of users repeatedly asking Claude to outline its approach and wait before editing. Review instructions you type across sessions for steps that belong in the interface."
+    ]
+  ],
+  "musk-dwarkesh-shared-components": [
+    [
+      0,
+      "Find the real capacity constraint",
+      "The interview opens with a debate about data center power. Break delays into permitting, available power and equipment to see whether a supplier further up the chain is the bottleneck."
+    ],
+    [
+      4641,
+      "Which car components carry over to robots?",
+      "The discussion turns to humanoid robot production. Separate reusable chip designs from new requirements for sensors, power and response time."
+    ],
+    [
+      6256,
+      "Try existing equipment before building your own",
+      "Discussing engineering management, Musk describes starting with an available machine and looking for improvements. Document a limitation in a real run before proposing a custom build."
+    ],
+    [
+      9508,
+      "Trace the supply chain equipment by equipment",
+      "Expanding factory capacity depends on specialist equipment makers. List stages with only one supplier and build actual delivery lead times into the schedule."
+    ]
+  ],
+  "musk-moonshots-chips": [
+    [
+      602,
+      "Measure useful work per unit of energy",
+      "Musk imagines electrical power becoming a measure of value and stresses how much of it produces useful work. Compare computing systems by counting successful tasks per kWh under the same load."
+    ],
+    [
+      900,
+      "Test whether tutoring adapts to each learner",
+      "Peter Diamandis asks how education should change. Musk envisions AI as a patient tutor for individuals. Give two learners who make different mistakes the same exercise and see whether each explanation addresses the right difficulty."
+    ],
+    [
+      3074,
+      "Separate information processing from physical work",
+      "Musk predicts purely digital tasks will be easier to automate first. In a warehouse, assess matching orders separately from picking the right item off a shelf."
+    ],
+    [
+      3775,
+      "Track three drivers of robot performance",
+      "Musk expects AI software, chips and mechanical dexterity to advance together. Evaluate upgrades by measuring object recognition accuracy, response time and the share of successful grasps without drops."
+    ],
+    [
+      4483,
+      "Evaluate reuse flight by flight",
+      "Musk says many changes invisible from the outside came from finding failed parts between flights. For reusable equipment, track each replacement and the time to restore readiness after every cycle."
+    ],
+    [
+      5701,
+      "When does electricity become the constraint?",
+      "Discussing chip shortages, Musk predicts a period when chip supply may outstrip available power. Plot monthly machine deliveries against how many machines can be powered to find when the constraint shifts."
+    ]
+  ],
+  "karpathy-dwarkesh-reliability": [
+    [
+      0,
+      "Separate launch from adoption",
+      "Karpathy describes a long path to using agents at work. Record when a prototype first runs and when the team can routinely delegate work with little intervention."
+    ],
+    [
+      1833,
+      "Find tasks where models lose context",
+      "Keep both short tasks and tasks that require tracking many changes. If performance differs, check whether the model still follows decisions made early in the session."
+    ],
+    [
+      2453,
+      "What does a final reward miss?",
+      "A multistep task may yield a single right-or-wrong signal. Record intermediate states to see where a failed solution first went astray."
+    ],
+    [
+      3026,
+      "Reading a book versus predicting the next word",
+      "Karpathy uses human reading habits to discuss what training may lack. Pause after a section, reconstruct the main idea and apply it to a new exercise."
+    ],
+    [
+      4033,
+      "Measure the impact on each workflow",
+      "Karpathy places AI in the history of computing adoption. Compare actual time saved on individual steps with the additional training and review time at your organization."
+    ],
+    [
+      6223,
+      "One smooth run can mislead",
+      "Karpathy recalls seeing an impressive early test run. The gap between that demo and a reliable product lies in rare situations the demonstration never encountered."
+    ],
+    [
+      7028,
+      "Can the learner solve a problem unaided?",
+      "After using AI to learn, try a similar problem without help. Compare performance with and without the tool to identify knowledge the learner cannot yet apply independently."
+    ]
+  ],
+  "karpathy-everyday": [
+    [
+      174,
+      "See what the model is reading",
+      "Karpathy shows a conversation as a sequence of tokens containing earlier questions and answers. Ask the same question in an existing chat and a fresh one to see which details influence the answer."
+    ],
+    [
+      1374,
+      "When is reasoning worth the wait?",
+      "Karpathy distinguishes questions with immediate answers from problems that require several intermediate steps. Pick a problem with a verifiable answer and compare accuracy and latency across both modes."
+    ],
+    [
+      1860,
+      "Check whether search supports an answer",
+      "For recent information, Karpathy has the model search the web and examines the cited sources. Open the original page, find its publication date and check whether the cited passage actually answers the question."
+    ],
+    [
+      3057,
+      "Read a PDF alongside the model",
+      "Karpathy warns that document processing can lose information in figures and diagrams. Ask about a chart you know, then compare the axes, units and legend with the original page."
+    ],
+    [
+      3540,
+      "Let Python do the arithmetic",
+      "In Karpathy's example, the model writes and runs a program for a calculation that is difficult to do mentally. Check the inputs in the code and run a small case with a known result."
+    ],
+    [
+      3875,
+      "Check the extrapolation on a chart",
+      "Karpathy fits a growth curve to valuation milestones and checks the plotted numbers. Separate observations from forecasts and remove the final point to gauge sensitivity."
+    ],
+    [
+      4140,
+      "Turn reading into flashcards",
+      "Karpathy gives Claude a biographical passage to create questions and build a flashcard app. Before studying, find the sentence supporting each answer and discard unsupported cards."
+    ]
+  ],
+  "karpathy-pretraining-corpus": [
+    [
+      60,
+      "From the raw web to a training corpus",
+      "Karpathy uses FineWeb to trace the origins of text. Before judging a model's answer, follow a passage from the original page through each filtering step."
+    ],
+    [
+      288,
+      "Which languages disappear during filtering?",
+      "A classifier decides which pages to keep. Vietnamese documentation with considerable English code might be misclassified. Check mixed-language pages separately."
+    ],
+    [
+      339,
+      "Separate deduplication from personal data removal",
+      "These filters address different risks. Use synthetic data to test a widely copied page and a unique page containing identifying information."
+    ],
+    [
+      467,
+      "Turn a sentence into numbers",
+      "Every token has an ID in a vocabulary. Keep the vocabulary fixed when comparing two sequences, since the same ID can otherwise mean different things."
+    ],
+    [
+      582,
+      "Trade sequence length for vocabulary size",
+      "Grouping eight bits into one byte cuts sequence length by a factor of eight while raising the symbol count to 256. The same idea motivates merging common groups of symbols."
+    ],
+    [
+      867,
+      "Define the output at each step",
+      "The network takes a window of tokens and predicts a distribution over the next token. Hide the end of a sentence and list several plausible continuations."
+    ],
+    [
+      1091,
+      "Use the text itself as labels",
+      "The text already contains the symbol following each window. Shift the target sequence by one position and check the input-label pairs before training."
+    ]
+  ],
+  "musk-lex-conflicting-goals": [
+    [
+      2084,
+      "Measure growth in training capacity",
+      "Musk emphasizes how quickly computing capacity can expand. Track both machines already operating and those ordered but still awaiting connection."
+    ],
+    [
+      2217,
+      "Compare simulations with observations",
+      "Discussing robots, Musk considers how much real-world data could be collected. Compare simulated and observed samples side by side to spot missing lighting conditions or obstacles."
+    ],
+    [
+      2627,
+      "Find the owner of each requirement",
+      "Before simplifying a process, ask whoever introduced each step what purpose it still serves. If you trial removing a step, track the errors it used to prevent."
+    ],
+    [
+      3377,
+      "Find mutually incompatible instructions",
+      "Musk uses HAL to discuss the conflict between telling the truth and concealing information. List conditions under which a system should stop and request a ruling."
+    ],
+    [
+      3568,
+      "Who is responsible for the filter?",
+      "The interviewer raises the difficulty of data filtering. Compare samples from before and after filtering to see which views or languages disappeared."
+    ],
+    [
+      4675,
+      "Allocate time by the impact of decisions",
+      "When several teams are waiting, estimate what work each missing decision blocks. Use the cost of waiting as one priority signal and reassess after a week."
+    ]
+  ],
+  "musk-starfactory-tour": [
+    [
+      28,
+      "Separate production goals from current capacity",
+      "On the tour, Musk describes a factory still under construction and his hopes for mass production. Distinguish existing infrastructure from projected output."
+    ],
+    [
+      1284,
+      "A first prototype versus repeatable production",
+      "A prototype may require several teams to take turns at the same station. To assess repeatability, count waits between teams over multiple cycles."
+    ],
+    [
+      1430,
+      "Include turnaround time",
+      "Reuse adds capacity only if equipment becomes available again soon enough. Include recovery, inspection and preparation for the next use."
+    ],
+    [
+      2947,
+      "Use queues to spot bottlenecks",
+      "Inside the factory, Musk describes separating stations to reveal where work piles up. On a software team, count PRs waiting at each stage over several days."
+    ]
+  ],
+  "karpathy-reproduce": [
+    [
+      1860,
+      "Check the output at every position",
+      "For B sequences of T tokens each, the model returns scores at every position. Check for a B × T × V tensor, where V is vocabulary size, then select the final position to continue generation."
+    ],
+    [
+      3173,
+      "Estimate loss before training",
+      "A uniform guess over GPT-2's 50,257 tokens gives a loss near 10.82 using natural logs. If the initial loss is far off, check the next-token label shift and the magnitude of the starting scores."
+    ],
+    [
+      3402,
+      "Train GPT-2 repeatedly on one batch",
+      "Karpathy reuses a batch to verify that the optimization loop can drive loss down. Then switch to a fresh batch to distinguish memorization from prediction on unseen text."
+    ],
+    [
+      3974,
+      "Share token weights at both ends",
+      "GPT-2 uses one matrix for input embeddings and output token scores. Check that both layers reference the same parameter so gradients from both paths update it."
+    ],
+    [
+      8466,
+      "Plot the learning rate schedule first",
+      "The learning rate warms up and then follows a cosine decay. Print the values at the first step, the end of warmup and the final step to catch off-by-one errors."
+    ],
+    [
+      9249,
+      "Simulate a large batch with smaller ones",
+      "Split a batch into four equal parts. Divide each part's mean loss by four before backpropagation. Accumulate gradients across all four passes, update once and compare with a full-batch run."
+    ],
+    [
+      12503,
+      "Score possible endings with HellaSwag",
+      "Each question has a shared prompt and four continuations. Compute mean loss per token over each ending alone, choose the lowest and compare with the correct label."
+    ]
+  ],
+  "karpathy-tokenizer-view": [
+    [
+      350,
+      "Where does a sentence split?",
+      "Karpathy uses colors in Tiktokenizer to show token boundaries. Change a capital letter to lowercase or add a leading space and compare both the token count and split points."
+    ],
+    [
+      896,
+      "Count code points in one letter",
+      "Use Python's ord to inspect each code point in a string. Compare the lists for the same accented letter written as a precomposed character and with a combining mark."
+    ],
+    [
+      1095,
+      "Start with 256 byte values",
+      "Encode text as UTF-8 and print the bytes of a letter and an emoji. The two may need very different numbers of bytes, but every byte falls between 0 and 255."
+    ],
+    [
+      1715,
+      "Count neighboring pairs",
+      "Slide a two-element window over the bytes and count each pair. Try three consecutive a's to see the same pair counted twice because the windows share a position."
+    ],
+    [
+      1836,
+      "Merge pairs without reusing elements",
+      "Give the first selected pair the new ID 256 and scan from left to right. After merging two elements, skip both so each participates at most once per pass."
+    ],
+    [
+      2360,
+      "Separate tokenizer training from model training",
+      "The tokenizer learns merges from text before the language model trains on ID sequences. Save the merge table and its ordering with the model version to encode future input consistently."
+    ],
+    [
+      2567,
+      "Join the bytes before decoding",
+      "A token may contain only part of a UTF-8 character. Look up the byte sequence for each ID, concatenate them and decode the entire result to preserve accented letters and emoji."
+    ],
+    [
+      2901,
+      "Encode new sentences in learned order",
+      "When several pairs qualify, merge the one learned earliest. Try overlapping pairs to catch implementations that mistakenly choose by frequency in the new sentence."
+    ],
+    [
+      3456,
+      "Keep merges within boundaries",
+      "A regular expression splits text into chunks before BPE runs within each one. Try letters, digits and punctuation together to see how the initial split limits which pairs can be learned."
+    ],
+    [
+      6207,
+      "Weigh the cost of a larger vocabulary",
+      "More tokens in the vocabulary can shorten inputs while expanding the embedding table and output layer. Compare average sequence length on the same text against the extra parameters."
+    ]
+  ],
+  "karpathy-intro": [
+    [
+      20,
+      "Distinguish weights from the program that runs them",
+      "Karpathy illustrates a model with two files. One holds learned parameters, the other specifies how to compute outputs. Locate both the weights and the computation in a model package."
+    ],
+    [
+      257,
+      "What does a model learn from text?",
+      "During pretraining, the network predicts what comes next and adjusts its parameters based on prediction errors. Hide the last word in several sentences and consider how many endings could fit."
+    ],
+    [
+      538,
+      "Why fluent answers can be wrong",
+      "The model picks a token and feeds it into the next step. Before relying on a generated biography, pick a date and find independent evidence for it."
+    ],
+    [
+      854,
+      "From continuing text to answering questions",
+      "Karpathy describes fine-tuning on conversations with carefully written answers. Compare two examples for the same question to see how the data teaches the model when to ask for more information."
+    ],
+    [
+      1663,
+      "Choose tools for the missing step",
+      "In Karpathy's example, the browser retrieves facts and the calculator handles arithmetic. Check each number's source separately from the operation applied to it."
+    ],
+    [
+      3090,
+      "Recognize instructions embedded in documents",
+      "Karpathy shows how faint text in an image can distract the model from the user's request. Treat external content as data to analyze and keep authorization for actions separate."
+    ]
+  ],
+  "karpathy-state-gpt": [
+    [
+      61,
+      "The four stages in the talk",
+      "Track the data and objective at each stage. The same architecture can learn different behaviors when the training signal changes."
+    ],
+    [
+      672,
+      "From text to dialogue",
+      "Examine the role of example questions and answers. Change the examples in context and see whether the model continues a list or answers the user."
+    ],
+    [
+      805,
+      "Where does the reward come from?",
+      "Compare writing a sample answer with ranking several candidates. Ranking data also depends on what the evaluator gets to see."
+    ],
+    [
+      1802,
+      "When answers depend on outside data",
+      "See the discussion of tools and retrieval. In the order example, the latest status must come from an up-to-date record."
+    ]
+  ],
+  "karpathy-gpt-bigram": [
+    [
+      472,
+      "Inspect the data before training",
+      "Karpathy opens passages from Shakespeare and counts distinct characters. Try this on your text to see how line breaks, spaces and capital letters contribute to the vocabulary."
+    ],
+    [
+      568,
+      "Convert characters to IDs and back",
+      "Assign a number to each character and build both lookup tables. Encode and decode a sample sentence, then check it character by character before splitting the data for training and testing."
+    ],
+    [
+      867,
+      "Use the next character as the target",
+      "For ABCD, the input is ABC and the targets are BCD. Print the pairs in a small batch to check that the model predicts the next character without seeing the answer."
+    ],
+    [
+      1331,
+      "Set a bigram baseline",
+      "A bigram model predicts the next character from the current one alone. With 65 characters, uniform guessing yields a loss of about 4.17 using natural logs. Compare that with your first run."
+    ],
+    [
+      2533,
+      "Work out what each position can see",
+      "Karpathy first averages vectors from the start of the sequence through the current position. Write a loop for a short sequence to check your matrix multiplication version against."
+    ],
+    [
+      3282,
+      "Mask future positions before softmax",
+      "Set scores for future positions to negative infinity, then apply softmax. Print a row of weights and check that masked entries are zero and the row sums to one."
+    ],
+    [
+      3720,
+      "Separate queries, keys and values",
+      "Each position in an attention head produces a query, a key and a value vector. Compare the query with visible keys, then use the resulting weights to mix the values."
+    ],
+    [
+      4616,
+      "Keep attention scores in a useful range",
+      "As dimensionality increases, query-key dot products can concentrate nearly all softmax weight in one place. Divide scores by the square root of the head dimension and inspect the distribution again."
+    ],
+    [
+      5208,
+      "Give signals a path around each block",
+      "A residual connection adds a transformation's output back to its input. Verify that the tensor shapes match and track the loss as you add blocks."
+    ],
+    [
+      5869,
+      "Read the gap between loss curves",
+      "As the model grows, record loss on training and held-out text. If training loss keeps falling while held-out loss rises, try dropout during training and disable it during evaluation."
+    ]
+  ],
+  "karpathy-wavenet": [
+    [
+      416,
+      "Find a trend in noisy loss values",
+      "Karpathy reshapes consecutive losses into rows and plots each row's average. Try several window sizes and compare with the raw curve so sudden spikes stay visible."
+    ],
+    [
+      1031,
+      "Combine context in pairs",
+      "The WaveNet-inspired model groups eight characters into four pairs, then two larger groups and finally one. Draw eight boxes to find the first layer where both ends can influence the same representation."
+    ],
+    [
+      1195,
+      "Isolate the benefit of longer context",
+      "Karpathy reruns the old network with eight input characters before changing the architecture. Use that baseline to separate gains from longer context and gains from the new grouping method."
+    ],
+    [
+      1296,
+      "Check grouping with tensor shapes",
+      "Four examples with eight characters each and ten coordinates per character give a 4 × 8 × 10 tensor. Pair adjacent positions into 4 × 4 × 20 and check that the first pair contains the first two characters' data."
+    ],
+    [
+      2330,
+      "Catch BatchNorm using the wrong axes",
+      "For a 32 × 4 × 68 tensor, averaging over just the first axis gives four sets of statistics for 68 channels. To share each channel's statistics across positions, reduce over both batch and position and check the resulting shape."
+    ],
+    [
+      2818,
+      "Log each experiment's settings",
+      "As training runs get longer, Karpathy stresses systematic experiment tracking. Save network size, learning rate, step count and validation loss together so you can reproduce the best run."
+    ]
+  ],
+  "karpathy-lex-data": [
+    [
+      3944,
+      "Treat data as part of the program",
+      "Karpathy describes choosing the examples, objective and architecture before training. When behavior changes, compare versions of all three to find what changed it."
+    ],
+    [
+      4604,
+      "Ask annotators to label what they can see",
+      "Karpathy describes how hard it is to track cars in 3D across frames. Try a simpler request, such as marking the image region containing a person, and measure agreement between two independent annotators."
+    ],
+    [
+      5026,
+      "Turn rare situations into new data",
+      "In Karpathy's account of Tesla's workflow, each deployment reveals rare cases missing from training. Collect similar examples and hold some out to test whether the new model improves on unseen cases."
+    ],
+    [
+      5276,
+      "Count the cost of integrating a sensor",
+      "When Lex asks about extra sensors, Karpathy highlights calibration and hardware versions in the data. Compare collection, synchronization and maintenance costs alongside accuracy gains."
+    ],
+    [
+      7141,
+      "When a benchmark gets too easy",
+      "Karpathy notes that ImageNet once let teams compare progress on one task, but powerful models later performed very well on it. Check whether the benchmark still distinguishes errors that matter in real use."
+    ]
+  ],
+  "karpathy-gradcheck": [
+    [
+      446,
+      "Keep intermediate gradients as references",
+      "Karpathy breaks the computation into small steps and calls retain_grad on intermediate tensors. Run PyTorch's backward pass once to get reference values for each manual step."
+    ],
+    [
+      781,
+      "Sum gradients across broadcast dimensions",
+      "When broadcasting lets several elements share a value, each contributes to its gradient. Sum along the expanded dimensions and compare both the shape and maximum error with autograd."
+    ],
+    [
+      3917,
+      "Check the denominator in the variance",
+      "The lecture uses Bessel's correction, dividing the sum of squared deviations by n − 1 to estimate variance from a sample. If two BatchNorm implementations disagree slightly, check whether one divides by n."
+    ],
+    [
+      5191,
+      "Simplify the cross-entropy gradient",
+      "Start with each row's softmax probabilities and subtract one in the correct class column. For a loss averaged over n examples, divide by n. Check that each gradient row sums to approximately zero."
+    ],
+    [
+      5797,
+      "Backpropagate through BatchNorm one column at a time",
+      "An input affects the mean and variance shared by every example in its column. Work through one column, extend to several and compare each with PyTorch."
+    ],
+    [
+      6602,
+      "Use the derivatives in the training loop",
+      "Karpathy replaces backward with the expressions he derived. Keep the initial weights and batch fixed, then compare one update with autograd before starting a long run."
+    ]
+  ],
+  "karpathy-batchnorm": [
+    [
+      259,
+      "Compare initial loss with uniform guessing",
+      "With 27 equally likely characters, loss is about 3.30 using natural logs. If a new network scores much worse, check whether its final logits make it too confident in a random character."
+    ],
+    [
+      779,
+      "When tanh nearly stops learning",
+      "When tanh outputs cluster near −1 and 1, tiny derivatives impede backpropagation. Plot the outputs and reduce the incoming weight scale to see whether more values fall in the middle."
+    ],
+    [
+      1673,
+      "Initialize weights by layer fan-in",
+      "Karpathy sets the weight standard deviation to a gain factor divided by the square root of each neuron's input count. Vary the layer width and measure output standard deviation to check signal scale across layers."
+    ],
+    [
+      2440,
+      "BatchNorm during training and inference",
+      "During training, BatchNorm uses each feature's batch mean and variance. At inference, use accumulated statistics and compare a sample on its own with that same sample in a group."
+    ],
+    [
+      5454,
+      "Locate the layer where gradients weaken",
+      "Karpathy plots the gradient distribution at each tanh layer after backpropagation. Read from the last layer toward the first to find where the spread suddenly shrinks or spikes."
+    ],
+    [
+      5995,
+      "Compare updates with the weights themselves",
+      "For each weight matrix, divide the update's standard deviation by that of the current weights. Plot this ratio on a log scale over many steps to spot a layer barely moving while others learn."
+    ]
+  ],
+  "karpathy-mlp": [
+    [
+      543,
+      "Build examples from the last three characters",
+      "Each input contains the three characters before the target. Pad the start of each name with periods, slide the window one step at a time and print examples to verify that some predict the end of a name."
+    ],
+    [
+      739,
+      "Look up a vector for each character",
+      "The embedding table has one learned row per character. Look up the same letter at two positions to confirm they share a row of parameters."
+    ],
+    [
+      1115,
+      "Combine embeddings while keeping examples separate",
+      "With 32 examples, three characters each and two coordinates per character, the hidden layer needs a 32 × 6 array. Reshape the tensor with view and check the first row against the six original values."
+    ],
+    [
+      1969,
+      "Calculate loss directly from logits",
+      "Karpathy replaces exponentiation, normalization and logarithms with PyTorch's cross_entropy. Pass in raw scores and include a very large one to test numerical stability."
+    ],
+    [
+      2276,
+      "Try memorizing a small batch",
+      "Fix 32 examples and train repeatedly on that batch. If the loss stays flat, check labels, gradients and the update step before spending time on the full dataset."
+    ],
+    [
+      2740,
+      "Find a learning rate with a sweep",
+      "Increase the learning rate over several orders of magnitude and plot loss against each value. Pick a rate from a region of steady decline and reinitialize the model before the main run."
+    ],
+    [
+      3200,
+      "Reserve a final test set",
+      "Split the names into training, validation and test sets before building character windows. Compare network sizes on the validation set and open the test set only after settling on an approach."
+    ]
+  ],
+  "karpathy-makemore": [
+    [
+      384,
+      "Read names as character pairs",
+      "Karpathy learns naming patterns by counting which characters follow one another. Try the name An with boundary markers so the model learns how names start and end."
+    ],
+    [
+      765,
+      "Build a two-dimensional count table",
+      "Use the current character as the row index and the next as the column index. Increment one cell per pair, then compare the table sum with the number of pairs read."
+    ],
+    [
+      1254,
+      "Use a period at both ends",
+      "A leading period marks the start of a name. Predicting a period after a letter ends the name. Read the period row for common first letters and the period column for common last letters."
+    ],
+    [
+      1442,
+      "Generate a name by sampling",
+      "Start on the period row and sample the next character from its probabilities. Move to that character's row and repeat until you draw a period. Fix the random seed to reproduce the sequence."
+    ],
+    [
+      2177,
+      "Normalize along the right axis",
+      "Divide each cell by its row sum. Keep the sums as a column so PyTorch broadcasts correctly. Check that every nonempty row sums to one, especially in square tables where the wrong axis can still work."
+    ],
+    [
+      3014,
+      "Score the characters that actually occurred",
+      "At each step, read the probability assigned to the actual next character. Average the negative log probabilities to compare models on the same names. Lower is better."
+    ],
+    [
+      3650,
+      "Handle unseen pairs",
+      "A zero count gives the entire name zero probability and infinite loss. Add one pseudocount to each cell before normalizing and measure the effect on familiar and new names."
+    ]
+  ],
+  "karpathy-micrograd": [
+    [
+      488,
+      "Estimate a derivative with two evaluations",
+      "Increase x by a small amount h and divide the change in output by h. Try several values of h to see when the result stabilizes and when subtracting nearly equal numbers loses precision."
+    ],
+    [
+      1149,
+      "Keep a trace of each operation",
+      "A micrograd Value stores its number, the operation that produced it and the preceding inputs. Draw the graph of (a + b) × c and check that the output leads back to all three variables."
+    ],
+    [
+      1930,
+      "Trace an expression backward with the chain rule",
+      "Set the derivative of the output with respect to itself to one and work backward. At a multiplication node, multiply the incoming derivative by the other factor and check with a small finite difference."
+    ],
+    [
+      4652,
+      "Choose the backward traversal order",
+      "Karpathy orders nodes so each input precedes the operation that uses it, then traverses the list backward. Print the traversal to verify each node receives all contributions before passing them on."
+    ],
+    [
+      4948,
+      "Catch overwrites when a variable appears twice",
+      "Try a + a with the same Value on both sides. If the derivative with respect to a is one, check that the backward function adds both contributions to get two."
+    ],
+    [
+      5971,
+      "Check one neuron against PyTorch",
+      "Recreate a micrograd neuron in PyTorch with identical inputs, weights and bias. Compare outputs first, then each derivative to isolate errors in the backward pass."
+    ],
+    [
+      7272,
+      "Clear old gradients before the next step",
+      "In a manual optimization loop, parameter gradients may retain contributions from the previous step. Zero them before each independent gradient calculation and track how loss changes after every step."
+    ]
+  ],
+  "musk-starbase-process": [
+    [
+      804,
+      "Trace a constraint to its purpose",
+      "Find the person who introduced the requirement. Record the risk it addressed and check whether that risk still exists."
+    ],
+    [
+      956,
+      "Who can change the requirement?",
+      "A department name cannot tell you who has enough context to decide. Find the person responsible and record their assumptions before revising the process."
+    ],
+    [
+      1016,
+      "Try removal before optimization",
+      "For an optional step, test removal on a small, reversible scale. Watch for side effects before investing time in improving the remaining steps."
+    ],
+    [
+      1282,
+      "Shorten the cycle",
+      "Once you know which stages to keep, measure waiting and processing time. Relieve the bottleneck, then time the entire cycle again."
+    ],
+    [
+      1314,
+      "Automate last",
+      "Musk refers to Model 3 production. Before automating, check that the remaining process is stable and that you can detect errors."
+    ]
+  ],
+  "linus-list": [
+    [
+      116,
+      "A quiet workspace",
+      "Torvalds describes the conditions that help him focus. Keep a record of what interrupts your own work."
+    ],
+    [
+      864,
+      "Compare two implementations",
+      "He uses two snippets that delete a list node to discuss design quality."
+    ],
+    [
+      902,
+      "Spot the special case",
+      "Tracking only the previous node requires a separate branch when deleting the head."
+    ],
+    [
+      931,
+      "Change the traversal",
+      "After changing how you traverse the list, compare how many cases a reader has to keep in mind."
+    ]
+  ],
+  "boris-spotify": [
+    [
+      299,
+      "Find work repeated across teams",
+      "Niklas Gustavsson describes Honk at Spotify. Before building a shared tool, list tasks several teams handle independently and the exceptions each team faces."
+    ],
+    [
+      585,
+      "Separate making a change from checking it",
+      "During the architecture discussion, Boris asks how much CI covers. When reading a success report, distinguish compiling, passing tests and working in the actual interface."
+    ],
+    [
+      721,
+      "Close the feedback loop",
+      "The agent needs clear test results to make the next fix. Introduce a known error and check whether the message identifies what triggered it."
+    ],
+    [
+      998,
+      "Measure cost per accepted result",
+      "Boris weighs costs against productivity gains. Count tokens, reviewer time and rework for each accepted result."
+    ],
+    [
+      1378,
+      "Get a prototype into a tester's hands",
+      "Niklas describes an internal catalog of experimental apps. Time the journey from idea to a colleague opening and using the prototype independently."
+    ]
+  ]
+}

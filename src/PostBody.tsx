@@ -620,7 +620,7 @@ export function Body({
     }
   };
   if (p.platform === "Blog" && !full) {
-    const intro = p.intro?.[lang] || p.intro?.vi;
+    const intro = p.intro?.[lang] || p.intro?.en;
     const localTitle = p.translations?.[lang];
     const more = {
       vi: "Đọc tiếp",
@@ -644,8 +644,8 @@ export function Body({
         >
           <h3 lang={localTitle ? lang : p.lang}>{localTitle || p.title}</h3>
           {intro && (
-            <p lang={p.intro?.[lang] ? lang : "vi"}>
-              {!p.intro?.[lang] && <small>VI · </small>}
+            <p lang={p.intro?.[lang] ? lang : "en"}>
+              {!p.intro?.[lang] && <small>EN · </small>}
               {intro}
             </p>
           )}

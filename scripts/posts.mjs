@@ -7,6 +7,7 @@ const get = (file) =>
   JSON.parse(readFileSync("data/" + file + ".json", "utf8"));
 const people = get("people");
 const editions = get("post-titles");
+const englishBriefs = get("english/briefs");
 const feeds = [
   "posts-social",
   "posts-open",
@@ -389,7 +390,7 @@ export function collectPosts(activity = loadActivity()) {
         lang: "en",
         title: a.title,
         reader: "#original/" + a.id,
-        intro: { vi: a.brief.short },
+        intro: { vi: a.brief.short, en: englishBriefs[a.id][1] },
       });
   return [...map.values()]
     .sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url))

@@ -62,6 +62,7 @@ def parser():
     group.add_argument("query", nargs="?")
     group.add_argument("--id")
     c.add_argument("--person")
+    c.add_argument("--lang", choices=("en","vi"), default="en")
     c.add_argument("--version")
     c.add_argument("--top", type=int, choices=range(1,21), default=5)
     for command in ("search", "get", "sync", "eval"):
@@ -88,7 +89,7 @@ def run(a):
         "discover": lambda: discover(a.watchlist, a.state),
         "draft": lambda: draft(a.url, a.name, a.out),
         "search": lambda: search(a.base, a.query, a.lang, a.top),
-        "study": lambda: study(a.base, a.query, a.person, a.top, a.id, a.version),
+        "study": lambda: study(a.base, a.query, a.person, a.top, a.id, a.version, lang=a.lang),
         "get": lambda: get(a.base, a.id, a.version, a.lang),
         "sync": lambda: sync(a.base, a.lang, a.cache),
         "eval": lambda: evaluate(a.base, read_json(a.cases)),

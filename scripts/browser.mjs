@@ -163,7 +163,11 @@ try {
         for (const [id, sentence] of rows) {
           text.nodeValue = sentence;
           const box = bubble.getBoundingClientRect();
-          if (box.top < hero.top || box.left < hero.left || box.right > hero.right)
+          if (
+            box.top < hero.top ||
+            box.left < hero.left ||
+            box.right > hero.right
+          )
             failures.push(id);
         }
         text.nodeValue = original;
@@ -194,6 +198,16 @@ try {
       }, hash);
       await page.locator(selector).first().waitFor();
       await page.evaluate(() => document.fonts.ready);
+      // Native language names and caption codes may legitimately mention VI.
+      if (code !== "vi") {
+        const text = await page.locator("main").innerText();
+        assert.doesNotMatch(text, /[Ạ-ỹĐđươƯƠ]/u, code + " #" + hash);
+        assert.equal(
+          await page.locator('main [lang="vi"]').count(),
+          0,
+          code + " #" + hash,
+        );
+      }
       if (hash === "person/lauren-tan/10") {
         const metrics = await page.evaluate(() => {
           const height = (s) =>
@@ -849,6 +863,13 @@ try {
     .waitFor();
   await copyOriginal();
   assert.match(await clipboard(), /For discovery only/);
+  await page.goto(base + "#read/tan-judges/1618");
+  await el(".studyTop .agentCopy").click();
+  await el(".studyTop .agentCopy.success").waitFor();
+  const englishNote = await clipboard();
+  assert.match(englishNote, /studies\/tan-judges\.en\.md/);
+  assert.match(englishNote, /profile\.en\.json/);
+  assert.doesNotMatch(englishNote, /[Ạ-ỹĐđươƯƠ]|Experz · VI/u);
   await page.goto(base + "en/#compare");
   assert.equal(await el(".language select").inputValue(), "en");
   for (const lang of ["ja", "ko", "fil", "th", "vi"]) {

@@ -21,6 +21,9 @@ import { CopyAgent, words, type Activity } from "./News";
 import {
   strings,
   contentLanguage,
+  editorialLanguage,
+  editorialBadge,
+  studyFile,
   clock,
   type Lang,
   type Person,
@@ -263,7 +266,7 @@ export function Journey({
         <h2>
           {w[0]}
           {full && " · " + expert.name}
-          {lang !== "vi" && <small> VI</small>}
+          {editorialBadge(lang)}
         </h2>
         {!full && (
           <a href={"#person/" + expert.id + "/8"}>
@@ -271,22 +274,30 @@ export function Journey({
           </a>
         )}
       </div>
-      <div className="intro" lang="vi">
+      <div className="intro" lang={editorialLanguage(lang)}>
         {life.intro.map((p) => (
           <p key={p}>{p}</p>
         ))}
       </div>
       {full && life.early && (
-        <div className="early" lang="vi">
+        <div className="early" lang={editorialLanguage(lang)}>
           <strong>
-            {life.early.born
-              ? "Sinh ngày " +
-                life.early.born.split("-").reverse().join("/") +
-                " · " +
-                life.early.place
-              : expert.id === "ryan-lopopolo"
-                ? "Dự án thời sinh viên"
-                : "Những năm đầu"}
+            {lang !== "vi"
+              ? life.early.born
+                ? "Born " +
+                  new Date(life.early.born + "T12:00Z").toLocaleDateString(
+                    "en-GB",
+                    { dateStyle: "long", timeZone: "UTC" },
+                  )
+                : "Early years"
+              : life.early.born
+                ? "Sinh ngày " +
+                  life.early.born.split("-").reverse().join("/") +
+                  " · " +
+                  life.early.place
+                : expert.id === "ryan-lopopolo"
+                  ? "Dự án thời sinh viên"
+                  : "Những năm đầu"}
           </strong>
           <p>{life.early.text}</p>
           <div className="citeRow">
@@ -310,7 +321,7 @@ export function Journey({
                 onClick={() => jump(i)}
               >
                 <span>{String(i + 1).padStart(2, "0")}</span>
-                <div lang="vi">
+                <div lang={editorialLanguage(lang)}>
                   <small>{phase.period}</small>
                   {phase.title}
                 </div>
@@ -329,7 +340,11 @@ export function Journey({
               </option>
             ))}
           </select>
-          <div className="history" ref={chapters} lang="vi">
+          <div
+            className="history"
+            ref={chapters}
+            lang={editorialLanguage(lang)}
+          >
             {phases.map((phase, i) => (
               <section key={i} tabIndex={-1} className="phase">
                 <small>
@@ -460,7 +475,7 @@ export function LessonVideo({
 export function Guide({ item, lang }: { item: Activity; lang: Lang }) {
   const s = item.study;
   return (
-    <div className="studyText" lang="vi">
+    <div className="studyText" lang={editorialLanguage(lang)}>
       {s.guide?.map(([heading, text], index) => {
         const lines = text.split("\n");
         if (heading.startsWith("?"))
@@ -694,8 +709,11 @@ export function Study({
                   </details>
                 )}
               {selected && (
-                <div className="focusNote" lang="vi">
-                  <small>EXPERZ · {w[6]} · VI</small>
+                <div className="focusNote" lang={editorialLanguage(lang)}>
+                  <small>
+                    EXPERZ · {w[6]}
+                    {editorialBadge(lang)}
+                  </small>
                   <b>
                     {clock(at)} · {selected.title}
                   </b>
@@ -726,7 +744,7 @@ export function Study({
               <div>
                 <small>
                   EXPERZ　/　{w[4]}
-                  {lang !== "vi" && " · VI"}
+                  {editorialBadge(lang)}
                 </small>
                 {lang === "vi" && <h2>{item.headline}</h2>}
                 <p className="lead" lang={contentLanguage(lang)}>
@@ -771,8 +789,8 @@ export function Study({
           )}
           <div className="readerBottom">
             {mark}
-            <a href={base + "studies/" + item.id + ".md"}>
-              Markdown <ArrowUpRight size={14} />
+            <a href={base + studyFile(item.id, lang)}>
+              Markdown{editorialBadge(lang)} <ArrowUpRight size={14} />
             </a>
           </div>
         </section>
@@ -780,9 +798,17 @@ export function Study({
           {s.chapters.length > 0 && (
             <div className="chapterPanel">
               <h2>
-                {w[6]} <small>{s.chapters.length} · VI</small>
+                {w[6]}{" "}
+                <small>
+                  {s.chapters.length}
+                  {editorialBadge(lang)}
+                </small>
               </h2>
-              <div className="chapterList" ref={list} lang="vi">
+              <div
+                className="chapterList"
+                ref={list}
+                lang={editorialLanguage(lang)}
+              >
                 {s.chapters.map((c) => (
                   <a
                     href={link + "/" + c.time}

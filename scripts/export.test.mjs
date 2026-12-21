@@ -23,6 +23,61 @@ test("same inputs produce the same compact, linked, multilingual export", (t) =>
   run();
   const manifest = json("manifest.json");
   assert.equal(manifest.languages.length, 6);
+  const vietnamese = /[Ạ-ỹĐđươƯƠ]/u;
+  for (const file of [
+    "library.en.json",
+    "activity.en.json",
+    "lesson-reads.en.json",
+    "studies/index.en.json",
+  ])
+    assert.doesNotMatch(read(file), vietnamese, file);
+  for (const lang of manifest.languages.filter((lang) => lang !== "vi")) {
+    for (const name of ["rss", "activity", "bulletin"]) {
+      const xml = read(name + "." + lang + ".xml");
+      assert.ok(xml.includes("<language>" + lang + "</language>"));
+      assert.doesNotMatch(xml, vietnamese, name + "." + lang);
+    }
+  }
+  const viStudies = json("studies/index.json").items;
+  const enStudies = json("studies/index.en.json").items;
+  assert.deepEqual(
+    enStudies.map((e) => e.id),
+    viStudies.map((e) => e.id),
+  );
+  for (const [i, e] of enStudies.entries()) {
+    assert.equal(hash(read(e.url)), e.hash);
+    assert.equal(e.source, viStudies[i].source);
+    assert.deepEqual(
+      e.chapters.map((c) => c.time),
+      viStudies[i].chapters.map((c) => c.time),
+    );
+    assert.doesNotMatch(read(e.url), vietnamese, e.url);
+  }
+  const source = json("library.json").items,
+    english = json("library.en.json").items;
+  assert.deepEqual(
+    english.map((e) => e.id),
+    source.map((e) => e.id),
+  );
+  for (const [i, e] of english.entries()) {
+    assert.ok(e.brief.short && e.brief.tag && e.brief.lang === "en", e.id);
+    assert.equal(e.url, source[i].url);
+    assert.deepEqual(
+      e.markers?.map((c) => c.time),
+      source[i].markers?.map((c) => c.time),
+    );
+  }
+  for (const { id } of manifest.people) {
+    const path = "people/" + id + "/";
+    for (const name of ["profile.en.json", "activity.en.json", "context.en.md"])
+      assert.doesNotMatch(read(path + name), vietnamese, path + name);
+    const life = json(path + "profile.en.json").life;
+    assert.equal(life.locale, "en");
+    assert.deepEqual(
+      life.events.map((e) => e.url),
+      json(path + "profile.json").life.events.map((e) => e.url),
+    );
+  }
   assert.equal(json("changes.json").version, manifest.version);
   assert.match(
     read("llms.txt"),

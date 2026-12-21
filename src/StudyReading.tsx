@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, BookOpenText } from "lucide-react";
 import type { Activity } from "./News";
-import type { Lang } from "./ui";
+import { editorialLanguage, type Lang } from "./ui";
 
 // Guides support a small inline vocabulary. URLs are checked at build time.
 // React escapes the labels and plain text, including examples of HTML.
@@ -102,7 +102,7 @@ export function Contents({ item, lang }: { item: Activity; lang: Lang }) {
           key={i}
           onClick={() => jump(i)}
           aria-current={active === i ? "location" : undefined}
-          lang="vi"
+          lang={editorialLanguage(lang)}
         >
           <span>{String(i + 1).padStart(2, "0")}</span>
           {heading.replace(/^\?/, "")}

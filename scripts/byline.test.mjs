@@ -128,8 +128,14 @@ test("shared publishers require the exact reviewed path and credited author", ()
     ["elon-musk", "https://www.spacex.com/updates#xai-joins-spacex"],
     ["ryan-lopopolo", "https://openai.com/index/harness-engineering/"],
     ["warren-buffett", "https://www.berkshirehathaway.com/letters/2007ltr.pdf"],
-    ["jeff-bezos", "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders"],
-    ["atul-gawande", "https://www.newyorker.com/magazine/2007/12/10/the-checklist"],
+    [
+      "jeff-bezos",
+      "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+    ],
+    [
+      "atul-gawande",
+      "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+    ],
   ]) {
     assert.equal(byUrl.get(url)?.person, person, url);
     assert.ok(!matchesAuthor({ person, url: url + "-other" }), url);
@@ -157,7 +163,8 @@ test("the reviewed refresh is present exactly once per source", () => {
 
 test("blog cards have an introduction and a destination beyond the headline", () => {
   for (const p of posts.filter((p) => p.platform === "Blog")) {
-    assert.ok(p.intro?.vi && p.intro.vi !== p.title, p.url);
+    for (const lang of ["en", "vi"])
+      assert.ok(p.intro?.[lang] && p.intro[lang] !== p.title, p.url);
     assert.match(p.reader || p.url, /^(?:#(?:read|original)\/|https:\/\/)/);
   }
 });

@@ -1,0 +1,832 @@
+{
+  "musk-ted22": [
+    {
+      "time": 1922,
+      "title": "Revisiting past decisions"
+    },
+    {
+      "time": 2024,
+      "title": "Electric vehicles and manufacturing"
+    }
+  ],
+  "karpathy-software": [
+    {
+      "time": 879,
+      "title": "Building intuition for LLM responses"
+    },
+    {
+      "time": 1102,
+      "title": "How much autonomy should an app have?"
+    },
+    {
+      "time": 1420,
+      "title": "How people and AI work together"
+    }
+  ],
+  "mark-cheeky": [
+    {
+      "time": 1496,
+      "title": "Building frontier models"
+    },
+    {
+      "time": 2906,
+      "title": "Investment decisions"
+    },
+    {
+      "time": 4041,
+      "title": "Buying and selling through agents"
+    }
+  ],
+  "alexandr-cheeky": [
+    {
+      "time": 1496,
+      "title": "Building frontier models"
+    },
+    {
+      "time": 2906,
+      "title": "Investment decisions"
+    },
+    {
+      "time": 4041,
+      "title": "Buying and selling through agents"
+    }
+  ],
+  "wang-agents": [
+    {
+      "time": 624,
+      "title": "Measuring model progress"
+    },
+    {
+      "time": 1158,
+      "title": "The future of work"
+    },
+    {
+      "time": 1667,
+      "title": "Turning points at Scale"
+    }
+  ],
+  "tibo-indie": [
+    {
+      "time": 329,
+      "title": "Growing recurring revenue through influencers"
+    },
+    {
+      "time": 818,
+      "title": "Life after selling Tweet Hunter"
+    },
+    {
+      "time": 1135,
+      "title": "Would he sell the next project?"
+    }
+  ],
+  "tibo-kinner": [
+    {
+      "time": 69,
+      "title": "Tibo Louis-Lucas"
+    },
+    {
+      "time": 207,
+      "title": "Lessons from 11 products"
+    }
+  ],
+  "tibo-exit": [
+    {
+      "time": 688,
+      "title": "Bootstrapping"
+    },
+    {
+      "time": 832,
+      "title": "Urgent needs and nice-to-haves"
+    },
+    {
+      "time": 985,
+      "title": "Solving your own problem"
+    }
+  ],
+  "lex-fridman-267": [
+    {
+      "time": 2530,
+      "title": "The Social Dilemma"
+    },
+    {
+      "time": 3856,
+      "title": "Internal findings on Instagram"
+    },
+    {
+      "time": 4141,
+      "title": "Social media and mental health"
+    }
+  ],
+  "lex-fridman-383": [
+    {
+      "time": 4722,
+      "title": "Content moderation"
+    },
+    {
+      "time": 5603,
+      "title": "Meta's new social network"
+    },
+    {
+      "time": 6010,
+      "title": "Elon Musk"
+    }
+  ],
+  "lex-fridman-398": [
+    {
+      "time": 927,
+      "title": "The Quest 3 headset"
+    },
+    {
+      "time": 1816,
+      "title": "Perception of reality"
+    },
+    {
+      "time": 2094,
+      "title": "AI in virtual worlds"
+    }
+  ],
+  "lex-fridman-18": [
+    {
+      "time": 241,
+      "title": "Visualizing the car's surroundings"
+    },
+    {
+      "time": 431,
+      "title": "Algorithms and hardware"
+    },
+    {
+      "time": 623,
+      "title": "Rare scenarios"
+    },
+    {
+      "time": 738,
+      "title": "Navigating with Autopilot"
+    }
+  ],
+  "lex-fridman-49": [
+    {
+      "time": 579,
+      "title": "Neuralink and how the brain works"
+    },
+    {
+      "time": 713,
+      "title": "Scalability"
+    },
+    {
+      "time": 1071,
+      "title": "The next obstacles"
+    }
+  ],
+  "lex-fridman-252": [
+    {
+      "time": 2479,
+      "title": "Governing Mars"
+    },
+    {
+      "time": 2902,
+      "title": "Smart contracts"
+    },
+    {
+      "time": 2992,
+      "title": "Dogecoin"
+    }
+  ],
+  "lex-fridman-400": [
+    {
+      "time": 2037,
+      "title": "Grok at xAI"
+    },
+    {
+      "time": 2695,
+      "title": "Life beyond Earth"
+    },
+    {
+      "time": 3175,
+      "title": "Belief"
+    }
+  ],
+  "musk-baron-2026": [
+    {
+      "time": 104,
+      "title": "Musk begins speaking"
+    },
+    {
+      "time": 294,
+      "title": "Planned factory size"
+    },
+    {
+      "time": 402,
+      "title": "Wait times in chip production"
+    }
+  ],
+  "hotz-lex-1": [
+    {
+      "time": 1605,
+      "title": "Self-driving cars at comma.ai"
+    },
+    {
+      "time": 4650,
+      "title": "Plans for an insurance business"
+    },
+    {
+      "time": 4770,
+      "title": "Hotz on LiDAR"
+    }
+  ],
+  "hotz-lex-2": [
+    {
+      "time": 1647,
+      "title": "Memory leaks in simulations"
+    },
+    {
+      "time": 1798,
+      "title": "Unified theories"
+    },
+    {
+      "time": 1903,
+      "title": "Ethereum's origins"
+    }
+  ],
+  "hotz-lex-3": [
+    {
+      "time": 1958,
+      "title": "AI companions"
+    },
+    {
+      "time": 2403,
+      "title": "Tiny Corp"
+    },
+    {
+      "time": 3204,
+      "title": "NVIDIA and AMD"
+    }
+  ],
+  "hotz-tour": [
+    {
+      "time": 695,
+      "title": "Executors in tinygrad"
+    },
+    {
+      "time": 710,
+      "title": "Lazy evaluation"
+    },
+    {
+      "time": 780,
+      "title": "Tensors in tinygrad"
+    }
+  ],
+  "hotz-teeny": [
+    {
+      "time": 1380,
+      "title": "Introduction to graphs"
+    },
+    {
+      "time": 1413,
+      "title": "One of Hotz's favorite tinygrad files"
+    },
+    {
+      "time": 1485,
+      "title": "Files that are hard to read"
+    }
+  ],
+  "hotz-update": [
+    {
+      "time": 60,
+      "title": "Apple M3 Max"
+    },
+    {
+      "time": 140,
+      "title": "Internships at Tiny Corp"
+    },
+    {
+      "time": 1210,
+      "title": "Designing the tinybox"
+    }
+  ],
+  "karpathy-no-priors": [
+    {
+      "time": 626,
+      "title": "Why build humanoid robots?"
+    },
+    {
+      "time": 802,
+      "title": "Challenges in robotics"
+    },
+    {
+      "time": 972,
+      "title": "AI bottlenecks"
+    }
+  ],
+  "tibo-peter-yang-pricing": [
+    {
+      "time": 788,
+      "title": "Charging from day one"
+    },
+    {
+      "time": 1250,
+      "title": "Customer acquisition channels"
+    },
+    {
+      "time": 1618,
+      "title": "Running five businesses"
+    }
+  ],
+  "tibo-le-trilliard": [
+    {
+      "time": 1060,
+      "title": "Selling to Lemlist and the risks of an earnout"
+    },
+    {
+      "time": 1583,
+      "title": "Coordinating development and distribution"
+    },
+    {
+      "time": 1885,
+      "title": "AI costs as a share of revenue"
+    }
+  ],
+  "gates-circuit-microsoft": [
+    {
+      "time": 612,
+      "title": "The browser wars"
+    },
+    {
+      "time": 622,
+      "title": "The antitrust case"
+    },
+    {
+      "time": 809,
+      "title": "The Steve Ballmer era"
+    }
+  ],
+  "deitke-knowvia-profile": [
+    {
+      "time": 142,
+      "title": "From Photoshop to AI"
+    },
+    {
+      "time": 222,
+      "title": "Virtual homes in ProcTHOR"
+    },
+    {
+      "time": 372,
+      "title": "The Objaverse collection of 3D objects"
+    }
+  ],
+  "tan-palmer-factory": [
+    {
+      "time": 174,
+      "title": "How is engineering work changing?"
+    },
+    {
+      "time": 642,
+      "title": "Learning quickly and developing engineering judgment"
+    },
+    {
+      "time": 1133,
+      "title": "Choosing workflows to automate"
+    },
+    {
+      "time": 1944,
+      "title": "Fuzzing and property-based UI testing"
+    },
+    {
+      "time": 2365,
+      "title": "The token cost of skills"
+    },
+    {
+      "time": 2859,
+      "title": "Observing Grok Bot in action"
+    },
+    {
+      "time": 5096,
+      "title": "Cloud agents"
+    },
+    {
+      "time": 5271,
+      "title": "How programming languages constrain agents"
+    }
+  ],
+  "gates-microsoft-smith": [
+    {
+      "time": 658,
+      "title": "Where to make an impact next"
+    },
+    {
+      "time": 871,
+      "title": "Work at the foundation"
+    },
+    {
+      "time": 1133,
+      "title": "Reflections on leadership"
+    }
+  ],
+  "deitke-ben-le": [
+    {
+      "time": 190,
+      "title": "Perspectives on AI research"
+    },
+    {
+      "time": 224,
+      "title": "Opportunities for doctoral study"
+    },
+    {
+      "time": 270,
+      "title": "Black-and-white images and monarch butterflies"
+    }
+  ],
+  "tibo-authority": [
+    {
+      "time": 901,
+      "title": "Excelling at one thing"
+    },
+    {
+      "time": 1180,
+      "title": "Gabe pitches an idea"
+    },
+    {
+      "time": 1491,
+      "title": "A $15,000 investment"
+    }
+  ],
+  "zhao-boswell": [
+    {
+      "time": 802,
+      "title": "Software as a house"
+    },
+    {
+      "time": 820,
+      "title": "Markdown in Obsidian and HTML"
+    },
+    {
+      "time": 956,
+      "title": "What's new in Quartz 4"
+    }
+  ],
+  "fu-devtools": [
+    {
+      "time": 645,
+      "title": "Maintaining many projects"
+    },
+    {
+      "time": 1056,
+      "title": "From WindiCSS to UnoCSS"
+    },
+    {
+      "time": 1667,
+      "title": "Vitest"
+    }
+  ],
+  "hotz-matmul": [
+    {
+      "time": 130,
+      "title": "The kernel search space"
+    },
+    {
+      "time": 222,
+      "title": "A small matrix multiplication example"
+    },
+    {
+      "time": 312,
+      "title": "Grouping work into blocks"
+    }
+  ],
+  "karpathy-np-loops": [
+    {
+      "time": 175,
+      "title": "Current limitations"
+    },
+    {
+      "time": 375,
+      "title": "Skills for working with coding agents"
+    },
+    {
+      "time": 676,
+      "title": "Programming in natural language"
+    },
+    {
+      "time": 951,
+      "title": "Why build AutoResearch?"
+    },
+    {
+      "time": 1365,
+      "title": "Skills in the age of AI"
+    },
+    {
+      "time": 1705,
+      "title": "Specialized models"
+    }
+  ],
+  "boris-origin": [
+    {
+      "time": 22,
+      "title": "How Claude Code began"
+    },
+    {
+      "time": 94,
+      "title": "First use"
+    },
+    {
+      "time": 178,
+      "title": "Community feedback"
+    },
+    {
+      "time": 289,
+      "title": "Who uses Claude Code?"
+    },
+    {
+      "time": 380,
+      "title": "The coding experience"
+    },
+    {
+      "time": 560,
+      "title": "Changes in Claude 4"
+    }
+  ],
+  "boris-sequoia": [
+    {
+      "time": 159,
+      "title": "The early days of Claude Code"
+    },
+    {
+      "time": 215,
+      "title": "From autocomplete to agents"
+    },
+    {
+      "time": 307,
+      "title": "Is coding solved?"
+    },
+    {
+      "time": 410,
+      "title": "Cherny's personal workflow"
+    }
+  ],
+  "boris-career": [
+    {
+      "time": 59,
+      "title": "Joining Facebook"
+    },
+    {
+      "time": 583,
+      "title": "Side projects"
+    },
+    {
+      "time": 1025,
+      "title": "Job levels and skills"
+    },
+    {
+      "time": 1135,
+      "title": "Becoming a Staff Engineer"
+    },
+    {
+      "time": 1519,
+      "title": "Working closely with leadership"
+    },
+    {
+      "time": 1776,
+      "title": "Dividing work among hundreds of engineers"
+    },
+    {
+      "time": 2131,
+      "title": "Moving up to Senior Staff"
+    }
+  ],
+  "gates-ezra": [
+    {
+      "time": 119,
+      "title": "Gates's earlier views"
+    },
+    {
+      "time": 270,
+      "title": "AI capabilities beyond human performance"
+    },
+    {
+      "time": 628,
+      "title": "The AI race and safety"
+    },
+    {
+      "time": 1623,
+      "title": "Changes in employment"
+    },
+    {
+      "time": 2148,
+      "title": "Taxing AI labor"
+    }
+  ],
+  "zuck-yc-future": [
+    {
+      "time": 12,
+      "title": "Facebook's early days"
+    },
+    {
+      "time": 196,
+      "title": "What set it apart from earlier projects"
+    },
+    {
+      "time": 577,
+      "title": "Deciding what to build"
+    },
+    {
+      "time": 714,
+      "title": "News Feed and major decisions"
+    },
+    {
+      "time": 875,
+      "title": "Building a growth team"
+    },
+    {
+      "time": 1044,
+      "title": "Spotting potential when hiring"
+    }
+  ],
+  "wang-bartlett": [
+    {
+      "time": 55,
+      "title": "Comparing data to oil"
+    },
+    {
+      "time": 156,
+      "title": "How data shapes model behavior"
+    },
+    {
+      "time": 461,
+      "title": "The challenges of outsourcing"
+    },
+    {
+      "time": 628,
+      "title": "Reinforcement learning and generative AI"
+    },
+    {
+      "time": 1704,
+      "title": "What concerns Wang"
+    }
+  ],
+  "tim-leading": [
+    {
+      "time": 384,
+      "title": "Studying physics at Oxford"
+    },
+    {
+      "time": 409,
+      "title": "The early internet"
+    },
+    {
+      "time": 535,
+      "title": "Two sides of the web"
+    },
+    {
+      "time": 764,
+      "title": "Economic incentives and the internet"
+    }
+  ],
+  "hotz-drive": [
+    {
+      "time": 30,
+      "title": "On-road demonstration"
+    },
+    {
+      "time": 494,
+      "title": "Visiting the comma.ai office"
+    }
+  ],
+  "hotz-value": [
+    {
+      "time": 93,
+      "title": "Competing economically with machines"
+    },
+    {
+      "time": 304,
+      "title": "Comparative advantage"
+    },
+    {
+      "time": 502,
+      "title": "Human-machine collaboration"
+    },
+    {
+      "time": 872,
+      "title": "Intellectual property"
+    },
+    {
+      "time": 1056,
+      "title": "AI capabilities and purpose"
+    }
+  ],
+  "godin-reinvention": [
+    {
+      "time": 208,
+      "title": "Who are you designing for?"
+    },
+    {
+      "time": 256,
+      "title": "The smallest viable audience"
+    },
+    {
+      "time": 317,
+      "title": "The role of storytelling"
+    },
+    {
+      "time": 871,
+      "title": "Positioning and segmentation"
+    }
+  ],
+  "godin-505": [
+    {
+      "time": 103,
+      "title": "Views and influence"
+    },
+    {
+      "time": 248,
+      "title": "Advertising and marketing"
+    },
+    {
+      "time": 644,
+      "title": "Talking to customers"
+    },
+    {
+      "time": 737,
+      "title": "When proxy metrics mislead"
+    }
+  ],
+  "dunford-lenny-positioning": [
+    {
+      "time": 737,
+      "title": "Defining positioning"
+    },
+    {
+      "time": 931,
+      "title": "Internal disagreement or a positioning problem?"
+    },
+    {
+      "time": 1062,
+      "title": "Signs of weak positioning"
+    },
+    {
+      "time": 1352,
+      "title": "Five steps to positioning"
+    },
+    {
+      "time": 1765,
+      "title": "The Help Scout example"
+    },
+    {
+      "time": 2154,
+      "title": "Why differences matter"
+    }
+  ],
+  "dunford-lenny-sales": [
+    {
+      "time": 226,
+      "title": "Changing the story at Help Scout"
+    },
+    {
+      "time": 742,
+      "title": "Context and differentiated value"
+    },
+    {
+      "time": 956,
+      "title": "Handling objections"
+    },
+    {
+      "time": 1153,
+      "title": "The buyer's perspective"
+    },
+    {
+      "time": 1768,
+      "title": "Buying software for Airbnb"
+    },
+    {
+      "time": 1864,
+      "title": "Supporting an internal champion at a client company"
+    }
+  ],
+  "graham-vivian": [
+    {
+      "time": 0,
+      "title": "21 years of Y Combinator"
+    },
+    {
+      "time": 67,
+      "title": "The ambitions of new companies"
+    },
+    {
+      "time": 249,
+      "title": "Ambitious ideas"
+    },
+    {
+      "time": 313,
+      "title": "What motivates founders"
+    },
+    {
+      "time": 568,
+      "title": "Founders' powers of persuasion"
+    },
+    {
+      "time": 774,
+      "title": "What surprised Graham about AI"
+    },
+    {
+      "time": 1078,
+      "title": "How did YC begin?"
+    }
+  ]
+}

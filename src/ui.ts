@@ -17,6 +17,16 @@ export function contentLanguage(lang: Lang) {
     ? "en"
     : lang;
 }
+// Long-form editions are separate from localized summaries and technique packs.
+export const editorialLanguage = (lang: Lang) => (lang === "vi" ? "vi" : "en");
+export const editorialBadge = (lang: Lang) =>
+  editorialLanguage(lang) === lang ? "" : " · EN";
+export const studyFile = (id: string, lang: Lang) =>
+  "studies/" + id + (lang === "vi" ? ".md" : ".en.md");
+export function rssFeed(name: string, lang: Lang) {
+  const code = contentLanguage(lang);
+  return name + (code === "vi" ? "" : "." + code) + ".xml";
+}
 export function localePath(lang: Lang) {
   return lang === "en" ? "" : lang + "/";
 }

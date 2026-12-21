@@ -13,7 +13,13 @@ import {
   BookOpen,
 } from "lucide-react";
 import type { Lang, Person, Lesson, Link } from "./ui";
-import { strings, clock, localePath } from "./ui";
+import {
+  strings,
+  clock,
+  localePath,
+  editorialLanguage,
+  editorialBadge,
+} from "./ui";
 import { words, Story, CopyAgent, type Activity } from "./News";
 import { videoFrom, Player } from "./Depth";
 import { SourceReader } from "./SourceReader";
@@ -24,8 +30,16 @@ import appearances from "../data/appearances.json";
 import { Calendar } from "./EventCalendar";
 import library from "../data/library.json";
 import { Thumbnail } from "./Sprite";
-export const archive = library;
-const videoMarkers = (id: string) => markers[id as keyof typeof markers] ?? [];
+import englishBriefs from "../data/english/briefs.json";
+import englishMarkers from "../data/english/markers.json";
+import { englishEntry } from "./edition.mjs";
+const englishArchive: typeof library = library.map((item) =>
+  englishEntry(item, englishBriefs),
+);
+export const archiveFor = (lang: Lang) =>
+  lang === "vi" ? library : englishArchive;
+const videoMarkers = (id: string, lang: string) =>
+  (lang === "vi" ? markers : englishMarkers)[id as keyof typeof markers] ?? [];
 const passagesFor = (id: string) => notes[id as keyof typeof notes] ?? [];
 type Passage = ReturnType<typeof passagesFor>[number];
 type Match = (query: string, fields: string[]) => boolean;
@@ -243,7 +257,7 @@ export const archiveTerms = (a: (typeof library)[number]) => [
   a.brief.tag,
   a.brief.short,
   a.brief.detail,
-  ...videoMarkers(a.id).map((m) => m.title),
+  ...videoMarkers(a.id, a.brief.lang).map((m) => m.title),
   ...passagesFor(a.id).flatMap(passageTerms),
 ];
 
@@ -415,7 +429,7 @@ export function ArchiveReader({
   const video = videoFrom(entry.url);
   const info = entry.recording,
     labelsVideo = videoLabels[lang];
-  const chapters = videoMarkers(entry.id);
+  const chapters = videoMarkers(entry.id, lang);
   const passages = passagesFor(entry.id).map((p) => localizedPassage(p, lang));
   const seek =
     offset &&
@@ -456,7 +470,15 @@ export function ArchiveReader({
       sourceAt(seek),
       ...(seek === undefined
         ? []
-        : [clock(seek) + (chapter ? " · " + chapter.title + " · VI" : "")]),
+        : [
+            clock(seek) +
+              (chapter
+                ? " · " +
+                  chapter.title +
+                  " · " +
+                  editorialLanguage(lang).toUpperCase()
+                : ""),
+          ]),
       ...(selected
         ? [
             ...(seek === undefined
@@ -474,14 +496,14 @@ export function ArchiveReader({
         : [
             vi
               ? "Tóm tắt Experz · VI · Chỉ dùng để tra cứu. Kiểm tra nguồn gốc trước khi trích dẫn hay quy lời cho nhân vật."
-              : "Experz brief · VI · For discovery only. Check the original before quoting or attributing claims.",
+              : "Experz brief · EN · For discovery only. Check the original before quoting or attributing claims.",
             vi ? briefs.vi[basis] : "Based on the source " + entry.brief.basis,
             entry.brief.short,
             entry.brief.detail,
           ]),
     ],
   };
-  const next = library
+  const next = archiveFor(lang)
     .filter((a) => a.person === p.id && a.kind === "video" && a.id !== entry.id)
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
     .slice(0, 4);
@@ -551,13 +573,16 @@ export function ArchiveReader({
           ) : (
             <div className="briefBox">
               <div className="briefMeta">
-                <span className="briefTag" lang="vi">
+                <span className="briefTag" lang={editorialLanguage(lang)}>
                   {entry.brief.tag}
                 </span>
-                {briefs[lang][basis]} · VI
+                {briefs[lang][basis]}
+                {editorialBadge(lang)}
               </div>
-              <p lang="vi">{entry.brief.short}</p>
-              <p lang="vi">{entry.brief.detail}</p>
+              <p lang={editorialLanguage(lang)}>{entry.brief.short}</p>
+              {entry.brief.detail && (
+                <p lang={editorialLanguage(lang)}>{entry.brief.detail}</p>
+              )}
             </div>
           )}
           {video ? (
@@ -658,7 +683,10 @@ export function ArchiveReader({
                 className="channelChapters"
                 aria-label={chapterLabel[lang]}
               >
-                <h2>{chapterLabel[lang]} · VI</h2>
+                <h2>
+                  {chapterLabel[lang]}
+                  {editorialBadge(lang)}
+                </h2>
                 {chapters.map((ch) => (
                   <a
                     key={ch.time}
@@ -666,7 +694,7 @@ export function ArchiveReader({
                     aria-current={ch.time === seek ? "true" : undefined}
                   >
                     <time>{clock(ch.time)}</time>
-                    <span lang="vi">{ch.title}</span>
+                    <span lang={editorialLanguage(lang)}>{ch.title}</span>
                   </a>
                 ))}
               </div>
@@ -761,17 +789,20 @@ function ArchiveRow({
       )}
       <span>
         <small className="briefMeta">
-          <span className="briefTag" lang={hit?.lang === "en" ? lang : "vi"}>
+          <span
+            className="briefTag"
+            lang={hit?.lang === "en" ? lang : editorialLanguage(lang)}
+          >
             {hit?.lang === "en" ? labels[lang][3] : a.brief.tag}
           </span>
           {author && author + " · "}
           {kindLabel} · {a.recording?.channel && a.recording.channel + " · "}
           {a.date || new URL(a.url).hostname}
           {!hit && a.brief.basis === "title" && " · " + briefs[lang][2]}
-          {lang !== "vi" ? " · " + (hit?.lang || "vi").toUpperCase() : ""}
+          {editorialBadge(lang)}
         </small>
         <strong lang="en">{a.title}</strong>
-        <span className="briefLine" lang={hit?.lang || "vi"}>
+        <span className="briefLine" lang={hit?.lang || editorialLanguage(lang)}>
           {hit ? clock(hit.time) + " · " + hit.title : a.brief.short}
         </span>
       </span>
@@ -855,7 +886,7 @@ export function Library({
   const w = words(lang),
     t = strings(lang),
     l = labels[lang];
-  const collection = library.filter((a) => a.person === p.id);
+  const collection = archiveFor(lang).filter((a) => a.person === p.id);
   const types: Record<string, string> = {
     all: l[0],
     video: w.video,
@@ -983,14 +1014,14 @@ export function Library({
     const passages = passagesFor(a.id);
     if (!match(query, [...archiveTerms(a), a.url])) continue;
     const kind = formatOf(a);
-    const chapters = videoMarkers(a.id);
+    const chapters = videoMarkers(a.id, lang);
     const timedCount = new Set([...chapters, ...passages].map((c) => c.time))
       .size;
     const hits = passageHits(a.id, query, match, lang);
     if (query.trim()) {
       for (const ch of chapters) {
         if (match(query, [ch.title]) && !hits.some((h) => h.time === ch.time))
-          hits.push({ ...ch, lang: "vi" });
+          hits.push({ ...ch, lang: editorialLanguage(lang) });
       }
       hits.sort((a, b) => a.time - b.time);
     }
@@ -1194,7 +1225,7 @@ export function Events({
   const [videoOnly, filter] = useListField("videos", false),
     [year, setYear] = useListField("year", "");
   const l = eventLabels[lang];
-  const events = [...feed, ...library.filter((a) => a.person === p.id)]
+  const events = [...feed, ...archiveFor(lang).filter((a) => a.person === p.id)]
     .flatMap((item) => {
       const event = (appearances as Record<string, Appearance>)[item.id];
       if (!event) return [];

@@ -28,6 +28,9 @@ import {
 import {
   clock,
   contentLanguage,
+  editorialLanguage,
+  studyFile,
+  rssFeed,
   strings,
   accent,
   type Person,
@@ -435,9 +438,11 @@ export function CopyAgent({
           " · v" +
           activity.version,
         activity.note,
-        "[Experz · VI] " +
-          activity.study.guide
-            ?.map(
+        "[Experz · " +
+          editorialLanguage(lang).toUpperCase() +
+          "] " +
+          (activity.study.guide || [])
+            .map(
               ([title, body]) =>
                 title.replace(/^\?/, "") +
                 "\n" +
@@ -445,7 +450,7 @@ export function CopyAgent({
             )
             .join("\n\n"),
         activity.url + " · " + activity.locator,
-        link("studies/" + activity.id + ".md"),
+        link(studyFile(activity.id, lang)),
         ...(activity.resources || []).map((r) => r.url),
       );
     if (activity && chapter)
@@ -470,7 +475,11 @@ export function CopyAgent({
     else if (!activity && !original)
       lines.push(
         person.bio,
-        link("people/" + person.id + "/profile.json"),
+        link(
+          "people/" +
+            person.id +
+            (lang === "vi" ? "/profile.json" : "/profile.en.json"),
+        ),
         ...lessons.map(
           (c) =>
             "- " +
@@ -496,8 +505,16 @@ export function CopyAgent({
             ? "techniques/" + activity.lesson + "." + packLang + ".md"
             : pack,
         ),
-        link("people/" + person.id + "/activity.json"),
-        link("people/" + person.id + "/profile.json"),
+        link(
+          "people/" +
+            person.id +
+            (lang === "vi" ? "/activity.json" : "/activity.en.json"),
+        ),
+        link(
+          "people/" +
+            person.id +
+            (lang === "vi" ? "/profile.json" : "/profile.en.json"),
+        ),
         link("llms.txt"),
       );
     const text = lines.join("\n");
@@ -679,7 +696,7 @@ export function Story({
           </div>
         )}
         {!!hits.length && (
-          <div className="chapterResults" lang="vi">
+          <div className="chapterResults" lang={editorialLanguage(lang)}>
             {hits.map((c) => (
               <a key={c.time} href={"#read/" + item.id + "/" + c.time}>
                 <b>{clock(c.time)}</b>
@@ -870,7 +887,7 @@ export function News({
     <section className={feed ? "feedScreen" : "rankingScreen"}>
       <div className="sectionTitle">
         <h1>{t.news}</h1>
-        <a href={base + (feed ? "bulletin.xml" : "activity.xml")}>
+        <a href={base + rssFeed(feed ? "bulletin" : "activity", lang)}>
           RSS <ArrowUpRight size={16} />
         </a>
       </div>
