@@ -142,6 +142,14 @@ try {
     }
     assert.ok((await page.locator(".persona").count()) >= 5);
     await page.setViewportSize({ width: 320, height: 780 });
+    assert.ok(
+      await page.evaluate(
+        () =>
+          document.querySelector(".skyActor").getBoundingClientRect().bottom <=
+          document.querySelector(".hero .search").getBoundingClientRect().top,
+      ),
+      code + " sky actor overlaps search",
+    );
     await page.locator(".skyActor").click();
     const tip = page.locator(".skyFact a");
     await tip.waitFor();
@@ -908,9 +916,38 @@ try {
     await page.waitForURL(base + lang + "/#compare");
     assert.equal(await el(".language select").inputValue(), lang);
   }
+
+  await page.goto(base + "vi/");
+  await el(".agentUpdates button").click();
+  assert.match(await clipboard(), /agent-updates\.json/);
+  await page.locator(".agentUpdates button").nth(1).click();
+  assert.match(await clipboard(), /AGENTS\.md/);
+  assert.match(await clipboard(), /Vietnamese|tiếng Việt/);
+  const updates = await (
+    await page.request.get(base + "agent-updates.json")
+  ).json();
+  assert.equal(
+    new Set(updates.items.map((x) => x.source)).size,
+    updates.items.length,
+  );
+  for (const item of updates.items) {
+    assert.ok(
+      item.author &&
+        (item.title || item.preview) &&
+        item.version &&
+        item.source.startsWith("https://"),
+    );
+    const age = Date.parse(updates.as_of_utc) - Date.parse(item.date);
+    assert.ok(age >= 0 && age < 30 * 86400000);
+  }
+  assert.equal(
+    (await page.request.get(base + "agent/experz-handoff.zip")).status(),
+    404,
+  );
+  assert.ok((await page.request.get(base + "AGENTS.md")).ok());
   assert.deepEqual(errors, []);
   console.log(
-    "Passed 60 responsive combinations, language, search, saved, lessons, compare, agent links and modal.",
+    "Passed 60 responsive combinations, language, search, saved, lessons, compare, agent links, update prompts and modal.",
   );
 } finally {
   await browser.close();

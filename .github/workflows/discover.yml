@@ -59,6 +59,12 @@ jobs:
       - name: Check published source health
         if: always()
         run: python tools/health.py
+      - name: Check Learn sources and transcript availability
+        if: always()
+        timeout-minutes: 6
+        run: |
+          node scripts/study-targets.mjs
+          python tools/study_health.py >> "$GITHUB_STEP_SUMMARY"
       - name: Summarize source freshness for review
         if: always()
         run: node scripts/freshness.mjs >> "$GITHUB_STEP_SUMMARY"
@@ -77,6 +83,7 @@ jobs:
             .experz/channel-review.json
             .experz/video-metadata.json
             .experz/health.json
+            .experz/study-health.json
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 30

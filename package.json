@@ -5,7 +5,9 @@
   "scripts": {
     "test": "tsc --noEmit && node --test scripts/*.test.mjs worker/*.test.mjs",
     "dev": "astro dev",
-    "build": "astro build && node scripts/export.mjs",
+    "build": "astro build && node scripts/export.mjs && python tools/study_audit.py",
+    "qa:studies": "python tools/study_audit.py",
+    "daily": "python tools/daily.py",
     "preview": "astro preview"
   },
   "keywords": [],

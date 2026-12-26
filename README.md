@@ -4,6 +4,8 @@
 
 # Experz
 
+[Quick and daily reading prompts](https://dankezo.github.io/experz/AGENTS.md) · [Editorial workflow](DOT.md)
+
 **Search by problem. See how an expert approached it. Check the source.**
 
 Experz is an independent wiki of expert talks, articles and methods across technology, finance, business and health. People can jump to a moment in a talk. Agents can fetch the same evidence in a small, versioned file.

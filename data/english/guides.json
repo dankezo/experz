@@ -258,6 +258,20 @@
     "challenge": [
       "Twelve support messages mention failed imports. Ten are replies about one upload. How many independent failures can you claim?",
       "The messages identify at most three distinct incidents if the remaining two are independent. Group them by upload or case ID and inspect the first failing step before assigning priority."
+    ],
+    "sections": [
+      [
+        "Three messages, one broken export",
+        "At 9 a.m. a support rep forwards a screenshot of an export stuck at 90%. At noon the customer posts it publicly. By evening a salesperson has shared the public post with engineering. A bot ranking bugs by mentions would give this one customer three votes.\n\nIn [her account of recurring Grok Bot tasks](@source), Lauren Tan describes looking for bug reports, complaints and feature ideas across channels. She also describes the workflow [on LinkedIn](https://www.linkedin.com/posts/laurenelizabethtan_cloud-agents-and-cursor-harness-improvements-activity-7495972438262853632-bLQ5). The export example is an Experz exercise about what happens after the bot brings back the links."
+      ],
+      [
+        "Which observation deserves a new row?",
+        "Keep the three references in the support system with their original access controls. Link two as forwards of the first incident. Now suppose a different ticket says that exports larger than 20 MB never download. It has its own job ID and no screenshot. The symptom is similar enough to investigate together. The evidence still supports two reports, with a shared cause yet to be established.\n\nGive the engineer a comparison they can run. Export the same kind of data just below and just above the suspected size. For each job record whether the server completed the file and whether the client finished downloading it. A completed file with an interrupted download sends the investigation to a different team from a job that never finished."
+      ],
+      [
+        "Test the handoff on the next shift",
+        "Ask a teammate to name their first diagnostic step using only the digest. If they have to reread the channel history, add the missing observation. If they can reproduce the symptom, link the result to the original reports. Replaying [nearly identical examples](#read/tan-mts-demo) helps check that the next digest still distinguishes a repost from a fresh incident. Quiet customers remain absent from this sample. Compare it with aggregate job failures before setting priorities."
+      ]
     ]
   },
   "tan-mts-demo": {
@@ -642,6 +656,20 @@
     "challenge": [
       "A component sorts an array received through props in place. A compiler diagnostic disappears after switching to a copied array. What else would you verify?",
       "Mount a sibling that displays the original order and sort the first component repeatedly. Verify the sibling stays unchanged, then profile the interaction separately to see whether the change helped rendering time."
+    ],
+    "sections": [
+      [
+        "Why does Sort only work after touching a filter?",
+        "Start with a list that shows Pear before Apple. Press Sort. Nothing changes. Touch a filter and the names suddenly appear in alphabetical order. In this Experz example, the filter is a useful clue. A later render can see a change that the first update failed to display.\n\nInspect `setItems(items.sort())`. Calling `sort()` rearranges the existing array and returns that same array. React can skip an update when the state value has the same identity. Another interaction can then trigger a render that reads the mutated contents. The [immutability rule](https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability) includes this failure mode."
+      ],
+      [
+        "Use the compiler diagnostics on a single file",
+        "In the [React Compiler 1.0 announcement](@source), Lauren Tan and her coauthors describe compiler diagnostics available through the React hooks ESLint plugin. This gives a team considering adoption a small experiment it can run before changing the application build.\n\nCheck the installed plugin version and the effective ESLint configuration for this component. Run lint on the file with the mutation still present. If the warning is missing, check whether the file was ignored and whether the effective configuration includes the rule. The known bad version is your control."
+      ],
+      [
+        "Keep two observations after the fix",
+        "Change the update to `setItems([...items].sort())`. Sorting now mutates a new array. Test the first click before touching the filter. Check both that Apple appears first and that the original array still starts with Pear. The first observation tests the experience. The second catches accidental mutation even if another render hides the bug.\n\nCopying the array still shares the objects it contains. A change to an individual fruit’s name needs its own test. For a larger rollout, consider [how to stop new violations while handling an old backlog](#read/tan-aie-constraints)."
+      ]
     ]
   },
   "hotz-scheduling": {
@@ -741,6 +769,24 @@
     "challenge": [
       "Provider B costs half as much per request but averages three attempts per accepted answer. Provider A succeeds on the first attempt. Which has the lower request bill?",
       "If A costs one unit, B costs 1.5 units per accepted answer. Replay the same cases with the same acceptance criteria and include failed attempts when checking the invoice."
+    ],
+    "sections": [
+      [
+        "How many orders will need a human on Monday?",
+        "A model provider announces a retirement date. The engineering team tries a replacement and reports nearly identical accuracy at reading order numbers. Operations asks how many orders the new system can actually import without manual repair.\n\nIn [his argument for open models](@source), Mark Zuckerberg highlights developers’ interest in controlling their deployments. Meta also has a stake in adoption of its ecosystem. Put the portability claim to a test on a single workflow before making a broader commitment. The following figures are an Experz illustration."
+      ],
+      [
+        "Run the identical 50 messages through both systems",
+        "Use emails with known answers. The consuming program expects a string under the key `order_id`. Score the extracted value and the output format separately, keeping both results on each row."
+      ],
+      [
+        "Two scores for the same input",
+        "Check / Existing system / Replacement\nCorrect ID / 49 of 50 / 48 of 50\nAccepted structure / 50 of 50 / 40 of 50\nMigration effort / Baseline / Two days so far"
+      ],
+      [
+        "How much overlap is hidden by the totals?",
+        "The existing system produces 49 usable results. On the replacement, ten records have invalid structure and two have the wrong ID. If both wrong IDs fall inside the ten malformed records, 40 orders remain usable. If neither does, only 38 remain. Operations should plan for 10 to 12 manual repairs until the team joins the two checks by message ID.\n\nFix the adapter, include that work in the migration estimate and run the same messages again. [Reopen the imported orders](#read/zhao-self-test) to confirm that the saved IDs match the answer key. Repeat on unseen examples to catch a converter tuned to the first 50 messages. Review the terms of the exact model version separately before deciding to move."
+      ]
     ]
   },
   "musk-starfactory-tour": {
