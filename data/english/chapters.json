@@ -1420,5 +1420,22 @@
       "Get a prototype into a tester's hands",
       "Niklas describes an internal catalog of experimental apps. Time the journey from idea to a colleague opening and using the prototype independently."
     ]
+  ],
+  "simons-data": [
+    [
+      817,
+      "Before looking for patterns",
+      "Simons describes storing and preparing observations. Keep the arrival time of each value if you want to replay a past decision."
+    ],
+    [
+      832,
+      "Anderson’s objection",
+      "The interviewer asks whether an isolated pattern could arise by chance. Record the failed attempts alongside the pattern that caught your attention."
+    ],
+    [
+      857,
+      "Patterns fade",
+      "Simons cautions that an anomaly can disappear. Schedule a comparison with fresh data before relying on a historical pattern."
+    ]
   ]
 }

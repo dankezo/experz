@@ -36,9 +36,15 @@ class Directory(HTMLParser):
         self.target = self.title = self.heading = ""
         self.links = []
         self.h = False
+        self.paper_index = None
+        self.paper_title = None
 
     def handle_starttag(self, tag, attrs):
         props = dict(attrs)
+        if tag == "dt":
+            self.paper_index = None
+        if tag == "div" and "list-title" in (props.get("class") or "").split():
+            self.paper_title = ""
         if tag == "a":
             self.target, self.title = props.get("href") or "", ""
         if tag in ("h2", "h3", "h4"):
@@ -47,15 +53,25 @@ class Directory(HTMLParser):
             self.links.append((props["src"], self.heading, True))
 
     def handle_data(self, data):
+        if self.paper_title is not None:
+            self.paper_title += data
         if self.target:
             self.title += data
         if self.h:
             self.heading += data
 
     def handle_endtag(self, tag):
+        if tag == "div" and self.paper_title is not None:
+            if self.paper_index is not None:
+                href, title, embed = self.links[self.paper_index]
+                label = self.paper_title.strip().removeprefix("Title:").strip()
+                self.links[self.paper_index] = (href, label or title, embed)
+            self.paper_index = self.paper_title = None
         if tag in ("h2", "h3", "h4"):
             self.h = False
         if tag == "a" and self.target:
+            if self.target.startswith("/abs/"):
+                self.paper_index = len(self.links)
             self.links.append((self.target, self.title, False))
             self.target = ""
 
@@ -91,7 +107,7 @@ def links(data, source, cfg):
             cfg["pattern"], urlsplit(url).path
         ):
             kind = cfg["kind"]
-        elif cfg["kind"] == "research" and host in {
+        elif cfg["kind"] == "research" and urlsplit(source).hostname != "arxiv.org" and host in {
             "arxiv.org",
             "github.com",
             "gist.github.com",
@@ -118,6 +134,36 @@ def github_page(get, user, before):
         time.sleep(max(0, 6.3 - (time.monotonic() - _last_request)))
         _last_request = time.monotonic()
         return json.loads(get("https://api.github.com/search/issues?" + q))
+
+
+def directory_pages(cfg, get, rows):
+    """Refresh the front page and resume one bounded window of linked pages."""
+    home = cfg["url"]
+    template = cfg["next_template"]
+    if not template.startswith("/") or template.startswith("//"):
+        raise ValueError("Pagination requires a local path")
+    number = cfg.get("resume") or cfg["first_next"]
+    page = home
+    for i in range(6):
+        if i:
+            time.sleep(0.5)
+        raw = get(page)
+        rows.extend(links(raw, page, cfg))
+        doc = Directory()
+        doc.feed(raw.decode("utf8", "replace"))
+        # Only request the exact next page linked by this directory. Resumes
+        # were already linked on the previous run.
+        target = urljoin(home, template.format(number))
+        if urlsplit(target).netloc != urlsplit(home).netloc:
+            raise ValueError("Pagination changed host")
+        if (i or not cfg.get("resume")) and not any(
+            urljoin(page, href) == target for href, _, embed in doc.links if not embed
+        ):
+            cfg["resume"] = None
+            return
+        cfg["resume"] = number
+        page = target
+        number += 1
 
 
 def scan(cfg):
@@ -196,6 +242,8 @@ def scan(cfg):
                             )
                 except Exception as err:
                     warnings.append(str(err))
+        elif cfg.get("next_template"):
+            directory_pages(cfg, get, rows)
         else:
             rows.extend(links(get(url), url, cfg))
     except Exception as err:
@@ -222,7 +270,8 @@ def collect(config, previous):
     for item in read_json(ROOT / "data/library.json"):
         known[(item["person"], normalize(item["url"]))] = item["id"]
     cursors = previous.get("cursors", {})
-    config = [{**cfg, "before": cursors.get(cfg["person"])} for cfg in config]
+    config = [{**cfg, "before": cursors.get(cfg["person"]),
+               "resume": cursors.get(cfg["url"])} for cfg in config]
     seen = {(r["person"], r["url"]): r for r in previous.get("items", [])}
     for cfg in config:
         if cfg["kind"] == "github" and cfg["person"] in cursors:
@@ -233,6 +282,8 @@ def collect(config, previous):
         for cfg, rows, issues in pool.map(scan, config):
             if cfg["kind"] == "github":
                 cursors[cfg["person"]] = cfg.get("before")
+            if cfg.get("next_template"):
+                cursors[cfg["url"]] = cfg.get("resume")
             for message in issues:
                 warnings.append({"via": cfg["url"], "message": message})
             for url, title, kind in rows:
@@ -249,6 +300,7 @@ def collect(config, previous):
                     entry["via"].append(cfg["url"])
                 if title and (
                     not entry.get("title")
+                    or entry["title"].startswith("arXiv:")
                     or kind == "pull_request"
                     or entry["title"] == "View slides"
                 ):

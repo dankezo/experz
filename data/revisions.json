@@ -488,5 +488,65 @@
       "fr": "afd2e9d3ee1a",
       "es": "afd2e9d3ee1a"
     }
+  },
+  "check-independent-data": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "944a5592cc54",
+      "zh": "944a5592cc54",
+      "ru": "944a5592cc54",
+      "fr": "944a5592cc54",
+      "es": "944a5592cc54"
+    }
+  },
+  "extrapolate-noise": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "0521b5e2b13d",
+      "zh": "0521b5e2b13d",
+      "ru": "0521b5e2b13d",
+      "fr": "0521b5e2b13d",
+      "es": "0521b5e2b13d"
+    }
+  },
+  "test-a-timing-barrier": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "821efe2af81e",
+      "zh": "821efe2af81e",
+      "ru": "821efe2af81e",
+      "fr": "821efe2af81e",
+      "es": "821efe2af81e"
+    }
+  },
+  "compare-market-survey-groups": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "a526a6e8b61f",
+      "zh": "a526a6e8b61f",
+      "ru": "a526a6e8b61f",
+      "fr": "a526a6e8b61f",
+      "es": "a526a6e8b61f"
+    }
+  },
+  "audit-segment-margin": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "39a50996d653",
+      "zh": "39a50996d653",
+      "ru": "39a50996d653",
+      "fr": "39a50996d653",
+      "es": "39a50996d653"
+    }
+  },
+  "test-interface-signifiers": {
+    "updated": "2026-12-26",
+    "from": {
+      "vi": "4e6da669f15c",
+      "zh": "4e6da669f15c",
+      "ru": "4e6da669f15c",
+      "fr": "4e6da669f15c",
+      "es": "4e6da669f15c"
+    }
   }
 }

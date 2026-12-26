@@ -1,0 +1,110 @@
+{
+  "person": "don-norman",
+  "intro": [
+    "Kỹ sư điện chuyển sang nghiên cứu hành vi, Norman nhìn một thao tác sai như cơ hội tìm hiểu thứ người dùng tưởng sẽ xảy ra. Từ phòng thí nghiệm đến Apple, ông theo đuổi cách đưa những quan sát đó vào quyết định thiết kế."
+  ],
+  "early": {
+    "text": "Donald Arthur Norman sinh ngày 25 tháng 12 năm 1935. Ông học kỹ thuật điện tại MIT rồi Đại học Pennsylvania. Khi chuyển sang tâm lý học toán, ông vẫn giữ cách đặt vấn đề của người làm kỹ thuật nhưng đối tượng quan sát trở thành con người sử dụng hệ thống.",
+    "born": "1935-12-25",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Don_Norman"
+      },
+      {
+        "label": "UC San Diego · CV",
+        "url": "https://pages.ucsd.edu/~dnorman/CV.html"
+      },
+      {
+        "label": "Don Norman · JND",
+        "url": "https://jnd.org/about-don-norman/about-don-norman/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "1957–1993",
+      "title": "Từ kỹ thuật điện đến nhận thức",
+      "story": "Sau bằng tiến sĩ, Norman làm nghiên cứu ở Harvard trước khi chuyển tới San Diego.",
+      "from": 0
+    },
+    {
+      "period": "1993–2013",
+      "title": "Đưa trải nghiệm vào quy trình sản phẩm",
+      "story": "Bên cạnh vai trò tại Apple, ông viết về cách con người suy đoán từ những gì họ nhìn thấy.",
+      "from": 3
+    },
+    {
+      "period": "2014–2023",
+      "title": "Từ sản phẩm đến hệ thống",
+      "story": "Ông trở về UC San Diego rồi mở rộng phạm vi thiết kế sang những tác động xã hội và môi trường.",
+      "from": 5
+    }
+  ],
+  "events": [
+    {
+      "date": "1957–1962",
+      "track": "study",
+      "label": "UC San Diego · CV",
+      "url": "https://pages.ucsd.edu/~dnorman/CV.html",
+      "title": "Đổi hướng khi học cao học",
+      "detail": "Sau bằng kỹ sư điện ở MIT năm 1957, Norman lấy bằng thạc sĩ cùng ngành năm 1959 và tiến sĩ tâm lý học toán năm 1962 tại Pennsylvania.",
+      "impact": "Hai lĩnh vực cho phép ông nghiên cứu cả hoạt động của thiết bị và cách con người hiểu nó."
+    },
+    {
+      "date": "1966",
+      "track": "career",
+      "label": "UC San Diego · CV",
+      "url": "https://pages.ucsd.edu/~dnorman/CV.html",
+      "title": "Đến UC San Diego",
+      "detail": "Norman chuyển từ trung tâm nghiên cứu nhận thức ở Harvard sang khoa tâm lý tại UC San Diego.",
+      "impact": "San Diego trở thành nơi ông phát triển chương trình nghiên cứu liên ngành."
+    },
+    {
+      "date": "1988–1993",
+      "track": "career",
+      "label": "UC San Diego · CV",
+      "url": "https://pages.ucsd.edu/~dnorman/CV.html",
+      "title": "Điều hành khoa khoa học nhận thức",
+      "detail": "Ông là trưởng khoa đầu tiên của khoa khoa học nhận thức tại UC San Diego.",
+      "impact": "Nghiên cứu về nhận thức có một đơn vị riêng, kết nối nhiều ngành."
+    },
+    {
+      "date": "1993",
+      "track": "career",
+      "label": "Don Norman · Apple",
+      "url": "https://jnd.org/where-did-the-term-user-experience-ux-come-from/",
+      "title": "Lập nhóm trải nghiệm người dùng tại Apple",
+      "detail": "Norman kể lại việc ông cùng Tom Erickson và Harry Saddler lập nhóm. Cả ba cùng được ông ghi công đặt tên.",
+      "impact": "Theo hồi ức của ông, yêu cầu trải nghiệm phải được duyệt ngang hàng với kỹ thuật và marketing."
+    },
+    {
+      "date": "2008",
+      "track": "tech",
+      "label": "Don Norman · Interactions",
+      "url": "https://jnd.org/signifiers-not-affordances/",
+      "title": "Giải thích dấu hiệu chỉ dẫn",
+      "detail": "Ông dùng sân ga và chiếc kẹp sách để giải thích cách người ta suy luận từ môi trường.",
+      "impact": "Một hành động có thể thực hiện được nhưng người dùng vẫn thiếu căn cứ để thử nó.",
+      "related": "norman-signifiers"
+    },
+    {
+      "date": "2014",
+      "track": "career",
+      "label": "Don Norman · JND",
+      "url": "https://jnd.org/about-don-norman/about-don-norman/",
+      "title": "Trở lại San Diego",
+      "detail": "Norman nhận vai trò giám đốc sáng lập Design Lab tại UC San Diego.",
+      "impact": "Phòng thí nghiệm đặt thiết kế vào môi trường nghiên cứu đại học."
+    },
+    {
+      "date": "2023",
+      "track": "tech",
+      "label": "MIT Press",
+      "url": "https://mitpress.mit.edu/9780262047951/design-for-a-better-world/",
+      "title": "Xuất bản Design for a Better World",
+      "detail": "MIT Press phát hành cuốn sách về thiết kế, tính bền vững và hệ quả xã hội.",
+      "impact": "Câu hỏi ai chịu tác động của thiết kế mở rộng ra cả người không trực tiếp sử dụng sản phẩm."
+    }
+  ]
+}

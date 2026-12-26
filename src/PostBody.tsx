@@ -9,6 +9,7 @@ import {
   Check,
   BookOpen,
   ArrowUpRight,
+  ArrowRight,
   PanelTopOpen,
   LoaderCircle,
 } from "lucide-react";
@@ -650,7 +651,8 @@ export function Body({
             </p>
           )}
           <span>
-            {more} <ArrowUpRight size={15} />
+            {more}{" "}
+            {p.reader ? <ArrowRight size={16} /> : <ArrowUpRight size={16} />}
           </span>
         </a>
         <div className="postFoot">

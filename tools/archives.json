@@ -232,5 +232,63 @@
     "url": "https://erictopol.substack.com/archive",
     "kind": "writing",
     "pattern": "^/p/.+"
+  },
+  {
+    "person": "jim-simons",
+    "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/",
+    "kind": "talk",
+    "pattern": "^/news/simons-foundation-chair-jim-simons-"
+  },
+  {
+    "person": "jim-simons",
+    "url": "https://www.simonsfoundation.org/jim-simons/",
+    "kind": "talk",
+    "pattern": "^/news/simons-foundation-chair-jim-simons-"
+  },
+  {
+    "person": "jay-gambetta",
+    "url": "https://arxiv.org/a/gambetta_j_1.html",
+    "kind": "research",
+    "pattern": "^/abs/"
+  },
+  {
+    "person": "esther-duflo",
+    "url": "https://www.povertyactionlab.org/person/duflo",
+    "kind": "research",
+    "pattern": "^/(evaluation|publication)/.+"
+  },
+  {
+    "person": "robert-shiller",
+    "url": "https://cowles.yale.edu/publications/author/Robert%20J.%20Shiller",
+    "kind": "research",
+    "pattern": "^/(research/cfdp-|node/[0-9]+$)",
+    "next_template": "/publications/author/Robert%20J.%20Shiller?page={}",
+    "first_next": 1
+  },
+  {
+    "person": "philip-kotler",
+    "url": "https://www.pkotler.org/blog.html",
+    "kind": "writing",
+    "pattern": "^/blog/\\d{4}/"
+  },
+  {
+    "person": "philip-kotler",
+    "url": "https://www.pkotler.org/videos.html",
+    "kind": "talk",
+    "pattern": "^/videos/"
+  },
+  {
+    "person": "don-norman",
+    "url": "https://www.nngroup.com/people/don-norman/",
+    "kind": "talk",
+    "pattern": "^/videos/[^/]+/$"
+  },
+  {
+    "person": "don-norman",
+    "url": "https://jnd.org/essay-articles/",
+    "kind": "writing",
+    "pattern": "^/(?!essay-articles/|videos/|books/|category/|about-don-norman/)[a-z0-9_-]+/$",
+    "next_template": "/essay-articles/page/{}/",
+    "first_next": 2
   }
 ]

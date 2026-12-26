@@ -194,5 +194,29 @@
   "distinguish-detection-outcomes": {
     "read": "topol-detection",
     "vi": "Trong một ví dụ giả định của Experz, hai nhóm cùng có 20 người mắc một tình trạng. Một hệ thống ghi nhận được 15 người, hệ thống kia ghi nhận 5. Khoảng cách 10 ca nằm ở khả năng quan sát. Muốn biết tình trạng sau đó của họ phải đo thêm một kết quả khác."
+  },
+  "check-independent-data": {
+    "read": "simons-data",
+    "vi": "Bạn cần báo trước xe giao muộn. Hãy so sánh quy tắc mới với việc luôn báo xe đến đúng giờ trên cùng một tháng chưa dùng để chọn quy tắc. Đếm riêng số lần báo động nhầm và số lần bỏ sót xe trễ."
+  },
+  "extrapolate-noise": {
+    "read": "gambetta-extrapolation",
+    "vi": "Hãy dùng mạch đối chứng có trung bình lý tưởng 0,80. Đo ở hai mức nhiễu rồi so ước lượng đã hiệu chỉnh với giá trị đã biết. Nếu lợi ích nhỏ hơn độ dao động giữa các đợt đo, chưa nên khẳng định có cải thiện."
+  },
+  "test-a-timing-barrier": {
+    "vi": "Một lớp nghề thường kín chỗ trên giấy nhưng còn nhiều ghế trống khi khai giảng. Trước khi giảm học phí, hãy thử đổi ngày gửi lời mời và chọn mẫu số phản ánh đúng số người thực sự đến lớp.",
+    "read": "duflo-fertilizer"
+  },
+  "compare-market-survey-groups": {
+    "vi": "Độc giả của một bản tin tài chính nói rằng một tin tức rất quan trọng. Trước khi viết rằng tin ấy khiến họ bán cổ phiếu, hãy lập hai nhóm theo thời điểm đọc tin và so tỷ lệ bán trong ngày.",
+    "read": "shiller-crash"
+  },
+  "audit-segment-margin": {
+    "vi": "Sau chi phí biến đổi, kênh A giữ lại 4 đô la mỗi đơn, kênh B giữ lại 10. Một trăm đơn A đóng góp 400 đô la, thấp hơn 500 đô la từ 50 đơn B. Hãy kiểm tra cả phí hoàn hàng trước khi so sánh hai kênh.",
+    "read": "kotler-marketing-audit"
+  },
+  "test-interface-signifiers": {
+    "vi": "Cho một nhóm xem thẻ đầu tiên chiếm trọn chiều ngang, nhóm kia nhìn thấy mép thẻ kế tiếp. Nhờ họ tìm bài phỏng vấn thứ ba mà không nhắc đến thao tác vuốt. Ghi lại lần chạm đầu tiên và số người tìm thấy bài.",
+    "read": "norman-signifiers"
   }
 }

@@ -736,7 +736,7 @@ export function ranked(
     ? results
     : results.sort((a, b) => score(b) - score(a));
 }
-const coverageLabels = {
+export const coverageLabels = {
   vi: [
     "Báo chí",
     "Viết về",
@@ -921,9 +921,13 @@ export function News({
   const w = words(lang),
     t = strings(lang),
     copy = newsWords[lang];
-  const [channel, setChannel] = useListField("channel", "feed");
-  const [days, setDays] = useListField("days", 30);
-  const [pid, setPid] = useListField("author", "");
+  const subject = experts.find((p) => focus === "press/" + p.id)?.id;
+  const [channel, setChannel] = useListField<string>(
+    "channel",
+    subject ? "press" : "feed",
+  );
+  const [days, setDays] = useListField<number>("days", subject ? 365 : 30);
+  const [pid, setPid] = useListField("author", subject || "");
   const [network, setNetwork] = useListField("platform", "");
   const [limit, show] = useResultLimit(
     12,

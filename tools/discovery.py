@@ -74,7 +74,7 @@ def parse_page(data, headers, url):
     return {"title": title, "url": canonical(url), "hash": fingerprint((title + "\n" + text).encode())}, text
 
 
-def feed_entries(data, url):
+def feed_entries(data, url, *, include_summary=False):
     raw = data.decode("utf-8-sig")
     if "<!DOCTYPE" in raw or "<!ENTITY" in raw:
         raise ValueError("DTD disabled")
@@ -96,7 +96,11 @@ def feed_entries(data, url):
             continue
         content = [node.findtext("{*}" + field, "") for field in
                    ["title", "description", "content", "encoded", "summary", "updated", "pubDate"]]
-        yield {"url": u, "title": title[:240], "hash": fingerprint("\n".join(content).encode())}
+        row = {"url": u, "title": title[:240], "hash": fingerprint("\n".join(content).encode())}
+        if include_summary:
+            # Transient matching only. Never save the article body to a queue.
+            row["summary"] = re.sub(r"<[^>]*>", " ", (content[1] or content[4] or content[2] or content[3])[:3000])
+        yield row
 
 
 def channel_entries(data, url, channel_id):

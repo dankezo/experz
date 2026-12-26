@@ -1,0 +1,112 @@
+{
+  "person": "jim-simons",
+  "intro": [
+    "Jim Simons (1938–2024) ba lần đứng trước cùng một bài toán tổ chức. Khi lãnh đạo khoa toán, lập công ty đầu tư rồi tài trợ khoa học, ông đều phải tìm cách để người giỏi ở nhiều chuyên ngành có thể cùng giải một câu hỏi khó."
+  ],
+  "early": {
+    "text": "Sinh ở Newton, Massachusetts, Simons thích nhân đôi các con số để giết thời gian và từng suy nghĩ về nghịch lý Zeno. Từ niềm vui đó ông chuyển sang học toán ở MIT, rồi nghiên cứu hình học vi phân, lĩnh vực mô tả các không gian cong, tại Berkeley.",
+    "sources": [
+      {
+        "label": "Simons Foundation",
+        "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+      }
+    ],
+    "born": "1938-04-25",
+    "place": "Newton, Massachusetts"
+  },
+  "phases": [
+    {
+      "period": "1958–1978",
+      "title": "Từ nghiên cứu đến xây khoa toán",
+      "story": "Ở Stony Brook, ông vừa tuyển đồng nghiệp vừa tiếp tục nghiên cứu với Shiing-Shen Chern.",
+      "from": 0
+    },
+    {
+      "period": "1978–2010",
+      "title": "Một nhóm nghiên cứu dữ liệu thị trường",
+      "story": "Công ty tuyển người từ toán, vật lý và khoa học máy tính để cùng tìm và thử các giả thuyết.",
+      "from": 3
+    },
+    {
+      "period": "2010–2024",
+      "title": "Hạ tầng chung cho khoa học",
+      "story": "Simons dành thêm thời gian cho quỹ sau khi rời ghế giám đốc điều hành. Một cuộc gặp liên ngành góp phần hình thành viện nghiên cứu riêng.",
+      "from": 5
+    }
+  ],
+  "events": [
+    {
+      "date": "1958–1961",
+      "track": "study",
+      "title": "Từ MIT đến Berkeley",
+      "detail": "Ông tốt nghiệp toán tại MIT năm 1958 và nhận bằng tiến sĩ tại UC Berkeley năm 1961.",
+      "impact": "Luận án đưa ông vào hình học vi phân, hướng nghiên cứu ông tiếp tục ở Stony Brook.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "date": "1968",
+      "track": "career",
+      "title": "Nhận nhiệm vụ tại Stony Brook",
+      "detail": "Simons trở thành trưởng khoa toán tại trường đại học còn trẻ.",
+      "impact": "Ông có cơ hội xây dựng nhóm nghiên cứu bằng cách trực tiếp tuyển đồng nghiệp.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "date": "1974",
+      "track": "study",
+      "title": "Công trình chung với Chern",
+      "detail": "Hai tác giả công bố Characteristic Forms and Geometric Invariants.",
+      "impact": "Các bất biến hình học này về sau được dùng cả trong vật lý lý thuyết.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "date": "1978–1982",
+      "track": "career",
+      "title": "Thành lập Monometrics",
+      "detail": "Ông lập công ty năm 1978, rồi đổi tên thành Renaissance Technologies năm 1982.",
+      "impact": "Mô hình toán học được đưa vào quá trình nghiên cứu thị trường.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "date": "1994",
+      "track": "career",
+      "title": "Cùng Marilyn Simons lập quỹ",
+      "detail": "Hai người sáng lập Simons Foundation.",
+      "impact": "Quỹ trở thành nơi tổ chức các dự án khoa học cơ bản dài hạn.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "date": "2012",
+      "track": "career",
+      "title": "Cuộc họp tại Buttermilk Falls",
+      "detail": "Ingrid Daubechies đề xuất lập viện khoa học tính toán tại cuộc họp do quỹ tổ chức.",
+      "impact": "Các nhà tài trợ chọn xây một đơn vị nghiên cứu trong quỹ.",
+      "label": "2018 Annual Report",
+      "url": "https://annualreports.simonsfoundation.org/2018/letters/from-the-chair/"
+    },
+    {
+      "date": "03/2015",
+      "track": "tech",
+      "title": "Khi một quy luật biến mất",
+      "detail": "Simons trao đổi với Chris Anderson về cách nhóm ông tìm những điểm khác thường trong dữ liệu.",
+      "impact": "Một mẫu từng lặp lại có thể biến mất, buộc nhóm phải tiếp tục kiểm tra.",
+      "label": "TED",
+      "url": "https://www.ted.com/talks/jim_simons_the_mathematician_who_cracked_wall_street",
+      "related": "simons-data"
+    },
+    {
+      "date": "2016",
+      "track": "career",
+      "title": "Mở Viện Flatiron",
+      "detail": "Quỹ lập bộ phận nghiên cứu ngay tại New York.",
+      "impact": "Các nhóm khoa học có thể cùng phát triển phương pháp tính toán để xử lý những tập dữ liệu lớn.",
+      "label": "Simons Foundation",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    }
+  ]
+}

@@ -2,9 +2,15 @@
 
 Khi được giao cập nhật hằng ngày, chạy `npm run build` và `npm run daily` tại gốc repo với GitHub CLI đã đăng nhập. Nếu đã có artifact, dùng `npm run daily -- --dir PATH`. Xem `.experz/study-audit/QA.md` và `review.json` cho các bài Learn. Khi có study-health.json, xem thêm `.experz/handoff/review.json` để kiểm tra các đường dẫn còn nghi vấn. Báo riêng đầu mối, bài đã xác minh, phần còn thiếu và PR chờ chủ kho duyệt.
 
+## Hồ sơ nào cần bổ sung?
+
+Sau khi build, chạy `node scripts/coverage-report.mjs`. Đọc các dòng có ngày nguồn mới nhất xa nhất và đối chiếu với [báo cáo đầu kỳ](research/coverage-2026-12-26.md). Với mỗi người, so sánh kho tác giả, cơ quan, lịch sự kiện và kênh phỏng vấn. Kiểm tra cả bài cũ chưa được nhập. Nếu còn con trỏ trong `.experz/archives.json`, đợt sau sẽ đọc tiếp từ đó. Tách ba việc cần làm là xác minh tác giả, kiểm tra mốc video và đọc nguồn để viết bài. Tin về một người chỉ vào Posts khi chính họ là tác giả.
+
+Kiểm tra ngày theo giờ địa phương trên trang ban tổ chức. Không đoán lịch từ danh sách diễn giả năm trước. Với người đã mất, tìm tư liệu lưu trữ và sự kiện tưởng niệm, không ghi họ là diễn giả sắp xuất hiện. Khi nguồn chặn truy cập, ghi rõ lý do rồi kiểm tra kho chính thức khác. Không tự suy đoán chi tiết tuổi thơ hay đời tư.
+
 ## Rà Bản tin mỗi ngày
 
-Mở `press-review.json` trong gói `discovery-review`. Nếu gói cũ chưa có tệp này, chạy `python tools/press.py` và đọc `.experz/press-review.json`. Ghi lại nguồn lỗi trong `errors`. Danh sách chỉ chứa đầu mối từ tiêu đề và thảo luận công khai. Lượt quét trống chưa đủ để kết luận một người không có tin mới.
+Mở `press-review.json` trong gói `discovery-review`. Nếu gói cũ chưa có tệp này, chạy `python tools/press.py` và đọc `.experz/press-review.json`. Ghi lại nguồn lỗi trong `errors`. Hệ thống dò tên trong tiêu đề, phần mô tả RSS và thảo luận công khai. Chỉ lưu liên kết và siêu dữ liệu. Đầu mối được giữ tối đa 30 ngày theo lần phát hiện đầu tiên. first_seen và last_seen là ngày máy thấy liên kết. Luôn kiểm tra ngày đăng trên bài gốc. Lượt quét trống chưa đủ để kết luận một người không có tin mới.
 
 1. Ưu tiên tin mới có ảnh hưởng đến công việc của người đọc. Dùng điểm và bình luận để tìm cuộc thảo luận đáng đọc. Đọc bài gốc, kiểm tra đúng người, đơn vị xuất bản, ngày đầu tiên và đối chiếu các phát biểu dễ hiểu sai. Bỏ bài chỉ nhắc tên, bản đăng lại trùng nội dung và tin đồn thiếu chứng cứ.
 2. Ghi tin đã xác minh vào `data/press.json` theo mẫu của cùng loại. Viết tiêu đề cùng đoạn dẫn EN và VI, nêu rõ lý do đáng đọc. Với video cũ mới đăng, ghi thời điểm ghi hình trong đoạn dẫn. Chỉ đưa bài do chính chuyên gia viết vào `data/posts-*.json`.

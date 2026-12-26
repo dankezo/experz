@@ -1818,5 +1818,133 @@
       "?Có thể viết tiêu đề nào?",
       "“Theo dõi ngay phát hiện thêm rung nhĩ sau bốn tháng ở nhóm nguy cơ cao” giữ lại đối tượng, thời gian và kết quả. Còn để nói người tham gia ít đột quỵ hơn, ta cần một nghiên cứu đo kết quả ấy với nhóm so sánh thích hợp.\n\n@l Với một báo cáo có hai đợt đo ở bệnh viện, thử tiếp [cách tìm nhóm đối chiếu còn thiếu](#read/gawande-checklists)."
     ]
+  ],
+  "simons-data": [
+    [
+      "Một biểu đồ quá đẹp",
+      "Trong [cuộc trò chuyện ở TED](@source), Jim Simons kể ở [13:37](#read/simons-data/817) rằng nhóm ông phải lưu và chuẩn bị dữ liệu trước khi tìm mẫu. Tới [13:52](#read/simons-data/832), Chris Anderson nêu một khả năng khó chịu. Nếu chỉ là trùng hợp thì sao? Simons nói đến việc một mẫu lặp lại đủ lâu rồi lưu ý ở [14:17](#read/simons-data/857) rằng ngay cả những mẫu ấy cũng có thể biến mất.\n\nThử chuyển câu hỏi sang một kho hàng giả định của Experz. Mỗi sáng lúc tám giờ, quản lý cần đoán xe có đến muộn hay không. Sau khi thử 30 cách phối hợp thời tiết, thứ trong tuần và lượng hàng, một bạn tìm thấy quy tắc đoán đúng 18 trong 20 ngày. Đó là kết quả cao nhất sau 30 lần thử trên cùng một lịch. Nếu một lần may mắn đã giúp quy tắc thắng, chấm lại trên lịch cũ cũng giữ nguyên lần may mắn ấy."
+    ],
+    [
+      "Dựng lại buổi sáng lúc tám giờ",
+      "Hãy chụp lại bảng mà quản lý thực sự nhìn thấy lúc ra quyết định. Một phiếu hàng có thể mang ngày thứ Hai dù tới thứ Ba kế toán mới sửa số kiện. Nếu bản xuất hôm nay ghi đè số cũ, chương trình thử lại đã nhìn thấy thông tin người quản lý hôm ấy chưa có. Chỉ dùng bản ghi có thời điểm nhận trước tám giờ, hoặc bỏ biến đó nếu không khôi phục được lịch sử.\n\nTiếp theo, ghi quy tắc ra giấy và giữ nguyên trong 20 ngày mới. Trên cùng những ngày đó, thử luôn dự đoán xe đúng giờ. Tháng này xe đúng giờ 15 ngày. Quy tắc mới nhận ra 4 trong 5 lần trễ và đoán đúng 9 trong 15 lần đúng giờ. Cộng lại được 13 ngày, thua cách đơn giản hai ngày."
+    ],
+    [
+      "Khi thua hai ngày lại đáng để thử tiếp",
+      "Kho lo nhất việc bỏ lỡ xe trễ. Nếu một lần bỏ sót tốn bốn đơn vị và một báo động nhầm tốn một, quy tắc mới tốn 1 × 4 + 6 = 10. Cách cũ bỏ lỡ cả năm lần trễ, tốn 20. Thay đổi thước đo có thể đảo ngược quyết định. Vì nhóm vừa chọn mức chi phí sau khi xem kết quả, cần xác nhận chi phí thực với kho và thử trên một đợt mới trước khi áp dụng.\n\nNếu cả năm lần trễ đều do cùng một cơn bão, cần quan sát thêm các tuần bình thường. Để thấy việc giữ cố định một yếu tố giúp loại trừ cách giải thích khác như thế nào, xem [thí nghiệm đảo vị trí câu trả lời](#read/tan-blind-controls). Đây là ví dụ giảng giải của Experz. Cuộc phỏng vấn không công bố quy trình nội bộ của Renaissance."
+    ],
+    [
+      "?Nếu bỏ sót một lần trễ chỉ tốn một đơn vị và báo nhầm vẫn tốn một, nhóm nên chọn cách nào trên 20 ngày vừa rồi?",
+      "Quy tắc mới tốn 7 đơn vị vì có một lần bỏ sót và sáu báo nhầm. Luôn đoán xe đúng giờ tốn 5 đơn vị. Với chi phí mới, cách đơn giản thắng trên đợt này. Hãy giữ mức phí đã xác nhận cho lần kiểm tra tiếp theo."
+    ]
+  ],
+  "gambetta-extrapolation": [
+    [
+      "Một nghìn lần chạy cho ra một con số",
+      "Hãy thử một mạch lượng tử nhỏ đã biết đáp án để kiểm tra thiết bị. Mỗi lần chạy cho ra một trong hai giá trị, +1 hoặc −1. Giả sử trong điều kiện lý tưởng, xác suất nhận +1 là 90%. Nếu lấy trung bình qua rất nhiều lần chạy, ta mong đợi 0,90 × 1 + 0,10 × (−1) = 0,80. Đây là giá trị kỳ vọng. Một lần đo riêng lẻ sẽ chẳng bao giờ in ra 0,80.\n\nTrong ví dụ giả định của Experz, máy trả +1 ở 860 trong 1.000 lần chạy và −1 ở 140 lần còn lại. Trung bình bằng (860 − 140) ÷ 1.000 = 0,72. Đo thêm có thể làm số trung bình ổn định hơn. Nhưng nếu các thao tác vật lý liên tục làm lệch kết quả về một phía thì hàng triệu phép đo vẫn có thể hội tụ về con số sai."
+    ],
+    [
+      "Mượn một điểm ở phía nhiều nhiễu hơn",
+      "Trong [bài báo năm 2017](@source), Kristan Temme, Sergey Bravyi và Jay Gambetta trình bày hai cách giảm ảnh hưởng của sai số. Ta thử cách đầu tiên, ngoại suy về mức nhiễu bằng không. Ý tưởng là quan sát xem giá trị trung bình thay đổi ra sao khi tăng nhiễu một lượng đã biết, rồi dùng độ thay đổi ấy để đi ngược về mức lý tưởng.\n\nGọi mức nhiễu ban đầu là 1. Giả sử có thể tăng nó lên 2 trong khi vẫn giữ nguyên phép tính lý tưởng. Chạy thêm 1.000 lần được 820 kết quả +1 và 180 kết quả −1, tức trung bình 0,64. Từ mức 1 đến 2, trung bình giảm 0,08. Nếu đường biểu diễn thẳng cả từ 0 đến 2, lùi từ 1 về 0 sẽ cộng lại 0,08. Ta được 0,80, đúng bằng đáp án đã biết.\n\nViết gọn bằng hai giá trị đo được, phép tính là `2 × 0,72 − 0,64`. Đây là dạng đơn giản nhất của phép ngoại suy Richardson khi mức thứ hai gấp đôi mức thứ nhất. Chạy mạch hai lần nhiều hơn chỉ tăng cỡ mẫu. Muốn tăng mức nhiễu phải thay điều kiện vật lý mà vẫn bảo toàn phép tính lý tưởng."
+    ],
+    [
+      "Một kết quả trùng khớp có đủ thuyết phục?",
+      "Đường thẳng vừa vẽ dự báo mức nhiễu 3 sẽ cho 0,56. Nếu nhiều đợt đo ở mức 3 đều quanh 0,61, hãy kiểm tra độ dao động của các đợt và cách tạo nhiễu. Đáp án đầu trùng 0,80 có thể do tình cờ. Hai điểm luôn đủ để vẽ một đường thẳng nhưng chưa chứng minh được mạch đáp ứng tuyến tính.\n\nCái giá thứ hai nằm ở hệ số 2. Nếu trung bình đầu nhích lên 0,01 còn trung bình sau đứng yên thì kết quả ngoại suy nhích 0,02. Với hai ước lượng độc lập có cùng phương sai, phương sai sau hiệu chỉnh tăng lên `2² + 1² = 5` lần so với từng ước lượng. Hãy so cả kết quả thô và kết quả hiệu chỉnh khi có cùng ngân sách lượt chạy."
+    ],
+    [
+      "Đọc tiếp từ thí nghiệm thật",
+      "Trong [nghiên cứu năm 2019 của Kandala và cộng sự](https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor), nhóm dùng bộ xử lý siêu dẫn để thử cách tiếp cận này. Các số trong bài tập trên đều do Experz đặt ra. Phép hiệu chỉnh chỉ ước lượng lại trung bình, từng lần chạy vẫn có thể sai. Với mạch dài, hãy xem thêm [cách John Preskill xem xét độ sâu mạch](#read/preskill-depth) trước khi tin vào một phép xấp xỉ bậc thấp."
+    ],
+    [
+      "?Nếu mức nhiễu thứ hai là 3, hai trung bình lần lượt là 0,72 và 0,60, đường thẳng sẽ cắt trục tại đâu?",
+      "Từ mức 1 tới mức 3 có hai khoảng. Độ giảm 0,12 chia cho 2 là 0,06 mỗi khoảng. Lùi một khoảng từ mức 1 về mức 0 được 0,78. Công thức gấp đôi giá trị đầu rồi trừ giá trị sau chỉ dùng được khi hai mức ở tỉ lệ 1 và 2."
+    ]
+  ],
+  "duflo-fertilizer": [
+    [
+      "Ngày có tiền và ngày cần hàng cách nhau cả mùa",
+      "Một hộ vừa bán ngô. Họ đang có tiền nhưng phải vài tháng nữa mới cần bón thúc cho vụ sau. Đợi đến lúc đó thì tiền có thể đã dành cho việc khác. Nếu chỉ hỏi người trồng ngô có muốn mua phân bón hôm nay không, ta khó biết họ vướng ở mức giá hay ở lịch thanh toán.\n\nTrong [thí nghiệm tại miền tây Kenya](@source), Esther Duflo, Michael Kremer và Jonathan Robinson cùng tổ chức ICS thử tách hai ngày ấy. Ngay sau thu hoạch, nông dân có thể trả giá thường để mua phiếu nhận phân bón, được giao miễn phí sau đó. Một nhóm khác nhận đề nghị với cùng mức giá và điều kiện giao hàng muộn hơn từ hai đến bốn tháng sau thu hoạch. Còn có nhóm được giảm nửa giá khi mua muộn."
+    ],
+    [
+      "Vì sao cùng một bài báo có cả số 11 và 14?",
+      "Ở vụ đầu, cứ 100 người được đề nghị mua sớm thì khoảng 45 người cho biết đã dùng phân bón. Ở nhóm so sánh, con số là 34. Lấy 45 trừ 34 ta có 11 điểm phần trăm. Mẫu số bao gồm cả người được mời nhưng không mua. Chỉ hỏi những người cầm phiếu sẽ bỏ qua đúng những người mà chương trình chưa thuyết phục được.\n\n[Bảng 3 và bảng 4](@source) trả lời câu hỏi bằng hai cách. Bảng 3 cho thấy chênh lệch quan sát. Bảng 4 dùng mô hình có tính đến thêm đặc điểm của các hộ, cho ước lượng 14,3 điểm ở một cấu hình. Khi đối chiếu với [bản tóm lược của J-PAL](https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya), hãy giữ con số đi cùng cách nó được tính. Cộng 14,3 vào 34 sẽ trộn hai phép so sánh."
+    ],
+    [
+      "Khi nào nên thử đổi lịch?",
+      "Đến vụ hai, nhóm ước tính tác động của đề nghị sớm khoảng 16,5 đến 18,1 điểm tùy mô hình. Giảm nửa giá khi chào muộn tăng khoảng 13 đến 14 điểm. Bài báo không phân biệt được chắc chắn hai mức tác động này. Còn khi chỉ đổi ngày và giữ miễn phí giao hàng, phép so sánh trực tiếp có p = 0,08 ở trang 2377. Với ngưỡng 5% đặt trước, bằng chứng chưa đủ để kết luận riêng ngày chào mua tạo ra khác biệt.\n\nĐó là lý do đáng thử một lịch khác trước khi chi tiền trợ giá diện rộng. Nhóm nghiên cứu cũng không thấy tác động bền sang vụ tiếp theo. Muốn biết chương trình có đáng duy trì, cần tính cả phí đi lại, chi phí tổ chức và số người dùng thêm từng vụ."
+    ],
+    [
+      "Thử với một lớp học buổi tối",
+      "Giả sử trường nghề đang cân nhắc giảm học phí. Chia ngẫu nhiên danh sách đủ điều kiện thành hai nhóm, gửi cùng một lời mời sau ngày nhận lương hoặc sau đó hai tuần. Giữ đủ chỗ cho cả hai nhóm. Đếm số người đến lớp đầu tiên trên toàn bộ từng danh sách, rồi kiểm tra số buổi học đến cuối khóa. Nếu bên được mời sớm chiếm hết chỗ, kết quả sẽ lẫn với tác động của việc hết vé.\n\nKhi đọc phản hồi của người vắng mặt, thử [tách lý do người ta kể khỏi hành động đã ghi nhận](#read/shiller-crash)."
+    ],
+    [
+      "?Mỗi nhóm có 100 người. Mời sớm có 60 người đăng ký, 30 người đến. Mời muộn có 40 người đăng ký, 28 người đến. Nếu mục tiêu là kéo người đến lớp, nhóm nào có kết quả cao hơn?",
+      "Nhóm sớm đạt 30% so với 28% trên toàn danh sách. Trong số đã đăng ký, nhóm muộn lại có tỷ lệ đến cao hơn, 70% so với 50%. Đăng ký xảy ra sau lời mời nên đổi mẫu số cũng đổi câu hỏi. Chênh hai người chưa đủ để chốt chính sách."
+    ]
+  ],
+  "shiller-crash": [
+    [
+      "Khi bảng giá chỉ kể một nửa câu chuyện",
+      "Ngày 19 tháng 10 năm 1987, chứng khoán Mỹ lao dốc. Hôm sau một phóng viên có thể tìm thấy cả loạt tin xấu trên báo. Nhưng ngay cả khi người bán nhớ rất rõ một dòng tít, làm sao biết họ đã đọc nó trước khi đặt lệnh?\n\nTrong [hồi ký tại Yale, trang 225–226](https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf), Robert Shiller kể rằng chỉ vài ngày sau cú sập ông đã gửi bảng hỏi cho nhà đầu tư cá nhân lẫn tổ chức. [Báo cáo công bố tháng 11](@source) ghi nhận gần một nghìn phản hồi. Người trả lời kể nhiều về những cuộc trao đổi và nỗi lo. Mức quan trọng họ gán cho tin trong tuần trước lại chỉ liên hệ yếu với quyết định mua hoặc bán."
+    ],
+    [
+      "Nếu chỉ phỏng vấn người đã bán",
+      "Giả sử Experz nhận được 100 phiếu. Trong số 20 người bán, có 12 người nói một bản tin rất quan trọng. Tòa soạn có thể viết rằng 60% người bán chú ý đến bản tin ấy. Để biết nhóm coi trọng tin có bán nhiều hơn không, cần quay lại 80 phiếu còn lại.\n\nTrong 80 người không bán, có 48 người cũng đánh giá tin đó quan trọng. Vậy nhóm coi trọng tin có 12 người bán trên tổng số 60, tức 20%. Nhóm còn lại có 8 người bán trên tổng số 40, cũng 20%. Một dòng tít được đa số người bán nhắc tới vẫn có thể chẳng giúp phân biệt ai sẽ bán. Đây là số minh họa, không phải dữ liệu trong khảo sát năm 1987."
+    ],
+    [
+      "Giữ lại những câu trả lời khó xếp loại",
+      "Nếu làm lại khảo sát, hãy hỏi người tham gia nhớ điều gì trước khi đưa danh sách tin. Ghi giờ họ nghe tin lần đầu, giờ đặt lệnh đầu tiên và loại lệnh. Tách trường hợp không giao dịch khỏi trường hợp không trả lời. Nếu một người vừa mua vừa bán, ghi cả hai rồi xác định trước phép đếm, chẳng hạn có ít nhất một lệnh bán đã khớp trong ngày.\n\nMột người có thể nghe tin sau khi bán, hoặc buộc phải bán theo quy định từ trước. Tách riêng hai trường hợp này, rồi tính tỷ lệ lại trong nhóm cá nhân và nhóm tổ chức. Dù thấy khác biệt, ta vẫn chưa có phép thử cho thấy chính tin tức gây ra hành động. Để xem cách một nhóm nghiên cứu chủ động thay đổi thời điểm tiếp xúc, đọc [thử nghiệm của Duflo và đồng nghiệp tại Kenya](#read/duflo-fertilizer)."
+    ],
+    [
+      "Đừng đọc 40% trên biểu đồ thành 40% khả năng sập giá",
+      "Trong một [chỉ số khác của Yale](https://som.yale.edu/blog/prof-robert-shillers-us-crash-confidence-index), người trả lời ước lượng khả năng xảy ra cú sập nghiêm trọng tại Mỹ trong sáu tháng tới. Chỉ số đếm tỷ lệ người đưa ra con số dưới 10%. Với năm câu trả lời 2%, 9%, 10%, 15% và 25%, chỉ hai người qua ngưỡng, nên chỉ số là 40%. Người chọn đúng 10% không được tính.\n\nĐặt tên cột là “Tỷ lệ người đánh giá xác suất dưới 10%” sẽ giúp người đọc hiểu 40% mô tả điều gì. Để đo khả năng dự báo còn cần đối chiếu hàng loạt dự đoán với biến cố thực tế ở cùng chân trời thời gian."
+    ],
+    [
+      "?Tỷ lệ bán của cá nhân luôn là 10%, của tổ chức luôn là 30%. Tháng đầu có 80 cá nhân và 20 tổ chức trả lời. Tháng sau cơ cấu đảo ngược. Tỷ lệ bán gộp tăng bao nhiêu và điều đó nói gì về từng nhóm?",
+      "Tháng đầu có 8 + 6 = 14 người hoặc tổ chức bán trên 100. Tháng sau có 2 + 24 = 26 trên 100. Mức tăng 12 điểm phần trăm đến hoàn toàn từ cơ cấu mẫu. Giữ trọng số tháng đầu cho cả hai tháng thì cả hai cùng bằng 14%."
+    ]
+  ],
+  "kotler-marketing-audit": [
+    [
+      "Một buổi họp có hai câu trả lời đúng",
+      "Nhóm quảng cáo muốn tăng tiền cho A. Báo cáo tháng vừa rồi cho thấy A mang về 100 đơn đầu tiên của khách mới, B chỉ có 50. Cả hai cùng bán một bộ dụng cụ. Người phụ trách giao hàng phản đối. Khách ở A thường nhờ nhân viên lắp đặt, còn khách ở B phần lớn tự làm. Nên tin ai?\n\nTrong [phiếu đánh giá của Philip Kotler](@source), câu B hỏi doanh nghiệp có thay đổi cách phục vụ theo phân khúc hay không. Câu H hỏi nhà quản lý hiểu đến đâu về khả năng sinh lợi của từng nhóm khách và kênh bán. Câu I chuyển sang hiệu quả của chi tiêu marketing. Đặt ba câu cạnh nhau, ta cần nối dữ liệu đơn hàng với chi phí thực hiện lời hứa bán hàng."
+    ],
+    [
+      "Đi theo một đơn từ lúc thu tiền đến lúc giao xong",
+      "Đây là ví dụ giả định của Experz. Mỗi khách chỉ có một đơn trong kỳ. Tất cả con số đều tính bằng cùng một đơn vị tiền. Khoản hỗ trợ được trả theo từng lần lắp đặt. Doanh thu đã trừ hoàn tiền.\n\nMỗi đơn / Kênh A / Kênh B\nDoanh thu thuần / 50 / 50\nHàng và giao nhận / 30 / 30\nLắp đặt bình quân / 8 / 2\nTìm khách / 8 / 8\nCòn lại / 4 / 10\n\nMột trăm đơn A để lại 400, trong khi 50 đơn B để lại 500. Đây là phần góp vào chi phí cố định và lợi nhuận. Nếu kỹ thuật viên nhận lương tháng dù có đơn hay không, phần lương ấy không tự biến mất khi ngưng A. Khi đó cần đo thêm số giờ rảnh và khả năng dùng chúng cho công việc khác."
+    ],
+    [
+      "Câu hỏi cho lần chi tiếp theo",
+      "Không nên lấy 10 nhân với số đơn kỳ vọng ở B. Nếu đã tiếp cận hết khách dễ mua, chi phí tìm thêm một khách có thể tăng. Với các số khác giữ nguyên, B còn 18 trước chi phí tìm khách. Ở mức 14 cho một khách mới, B chỉ còn 4 mỗi đơn, ngang mức lịch sử của A. Hai kênh cũng có thể thu hút những người vốn định mua dù không thấy quảng cáo.\n\nHãy thử một khoản nhỏ ở những khu vực tương tự, giữ giá và mức phục vụ như nhau, rồi đối chiếu số đơn tăng thêm với nhóm đối chứng. Nếu khách ở A thực sự mua vì có người lắp, [câu hỏi của April Dunford về phương án thay thế](#read/dunford-alternatives) giúp tìm hiểu họ sẽ xoay xở ra sao khi bỏ dịch vụ đó."
+    ],
+    [
+      "Vì sao cần hỏi nhiều người trong cùng một công ty?",
+      "Ở trang hai của [phiếu gốc](https://www.marketingjournal.org/Marketing%20Effectiveness%20Assessment.pdf), Kotler kể về 15 quản lý của cùng một công ty vật liệu xây dựng. Trung vị điểm tự đánh giá là 11 trên thang 30. Một số đơn vị điểm thấp vẫn có lãi trong bối cảnh đối thủ cũng yếu. Khi bộ phận bán hàng và vận hành trả lời khác nhau, hãy lấy một đơn thật, đối chiếu hóa đơn lắp đặt rồi mới chấm lại."
+    ],
+    [
+      "?Nếu 50 đơn B phải trả thêm 3 mỗi đơn cho đối tác, kênh nào góp nhiều hơn trong tháng và kênh nào góp nhiều hơn trên một đơn?",
+      "B còn 7 một đơn, vẫn hơn 4 của A. Tổng của B giảm còn 350, thấp hơn 400 của A. Hãy ghi cả hai mẫu số vào báo cáo. Để chọn nơi chi thêm, cần đo chi phí có được khách tiếp theo."
+    ]
+  ],
+  "norman-signifiers": [
+    [
+      "Bài thứ ba biến mất ở đâu?",
+      "Bạn gửi cho một đồng nghiệp đường dẫn đến danh sách phỏng vấn. Người ấy nhắn lại rằng chỉ thấy một bài. Mở cùng trang trên laptop, bạn thấy cả ba. Máy chủ trả đúng dữ liệu. Trên điện thoại bạn cũng có thể vuốt đến cuối hàng. Vậy điều gì khiến người đọc tin rằng họ đã nhìn thấy tất cả?\n\nTrong [bài viết về signifier](@source), Don Norman kể chuyện chạy ra sân ga và thấy sân trống. Nếu ở một thị trấn chỉ lâu lâu mới có tàu, có thể bạn vừa lỡ chuyến. Nếu nhiều tuyến cùng dùng sân ga, dấu hiệu này kém tin cậy hơn. Ta đã dùng một chi tiết nhìn thấy được để đoán điều chưa biết. Việc không thấy gì cũng có thể là một dấu hiệu."
+    ],
+    [
+      "Khả năng cuộn và lời mời cuộn",
+      "Trở lại chiếc điện thoại. Một tấm thẻ có đủ bốn góc bo tròn, nằm chính giữa và kết thúc bằng đường viền kín. Bên dưới nó là tiêu đề của mục mới. Đọc tiếp xuống dưới là lựa chọn hoàn toàn hợp lý. Cách sắp xếp vô tình báo rằng hàng đầu đã hết.\n\nGiả sử bạn định thêm một hiệu ứng nảy để kéo mắt người đọc sang phải. Trước khi viết hiệu ứng, thử một thay đổi đứng yên. Co thẻ vừa đủ để hé cạnh trái của thẻ kế. Giữ nguyên thứ tự, nội dung và cơ chế kéo. Hai phương án đưa ra cùng một khả năng thao tác nhưng khác nhau ở bằng chứng rằng còn điều gì đáng để vuốt tới."
+    ],
+    [
+      "Đừng nói từ “vuốt” trong đề bài",
+      "Trong tình huống do Experz dựng, hãy yêu cầu người chưa dùng trang tìm cuộc phỏng vấn với một khách mời cụ thể nằm ở vị trí thứ ba. Chia ngẫu nhiên 16 người thành hai nhóm dùng cùng kích thước màn hình. Ghi lại hành động đầu tiên, ai mở đúng bài trong 20 giây mà không cần gợi ý và ai cuộn dọc sang mục kế. Sau đó mới hỏi lúc đầu họ nghĩ có mấy bài.\n\nGiả sử 2 trong 8 người thành công với thẻ vừa khít và 6 trong 8 người thành công khi thấy mép thẻ kế. Chênh lệch quan sát được là 50 điểm phần trăm. Mỗi người đã làm tỷ lệ của nhóm dịch 12,5 điểm. Hãy xem lại các lần dừng và thử với nhóm mới trước khi dự báo tác động trên toàn trang."
+    ],
+    [
+      "Có người thấy thẻ rồi vẫn không đi tiếp được",
+      "Nếu người thử nói đúng rằng còn bài bên phải và vuốt đúng chỗ nhưng trang chỉ chạy dọc, hãy kiểm tra vùng nhận thao tác. [Cách Julia Evans lần theo lỗi](#read/evans-debug) giúp đối chiếu điều người dùng dự kiến với bước đầu tiên ứng dụng xử lý khác đi.\n\nKhi triển khai, thêm nút chuyển có nhãn dễ hiểu và đường đi bằng bàn phím. Thử lại với trình đọc màn hình. Cạnh của thẻ chỉ hữu ích cho người nhìn được nó. Một hiệu ứng ngắn cũng có thể kết thúc trước khi người đọc nhìn tới hàng này."
+    ],
+    [
+      "?Ở cùng phiên bản chỉ có một bài, giao diện vẫn hé một mẩu thẻ trống. Ba người thử đều vuốt sang phải. Đây có phải là dấu hiệu tốt?",
+      "Cả ba đã hiểu lời mời thao tác, nhưng giao diện hứa có thứ không tồn tại. Chỉ hiển thị gợi ý khi có nội dung tiếp theo. Thử lại với danh sách một bài, nhiều bài và ở thẻ cuối. Đo số người tìm đúng bài hoặc nhận ra đã hết danh sách thay vì đếm lượt vuốt."
+    ]
   ]
 }

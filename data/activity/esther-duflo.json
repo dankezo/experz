@@ -1,0 +1,30 @@
+[
+  {
+    "id": "duflo-fertilizer",
+    "person": "esther-duflo",
+    "kind": "post",
+    "notes": {
+      "en": "Move the offer date while holding price and delivery fixed. Measure actual use in each group.",
+      "vi": "Giữ giá và cách giao hàng, đổi ngày đề nghị mua rồi đo tỷ lệ sử dụng thật của từng nhóm.",
+      "zh": "保持价格和配送方式不变，比较不同邀请时间的实际使用率。",
+      "ru": "Сохраните цену и доставку, измените время предложения и измерьте долю пользователей.",
+      "fr": "À prix et livraison constants, déplacez la date de l’offre et mesurez l’usage réel.",
+      "es": "Mantén el precio y la entrega, cambia la fecha y mide el uso real."
+    },
+    "lesson": "test-a-timing-barrier",
+    "resources": [
+      {
+        "label": "J-PAL · Kenya",
+        "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya"
+      },
+      {
+        "label": "American Economic Review",
+        "url": "https://www.povertyactionlab.org/media/file-research-paper/nudging-farmers-use-fertilizer-theory-and-experimental-evidence-kenya"
+      }
+    ],
+    "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/312_408%20Nudging%20Farmers%20to%20Use%20Fertilizer%20-%20Experimental%20Evidence%20from%20Kenya%20AER%20Oct%202011.pdf",
+    "title": "Nudging Farmers to Use Fertilizer: Theory and Experimental Evidence from Kenya",
+    "locator": "Duflo, Kremer & Robinson · AER 101 (2011) · Tables 3–4, pp. 2370–2377",
+    "date": "2011-10-01"
+  }
+]

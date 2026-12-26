@@ -8136,6 +8136,596 @@
         }
       ],
       "status": "captions_only"
+    },
+    "simons-numberphile": {
+      "person": "jim-simons",
+      "video": "QNznD9hMEh0",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gambetta-qiskit": {
+      "person": "jay-gambetta",
+      "video": "vU-gP1bwOJ0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gambetta-utility": {
+      "person": "jay-gambetta",
+      "video": "De2IlWji8Ck",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gambetta-smart": {
+      "person": "jay-gambetta",
+      "video": "F1dLNmNS1cc",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "gambetta-632nm": {
+      "person": "jay-gambetta",
+      "video": "_bAjdW2jGsw",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pl",
+          "kind": "asr"
+        },
+        {
+          "lang": "bn",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "asr"
+        },
+        {
+          "lang": "iw",
+          "kind": "asr"
+        },
+        {
+          "lang": "de",
+          "kind": "asr"
+        },
+        {
+          "lang": "nl",
+          "kind": "asr"
+        },
+        {
+          "lang": "ko",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "ml",
+          "kind": "asr"
+        },
+        {
+          "lang": "ru",
+          "kind": "asr"
+        },
+        {
+          "lang": "ja",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr",
+          "kind": "asr"
+        },
+        {
+          "lang": "pa",
+          "kind": "asr"
+        },
+        {
+          "lang": "ta",
+          "kind": "asr"
+        },
+        {
+          "lang": "es",
+          "kind": "asr"
+        },
+        {
+          "lang": "te",
+          "kind": "asr"
+        },
+        {
+          "lang": "uk",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "duflo-stockholm": {
+      "person": "esther-duflo",
+      "video": "KFRnY-5K5OU",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "written_only",
+      "text": {
+        "kind": "written",
+        "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf",
+        "lang": "en"
+      }
+    },
+    "duflo-banquet": {
+      "person": "esther-duflo",
+      "video": "JjE6ZK8vvcE",
+      "tracks": [
+        {
+          "lang": "de",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "shiller-stockholm": {
+      "person": "robert-shiller",
+      "video": "CkitOdltLOg",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "written_only",
+      "text": {
+        "kind": "written",
+        "url": "https://www.nobelprize.org/uploads/2018/06/shiller-lecture.pdf",
+        "lang": "en"
+      }
+    },
+    "shiller-yale-reprise": {
+      "person": "robert-shiller",
+      "video": "oBXPOWytDMs",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "shiller-yale-survey": {
+      "person": "robert-shiller",
+      "video": "G1XQCbFVaPY",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "kotler-chicago": {
+      "person": "philip-kotler",
+      "video": "sR-qL7QdVZQ",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "kotler-ama": {
+      "person": "philip-kotler",
+      "video": "N-aX3Edm1ZM",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "kotler-istanbul": {
+      "person": "philip-kotler",
+      "video": "ggs8JEUHmK0",
+      "tracks": [
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "lang": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "lang": "hi",
+          "kind": "asr"
+        },
+        {
+          "lang": "id",
+          "kind": "asr"
+        },
+        {
+          "lang": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "lang": "es-US",
+          "kind": "asr"
+        },
+        {
+          "lang": "it",
+          "kind": "asr"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "norman-emotion": {
+      "person": "don-norman",
+      "video": "RlQEoJaLQRA",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "hy",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fa",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-PT",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt-BR",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "bg",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "iw",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "hu",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "el",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "id",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ru",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ja",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ro",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "cs",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "sk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "th",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "tr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "uk",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "vi",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "norman-think": {
+      "person": "don-norman",
+      "video": "vdDwe0bM4U4",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "pt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "nl",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "ko",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "it",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
+    },
+    "norman-century": {
+      "person": "don-norman",
+      "video": "7FJNsqoC4tI",
+      "tracks": [
+        {
+          "lang": "ar",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "en",
+          "kind": "asr"
+        },
+        {
+          "lang": "en",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "pt",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "de",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "fr",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "es",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-CN",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-Hans",
+          "kind": "uploaded"
+        },
+        {
+          "lang": "zh-TW",
+          "kind": "uploaded"
+        }
+      ],
+      "status": "captions_only"
     }
   }
 }

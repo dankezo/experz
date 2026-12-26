@@ -1,0 +1,30 @@
+[
+  {
+    "id": "norman-signifiers",
+    "person": "don-norman",
+    "kind": "post",
+    "notes": {
+      "en": "Keep the interaction working the same way and change only the cue that suggests it.",
+      "vi": "Giữ cách tương tác như cũ và chỉ thay dấu hiệu gợi ý thao tác.",
+      "zh": "保持交互方式不变，只改变提示线索。",
+      "ru": "Оставьте действие прежним и измените только подсказку.",
+      "fr": "Conservez le comportement et changez seulement l’indice qui le suggère.",
+      "es": "Mantén la interacción y cambia solo la pista que la sugiere."
+    },
+    "resources": [
+      {
+        "label": "Don Norman · Apple",
+        "url": "https://jnd.org/where-did-the-term-user-experience-ux-come-from/"
+      },
+      {
+        "label": "The Design of Everyday Things",
+        "url": "https://jnd.org/preface-design-of-everyday-things-revised-edition/"
+      }
+    ],
+    "lesson": "test-interface-signifiers",
+    "url": "https://jnd.org/signifiers-not-affordances/",
+    "date": "2008-11-17",
+    "title": "Signifiers, not affordances",
+    "locator": "Train platform example · Signifiers, Not Affordances · bookmark and scrollbar examples"
+  }
+]

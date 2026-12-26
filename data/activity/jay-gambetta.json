@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gambetta-extrapolation",
+    "person": "jay-gambetta",
+    "kind": "post",
+    "notes": {
+      "en": "Can making a circuit noisier reveal its ideal average?",
+      "vi": "Đo một mạch có nhiều nhiễu hơn giúp gì cho việc ước tính giá trị lý tưởng?",
+      "zh": "增加电路噪声能否帮助估计理想均值？",
+      "ru": "Поможет ли усиление шума оценить идеальное среднее?",
+      "fr": "Augmenter le bruit aide-t-il à estimer la moyenne idéale ?",
+      "es": "¿Ayuda aumentar el ruido a estimar la media ideal?"
+    },
+    "resources": [
+      {
+        "label": "Temme, Bravyi & Gambetta · arXiv",
+        "url": "https://arxiv.org/abs/1612.02058"
+      },
+      {
+        "label": "Kandala et al. · Nature",
+        "url": "https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor"
+      }
+    ],
+    "lesson": "extrapolate-noise",
+    "title": "Error Mitigation for Short-Depth Quantum Circuits",
+    "url": "https://research.ibm.com/publications/error-mitigation-for-short-depth-quantum-circuits",
+    "date": "2017-11-03",
+    "locator": "Abstract · Richardson extrapolation to the zero-noise limit"
+  }
+]

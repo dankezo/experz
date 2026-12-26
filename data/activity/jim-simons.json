@@ -1,0 +1,30 @@
+[
+  {
+    "id": "simons-data",
+    "person": "jim-simons",
+    "kind": "video",
+    "notes": {
+      "en": "What happens to a promising pattern when the next month arrives?",
+      "vi": "Nếu chuyển sang tháng kế tiếp, dấu hiệu đầy hứa hẹn còn đúng không?",
+      "zh": "到下个月，这个规律还成立吗？",
+      "ru": "Сохранится ли эффект в следующем месяце?",
+      "fr": "Le signal persiste-t-il le mois suivant ?",
+      "es": "¿Se mantiene la señal al mes siguiente?"
+    },
+    "resources": [
+      {
+        "label": "TED2015",
+        "url": "https://www.ted.com/talks/jim_simons_the_mathematician_who_cracked_wall_street"
+      },
+      {
+        "label": "English subtitles · TED",
+        "url": "https://eng.lish.video/watch/TED/en/U5kIdtMJGc8"
+      }
+    ],
+    "lesson": "check-independent-data",
+    "title": "The mathematician who cracked Wall Street | Jim Simons",
+    "url": "https://www.youtube.com/watch?v=U5kIdtMJGc8&t=817s",
+    "date": "2015-09-25",
+    "locator": "13:37–14:22 · Data preparation, chance and fading patterns"
+  }
+]

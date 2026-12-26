@@ -1028,5 +1028,41 @@
       "fr": "Cinq ans de tinygrad",
       "ru": "Пять лет tinygrad"
     }
+  },
+  "#original/godin-almanak": {
+    "title": "Almanak",
+    "translations": {
+      "vi": "Almanak"
+    }
+  },
+  "#original/godin-better-is-possible": {
+    "title": "Better is possible",
+    "translations": {
+      "vi": "Có thể tốt hơn"
+    }
+  },
+  "#original/godin-the-krillion-pitfall": {
+    "title": "The krillion pitfall",
+    "translations": {
+      "vi": "Cái bẫy của câu trả lời đầu tiên"
+    }
+  },
+  "#original/godin-moving-up-the-hierarchy": {
+    "title": "Moving up the hierarchy",
+    "translations": {
+      "vi": "Từ lo lắng đến quyết định"
+    }
+  },
+  "#original/godin-when-it-breaks": {
+    "title": "When it breaks…",
+    "translations": {
+      "vi": "Khi dịch vụ gặp sự cố"
+    }
+  },
+  "#original/godin-inarticulate-pushback": {
+    "title": "Inarticulate pushback",
+    "translations": {
+      "vi": "Khi người phản đối chưa nói rõ lý do"
+    }
   }
 }

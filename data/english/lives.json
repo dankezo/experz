@@ -1701,5 +1701,362 @@
         "His review included an experiment involving writing tasks."
       ]
     ]
+  },
+  "jim-simons": {
+    "intro": [
+      "Jim Simons (1938–2024) faced a recurring organizational problem as a department chair, a founder and a philanthropist. How do you get specialists with different backgrounds to stay with one difficult question together?"
+    ],
+    "early": "Born in Newton, Massachusetts, Simons passed time as a child doubling numbers and thinking about Zeno’s paradox. He studied mathematics at MIT, then explored the geometry of curved spaces at Berkeley.",
+    "phases": [
+      [
+        "Geometry and institution building",
+        "Simons recruited colleagues while continuing to work on geometry with Shiing-Shen Chern."
+      ],
+      [
+        "A research group inside a firm",
+        "The firm brought together mathematicians, physicists and computer scientists to test hypotheses about market data."
+      ],
+      [
+        "Shared infrastructure for science",
+        "After stepping down as CEO he devoted more time to the foundation. A retreat helped shape a new research institute."
+      ]
+    ],
+    "events": [
+      [
+        "From MIT to Berkeley",
+        "He earned a mathematics degree at MIT in 1958 and a doctorate at UC Berkeley in 1961.",
+        "His dissertation began a line of work in differential geometry that continued at Stony Brook."
+      ],
+      [
+        "Taking the chair at Stony Brook",
+        "Simons became head of mathematics at a young university.",
+        "Recruiting faculty gave him a chance to shape its research community."
+      ],
+      [
+        "A paper with Chern",
+        "The two published Characteristic Forms and Geometric Invariants.",
+        "The geometric quantities they introduced later found uses in theoretical physics."
+      ],
+      [
+        "Starting Monometrics",
+        "He founded the firm in 1978 and renamed it Renaissance Technologies in 1982.",
+        "Mathematical models became part of the firm’s market research."
+      ],
+      [
+        "Creating a foundation",
+        "Marilyn and Jim Simons established the Simons Foundation.",
+        "The foundation would bring scientists together on long-term basic research."
+      ],
+      [
+        "The Buttermilk Falls meeting",
+        "Ingrid Daubechies suggested setting up an institute for computational science.",
+        "The funders chose to build the institute within the foundation."
+      ],
+      [
+        "When a pattern fades",
+        "Simons discussed how researchers look for anomalies in an interview with Chris Anderson.",
+        "Even a pattern that persisted for years can disappear, giving researchers a reason to keep checking."
+      ],
+      [
+        "Opening the Flatiron Institute",
+        "The foundation established its in-house research division in New York City.",
+        "Scientists could develop computational methods together to handle large datasets."
+      ]
+    ]
+  },
+  "jay-gambetta": {
+    "intro": [
+      "How can a researcher thousands of miles from a lab use its processor? Jay Gambetta studied interactions that can disturb a measurement. At IBM his work grew to include how people write a circuit, send it to hardware and assess the numbers that come back."
+    ],
+    "early": "Gambetta studied physics at Griffith University in Australia. His doctoral work with Howard Wiseman explored quantum systems interacting with environments whose past can influence future behavior. He then turned to superconducting quantum computing at Yale.",
+    "phases": [
+      [
+        "Interactions with the environment",
+        "Work on open systems at Griffith led to questions about real superconducting circuits."
+      ],
+      [
+        "From theory to experiments",
+        "At IBM, Gambetta and colleagues studied how to extract useful information from noisy measurements."
+      ],
+      [
+        "Software and hardware together",
+        "When people submit circuits remotely, the tools that translate programs into hardware operations also shape their results."
+      ]
+    ],
+    "events": [
+      [
+        "Studying physics at Griffith",
+        "Gambetta completed his undergraduate studies and went on to earn a doctorate in 2004.",
+        "Working on open systems raised the question of how a quantum system interacts with its surroundings."
+      ],
+      [
+        "From Yale to Waterloo",
+        "After postdoctoral research at Yale he moved to the Institute for Quantum Computing in Canada.",
+        "He continued his academic research at Waterloo before entering industry."
+      ],
+      [
+        "Joining IBM",
+        "He joined a group building quantum computers with superconducting qubits.",
+        "The team could test theoretical ideas on devices developed within the organization."
+      ],
+      [
+        "Two ways to mitigate errors",
+        "Kristan Temme, Sergey Bravyi and Jay Gambetta published a paper on short quantum circuits.",
+        "One method combined measurements at several noise levels to estimate a value at zero noise."
+      ],
+      [
+        "Becoming an IBM Fellow",
+        "IBM recognized his work on superconducting quantum computing and the company’s quantum strategy.",
+        "The remit included making systems accessible beyond the group that built them."
+      ],
+      [
+        "Testing on hardware",
+        "An experiment led by first author Abhinav Kandala applied error mitigation to a superconducting processor.",
+        "The paper provided a hardware test of the idea without modifying the processor."
+      ],
+      [
+        "Performance through Qiskit",
+        "At Quantum World Congress he discussed the role of software in running quantum programs.",
+        "Comparing two runs calls for inspecting the compiled circuits."
+      ],
+      [
+        "Directing IBM Research",
+        "Gambetta became Director of IBM Research on October 1.",
+        "His responsibilities expanded beyond quantum computing to AI and semiconductor research."
+      ],
+      [
+        "Discussing physical simulations in Boston",
+        "He appeared at IBM Think 2026 as the research team presented applications of quantum simulation.",
+        "The material examples invite readers to separate measured quantities from possible uses."
+      ]
+    ]
+  },
+  "esther-duflo": {
+    "intro": [
+      "In western Kenya, two households could get the same fertilizer at the same price with delivery included. The difference was when someone knocked at the door. Comparisons like this let Esther Duflo and her collaborators locate the point at which a program loses potential participants."
+    ],
+    "early": "Growing up in Paris, Duflo took an interest in child poverty. As a student she volunteered in soup kitchens and a prison. In Moscow she taught and studied Russian economic reforms. Her training in history and economics at the École normale supérieure preceded her work measuring who benefits from policy.",
+    "phases": [
+      [
+        "Following a decision in the field",
+        "At MIT, Duflo studied changes small enough for a field team to implement and measure."
+      ],
+      [
+        "Connecting research to decisions",
+        "J-PAL connected researchers to practitioners. The Kenya study shows how the payment calendar became a variable teams could test."
+      ],
+      [
+        "Teaching field research",
+        "Her prize lecture and work in Zurich brought questions about program design to a wider audience."
+      ]
+    ],
+    "events": [
+      [
+        "Doctorate at MIT",
+        "Duflo completed her economics PhD after studying in Paris.",
+        "She stayed at MIT as a faculty member."
+      ],
+      [
+        "Testing the purchase date",
+        "Duflo, Michael Kremer and Jonathan Robinson worked with ICS in Kenya.",
+        "Different offer dates enabled a comparison at the same price."
+      ],
+      [
+        "Co-founding the Poverty Action Lab",
+        "Duflo joined Abhijit Banerjee and Sendhil Mullainathan to found the lab now known as J-PAL.",
+        "It brought field evidence to people designing public programs."
+      ],
+      [
+        "Publishing the Kenya findings",
+        "The three authors compared an early purchase offer with alternatives later in the season.",
+        "They distinguished use during the offer from continued use later."
+      ],
+      [
+        "Economics prize with Banerjee and Kremer",
+        "Duflo spoke at Stockholm University on field experiments and policy.",
+        "The policy question is whether a finding will travel to a different population or implementing agency."
+      ],
+      [
+        "Joining the University of Zurich",
+        "The university appointed Duflo as Lemann Foundation Professor in Economics.",
+        "Banerjee joined the department in the same round of appointments."
+      ]
+    ]
+  },
+  "robert-shiller": {
+    "intro": [
+      "A sale leaves a price on the record. It rarely leaves a reason. Robert Shiller has spent decades bringing the two kinds of evidence together, from stock market questionnaires to surveys of homebuyers."
+    ],
+    "early": "Born in Detroit, Shiller recalls worrying about repeating second grade at Edison School. Yet a book that caught his attention could keep him reading to the last page. His Yale memoir traces an increasingly eclectic research practice, including lessons from sociologists and anthropologists about listening to respondents.",
+    "phases": [
+      [
+        "Putting expectations to the test",
+        "Shiller’s training at Michigan and MIT led him to ask what evidence could challenge a model of expectations."
+      ],
+      [
+        "Taking surveys closer to decisions",
+        "A market crash and home purchases raised a common question. What did participants think at the time?"
+      ],
+      [
+        "Following a story across a market",
+        "From price booms to repeated stories, he studied why people might come to share expectations."
+      ]
+    ],
+    "events": [
+      [
+        "Graduating from Michigan",
+        "Shiller earned his bachelor’s degree and moved to MIT.",
+        "His Yale CV records a master’s at MIT the following year."
+      ],
+      [
+        "Expectations and interest rates",
+        "His MIT dissertation examined rational expectations and the structure of interest rates.",
+        "It put the link between expectations and observed market values within reach of empirical tests."
+      ],
+      [
+        "Joining Yale",
+        "After teaching at the University of Pennsylvania he became a professor of economics at Yale.",
+        "Yale later helped sustain decades of investor surveys."
+      ],
+      [
+        "Questionnaires after October 19",
+        "Shiller asked individuals and institutions about their actions during the crash.",
+        "Nearly a thousand replies let him compare the news they rated important with their decisions to buy or sell."
+      ],
+      [
+        "Repeating the questions",
+        "Homebuyer surveys with Karl Case began in 1988. Regular stock investor surveys followed in 1989.",
+        "Repeated measurements allow comparisons far away from a particular shock."
+      ],
+      [
+        "Co-founding Case Shiller Weiss",
+        "Shiller, Karl Case and Allan Weiss created a firm producing home price indices.",
+        "The Case-Shiller indices gave researchers a measure of housing prices to compare with survey evidence."
+      ],
+      [
+        "Publishing Irrational Exuberance",
+        "Shiller brought his work on speculative bubbles to a broad readership.",
+        "Later editions expanded the discussion to real estate."
+      ],
+      [
+        "Prize lecture on asset prices",
+        "Shiller shared the economics prize with Eugene Fama and Lars Peter Hansen for empirical work on asset prices.",
+        "His lecture considered volatility in both stock and home prices."
+      ],
+      [
+        "Publishing Narrative Economics",
+        "The book examines how economic stories spread.",
+        "Repeating a prediction, believing it and acting on it are three observations a researcher can keep separate."
+      ]
+    ]
+  },
+  "philip-kotler": {
+    "intro": [
+      "Kotler starts with whom an organization serves. In his account of teaching marketing, he credits McCarthy for a framework that let him discuss decisions often made by separate departments."
+    ],
+    "early": "Born in Chicago to immigrant parents, Kotler was the eldest of three boys. After two years at DePaul, he entered the University of Chicago economics master’s program. An economics doctorate at MIT led to further work in mathematics at Harvard and behavioral science at Chicago.",
+    "phases": [
+      [
+        "From economics to the classroom",
+        "Kotler wanted a textbook that connected theories of demand to management decisions."
+      ],
+      [
+        "Who uses marketing?",
+        "His audience grew to include nonprofit organizations and managers comparing business units."
+      ],
+      [
+        "Revisiting assumptions",
+        "An essay and interview for the AMA explore how the discipline evolved and when reducing demand makes sense."
+      ]
+    ],
+    "events": [
+      [
+        "Studying demand in Chicago",
+        "Kotler earned his economics master’s degree before pursuing a doctorate at MIT.",
+        "Economics became one foundation of his marketing textbook."
+      ],
+      [
+        "Publishing Marketing Management",
+        "Prentice-Hall published the textbook Kotler began in 1963.",
+        "Students could study how several decisions interact to influence demand."
+      ],
+      [
+        "Beyond commercial firms",
+        "Kotler and Sidney Levy discussed marketing in settings such as colleges and museums.",
+        "An organization can study the people it serves even without a profit objective."
+      ],
+      [
+        "Revisiting a management audit",
+        "The Marketing Journal shared a tool Kotler developed in the late 1970s.",
+        "Managers could compare spending decisions with what each division knew about customers."
+      ],
+      [
+        "Tracing the four Ps",
+        "Kotler credited McCarthy with the model and described adopting it.",
+        "His account separates originating an idea from teaching it widely."
+      ],
+      [
+        "AMA published a conversation on demarketing",
+        "Bennie F. Johnson interviewed Kotler about changes in the profession.",
+        "Reducing demand poses a different problem from maximizing sales volume."
+      ]
+    ]
+  },
+  "don-norman": {
+    "intro": [
+      "An electrical engineer who moved into psychology, Norman treats a mistaken action as an opportunity to study what a person expected to happen. His work spans behavioral research, product decisions at Apple and the design of public systems."
+    ],
+    "early": "Donald Arthur Norman was born on December 25, 1935. He studied electrical engineering at MIT and the University of Pennsylvania. Mathematical psychology offered a way to turn an engineer’s attention to the person operating a system.",
+    "phases": [
+      [
+        "From engineering to cognition",
+        "After his doctorate, Norman conducted research at Harvard before moving to San Diego."
+      ],
+      [
+        "Making experience part of product development",
+        "Norman helped shape product requirements at Apple and wrote about the clues people use when encountering new products."
+      ],
+      [
+        "From products to systems",
+        "Norman returned to UC San Diego and widened the scope of design to social and environmental consequences."
+      ]
+    ],
+    "events": [
+      [
+        "Changing course in graduate school",
+        "After an MIT electrical engineering degree in 1957, Norman earned a master’s in the same field in 1959 and a doctorate in mathematical psychology in 1962 at Penn.",
+        "He could study both the device and its operator’s understanding of it."
+      ],
+      [
+        "Joining UC San Diego",
+        "Norman moved from Harvard’s Center for Cognitive Studies to psychology at UC San Diego.",
+        "San Diego became the base for an interdisciplinary research program."
+      ],
+      [
+        "Chairing cognitive science",
+        "Norman became the founding chair of the Department of Cognitive Science at UC San Diego.",
+        "Interdisciplinary work on cognition gained a department of its own."
+      ],
+      [
+        "Organizing user experience at Apple",
+        "Norman credits Tom Erickson and Harry Saddler alongside himself for the name of their team.",
+        "In his account, experience requirements needed approval alongside marketing and engineering requirements."
+      ],
+      [
+        "Explaining signifiers",
+        "A train platform and a bookmark illustrate how people infer meaning from their surroundings.",
+        "An action can be possible even when people see no reason to try it."
+      ],
+      [
+        "Returning to San Diego",
+        "Norman became the founding director of the Design Lab at UC San Diego.",
+        "The lab gave design a dedicated university research setting."
+      ],
+      [
+        "Publishing Design for a Better World",
+        "MIT Press published Norman’s book on design, sustainability and society.",
+        "The question of who experiences the effects of a design extends beyond its direct users."
+      ]
+    ]
   }
 }

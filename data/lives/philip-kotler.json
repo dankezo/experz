@@ -1,0 +1,101 @@
+{
+  "person": "philip-kotler",
+  "intro": [
+    "Kotler đặt câu hỏi một tổ chức nên phục vụ ai trước khi bàn tới quảng cáo. Trong hồi ký nghề nghiệp, ông giải thích mình đã mượn khung 4P của McCarthy để liên kết những quyết định mà các phòng ban thường đưa ra riêng rẽ."
+  ],
+  "early": {
+    "text": "Sinh tại Chicago trong một gia đình nhập cư, Kotler là con cả trong ba anh em trai. Sau hai năm ở DePaul, ông vào chương trình thạc sĩ kinh tế của Đại học Chicago. Ông tiếp tục học tiến sĩ tại MIT, rồi nghiên cứu toán học tại Harvard và khoa học hành vi tại Chicago.",
+    "born": "1931-05-27",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Philip_Kotler"
+      },
+      {
+        "label": "Kellogg School of Management",
+        "url": "https://www.kellogg.northwestern.edu/academics-research/faculty/kotler_philip/"
+      },
+      {
+        "label": "American Marketing Association",
+        "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "1953–1967",
+      "title": "Từ kinh tế học đến lớp marketing",
+      "story": "Khi soạn giáo trình, Kotler tìm cách biến lý thuyết về cầu thành các quyết định cụ thể của người quản lý.",
+      "from": 0
+    },
+    {
+      "period": "1969–2016",
+      "title": "Ai cần marketing?",
+      "story": "Từ tổ chức phi lợi nhuận đến từng bộ phận kinh doanh, đối tượng sử dụng phương pháp của ông ngày càng đa dạng.",
+      "from": 2
+    },
+    {
+      "period": "2024–2025",
+      "title": "Đọc lại các giả định",
+      "story": "Trong bài viết và phỏng vấn với AMA, ông nhìn lại cách ngành thay đổi và khi nào nên giảm cầu.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "1953",
+      "track": "study",
+      "label": "American Marketing Association",
+      "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+      "title": "Học về cầu tại Chicago",
+      "detail": "Kotler nhận bằng thạc sĩ kinh tế. Sau đó ông theo học tiến sĩ tại MIT.",
+      "impact": "Kinh tế học trở thành một trong các nền tảng của giáo trình marketing."
+    },
+    {
+      "date": "1967",
+      "track": "career",
+      "label": "American Marketing Association",
+      "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+      "title": "Xuất bản Marketing Management",
+      "detail": "Prentice-Hall phát hành giáo trình ông bắt đầu viết năm 1963.",
+      "impact": "Sinh viên học cách phối hợp nhiều quyết định tác động lên nhu cầu."
+    },
+    {
+      "date": "1969",
+      "track": "tech",
+      "label": "American Marketing Association",
+      "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+      "title": "Mở rộng ra ngoài doanh nghiệp",
+      "detail": "Kotler và Sidney Levy phân tích hoạt động marketing ở cả trường học và bảo tàng.",
+      "impact": "Một tổ chức cũng cần hiểu những người mình phục vụ khi không đặt mục tiêu lợi nhuận."
+    },
+    {
+      "date": "2016",
+      "track": "tech",
+      "label": "The Marketing Journal",
+      "url": "https://www.marketingjournal.org/the-executive-guide-to-marketing-effectiveness-philip-kotler/",
+      "title": "Công bố lại bộ câu hỏi đánh giá",
+      "detail": "The Marketing Journal giới thiệu công cụ Kotler xây dựng từ cuối thập niên 1970.",
+      "impact": "Các bộ phận có thể so cách phân bổ nguồn lực với hiểu biết về từng nhóm khách.",
+      "related": "kotler-marketing-audit"
+    },
+    {
+      "date": "2024",
+      "track": "career",
+      "label": "American Marketing Association",
+      "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+      "title": "Kể lại lịch sử mô hình 4P",
+      "detail": "Kotler ghi công McCarthy đề xuất mô hình và kể cách ông đưa nó vào giảng dạy.",
+      "impact": "Câu chuyện phân biệt người khởi xướng với người giúp mô hình lan rộng."
+    },
+    {
+      "date": "2025",
+      "track": "career",
+      "label": "AMA · YouTube",
+      "url": "https://www.youtube.com/watch?v=N-aX3Edm1ZM",
+      "title": "AMA đăng cuộc trò chuyện về giảm cầu",
+      "detail": "Bennie F. Johnson mời Kotler thảo luận về thay đổi trong nghề marketing.",
+      "impact": "Giảm cầu đặt ra một bài toán khác với tối đa hóa số hàng bán."
+    }
+  ]
+}

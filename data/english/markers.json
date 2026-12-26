@@ -828,5 +828,37 @@
       "time": 1078,
       "title": "How did YC begin?"
     }
+  ],
+  "gambetta-smart": [
+    {
+      "time": 160,
+      "title": "Getting into quantum science"
+    },
+    {
+      "time": 667,
+      "title": "Classical and quantum computers together"
+    },
+    {
+      "time": 1101,
+      "title": "Engineering constraints"
+    }
+  ],
+  "gambetta-632nm": [
+    {
+      "time": 60,
+      "title": "Cloud access"
+    },
+    {
+      "time": 750,
+      "title": "Nighthawk R3"
+    },
+    {
+      "time": 1890,
+      "title": "Limits to scaling"
+    },
+    {
+      "time": 2068,
+      "title": "Connecting processors"
+    }
   ]
 }

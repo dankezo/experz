@@ -47,6 +47,10 @@ def rank(rows, query, top=5):
     ordered = re.findall(r"[^\W_]+", normalize(query))
     phrases = {a + " " + b for a, b in zip(ordered, ordered[1:]) if a in terms and b in terms}
     units = sum(.5 if re.fullmatch(r"[\u3400-\u9fff]{2}", t) else 1 for t in terms)
+    # Generic qualifiers can match unrelated fields. Keep the full question
+    # length for the evidence threshold, but score only its subject words.
+    if units >= 5:
+        q = tokens(re.sub(r"\b(?:ly tuong|ideal|optimal|tot nhat)\b", " ", normalize(query)), prefixes=True)
     min_hits = max(1, math.ceil(units / 6))
     docs, freq = [], Counter()
     for row in rows:

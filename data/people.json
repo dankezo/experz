@@ -1157,5 +1157,261 @@
       "ja": "循環器内科医で Scripps Research Translational Institute の創設者。ウェアラブルセンサーとデジタル医療の根拠を研究する。",
       "ko": "심장 전문의이자 Scripps Research Translational Institute 설립자. 착용형 센서와 디지털 의료의 근거를 연구한다."
     }
+  },
+  {
+    "id": "jim-simons",
+    "name": "Jim Simons",
+    "role": "Renaissance Technologies · Simons Foundation",
+    "topics": [
+      "Quant Finance",
+      "Mathematics",
+      "Research"
+    ],
+    "links": [
+      {
+        "label": "Simons Foundation",
+        "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+      },
+      {
+        "label": "TED",
+        "url": "https://www.ted.com/talks/jim_simons_the_mathematician_who_cracked_wall_street"
+      },
+      {
+        "label": "Flatiron Institute",
+        "url": "https://www.simonsfoundation.org/flatiron/"
+      },
+      {
+        "label": "2018 Annual Report",
+        "url": "https://annualreports.simonsfoundation.org/2018/letters/from-the-chair/"
+      }
+    ],
+    "bio": {
+      "en": "The geometer who founded Renaissance Technologies brought scientists together to study patterns in market data. He later helped build the Flatiron Institute for computational science.",
+      "vi": "Nhà hình học sáng lập Renaissance Technologies, nơi các nhà khoa học cùng tìm quy luật trong dữ liệu thị trường. Sau đó ông góp phần lập Viện Flatiron về khoa học tính toán.",
+      "zh": "几何学家西蒙斯创立了文艺复兴科技公司，召集科学家研究市场数据中的规律，后来又参与创建了计算科学研究机构弗拉蒂龙研究所。",
+      "ru": "Геометр и основатель Renaissance Technologies собрал учёных для изучения рыночных данных. Позже он помог создать Институт Флэтайрон.",
+      "fr": "Ce géomètre a fondé Renaissance Technologies pour étudier les régularités des marchés avec des scientifiques. Il a ensuite contribué à créer le Flatiron Institute.",
+      "es": "El geómetra que fundó Renaissance Technologies reunió a científicos para buscar patrones en datos de mercado. Después ayudó a crear el Flatiron Institute.",
+      "fil": "Itinatag ng heometrang ito ang Renaissance Technologies upang suriin ng mga siyentipiko ang datos ng merkado. Tumulong din siya sa pagtatayo ng Flatiron Institute.",
+      "th": "นักเรขาคณิตผู้ก่อตั้ง Renaissance Technologies รวมนักวิทยาศาสตร์เพื่อศึกษารูปแบบในข้อมูลตลาด ต่อมาเขาร่วมก่อตั้งสถาบัน Flatiron",
+      "ja": "幾何学者としてルネサンス・テクノロジーズを設立し、科学者と市場データの規則性を研究した。後にフラットアイアン研究所の設立にも携わった。",
+      "ko": "기하학자로서 르네상스 테크놀로지스를 세워 과학자들과 시장 데이터의 규칙성을 연구했다. 이후 플랫아이언 연구소 설립에도 힘을 보탰다."
+    }
+  },
+  {
+    "id": "jay-gambetta",
+    "name": "Jay Gambetta",
+    "role": "IBM Research · Qiskit",
+    "topics": [
+      "Quantum Computing",
+      "Physics",
+      "Software"
+    ],
+    "links": [
+      {
+        "label": "IBM Research",
+        "url": "https://research.ibm.com/people/jay-gambetta"
+      },
+      {
+        "label": "IBM Newsroom",
+        "url": "https://newsroom.ibm.com/Jay-Gambetta"
+      },
+      {
+        "label": "Qiskit",
+        "url": "https://github.com/Qiskit/qiskit"
+      },
+      {
+        "label": "IBM Think 2026",
+        "url": "https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing"
+      }
+    ],
+    "bio": {
+      "en": "The physicist helped bring superconducting quantum processors online and led work on Qiskit. He became director of IBM Research in 2025.",
+      "vi": "Nhà vật lý góp phần đưa bộ xử lý lượng tử siêu dẫn lên đám mây và dẫn dắt việc phát triển Qiskit. Ông làm Giám đốc IBM Research từ năm 2025.",
+      "zh": "这位物理学家参与推动超导量子处理器上云，领导了 Qiskit 的开发，2025 年出任 IBM 研究院院长。",
+      "ru": "Физик участвовал в создании облачного доступа к сверхпроводящим квантовым процессорам и руководил разработкой Qiskit. В 2025 году он возглавил IBM Research.",
+      "fr": "Le physicien a contribué à rendre les processeurs quantiques supraconducteurs accessibles en ligne et dirigé le développement de Qiskit. Il a pris la direction d’IBM Research en 2025.",
+      "es": "Este físico contribuyó al acceso en línea a procesadores cuánticos superconductores y dirigió el desarrollo de Qiskit. Asumió la dirección de IBM Research en 2025.",
+      "fil": "Tumulong ang pisikong ito sa pagbubukas ng online na akses sa mga superconducting quantum processor at pinangunahan ang pagbuo ng Qiskit. Naging direktor siya ng IBM Research noong 2025.",
+      "th": "นักฟิสิกส์ผู้ช่วยเปิดให้เข้าถึงหน่วยประมวลผลควอนตัมตัวนำยิ่งยวดผ่านระบบคลาวด์และนำทีมพัฒนา Qiskit เขาเป็นผู้อำนวยการ IBM Research ในปี 2025",
+      "ja": "超伝導量子プロセッサーのクラウド公開に貢献し、Qiskit 開発を率いた物理学者。2025年に IBM Research 所長に就任した。",
+      "ko": "초전도 양자 프로세서의 클라우드 공개에 기여하고 Qiskit 개발을 이끈 물리학자다. 2025년 IBM 연구소장이 됐다."
+    }
+  },
+  {
+    "id": "esther-duflo",
+    "name": "Esther Duflo",
+    "role": "University of Zurich · J-PAL",
+    "topics": [
+      "Economics",
+      "Field experiments",
+      "Public policy"
+    ],
+    "links": [
+      {
+        "label": "J-PAL",
+        "url": "https://www.povertyactionlab.org/person/duflo"
+      },
+      {
+        "label": "University of Zurich",
+        "url": "https://oec.uzh.ch/de/current/news/2026/berufung-abhijit-banerjee-esther-duflo-bernardo-silveira.html"
+      },
+      {
+        "label": "Collège de France",
+        "url": "https://www.college-de-france.fr/en/chair/esther-duflo-poverty-and-public-policy-statutory-chair/biography"
+      },
+      {
+        "label": "Prize lecture",
+        "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf"
+      },
+      {
+        "label": "SAFI",
+        "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya"
+      }
+    ],
+    "bio": {
+      "en": "J-PAL co-founder studying how small changes in public programs shape who takes part and who benefits.",
+      "vi": "Đồng sáng lập J-PAL, Duflo nghiên cứu cách một thay đổi nhỏ trong chương trình công làm thay đổi cả người tham gia lẫn người hưởng lợi.",
+      "zh": "J-PAL 联合创始人，研究公共项目中的细微变化如何影响谁参与、谁受益。",
+      "ru": "Соосновательница J-PAL изучает, как детали социальных программ меняют состав участников и круг получателей помощи.",
+      "fr": "Cofondatrice du J-PAL, elle étudie comment les détails des programmes publics déterminent qui participe et qui en bénéficie.",
+      "es": "Cofundadora de J-PAL, estudia cómo los detalles de los programas públicos influyen en quién participa y quién se beneficia.",
+      "fil": "Kasamang nagtatag ng J-PAL. Sinusuri niya kung paano nakaaapekto ang maliliit na pagbabago sa mga programang pampubliko sa kung sino ang sumasali at nakikinabang.",
+      "th": "ผู้ร่วมก่อตั้ง J-PAL ศึกษาว่ารายละเอียดเล็ก ๆ ในโครงการภาครัฐมีผลต่อผู้เข้าร่วมและผู้ได้รับประโยชน์อย่างไร",
+      "ja": "J-PAL の共同創設者。公共事業の細かな変更が参加者や受益者にどう影響するかを研究する。",
+      "ko": "J-PAL 공동 설립자. 공공 사업의 작은 변화가 참여자와 수혜자에게 어떤 영향을 미치는지 연구한다."
+    }
+  },
+  {
+    "id": "robert-shiller",
+    "name": "Robert Shiller",
+    "role": "Yale · Behavioral finance",
+    "topics": [
+      "Markets",
+      "Behavioral finance",
+      "Housing"
+    ],
+    "links": [
+      {
+        "label": "Yale School of Management",
+        "url": "https://som.yale.edu/faculty-research/faculty-directory/robert-j-shiller"
+      },
+      {
+        "label": "Investor surveys",
+        "url": "https://som.yale.edu/centers/international-center-for-finance/data/stock-market-confidence-indices"
+      },
+      {
+        "label": "Cowles papers",
+        "url": "https://cowles.yale.edu/publications/author/Robert%20J.%20Shiller"
+      },
+      {
+        "label": "Yale memoir",
+        "url": "https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf"
+      },
+      {
+        "label": "Prize lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/shiller-lecture.pdf"
+      }
+    ],
+    "bio": {
+      "en": "Yale economist who studies what investors believe during market swings and helped build the Case-Shiller home price indices.",
+      "vi": "Nhà kinh tế học Yale nghiên cứu niềm tin của nhà đầu tư khi thị trường biến động và cùng xây dựng các chỉ số giá nhà Case-Shiller.",
+      "zh": "耶鲁大学经济学家，研究市场波动时投资者的信念，参与创建凯斯–希勒房价指数。",
+      "ru": "Экономист из Йеля изучает убеждения инвесторов во время колебаний рынка. Один из создателей индексов цен на жильё Кейса и Шиллера.",
+      "fr": "Économiste à Yale, il étudie les croyances des investisseurs en période de volatilité et a contribué aux indices immobiliers Case-Shiller.",
+      "es": "Economista de Yale que estudia las creencias de los inversores ante las fluctuaciones del mercado y contribuyó a crear los índices de vivienda Case-Shiller.",
+      "fil": "Ekonomista sa Yale na nag-aaral ng paniniwala ng mga mamumuhunan sa pabago-bagong merkado. Tumulong siyang buuin ang mga indeks ng presyo ng bahay na Case-Shiller.",
+      "th": "นักเศรษฐศาสตร์จากเยลที่ศึกษาความเชื่อของนักลงทุนในช่วงตลาดผันผวน และร่วมสร้างดัชนีราคาบ้าน Case-Shiller",
+      "ja": "イェール大学の経済学者。市場が変動する時の投資家心理を研究し、ケース・シラー住宅価格指数の開発にも携わった。",
+      "ko": "예일대 경제학자. 시장 변동기에 투자자들이 무엇을 믿는지 연구하며 케이스·실러 주택가격지수를 공동 개발했다."
+    }
+  },
+  {
+    "id": "philip-kotler",
+    "name": "Philip Kotler",
+    "role": "Kellogg · Northwestern",
+    "topics": [
+      "Marketing",
+      "Strategy",
+      "Economics"
+    ],
+    "links": [
+      {
+        "label": "Kellogg School of Management",
+        "url": "https://www.kellogg.northwestern.edu/academics-research/faculty/kotler_philip/"
+      },
+      {
+        "label": "American Marketing Association",
+        "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/"
+      },
+      {
+        "label": "The Marketing Journal",
+        "url": "https://www.marketingjournal.org/the-executive-guide-to-marketing-effectiveness-philip-kotler/"
+      },
+      {
+        "label": "Marketing Effectiveness Assessment · PDF",
+        "url": "https://www.marketingjournal.org/Marketing%20Effectiveness%20Assessment.pdf"
+      },
+      {
+        "label": "Northwestern Magazine",
+        "url": "https://www.northwestern.edu/magazine/northwestern/winter2003/features/kotler/index.htm"
+      }
+    ],
+    "bio": {
+      "en": "An economist at Kellogg, Kotler helped managers decide which customers to serve and how to coordinate product, pricing, distribution and communication.",
+      "vi": "Nhà kinh tế học tại Kellogg, Kotler giúp doanh nghiệp xác định khách hàng cần phục vụ rồi phối hợp sản phẩm, giá, phân phối và truyền thông.",
+      "zh": "科特勒在凯洛格研究营销，帮助企业选择目标顾客并协调产品、价格、渠道与传播。",
+      "ru": "Экономист школы Келлог Котлер помогал компаниям выбирать клиентов и согласовывать продукт, цену, сбыт и продвижение.",
+      "fr": "Économiste à Kellogg, Kotler aide à choisir les clients à servir et à coordonner produit, prix, distribution et communication.",
+      "es": "Economista de Kellogg, Kotler ayudó a elegir clientes y coordinar producto, precio, distribución y comunicación.",
+      "fil": "Ekonomista sa Kellogg si Kotler. Tinulungan niya ang mga negosyo na pumili ng mamimili at iugnay ang produkto, presyo, pamamahagi at komunikasyon.",
+      "th": "คอตเลอร์เป็นนักเศรษฐศาสตร์ที่เคลล็อกก์ เขาช่วยให้ธุรกิจเลือกกลุ่มลูกค้าและวางแผนสินค้า ราคา ช่องทางจำหน่าย และการสื่อสารร่วมกัน",
+      "ja": "ケロッグの経済学者コトラーは顧客を選び、製品・価格・流通・販促を一体で考える方法を示した。",
+      "ko": "켈로그의 경제학자 코틀러는 고객을 정하고 제품, 가격, 유통, 홍보를 조율하는 방법을 제시했다."
+    }
+  },
+  {
+    "id": "don-norman",
+    "name": "Don Norman",
+    "role": "UC San Diego · NN/g",
+    "topics": [
+      "UX Design",
+      "Cognitive Science",
+      "Product Design"
+    ],
+    "links": [
+      {
+        "label": "Don Norman · JND",
+        "url": "https://jnd.org/about-don-norman/about-don-norman/"
+      },
+      {
+        "label": "UC San Diego · CV",
+        "url": "https://pages.ucsd.edu/~dnorman/CV.html"
+      },
+      {
+        "label": "Nielsen Norman Group",
+        "url": "https://www.nngroup.com/people/don-norman/"
+      },
+      {
+        "label": "The Design of Everyday Things",
+        "url": "https://jnd.org/preface-design-of-everyday-things-revised-edition/"
+      },
+      {
+        "label": "MIT Press",
+        "url": "https://mitpress.mit.edu/9780262047951/design-for-a-better-world/"
+      }
+    ],
+    "bio": {
+      "en": "Don Norman studies how people decide what to do with an unfamiliar object or screen. He co-founded Nielsen Norman Group and led the Design Lab at UC San Diego.",
+      "vi": "Don Norman nghiên cứu cách con người tìm ra thao tác khi gặp đồ vật hay giao diện lạ. Ông đồng sáng lập Nielsen Norman Group và từng điều hành Design Lab tại UC San Diego.",
+      "zh": "唐·诺曼研究人们如何理解陌生的物品和界面。他是尼尔森诺曼集团的联合创始人，曾领导加州大学圣迭戈分校设计实验室。",
+      "ru": "Дон Норман изучает, как люди осваивают незнакомые предметы и интерфейсы. Он соосновал Nielsen Norman Group и возглавлял Design Lab в Калифорнийском университете в Сан-Диего.",
+      "fr": "Don Norman étudie comment on apprend à utiliser un objet ou un écran inconnu. Il a cofondé Nielsen Norman Group et dirigé le Design Lab de l’UC San Diego.",
+      "es": "Don Norman estudia cómo aprendemos a usar objetos y pantallas desconocidos. Cofundó Nielsen Norman Group y dirigió el Design Lab de UC San Diego.",
+      "fil": "Pinag-aaralan ni Don Norman kung paano matutong gumamit ng bagong bagay o interface. Kasama siya sa mga nagtatag ng Nielsen Norman Group at pinamunuan niya ang Design Lab sa UC San Diego.",
+      "th": "ดอน นอร์แมนศึกษาวิธีที่คนเรียนรู้การใช้สิ่งของหรือหน้าจอที่ไม่คุ้นเคย เขาร่วมก่อตั้ง Nielsen Norman Group และเคยเป็นผู้อำนวยการ Design Lab ของ UC San Diego",
+      "ja": "ドン・ノーマンは初めて見る道具や画面の使い方を人がどう理解するかを研究する。Nielsen Norman Groupを共同創業し、UCサンディエゴのDesign Labを率いた。",
+      "ko": "돈 노먼은 사람이 낯선 도구나 화면의 사용법을 알아내는 과정을 연구한다. 닐슨 노먼 그룹을 공동 창립하고 UC 샌디에이고 디자인랩을 이끌었다."
+    }
   }
 ]

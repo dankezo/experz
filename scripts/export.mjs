@@ -2,6 +2,7 @@ import { englishActivity, englishLives } from "./editorial.mjs";
 import { englishEntry } from "../src/edition.mjs";
 import { digest, recentDate } from "../src/bulletinRows.mjs";
 import { collectPosts, postFiles } from "./posts.mjs";
+import { footprint } from "./footprint.mjs";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { hash, revision } from "./version.mjs";
@@ -475,16 +476,20 @@ const englishIndex = englishItems.map((a) => {
 emit("studies/index.en.json", { version, locale: "en", items: englishIndex });
 emit("coverage.json", {
   version,
+  as_of_utc: day,
+  scope:
+    "Selected public sources. Dates describe sources, not a person's lifetime. Unknown dates are excluded from ranges. Unannounced events are unknown.",
   profiles: people.map((p) => {
     const feed = activity.filter((a) => a.person === p.id);
     const sources = feed.filter((a) => a.study.video);
     const missing = sources.filter((a) => !a.study.transcript).map((a) => a.id);
     return {
       person: p.id,
+      ...footprint(p.id, posts, activity, day),
+      early_sources: lives[p.id]?.early?.sources.length || 0,
       events: lives[p.id]?.events.length || 0,
       phases: lives[p.id]?.phases.length || 0,
       source_only: library.filter((entry) => entry.person === p.id).length,
-      appearances: appearances.filter((entry) => entry.person === p.id).length,
       studies: feed.length,
       recordings_in_studies: sources.length,
       source_text_status: Object.values(speech.items)

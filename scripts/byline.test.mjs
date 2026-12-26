@@ -21,6 +21,7 @@ test("coverage identifies subjects separately from bylines and keeps metrics tra
     "CNBC · Squawk Pod": "podcasts.apple.com",
     "Law and Technology": "lawandtechnology.org",
     "Lex Fridman Podcast": "www.youtube.com",
+    "632nm": "www.youtube.com",
     Bloomberg: "www.youtube.com",
     "Y Combinator": "www.youtube.com",
     "The Economist": "www.youtube.com",

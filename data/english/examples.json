@@ -47,5 +47,11 @@
   "onboard-users-manually": "A shop owner agrees to try a service but has a file in the wrong format. Help import one sample, then watch whether the owner can repeat the process.",
   "compare-income-distributions": "Compare two districts that both average ten units per day. Count people below five in each district before deciding where to investigate hardship.",
   "check-before-after-evidence": "A software team adds a release checklist in the same week that it changes its testing process. A later decline in defects cannot isolate the checklist’s effect.",
-  "distinguish-detection-outcomes": "Two groups may have the same underlying condition rate. More frequent monitoring in one group can uncover more cases. Track subsequent outcomes separately."
+  "distinguish-detection-outcomes": "Two groups may have the same underlying condition rate. More frequent monitoring in one group can uncover more cases. Track subsequent outcomes separately.",
+  "check-independent-data": "Predict whether a truck will be late. Compare the rule with always predicting an on-time arrival for the same untouched month.",
+  "extrapolate-noise": "Use a reference circuit with ideal mean 0.80. Compare the corrected estimate with that value. If the improvement is smaller than run-to-run variation, withhold a claim of improved accuracy.",
+  "test-a-timing-barrier": "A training course fills its register but leaves empty seats on opening day. Before cutting fees, test a different invitation date and choose a denominator that captures actual attendance.",
+  "compare-market-survey-groups": "Readers call a headline important. Before writing that it made them sell, separate people who saw it before trading from those who saw it afterwards and compare their decisions.",
+  "audit-segment-margin": "A keeps 4 units on each of 100 orders. B keeps 10 on each of 50. Before fixed costs, B contributes 500 against A’s 400.",
+  "test-interface-signifiers": "In an illustrative test, two of eight people find the third interview on a full-width card layout. Six of eight succeed when the edge of the next card is visible."
 }

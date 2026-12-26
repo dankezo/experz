@@ -31,6 +31,7 @@ jobs:
             .experz/health-cache.json
             .experz/channel-review.json
             .experz/video-metadata.json
+            .experz/press-review.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             watch-v1-${{ github.ref_name }}-
@@ -101,4 +102,5 @@ jobs:
             .experz/health-cache.json
             .experz/channel-review.json
             .experz/video-metadata.json
+            .experz/press-review.json
           key: watch-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
