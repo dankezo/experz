@@ -24,7 +24,7 @@ export const recentDate = (date, days, today) =>
   date <= today &&
   (!days || Date.parse(today) - Date.parse(date) < days * 86400000);
 /**
- * @param {{today:string,items:import('./PostBody').Post[]}} data
+ * @param {{today:string,items:import('./PostBody').Post[],press?:import('./bulletin').Coverage[]}} data
  * @param {import('./News').Activity[]} stories
  * @returns {import('./bulletin').Entry[]}
  */
@@ -54,6 +54,7 @@ export function digest(data, stories, local = false) {
       (story.kind === "post" && !story.study.video)
     )
       continue;
+    seen.add(story.url);
     entries.push({
       date: story.date,
       person: story.person,
@@ -61,5 +62,19 @@ export function digest(data, stories, local = false) {
       href: "#read/" + story.id,
     });
   }
-  return entries.sort((a, b) => b.date.localeCompare(a.date));
+  for (const press of data.press || []) {
+    if (!recentDate(press.date, 365, data.today) || seen.has(press.url))
+      continue;
+    seen.add(press.url);
+    entries.push({
+      person: press.person,
+      date: press.date,
+      press,
+      href: "#news/" + press.key,
+    });
+  }
+  return entries.sort(
+    (a, b) =>
+      b.date.localeCompare(a.date) || Number(!!b.press) - Number(!!a.press),
+  );
 }

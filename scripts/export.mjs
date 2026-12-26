@@ -258,12 +258,28 @@ const previewPeople = new Set();
 const headlines = current.filter(
   (p) => !previewPeople.has(p.person) && previewPeople.add(p.person),
 );
-emit("posts/headlines.json", JSON.stringify({ items: headlines }));
+const day = new Date().toISOString().slice(0, 10);
+const press = read("data/press.json")
+  .filter((p) => recentDate(p.date, 365, day))
+  .map(({ metric, ...p }) => ({
+    ...p,
+    metric,
+    key: hash(p.url).slice(0, 12),
+    version: hash(JSON.stringify(p)).slice(0, 12),
+  }));
+emit(
+  "posts/headlines.json",
+  JSON.stringify({
+    items: headlines,
+    press: press.filter((p) => recentDate(p.date, 30, day)),
+  }),
+);
 emit(
   "posts/bulletin.json",
   JSON.stringify({
-    version: hash(JSON.stringify(current)).slice(0, 12),
+    version: hash(JSON.stringify([current, press])).slice(0, 12),
     items: current,
+    press,
   }),
 );
 for (const { person, part, body } of feeds)
@@ -709,8 +725,21 @@ emit("manifest.json", {
   techniques: entries,
 });
 emit("changes.json", { version, changes: latest });
-const day = new Date().toISOString().slice(0, 10);
 const updates = new Map();
+for (const p of press) {
+  updates.set(p.url, {
+    subject: names[p.person],
+    publisher: p.publisher,
+    type: p.type || "coverage",
+    date: p.date,
+    title: p.en,
+    source: p.url,
+    version: p.version,
+    original: p.original,
+    metric: p.metric,
+    reader: root + "#news/" + p.key,
+  });
+}
 for (const post of current) {
   updates.set(post.url, {
     author: names[post.person],
@@ -719,7 +748,9 @@ for (const post of current) {
     platform: post.platform,
     preview: post.title
       ? undefined
-      : Array.from(post.preview || post.text || "").slice(0, 120).join(""),
+      : Array.from(post.preview || post.text || "")
+          .slice(0, 120)
+          .join(""),
     source: post.url,
     version: post.version,
     reader: root + "#news/" + post.key,
@@ -758,7 +789,7 @@ emit(
 
 - [Quick and daily reading instructions](${root}AGENTS.md) · [Recent posts and studies](${root}agent-updates.json). Compare source dates with the requested window.
 - [Versioned manifest](${root}manifest.json)
-- posts/bulletin.json aggregates reviewed public posts over the trailing year. Filter to the requested date window, exclude future dates, and cite each original URL. Coverage varies by author.
+- posts/bulletin.json separates reviewed posts (items) from reporting, interviews and discussions (press). A subject is not a byline. Cite the publisher and URL. A discussion date can differ from the original publication. Counts are platform-specific snapshots.
 - Public posts are linked from each profile under posts. Load a year from the archive only on request. Only text is an original post. Titles, previews and translations must never be cited as full original text.
 - [Worked examples by technique ID](${root}lesson-reads.en.json) include Experz scenarios (en) and companion study IDs (read). These examples are editorial illustrations. Cite the linked study sources for author claims.
 - [Speech sources](${root}transcript-sources.json) are keyed by library or study ID. text_ready means a transcript was located and still needs review. Written versions, translations and caption tracks are separate. Timings refer to the linked edition. Check speakers against the recording.
@@ -783,10 +814,7 @@ ${profiles.map((p) => `- [${p.name}](${root}${p.context})`).join("\n")}
 );
 const xml = (str) =>
   str.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-const daily = digest(
-  { items: current, today: new Date().toISOString().slice(0, 10) },
-  activity,
-);
+const daily = digest({ items: current, press, today: day }, activity);
 const feedNames = {
   vi: ["Bản tin", "Tin mới", "Kỹ thuật mới cập nhật"],
   en: ["Bulletin", "Recent sources", "Updated techniques"],
@@ -804,7 +832,9 @@ for (const lang of langs) {
 <rss version="2.0"><channel><title>Experz · ${bulletin}</title><link>${xml(localeRoot(lang))}#news</link><description>${bulletin}</description><language>${lang}</language>
 ${daily
   .slice(0, 60)
-  .map(({ person, post, story, date, href }) => {
+  .map(({ person, post, story, press, date, href }) => {
+    if (press)
+      return `<item><title>${xml(press.publisher + " · " + (lang === "vi" ? press.vi : press.en))}</title><link>${xml(localeRoot(lang) + href)}</link><guid>${xml(press.url)}</guid><pubDate>${new Date(date).toUTCString()}</pubDate></item>`;
     const source = post?.url || story.url;
     const title =
       (lang === "vi" ? story?.headline : story?.title) ||

@@ -2,6 +2,48 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { digest, recentDate } from "../src/bulletinRows.mjs";
 const today = "2026-12-20";
+test("coverage joins the timeline once, preserving a separate discussion and original byline", () => {
+  const source = {
+    date: "2026-12-19",
+    person: "p",
+    url: "https://example.com/post",
+    key: "author",
+  };
+  const discussion = {
+    ...source,
+    date: today,
+    url: "https://news.ycombinator.com/item?id=1",
+    key: "hn",
+    original: source.url,
+  };
+  const video = {
+    ...source,
+    url: "https://example.com/talk",
+    kind: "video",
+    id: "talk",
+    date: "2026-12-18",
+  };
+  const rows = digest(
+    {
+      items: [source],
+      today,
+      press: [
+        discussion,
+        discussion,
+        source,
+        video,
+        { ...discussion, url: "future", date: "2026-12-21" },
+      ],
+    },
+    [video],
+  );
+  assert.deepEqual(
+    rows.map((x) => x.href),
+    ["#news/hn", "#news/author", "#read/talk"],
+  );
+  assert.equal(rows[0].press.original, rows[1].post.url);
+  assert.equal(rows[0].post, undefined);
+});
 test("news includes exactly the selected number of UTC dates and rejects future posts", () => {
   assert.ok(recentDate("2026-12-14", 7, today));
   assert.ok(!recentDate("2026-12-13", 7, today));

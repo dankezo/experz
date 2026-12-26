@@ -1,5 +1,19 @@
 [
   {
+    "person": "boris-cherny",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "date": "2026-12-21",
+    "title": "We are entering the software singularity",
+    "lang": "en",
+    "translations": {
+      "vi": "Chúng ta đang bước vào điểm kỳ dị của phần mềm"
+    },
+    "intro": {
+      "en": "How many characters does it take to express the same program in assembly, a higher-level language or a prompt? Cherny uses that imperfect measure to ask how much work separates an idea from running software.",
+      "vi": "Cùng một chương trình, bạn cần gõ bao nhiêu ký tự nếu viết bằng hợp ngữ, ngôn ngữ bậc cao hay một câu lệnh cho AI? Cherny dùng phép đo gần đúng ấy để ước lượng công sức từ lúc có ý tưởng đến khi phần mềm chạy được."
+    }
+  },
+  {
     "person": "anthony-fu",
     "url": "https://bsky.app/profile/antfu.me/post/3n4o7umbty22c",
     "uri": "at://did:plc:2pdiyh6lip2aomv7kia3f2jo/app.bsky.feed.post/3n4o7umbty22c",

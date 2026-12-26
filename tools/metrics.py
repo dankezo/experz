@@ -51,7 +51,35 @@ def measure(source):
     except (ValueError,KeyError,TypeError,HTTPException,OSError) as exc:
         print(site,url,str(exc)[:100])
 
+def refresh_coverage():
+    path = ROOT / 'data/press.json'
+    rows = read_json(path)
+    for row in rows:
+        old = row.get('metric')
+        if not old:
+            continue
+        if old['site'] == 'YouTube':
+            if result := measure(('YouTube', row['url'])):
+                row['metric'] = result
+            continue
+        match = re.fullmatch(r'https://news.ycombinator.com/item\?id=(\d+)', old['reference'])
+        if not match:
+            continue
+        try:
+            raw = fetch('https://hacker-news.firebaseio.com/v0/item/' + match[1] + '.json', robots={})[0]
+            item = json.loads(raw)
+            if (str(item['id']) == match[1] and item['type'] == 'story'
+                    and identity(item['url']) == identity(row.get('original',row['url']))
+                    and isinstance(item.get('score'),int)
+                    and isinstance(item.get('descendants'),int)):
+                old.update(points=item['score'],comments=item['descendants'],
+                           measured=datetime.now(timezone.utc).date().isoformat())
+        except (ValueError,KeyError,TypeError,HTTPException,OSError):
+            continue
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2)+'\n', encoding="utf8")
+
 def run():
+    refresh_coverage()
     target=ROOT/'data/metrics.json'
     old=read_json(target)
     sources={}

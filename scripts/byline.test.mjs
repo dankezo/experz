@@ -9,6 +9,59 @@ const posts = collectPosts();
 const byUrl = new Map(posts.map((p) => [p.url, p]));
 const social = read("posts-social");
 
+test("coverage identifies subjects separately from bylines and keeps metrics traceable", () => {
+  const people = new Set(read("people").map((p) => p.id));
+  const hosts = {
+    Reuters: "www.investing.com",
+    "Associated Press": "apnews.com",
+    "Hacker News": "news.ycombinator.com",
+    TechRadar: "www.techradar.com",
+    Phoronix: "www.phoronix.com",
+    Axios: "www.axios.com",
+    "CNBC · Squawk Pod": "podcasts.apple.com",
+    "Law and Technology": "lawandtechnology.org",
+    "Lex Fridman Podcast": "www.youtube.com",
+    Bloomberg: "www.youtube.com",
+    "Y Combinator": "www.youtube.com",
+    "The Economist": "www.youtube.com",
+  };
+  const seen = new Set();
+  for (const p of read("press")) {
+    assert.ok(people.has(p.person));
+    assert.ok(!seen.has(p.url) && !byUrl.has(p.url), p.url);
+    seen.add(p.url);
+    const url = new URL(p.url);
+    assert.equal(url.protocol, "https:");
+    assert.equal(url.hostname, hosts[p.publisher]);
+    assert.equal(new Date(p.date).toISOString().slice(0, 10), p.date);
+    for (const text of [p.en, p.vi, p.detail, p.detailVI])
+      assert.ok(text.trim());
+    if (p.type === "discussion") {
+      assert.equal(byUrl.get(p.original)?.person, p.person);
+      assert.ok(byUrl.get(p.original).date <= p.date);
+    }
+    const m = p.metric;
+    if (!m) continue;
+    assert.equal(new Date(m.measured).toISOString().slice(0, 10), m.measured);
+    assert.ok(m.measured >= p.date);
+    if (m.site === "HN") {
+      assert.match(
+        m.reference,
+        /^https:\/\/news\.ycombinator\.com\/item\?id=\d+$/,
+      );
+      assert.ok(Number.isInteger(m.points) && Number.isInteger(m.comments));
+    } else {
+      assert.equal(m.site, "YouTube");
+      assert.equal(m.reference, p.url);
+      assert.match(
+        p.url,
+        /^https:\/\/www\.youtube\.com\/watch\?v=[a-zA-Z0-9_-]{11}$/,
+      );
+      assert.ok(Number.isInteger(m.views) && m.views >= 0);
+    }
+  }
+});
+
 test("a social post must match its owner, host and post route", () => {
   const lauren = social.find(
     (p) => p.person === "lauren-tan" && p.url.startsWith("https://x.com/"),
@@ -38,7 +91,10 @@ test("a social post must match its owner, host and post route", () => {
 });
 
 test("Bluesky identity uses the account DID and handle, not just a matching record key", () => {
-  const row = read("posts-open")[0];
+  const row = read("posts-open").find(
+    (p) => p.uri?.startsWith("at://") && p.url.startsWith("https://bsky.app/"),
+  );
+  assert.ok(row);
   validatePost(row);
   assert.throws(() =>
     validatePost({

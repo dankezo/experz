@@ -53,12 +53,14 @@ def main():
         assemble(ROOT / "dist", directory)
     else:
         print("This artifact has no Learn probes. Use .experz/study-audit/review.json for structural QA.")
-    for key in ("candidates", "health", "video-queue"):
+    for key in ("candidates", "health", "video-queue", "press-review"):
         file = directory / (key + ".json")
         if not file.exists():
             print("Missing", file.name)
             continue
         report = read_json(file)
+        if key == "press-review":
+            print(len(report["items"]), "press candidates ·", len(report["errors"]), "warnings")
         print(file.name, report.get("checked_at", "") if isinstance(report, dict) else "",
               "· review locally")
     print("Next · read DOT.md, compare open PRs and verify primary sources.")

@@ -1,5 +1,6 @@
 import {
   type Bulletin,
+  type Coverage,
   digest,
   newsWords,
   recentDate,
@@ -9,6 +10,7 @@ import { useListField, useResultLimit, usePostPosition } from "./visit";
 import { PostCard, Brand, ink } from "./Posts";
 import { useState, useEffect, type CSSProperties } from "react";
 import { Thumbnail } from "./Sprite";
+import { MediaFrame } from "./MediaFrame";
 import {
   ArrowUpRight,
   Check,
@@ -734,6 +736,167 @@ export function ranked(
     ? results
     : results.sort((a, b) => score(b) - score(a));
 }
+const coverageLabels = {
+  vi: [
+    "Báo chí",
+    "Viết về",
+    "Phỏng vấn",
+    "Thảo luận",
+    "Bài gốc",
+    "Có tương tác",
+    "Tất cả nguồn",
+  ],
+  en: [
+    "Coverage",
+    "About",
+    "Interview",
+    "Discussion",
+    "Original",
+    "With metrics",
+    "All sources",
+  ],
+  zh: ["媒体报道", "关于", "访谈", "讨论", "原文", "互动数据", "全部来源"],
+  fr: [
+    "Presse",
+    "À propos de",
+    "Entretien",
+    "Discussion",
+    "Original",
+    "Avec statistiques",
+    "Toutes les sources",
+  ],
+  es: [
+    "Prensa",
+    "Sobre",
+    "Entrevista",
+    "Debate",
+    "Original",
+    "Con métricas",
+    "Todas las fuentes",
+  ],
+  ru: [
+    "СМИ",
+    "О ком",
+    "Интервью",
+    "Обсуждение",
+    "Оригинал",
+    "С метриками",
+    "Все источники",
+  ],
+  ja: [
+    "報道",
+    "対象",
+    "取材",
+    "議論",
+    "原文",
+    "反応データあり",
+    "すべての情報源",
+  ],
+  ko: ["보도", "인물", "인터뷰", "토론", "원문", "반응 수 포함", "모든 출처"],
+  fil: [
+    "Balita",
+    "Tungkol kay",
+    "Panayam",
+    "Talakayan",
+    "Orihinal",
+    "May datos",
+    "Lahat ng pinagmulan",
+  ],
+  th: ["ข่าว", "เกี่ยวกับ", "สัมภาษณ์", "การสนทนา", "ต้นฉบับ", "มีสถิติ", "ทุกแหล่ง"],
+};
+function PressCard({
+  p,
+  expert,
+  lang,
+}: {
+  p: Coverage;
+  expert: Person;
+  lang: Lang;
+}) {
+  const l = coverageLabels[lang],
+    m = p.metric,
+    fmt = new Intl.NumberFormat(lang);
+  const [playing, setPlaying] = useState(false);
+  const video = m?.site === "YouTube" && new URL(p.url).searchParams.get("v");
+  const label =
+    p.type === "interview" ? l[2] : p.type === "discussion" ? l[3] : l[1];
+  return (
+    <article className="pressStory">
+      <div className="pressByline">
+        <a href={p.url} target="_blank" rel="noreferrer">
+          <Newspaper size={17} />
+          {p.publisher}
+        </a>
+        <time dateTime={p.date}>{dateText(p.date, lang)}</time>
+      </div>
+      <a
+        href={p.url}
+        className="pressLead"
+        target="_blank"
+        rel="noreferrer"
+        lang={editorialLanguage(lang)}
+      >
+        <h3>
+          {editorialLanguage(lang) !== lang && <small>EN · </small>}
+          {lang === "vi" ? p.vi : p.en} <ArrowUpRight size={17} />
+        </h3>
+        <p>{lang === "vi" ? p.detailVI : p.detail}</p>
+      </a>
+      <div className="pressContext">
+        <a href={"#person/" + p.person}>
+          {label} · {expert.name}
+        </a>
+        {video && (
+          <button
+            type="button"
+            aria-expanded={playing}
+            onClick={() => setPlaying(!playing)}
+          >
+            {playing ? <ChevronLeft size={16} /> : <Play size={16} />} YouTube
+          </button>
+        )}
+        {p.original && (
+          <a href={p.original} target="_blank" rel="noreferrer">
+            {l[4]} <ArrowUpRight size={14} />
+          </a>
+        )}
+      </div>
+      {video && playing && (
+        <MediaFrame
+          key={video}
+          className="video"
+          lang={lang}
+          url={p.url}
+          src={"https://www.youtube-nocookie.com/embed/" + video + "?start=0"}
+          title={lang === "vi" ? p.vi : p.en}
+        />
+      )}
+      {m && (
+        <a
+          className="pressMetric"
+          href={m.reference}
+          target="_blank"
+          rel="noreferrer"
+        >
+          {m.site === "HN" ? (
+            <>
+              <Flame size={15} /> HN · {fmt.format(m.points!)} pts{" "}
+              <MessageSquareText size={14} aria-label="Comments" />{" "}
+              {fmt.format(m.comments!)}
+            </>
+          ) : (
+            <>
+              <Eye size={15} />
+              YouTube · {fmt.format(m.views!)}
+            </>
+          )}
+          <time dateTime={m.measured}>{dateText(m.measured, lang)}</time>
+          <ArrowUpRight size={14} />
+        </a>
+      )}
+    </article>
+  );
+}
 function highlights(bulletin: Bulletin, items: Activity[]) {
   if (bulletin.pending) return [];
   const authors = new Set<string>();
@@ -744,7 +907,7 @@ function highlights(bulletin: Bulletin, items: Activity[]) {
         !authors.has(a.person) &&
         authors.add(a.person),
     )
-    .slice(0, 8);
+    .slice(0, 16);
 }
 export function News({
   lang,
@@ -768,13 +931,26 @@ export function News({
   );
   const find = (item: { person: string }) =>
     experts.find((p) => p.id === item.person)!;
-  const feed = channel === "feed";
+  const pressOnly = channel === "press";
+  const feed = channel === "feed" || pressOnly;
+  const sourceLabels = coverageLabels[lang];
   const all = digest(bulletin, items, true).filter((a) => find(a));
   const featured = all.find((a) => a.href === "#news/" + focus);
+  const rankBy =
+    network === "rankHN" ? "points" : network === "rankYT" ? "views" : null;
   const rows = all.filter(
     (a) =>
-      (!pid || pid === a.person) && (!network || a.post?.platform === network),
+      (!pid || pid === a.person) &&
+      (!pressOnly || a.press) &&
+      (!network ||
+        (rankBy
+          ? a.press?.metric?.[rankBy] != null
+          : network === "metrics"
+            ? a.press?.metric || a.story?.metrics
+            : (a.post?.platform || a.press?.publisher) === network)),
   );
+  if (rankBy)
+    rows.sort((a, b) => b.press!.metric![rankBy]! - a.press!.metric![rankBy]!);
   const stream = rows.filter((a) => recentDate(a.date, days, bulletin.today));
   const list = ranked(
     items.filter((x) => !pid || pid === x.person),
@@ -783,7 +959,15 @@ export function News({
     bulletin.today,
   );
   const platforms = [
-    ...new Set(all.flatMap((a) => (a.post ? [a.post.platform] : []))),
+    ...new Set(
+      all.flatMap((a) =>
+        a.press
+          ? [a.press.publisher]
+          : !pressOnly && a.post
+            ? [a.post.platform]
+            : [],
+      ),
+    ),
   ].sort();
   usePostPosition(!preview && !bulletin.pending);
   if (preview) {
@@ -802,7 +986,9 @@ export function News({
           </a>
         </div>
         <div className="frontBulletin">
-          {top[0].post ? (
+          {top[0].press ? (
+            <PressCard p={top[0].press} lang={lang} expert={find(top[0])} />
+          ) : top[0].post ? (
             <PostCard
               base={base}
               p={top[0].post}
@@ -838,7 +1024,7 @@ export function News({
                 </div>
                 <strong>{description(a, lang)}</strong>
                 <small>
-                  {a.post?.platform || w[a.story!.kind]} ·{" "}
+                  {a.press?.publisher || a.post?.platform || w[a.story!.kind]} ·{" "}
                   <time>{dateText(a.date, lang)}</time>
                   <ArrowRight size={15} />
                 </small>
@@ -851,7 +1037,7 @@ export function News({
   }
   function choose(name: string) {
     setChannel(name);
-    setDays(name === "feed" ? 30 : 90);
+    setDays(name === "feed" || name === "press" ? 30 : 90);
     setNetwork("");
   }
   const fallback = bulletin.error ? (
@@ -870,7 +1056,9 @@ export function News({
           {t.feed}
         </a>
         {fallback ??
-          (featured?.post ? (
+          (featured?.press ? (
+            <PressCard p={featured.press} lang={lang} expert={find(featured)} />
+          ) : featured?.post ? (
             <PostCard
               p={featured.post}
               lang={lang}
@@ -895,6 +1083,7 @@ export function News({
         <div className="pills">
           {[
             ["feed", t.feed],
+            ["press", sourceLabels[0]],
             ["HN", "Hacker News"],
             ["YouTube", "YouTube"],
             ["all", copy[8]],
@@ -905,7 +1094,9 @@ export function News({
               className={channel === k ? "selected" : ""}
               onClick={() => choose(k)}
             >
-              {k === "feed" ? (
+              {k === "press" ? (
+                <MessageSquareText size={16} />
+              ) : k === "feed" ? (
                 <Newspaper size={16} />
               ) : k === "all" ? (
                 <CalendarDays size={16} />
@@ -947,10 +1138,17 @@ export function News({
           {feed && (
             <select
               value={network}
-              aria-label={copy[0]}
+              aria-label={sourceLabels[6]}
               onChange={(e) => setNetwork(e.target.value)}
             >
-              <option value="">{copy[0]}</option>
+              <option value="">{sourceLabels[6]}</option>
+              <option value="metrics">{sourceLabels[5]}</option>
+              {pressOnly && (
+                <>
+                  <option value="rankHN">HN · {w.points} ↓</option>
+                  <option value="rankYT">YouTube · {w.views} ↓</option>
+                </>
+              )}
               {platforms.map((v) => (
                 <option key={v}>{v}</option>
               ))}
@@ -990,12 +1188,14 @@ export function News({
               )}
               {stream.slice(0, limit).map((a, i) => (
                 <div key={network + pid + a.href}>
-                  {stream[i - 1]?.date !== a.date && (
+                  {!pressOnly && stream[i - 1]?.date !== a.date && (
                     <h2 className="dayLabel">
                       <time dateTime={a.date}>{dateText(a.date, lang)}</time>
                     </h2>
                   )}
-                  {a.post ? (
+                  {a.press ? (
+                    <PressCard p={a.press} lang={lang} expert={find(a)} />
+                  ) : a.post ? (
                     <PostCard
                       p={a.post}
                       lang={lang}
@@ -1020,9 +1220,15 @@ export function News({
             </div>
             <aside className="latestByAuthor">
               <h2>{copy[1]}</h2>
-              <p>{copy[4]}</p>
+              {!pressOnly && <p>{copy[4]}</p>}
               {experts
-                .map((p) => ({ p, last: all.find((a) => a.person === p.id) }))
+                .map((p) => ({
+                  p,
+                  last: all.find(
+                    (a) => a.person === p.id && (!pressOnly || !!a.press),
+                  ),
+                }))
+                .filter(({ last }) => !pressOnly || last)
                 .sort((a, b) =>
                   (b.last?.date || "").localeCompare(a.last?.date || ""),
                 )
