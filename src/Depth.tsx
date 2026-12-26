@@ -3,6 +3,7 @@ import { MediaFrame } from "./MediaFrame";
 import { profileReturn } from "./visit";
 import { Inline, Contents } from "./StudyReading";
 import { GpuExperiment } from "./GpuExperiment";
+import { OrderLab } from "./OrderLab";
 import { sourcePlan } from "./source";
 import { SourceReader } from "./SourceReader";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -487,7 +488,14 @@ export function Guide({ item, lang }: { item: Activity; lang: Lang }) {
               key={heading}
               className="quiz"
             >
-              <summary>{heading.slice(1)}</summary>
+              <summary>
+                <span className="caseLabel">
+                  {editorialLanguage(lang) === "vi"
+                    ? "Thử áp dụng"
+                    : "Try it yourself"}
+                </span>
+                <span>{heading.slice(1)}</span>
+              </summary>
               <p>
                 <Inline text={text} />
               </p>
@@ -552,6 +560,9 @@ export function Guide({ item, lang }: { item: Activity; lang: Lang }) {
             )}
             {item.id === "musk-tomorrowx-training" && index === 1 && (
               <GpuExperiment lang={lang} />
+            )}
+            {item.id === "tan-code-memory" && index === 3 && (
+              <OrderLab vi={editorialLanguage(lang) === "vi"} />
             )}
           </section>
         );

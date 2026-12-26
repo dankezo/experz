@@ -3,10 +3,33 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { loadActivity, loadLives } from "./activity.mjs";
 import { hash } from "./version.mjs";
+import { englishActivity } from "./editorial.mjs";
 const items = loadActivity();
+const english = englishActivity(items);
+test("each study has a distinct practice case with a worked answer in both editions", () => {
+  for (const edition of [items, english]) {
+    const questions = new Set();
+    const answers = new Set();
+    for (const { id, study } of edition) {
+      const cases = study.guide.filter(([title]) => title.startsWith("?"));
+      assert.equal(cases.length, 1, id);
+      const [[question, answer]] = cases;
+      assert.match(question, /^\?[^?].+\?$/, id);
+      assert.ok(
+        answer.trim() && !questions.has(question) && !answers.has(answer),
+        id,
+      );
+      questions.add(question);
+      answers.add(answer);
+    }
+  }
+});
 test("reading links resolve to the original and a different study", () => {
   const byId = new Map(items.map((entry) => [entry.id, entry]));
-  for (const { id, url, study } of items) {
+  const translations = JSON.parse(
+    readFileSync("data/english/guides.json", "utf8"),
+  );
+  for (const { id, url, study } of [...items, ...english]) {
     const text = study.guide.map(([, body]) => body).join("\n");
     const links = [];
     const plain = text.replace(
@@ -17,11 +40,15 @@ test("reading links resolve to the original and a different study", () => {
       },
     );
     assert.doesNotMatch(plain, /\]\(|@source/, id);
-    assert.ok(links.includes(url), id);
-    assert.ok(
-      links.some((link) => link.startsWith("#read/")),
-      id,
-    );
+    if (study === byId.get(id).study || translations[id].sections) {
+      assert.ok(links.includes(url), id);
+      assert.ok(
+        links.some(
+          (link) => link.startsWith("#read/") && link.split("/")[1] !== id,
+        ),
+        id,
+      );
+    }
     for (const href of links) {
       if (href.startsWith("https://")) {
         const u = new URL(href);
@@ -30,10 +57,11 @@ test("reading links resolve to the original and a different study", () => {
       }
       const [, dest, time] = href.split("/");
       const linked = byId.get(dest);
-      assert.ok(linked && dest !== id, id + " → " + href);
+      assert.ok(linked && (dest !== id || time), id + " → " + href);
       if (time)
         assert.ok(
-          linked.study.video && Number(time) < linked.study.duration,
+          linked.study.video &&
+            linked.study.chapters.some((c) => c.time === Number(time)),
           href,
         );
     }
@@ -266,7 +294,9 @@ test("publisher timestamps stay distinct from editorial notes and point inside v
 });
 
 test("editorial passages and clip links are traceable to distinct recordings", () => {
-  const sources = JSON.parse(readFileSync("data/transcript-sources.json")).items;
+  const sources = JSON.parse(
+    readFileSync("data/transcript-sources.json"),
+  ).items;
   const notes = JSON.parse(readFileSync("data/transcript-notes.json"));
   const library = JSON.parse(readFileSync("data/library.json"));
   for (const [id, passages] of Object.entries(notes)) {

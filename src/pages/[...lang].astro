@@ -54,6 +54,7 @@ const cards=techniques.map(({text,...t})=>{
 <link rel="icon" href={base+'icon.svg'}/>
 <link rel="alternate" type="application/rss+xml" href={base+rssFeed('rss',lang)}/>
 <link rel="alternate" type="application/rss+xml" title="Experz News" href={base+rssFeed('activity',lang)}/>
+<link rel="help" type="text/markdown" title="Experz agent updates" href={base+"AGENTS.md"}/>
 <link rel="canonical" href={pageURL(lang)}/>
 <link rel="alternate" hreflang="x-default" href={pageURL('en')}/>
 {(Object.keys(locales) as Lang[]).map(code=><link rel="alternate" hreflang={code} href={pageURL(code)}/>)}

@@ -14,7 +14,8 @@ const version = (original, edition) =>
 export function englishActivity(items) {
   return items.map((item) => {
     const { id, study } = item;
-    const { heading, analysis, action, example, limit } = guides[id];
+    const { heading, analysis, action, example, limit, sections, challenge } =
+      guides[id];
     if (![heading, analysis, action, example, limit].every((s) => s?.trim()))
       throw Error("Incomplete English study " + id);
     const times = chapters[id] || [];
@@ -23,16 +24,24 @@ export function englishActivity(items) {
       times.some(([time], i) => time !== study.chapters[i].time)
     )
       throw Error("English timestamps do not match " + id);
-    const sections = [
+    const reading = sections ?? [
       [heading, analysis],
       [action, example + "\n\n" + limit],
     ];
+    if (!challenge?.[0]?.trim() || !challenge[1]?.trim())
+      throw Error("Missing English practice case " + id);
     const edition = {
       ...study,
       analysis,
       example,
       limit,
-      guide: sections,
+      guide: [
+        ...reading.map(([title, body]) => [
+          title,
+          body.replaceAll("](@source)", "](" + item.url + ")"),
+        ]),
+        ["?" + challenge[0], challenge[1]],
+      ],
       chapters: times.map(([time, title, note]) => ({ time, title, note })),
     };
     return {

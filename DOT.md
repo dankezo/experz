@@ -1,5 +1,7 @@
 # Cách dùng Experz với ChatGPT Dot
 
+Khi được giao cập nhật hằng ngày, chạy `npm run build` và `npm run daily` tại gốc repo với GitHub CLI đã đăng nhập. Nếu đã có artifact, dùng `npm run daily -- --dir PATH`. Xem `.experz/study-audit/QA.md` và `review.json` cho các bài Learn. Khi có study-health.json, xem thêm `.experz/handoff/review.json` để kiểm tra các đường dẫn còn nghi vấn. Báo riêng đầu mối, bài đã xác minh, phần còn thiếu và PR chờ chủ kho duyệt.
+
 Khi chủ kho nhắn “thêm người này từ bài này”, lấy đường dẫn công khai và tên nếu có. Không cần tự đoán danh tính khi bài chưa rõ tác giả.
 
 - Khi dùng trình duyệt, mở [Experz](https://dankezo.github.io/experz/), chọn **Đề xuất** hoặc **Request a person**, điền link HTTPS, tên và kỹ thuật đáng giữ. Kiểm tra thông báo đã vào hàng chờ.

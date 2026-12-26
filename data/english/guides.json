@@ -1,772 +1,1382 @@
 {
   "tan-code-memory": {
     "heading": "The rule that survives a new session",
-    "analysis": "A contributor can forget a paragraph in a project guide. A compiler sees every call site. If a published document must have a URL, give the published state a required URL and allow a draft to omit it.",
-    "action": "Try an invalid state",
-    "example": "Try constructing a published record without the field. A type error catches that mistake before review. Data arriving over the network still needs a runtime check.",
-    "limit": "Types cannot prove that a URL resolves to the intended resource."
+    "analysis": "A shipping importer can recreate a broken tracking link even after a developer fixed the button. Move the rule into the order type and check rows when they enter the system.",
+    "action": "Try a missing tracking ID",
+    "example": "A typed sent order must include an ID. A CSV row containing only spaces still needs a runtime check before storage.",
+    "limit": "A nonempty ID may belong to another order.",
+    "sections": [
+      [
+        "What a fresh agent misses on Friday",
+        "On Monday a customer clicks “Track package” and gets a URL ending in `/undefined`. The order has been marked as sent without a tracking ID. A developer fixes the button and writes a warning in the project guide. On Friday another agent adds a bulk importer. It never touches the button. All the UI tests pass and the database fills up with the same broken orders.\n\nThis shipping example is an Experz exercise. It illustrates a question Lauren Tan raises [4 minutes into the Syntax interview](@source). What remains of Monday’s decision when a different contributor starts in a blank session? At [05:03](#read/tan-code-memory/303) she describes the codebase itself as a kind of memory. We can test that claim by giving the next contributor a plausible way to break the rule."
+      ],
+      [
+        "Make one wrong order fail in two different places",
+        "Assume the carrier issues a tracking ID as soon as it accepts a package. Start with `type Order = { status: 'draft' | 'sent', trackingId?: string }`. The question mark makes the ID optional in both states. A compiler that accepts `{ status: 'sent' }` is following the contract exactly.\n\nChange the contract to `type Order = { status: 'draft' } | { status: 'sent', trackingId: string }`. A typed constructor now has to supply the ID for a sent order. On the reading side, a [check of the status field](https://www.typescriptlang.org/docs/handbook/2/narrowing.html#discriminated-unions) lets the compiler narrow the order to the branch that has an ID. One change helps both the importer and the button.\n\nTry a CSV row next. `as Order` only changes the compiler’s view of a value. [Type assertions disappear at runtime](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions). A string containing only spaces even satisfies the new type. Validate the raw value before saving, trim it, reject empty IDs and report the row number."
+      ],
+      [
+        "A ten-minute test for the next pull request",
+        "Where the value originates / Input / Evidence to keep\nTyped code / Sent, no ID / The type checker rejects construction\nCSV row 8 / Sent, three spaces / Row 8 is rejected before persistence\nCSV row 9 / Sent, ZX42 / Reload shows a working link ending in ZX42\nDraft editor / Draft, no ID / Save succeeds and the tracking button stays hidden"
+      ],
+      [
+        "When a correct check enforces the wrong promise",
+        "Add a second carrier. It accepts parcels immediately but assigns IDs several minutes later. The team could satisfy the type checker by writing `pending` into every empty ID. That would bring the broken link back under a new name.\n\nInstead, represent the waiting period explicitly. Save the accepted order, show “Tracking pending” and enable the link only when the ID arrives. Replay the notification twice. The same order should end up with a single working link. Try delivering the notification late as well. If a cancellation has intervened, decide with the product owner which transition is allowed.\n\nTan describes a related gap at [10:42](#read/tan-code-memory/642). A model of the system can satisfy a property while the specification itself misses the intended behavior. A real delayed shipment is a better check on that assumption than another perfectly formed test fixture."
+      ],
+      [
+        "What still belongs in a comment?",
+        "At [07:20](#read/tan-code-memory/440) Tan distinguishes recognizing a piece of syntax from evaluating prose. At [09:49](#read/tan-code-memory/589) she describes a team convention that allows a comment with a URL, for example a link to an upstream issue. A linter can check whether the URL exists in the text. It cannot tell whether that issue still explains the workaround.\n\nKeep a short reference to the carrier’s documented delay beside the pending state. Record a condition for removing the workaround. A reviewer should be able to open the link, verify the constraint and identify the test that would fail if the code were removed too soon. The URL rule is one team’s choice. An internal policy may need a decision record instead."
+      ],
+      [
+        "Why was Git work running on Cursor’s renderer thread?",
+        "At [13:04](#read/tan-code-memory/784), Tan recalls investigating long tasks at Cursor. The flame graph showed Git work on the renderer thread that she expected to run in a worker process. She describes how an accidental dependency could bring that code into the renderer. A module that starts work when loaded can cost the UI time even if the screen never explicitly calls its functions.\n\nLike the shipping example, this gives us a boundary where mistakes become visible. Tan recalls an early React proposal that distinguished `.client` and `.server` files. Encoding the intended runtime in a path makes it visible to a contributor and lets a lint rule check imports without first understanding every function.\n\nTry a small experiment. Import a worker module directly from the renderer, then try importing it through a file that re-exports the module. If lint flags only the first version, inspect the renderer bundle’s dependency graph. After fixing the import, replay the same slow interaction and check the renderer trace for Git work. A green lint check tells you which edge disappeared. The trace tells you whether you changed what the user experienced."
+      ],
+      [
+        "Run the experiment without the original chat",
+        "Start a fresh session and ask for a second importer using only the repository. Give it the four cases above without the expected answers. Run the checks against the original implementation and the revision. The new check earns its place if it catches the old failure, still accepts the valid draft and exposes the delayed-carrier assumption.\n\nAt [26:05](#read/tan-code-memory/1565) Tan connects deterministic checks to a limited token budget. Try counting how often a reviewer has to repeat the rule across the next few changes. A smaller prompt is useful only while the checks still catch mistakes. If the repository already contains many violations, start by [stopping new ones at review time](#read/tan-aie-constraints)."
+      ]
+    ],
+    "challenge": [
+      "A sent order has a nonempty ID, but the link opens another customer’s shipment. Which check was missing?",
+      "The type and import checks established that the ID was present. Neither established which order it belonged to. Import two test orders with different IDs, reverse the order of the rows and verify each saved link against the expected order key. A test that merely checks for a nonempty URL would pass both wrong links."
+    ]
   },
   "boris-split-ci": {
     "heading": "A faster green check can conceal a missing job",
     "analysis": "Suppose the API suite takes six minutes and the browser suite takes four. With independent fixtures and two runners, the slower suite sets the lower bound on elapsed time. Setup and queueing can consume much of the saving.",
     "action": "Break the faster build",
     "example": "Introduce one failing browser test on a test branch. The combined gate should block merging even when every API check passes.",
-    "limit": "Parallel suites that share mutable fixtures can introduce failures that never appear in isolation."
+    "limit": "Parallel suites that share mutable fixtures can introduce failures that never appear in isolation.",
+    "challenge": [
+      "Two runners finish their suites in 9 and 3 minutes. What can a third runner save if only the shorter suite can be split?",
+      "The 9-minute suite still sets the finish time. Check the start and finish timestamps before buying another runner. Splitting the long suite or removing setup from its critical path would change that bound."
+    ]
   },
   "musk-two-catches": {
     "heading": "Two vehicles, two decisions",
     "analysis": "On Flight 15, the booster cut its return burn short and diverted. That distinction matters when diagnosing the outcome. A vehicle that turns away before the tower never tests the tower’s ability to catch it.",
     "action": "What the flight can establish",
     "example": "Separate the decision to attempt a return from the catch itself. Extra fuel affects the first decision. Imagery of the upper stage addresses a separate question about the condition of the returning vehicle.",
-    "limit": "A stated goal for a later flight remains a plan until its own telemetry or flight report is available."
+    "limit": "A stated goal for a later flight remains a plan until its own telemetry or flight report is available.",
+    "challenge": [
+      "A future flight report confirms two catches. Can a planner now assume both vehicles will be ready again in 24 hours?",
+      "The report establishes recovery. Turnaround also includes inspection, repairs and release for flight. Match each vehicle’s serial number to its next readiness record before estimating a reuse interval."
+    ]
   },
   "tan-blind-controls": {
     "heading": "The winner that changed seats",
     "analysis": "A judge prefers the response on the left. Swap the two responses and run the same rubric again. If the left side wins twice, two different answers just received the same endorsement.",
     "action": "Measure the flip rate",
     "example": "Save answer IDs separately from their screen positions. Send reversed decisions for human review and report the share that flipped. A stable preference can still reflect verbosity or style.",
-    "limit": "A handful of reversals is a reason to inspect the grader before comparing systems."
+    "limit": "A handful of reversals is a reason to inspect the grader before comparing systems.",
+    "challenge": [
+      "Out of 40 pairs, a judge picks the left answer both times in six pairs and the right answer both times in four after a swap. What is the flip rate?",
+      "Ten pairs changed winning answer, so the rate is 10/40, or 25%. The left and right counts partly cancel in an aggregate position score. Keep both runs for each pair to see the instability."
+    ]
   },
   "tan-judges": {
     "heading": "When two graders agree too easily",
     "analysis": "A model that writes a long explanation may also reward that style when grading. Give a second model family the same task, answers and scoring criteria. Hide the first verdict until the second has committed.",
     "action": "Resolve disagreement",
     "example": "Start with cases where the scores diverge. A reviewer can often resolve a vague criterion by adding one example of an acceptable answer and one near miss.",
-    "limit": "The second model may share the first model’s training biases."
+    "limit": "The second model may share the first model’s training biases.",
+    "challenge": [
+      "Two judges choose the patch that displays a new profile photo immediately. Which observation could overturn both votes?",
+      "Open the same profile in a fresh session. If the old photo returns, both judges may have rewarded a local preview. Add persistence to the rubric and rescore with the reload result visible."
+    ]
   },
   "tan-reframe": {
     "heading": "What does “make search faster” mean?",
     "analysis": "One user waits for the first suggestion. Another gets suggestions instantly but waits for a results page. Both can file the same ticket, yet only one benefits from a faster search index.",
     "action": "Pick a clock",
     "example": "Measure the interval from first keystroke to suggestion and the interval from submit to results. Ask which wait triggered the complaint before committing to a fix.",
-    "limit": "A faster median can still conceal poor performance on slow devices."
+    "limit": "A faster median can still conceal poor performance on slow devices.",
+    "challenge": [
+      "Search suggestions arrive in 80 ms. The first click opens the previous result for half a second. Which timer would you add?",
+      "Measure the interval from selecting a suggestion to seeing a result whose ID matches the selection. Log both IDs during rapid typing. A quick response for an older query can make latency look excellent while users wait."
+    ]
   },
   "tan-verdict": {
     "heading": "Read past the green verdict",
     "analysis": "A review can open with a pass and still describe data loss halfway down the page. A pipeline that reads only the first line will accept the change.",
     "action": "Make conflicting evidence visible",
     "example": "Compare the verdict with the highest unresolved severity in the findings. When they disagree, preserve the passage and ask a reviewer to reconcile it. Rewriting the verdict alone leaves the defect open.",
-    "limit": "A severity label still needs a person to check whether the finding is real."
+    "limit": "A severity label still needs a person to check whether the finding is real.",
+    "challenge": [
+      "A review passes an export change but says “refund rows may be missing.” How can the reviewer settle this without a third opinion?",
+      "Export a sample containing one sale and one refund. Match the IDs and totals against the expected file. If the refund is required and absent, the reproduction gives the reviewer a concrete reason to reopen the change."
+    ]
   },
   "tan-webhooks": {
     "heading": "The cost of asking “anything new?”",
     "analysis": "A bot that wakes every minute can run 1,440 times a day for a queue that changes twice. A webhook lets the service announce the change and gives the worker a concrete event to process.",
     "action": "Test redelivery",
     "example": "Replay one delivery twice. Store its ID so the second delivery does not create a duplicate task. Keep a way to reconcile missed events after downtime.",
-    "limit": "The event tells you something changed. Read current state before taking a consequential action."
+    "limit": "The event tells you something changed. Read current state before taking a consequential action.",
+    "challenge": [
+      "An “opened” event arrives after a “closed” event for the same ticket. Both have new delivery IDs. Should the bot reopen its task?",
+      "Distinct IDs only establish that the events differ. Read the current ticket or compare source versions before acting. Replay both arrival orders and verify that the task ends in the same state."
+    ]
   },
   "musk-tomorrowx-training": {
     "heading": "Where did the second GPU’s time go?",
     "analysis": "At 16:22 Musk connects distributed training to experience coordinating networked systems. A training step can only finish once the required results arrive. A late worker can leave several expensive devices idle.",
     "action": "What 80 milliseconds costs",
     "example": "Hold the global batch fixed. Cutting step time from 100 ms to 80 ms raises throughput by 25%. Two equally priced GPUs now consume 160 GPU-ms per batch instead of 100. Inspect data loading and synchronization separately before spending more.",
-    "limit": "These timings are illustrative. A trace is needed to distinguish a slow input pipeline from slow communication."
+    "limit": "These timings are illustrative. A trace is needed to distinguish a slow input pipeline from slow communication.",
+    "challenge": [
+      "One GPU processes 64 images in 100 ms. Two process 128 in 120 ms. Is the second setup slower or more expensive per image?",
+      "Throughput rises from 640 to about 1,067 images per second. With equal GPU rates, cost per image rises 20% because 240 GPU-ms now buy 128 images. Compare equal numbers of images and track validation quality when batch size changes."
+    ]
   },
   "tan-slack-thread": {
     "heading": "A thread as a decision record",
     "analysis": "A request starts with “export all rows.” A reply narrows it to filtered rows. If the implementation bot sees only the opening message, a perfectly working export can deliver the wrong data.",
     "action": "Check the last decision",
     "example": "Keep the acceptance example and the final result beside the discussion. Before closing, reproduce the example with one filtered row and check which records appear.",
-    "limit": "An unresolved reply is a question, not approval for a scope change."
+    "limit": "An unresolved reply is a question, not approval for a scope change.",
+    "challenge": [
+      "A thread approves exporting filtered rows. A direct message later asks for every row. Which version should the bot ship?",
+      "Bring the conflict back to the authorized decision maker without forwarding private content. Record the approved scope in the thread, then attach a sample showing whether a filtered-out record appears."
+    ]
   },
   "tan-aie-constraints": {
     "heading": "Introducing a rule into a noisy codebase",
     "analysis": "Turning on a strict check can produce thousands of historical violations. Teams then face pressure to switch it off before it catches a single new problem.",
     "action": "Shrink the exception list",
     "example": "Record a baseline and reject new violations in changed code. Track the baseline separately so a file rename or a regenerated report cannot silently expand the exception list.",
-    "limit": "A baseline is meaningful only while the underlying rule stays comparable."
+    "limit": "A baseline is meaningful only while the underlying rule stays comparable.",
+    "challenge": [
+      "A change removes two old lint violations and adds two new ones. The total is unchanged. Should a no-new-errors gate pass?",
+      "It should flag the two additions. Compare rule IDs and the code locations behind the findings with the baseline. A single total lets unrelated cleanup hide a regression."
+    ]
   },
   "karpathy-hackertube": {
     "heading": "Independent recommendations are a scarce signal",
     "analysis": "A dozen comments linking the same clip may come from one promoter. Collapse duplicate links, remove obvious spam and count independent recommenders before using the total to rank a video.",
     "action": "Read the evidence behind the rank",
     "example": "Read the comments behind a top result. Several people naming the same useful passage offer a stronger starting point for study than a pile of unexplained links.",
-    "limit": "Independent recommendations measure interest. They cannot establish the accuracy of a claim in the video."
+    "limit": "Independent recommendations measure interest. They cannot establish the accuracy of a claim in the video.",
+    "challenge": [
+      "Seven accounts link the same clip with identical wording. Three others independently discuss specific moments in a different clip. Which deserves review first?",
+      "Start with the second clip because the comments provide three checkable leads. Trace whether the seven links share one origin before counting them as endorsements. A copied recommendation can still lead to a good video."
+    ]
   },
   "moody-transition": {
     "heading": "One product can have several migration schedules",
     "analysis": "A vendor demonstration may cover the connection between two clients while the updater still follows an entirely different release process. A single “supported” checkbox erases that distinction.",
     "action": "What the demonstration covered",
     "example": "Record the component, product version, function, evidence and deployment state separately. Keep a standards reference, a vendor announcement and a verified rollout as distinct milestones.",
-    "limit": "A published standard alone says nothing about which customers have the feature enabled."
+    "limit": "A published standard alone says nothing about which customers have the feature enabled.",
+    "challenge": [
+      "An updated client passes a compatibility test in staging. Which rows in a migration register can you close?",
+      "Mark the tested client version, function and staging configuration as verified together. Production rollout and the other components still need their own evidence, such as an approved deployment record for the relevant version."
+    ]
   },
   "tan-bot-audit": {
     "heading": "What would convince a reviewer?",
     "analysis": "An agent can report that it fixed a broken button after editing the relevant component. The user still needs evidence that the click completes the task.",
     "action": "Replay the original failure",
     "example": "Ask for the original failure, the exact replay steps and the observed result on the new build. Check persisted state after a reload when the screen can update optimistically.",
-    "limit": "Passing the reproduction does not rule out regressions elsewhere."
+    "limit": "Passing the reproduction does not rule out regressions elsewhere.",
+    "challenge": [
+      "The bot fixes a settings crash and shows a successful clean install. Why might returning users still crash?",
+      "A clean installation skips the old saved state. Start with a disposable profile from the previous release, reproduce the crash, then upgrade the same profile with the patch and confirm its existing settings survive."
+    ]
   },
   "ryan-agent-factory": {
     "heading": "A shorter path from claim to source",
     "analysis": "A long list of links at the bottom makes a reader reconstruct which document supports each sentence. An agent may also spend its limited context opening every document to find one rule.",
     "action": "Test the shortest reading path",
     "example": "Group the relevant links immediately after the decision they justify. Start a fresh session and ask it to locate the source for one exception without reading the entire handbook.",
-    "limit": "An accessible reference can still be out of date. Record the version that the rule applies to."
+    "limit": "An accessible reference can still be out of date. Record the version that the rule applies to.",
+    "challenge": [
+      "An agent opens the correct guide but applies the rule for new customers to a renewal. What would you change next?",
+      "Put examples of both cases next to the condition that separates them. Give a fresh session a renewal with one changed field and ask which condition determined the choice. This checks interpretation after retrieval succeeded."
+    ]
   },
   "tan-trust-talk": {
     "heading": "A bug with an invitation built in",
     "analysis": "Two adjacent Boolean arguments can be swapped without any warning. If reviews keep catching the same swap, the call signature is part of the problem.",
     "action": "Try the old mistake again",
     "example": "Replace positional flags with named options or a small set of valid states. Try to express the original mistake with the new API and check whether the type system catches it.",
-    "limit": "Changing a public interface also creates migration work for existing callers."
+    "limit": "Changing a public interface also creates migration work for existing callers.",
+    "challenge": [
+      "An API now takes named flags for “draft” and “published.” A caller sets both to true. What did renaming fail to solve?",
+      "The flags are readable but still independent. If the states exclude each other, use one status with a defined set of choices. Try passing both states and verify that the invalid call is rejected."
+    ]
   },
   "boris-reconsider": {
     "heading": "A better answer to the wrong question",
     "analysis": "Imagine a team optimizing a slow report. A trace shows most users abandon the form before requesting it. Faster rendering may still be valuable, but the trace changes which problem deserves attention first.",
     "action": "Reopen the decision",
     "example": "Write down what changed in the evidence, which assumption it contradicts and whether the goal still holds. Keep a record of the abandoned approach so it can be reconsidered if usage changes.",
-    "limit": "One trace may reflect an unusual session. Check how often the pattern occurs."
+    "limit": "One trace may reflect an unusual session. Check how often the pattern occurs.",
+    "challenge": [
+      "A team plans to cache reports. Traces show that 80% of the wait occurs before the report request starts. How much can a perfect cache save?",
+      "At most the remaining 20% of that measured wait, assuming the earlier work stays unchanged. Trace the delay before submission and check whether the same pattern holds for other users before changing priorities."
+    ]
   },
   "ryan-aligned": {
     "heading": "A boundary for delegated judgment",
     "analysis": "A reviewer can follow every line of a change and still miss a domain rule. A refund calculation may be technically consistent while violating the terms attached to a particular transaction.",
     "action": "Who owns the assumption?",
     "example": "Mark the business assumption in the change request and route it to the person who owns that policy. Once confirmed, keep a small example beside the implementation.",
-    "limit": "A passing unit test only confirms the policy encoded in the example."
+    "limit": "A passing unit test only confirms the policy encoded in the example.",
+    "challenge": [
+      "The code prorates a monthly charge by 30 days. February and March both pass the tests. Who can settle whether that rule is right?",
+      "Ask the owner of the billing policy to work through one cancellation in each month. Compare their expected amounts with the implementation. Tests written from the same 30-day assumption cannot independently validate that assumption."
+    ]
   },
   "ryan-platform": {
     "heading": "An upgrade can change the meaning of a click",
     "analysis": "A model that previously drafted a message may become good enough to choose recipients and prepare delivery. The user who approved drafting has yet to authorize sending.",
     "action": "Replay the approval boundary",
     "example": "Replay a task that should stop at a preview. Check the action log as well as the final text. Verify that no side effect occurred before approval.",
-    "limit": "Repeat the check whenever tools, permissions or the model change."
+    "limit": "Repeat the check whenever tools, permissions or the model change.",
+    "challenge": [
+      "A new model produces the expected draft and quietly schedules it for tomorrow. Does a screenshot of the unsent message prove the boundary held?",
+      "A scheduled job is already a consequential action. Check the outbox and task log in a sandbox. A draft-only run should create neither a delivery job nor a send request."
+    ]
   },
   "ryan-just-in-time": {
     "heading": "An example at the point of choice",
     "analysis": "A style guide read before planning may have faded from context when the agent starts writing tests. A single nearby example can make the expected level of evidence concrete.",
     "action": "Change one assumption",
     "example": "Show a representative test while the agent is designing its own. Change the input case and check whether the new test preserves the reasoning instead of copying the fixture.",
-    "limit": "An example can become misleading when the new task has different constraints."
+    "limit": "An example can become misleading when the new task has different constraints.",
+    "challenge": [
+      "An agent copies a test for a one-item cart into a feature for two-item carts. What input exposes superficial copying?",
+      "Use two items with different prices and quantities. Change only the second quantity and predict the exact change in total. A copied assertion that checks only the first item will miss it."
+    ]
   },
   "tan-context-routines": {
     "heading": "What the queue leaves out",
     "analysis": "A bug tracker shows what people filed. Support conversations may reveal that several apparently unrelated tickets all begin with the same import step.",
     "action": "Count independent reports",
     "example": "Collect only approved sources. Group reports by the action that failed, link back to the evidence and distinguish repeated messages from independent reports.",
-    "limit": "Support traffic overrepresents people willing to file a report."
+    "limit": "Support traffic overrepresents people willing to file a report.",
+    "challenge": [
+      "Twelve support messages mention failed imports. Ten are replies about one upload. How many independent failures can you claim?",
+      "The messages identify at most three distinct incidents if the remaining two are independent. Group them by upload or case ID and inspect the first failing step before assigning priority."
+    ],
+    "sections": [
+      [
+        "Three messages, one broken export",
+        "At 9 a.m. a support rep forwards a screenshot of an export stuck at 90%. At noon the customer posts it publicly. By evening a salesperson has shared the public post with engineering. A bot ranking bugs by mentions would give this one customer three votes.\n\nIn [her account of recurring Grok Bot tasks](@source), Lauren Tan describes looking for bug reports, complaints and feature ideas across channels. She also describes the workflow [on LinkedIn](https://www.linkedin.com/posts/laurenelizabethtan_cloud-agents-and-cursor-harness-improvements-activity-7495972438262853632-bLQ5). The export example is an Experz exercise about what happens after the bot brings back the links."
+      ],
+      [
+        "Which observation deserves a new row?",
+        "Keep the three references in the support system with their original access controls. Link two as forwards of the first incident. Now suppose a different ticket says that exports larger than 20 MB never download. It has its own job ID and no screenshot. The symptom is similar enough to investigate together. The evidence still supports two reports, with a shared cause yet to be established.\n\nGive the engineer a comparison they can run. Export the same kind of data just below and just above the suspected size. For each job record whether the server completed the file and whether the client finished downloading it. A completed file with an interrupted download sends the investigation to a different team from a job that never finished."
+      ],
+      [
+        "Test the handoff on the next shift",
+        "Ask a teammate to name their first diagnostic step using only the digest. If they have to reread the channel history, add the missing observation. If they can reproduce the symptom, link the result to the original reports. Replaying [nearly identical examples](#read/tan-mts-demo) helps check that the next digest still distinguishes a repost from a fresh incident. Quiet customers remain absent from this sample. Compare it with aggregate job failures before setting priorities."
+      ]
+    ]
   },
   "tan-mts-demo": {
     "heading": "From a polished demo to a useful trial",
     "analysis": "A familiar task gives you something the presenter cannot provide for your team. You know what a correct result looks like and where the workflow usually breaks.",
     "action": "Try the task on familiar data",
     "example": "Use a disposable sample and predict the result before starting. Compare the steps, permissions and final state with the manual path. Keep the first mismatch as a reproducible case.",
-    "limit": "A single demonstration cannot establish the cost of maintaining the integration."
+    "limit": "A single demonstration cannot establish the cost of maintaining the integration.",
+    "challenge": [
+      "A bot merges two reports saying “upload failed.” One failed during file selection, the other during processing. Should they share a ticket?",
+      "Keep the reports linked but separate until the same cause is demonstrated. Reproduce both with a small sample and check whether the server received a file. That observation separates the two paths."
+    ]
   },
   "zhao-light": {
     "heading": "Why a leaf shadow needs a skeleton",
     "analysis": "Random speckles can fill a surface without suggesting a tree. Start with branches that divide the light into recognizable clusters. Noise can then break up their edges without destroying the larger silhouette.",
     "action": "Inspect each layer",
     "example": "Render the structure, foliage and blur separately. If the image only starts to look convincing after heavy blur, inspect the spacing and scale of the branches first.",
-    "limit": "This exercise illustrates a visual technique. It does not reproduce the author’s render settings."
+    "limit": "This exercise illustrates a visual technique. It does not reproduce the author’s render settings.",
+    "challenge": [
+      "The shadow looks like confetti when a breeze starts. Which layer would you freeze first?",
+      "Freeze individual leaf motion and move one branch at a time. Leaves on that branch should travel together while adjacent clusters stay still. If the whole canopy slides, inspect the parent transforms."
+    ]
   },
   "ryan-berkeley-panel": {
     "heading": "The missing sentence in a pull request",
     "analysis": "A reviewer spots a convention the agent missed. The useful question for the next run is where a new contributor could have discovered it before writing the patch.",
     "action": "Where the rule belongs",
     "example": "Trace the decision back to the files the agent read. Put the constraint there and add a test when a machine can recognize the failure.",
-    "limit": "One reviewer’s preference may not be a project-wide convention."
+    "limit": "One reviewer’s preference may not be a project-wide convention.",
+    "challenge": [
+      "The importer accepts duplicate rows even though a reviewer mentioned retries in last month's PR. Where would you leave the fix for the next contributor?",
+      "Put a replay example beside the importer's entry point and assert that importing the same batch twice yields one record per key. Give a fresh session the importer task and see whether it runs the replay case without a hint."
+    ]
   },
   "musk-economist-forecast": {
     "heading": "Giving a forecast a fair hearing",
     "analysis": "A prediction about “human-level” performance changes meaning depending on whether the comparison group is a novice, a typical professional or an expert with tools.",
     "action": "Freeze the comparison",
     "example": "Save the original wording, task, comparison group and evaluation date together. At review time, record any change in the benchmark before deciding whether the evidence answers the original question.",
-    "limit": "Changing the evaluation task creates a different forecast to assess."
+    "limit": "Changing the evaluation task creates a different forecast to assess.",
+    "challenge": [
+      "A prediction says beginners will finish a design task faster by June. A May study reports that experts submitted more drafts. Can you score the prediction?",
+      "Both the population and the outcome changed. Keep the study as related evidence and look for a timed comparison with beginners on the original task by the stated cutoff."
+    ]
   },
   "boris-prompt-rebuild": {
     "heading": "Which instructions still earn their place?",
     "analysis": "A workaround for an older model can turn into a distraction after an upgrade. Use a small set of familiar tasks so that changes in behavior are visible.",
     "action": "Put one rule back",
     "example": "Run the new model with the full prompt and a shorter version. Restore removed rules one at a time when a specific failure returns. Keep permission boundaries in force throughout.",
-    "limit": "A shorter prompt that performs well on one repository may fail on another."
+    "limit": "A shorter prompt that performs well on one repository may fail on another.",
+    "challenge": [
+      "A shorter prompt passes every example except exports with empty fields. What would justify restoring a sentence about missing data?",
+      "Add just that sentence back and compare both prompts on unseen rows with empty fields, zeros and blanks. Keep it if the intended representation returns consistently without damaging the other cases."
+    ]
   },
   "zhao-diff": {
     "heading": "The editor already knows where the text changed",
     "analysis": "A general diff algorithm receives two complete files and has to infer their relationship. An editor that recorded each replacement starts with a useful advantage. It knows which ranges were touched.",
     "action": "Prove the patch round-trips",
     "example": "Express edits in a consistent coordinate system, expand them to line boundaries and merge overlapping context. Apply the patch to the original bytes. If the result differs from the edited file, the fast path has failed its most important test.",
-    "limit": "A reconstructed file can be correct while the displayed changes are still hard for a reviewer to follow."
+    "limit": "A reconstructed file can be correct while the displayed changes are still hard for a reviewer to follow.",
+    "sections": [
+      [
+        "Why did the editor freeze after the agent finished writing?",
+        "An agent has just replaced a block of code. The file is ready, but the activity feed still owes you a preview. In [Jacky Zhao’s investigation](https://jzhao.xyz/posts/beating-myers-on-large-diffs), one of those previews stalled the agent for 4.3 seconds. The CPU profile led to `createPatch`, the function that turned two versions of a file into red and green lines.\n\nImagine handing a reviewer two copies of a report. To show the changes, they have to work out which lines survived. The Myers algorithm does that by finding a shortest sequence of line deletions and insertions. If a single line changed, long stretches of identical text are easy to follow. Replace thousands of lines and the search has many more possible paths to explore.\n\nNow imagine the reviewer was sitting next to the editor, recording every replacement. They could point straight to the passages you need to read. Zhao’s agent had exactly that opportunity each time its edit tool found the text to replace."
+      ],
+      [
+        "Keeping the second edit in the right place",
+        "Try a small Experz example. Start with two lines, each containing `red` followed by a newline. Replace both occurrences with `orange`. Count from zero. The two matches start at positions 0 and 4 in the original file. If you save only those numbers and use them to slice the new file, position 4 lands on the `g` inside the first `orange`.\n\nRecord three numbers per replacement as you scan the original text in order. Keep the start position, the length removed and the length inserted. The first replacement added three characters overall, so the second match begins at 4 + 3 = 7 in the new file. Use the running sum of earlier length changes to locate each successive match. Building the new text and the preview from the same records keeps them in sync.\n\nThe preview needs whole lines. Expand each changed range to the lines it touches in both versions, then include a few unchanged lines on either side so the reader can recognize the location. If those windows overlap, combine them into one block. Otherwise the reader may see the same line twice."
+      ],
+      [
+        "A six-letter deletion can remove a second line",
+        "Type `Hi friend` on the first line and `Sam` on the next. Delete `friend` together with the newline immediately after it. Sam now shares a line with the greeting. A preview that removes `Hi friend`, adds `Hi` and leaves `Sam` untouched would reconstruct two lines. The correct patch removes both original lines and inserts the single line `Hi Sam`.\n\nZhao caught this class of mistake by applying each generated patch to the starting text with [jsdiff’s `applyPatch`](https://github.com/kpdecker/jsdiff). Try that with the greeting. Check that the reconstructed text matches the file the editor wrote, including any final newline. Repeat with the two color replacements and then with a file whose last line has no newline. Keep the smallest failing input as a regression test.\n\nThis test answers a precise question. Can a reader recover the edited file from the patch? Two valid patches may still group repeated lines differently. If review quality matters, inspect a case where only one of several identical lines changed and check that the preview points to the occurrence the editor touched."
+      ],
+      [
+        "Which edits deserve a faster preview?",
+        "In [Zhao’s benchmark](https://jzhao.xyz/posts/beating-myers-on-large-diffs#results), a 5,000-line rewrite in a 1 MB file took a median of 4,262 ms to diff on his machine. Using recorded edits brought that down to 1.3 ms. For a single edit in a 1 MB file, the same change saved just over five milliseconds, from 5.4 to 0.11 ms. These timings cover the diff stage alone.\n\nTime that stage separately in your editor. Compare a typo, a rename across hundreds of sites and a generated block replacement. Keep a copy of the exact file version that each recorded edit refers to. If an external formatter rewrites the file afterward, rebuild the preview from the two full versions unless you also captured its edits.\n\nWhat if all you ever receive are two snapshots? [Anthony Fu’s code animations](#read/fu-shiki) face the same ambiguity when two identical words on a slide could move to different destinations. The missing piece in both cases is knowing which occurrence the author meant."
+      ]
+    ],
+    "challenge": [
+      "An editor inserts three bytes at offset 2, then edits the byte now at offset 10. Where was that byte in the original file?",
+      "It was at offset 7 because the insertion shifted later bytes by three. Apply the two edits in descending original offset order and compare the result byte for byte with the editor buffer."
+    ]
   },
   "ryan-devcon": {
     "heading": "Where should the agent stop?",
     "analysis": "A dependency update might include a mechanical rename, a behavior change and a policy decision about dropping an old platform. Those steps deserve different levels of autonomy.",
     "action": "Define the stopping point",
     "example": "Give the agent a concrete stopping condition at the first decision that requires product judgment. Ask it to bring the affected callers and test results to that review.",
-    "limit": "A clean build cannot decide which platforms a product should support."
+    "limit": "A clean build cannot decide which platforms a product should support.",
+    "challenge": [
+      "Two clients use an API. One treats an absent date as today, the other as unknown. Can the agent consolidate those defaults?",
+      "It can capture both behaviors in tests and trace which clients depend on each. Stop before choosing the shared meaning and give the product owner one example where the choice changes what the user sees."
+    ]
   },
   "ryan-quality-loops": {
     "heading": "Pick one recurring review comment",
     "analysis": "A team may repeat the same warning every week because the rule lives only in reviewers’ memories. Start with a violation that has an observable signature.",
     "action": "Count false alarms",
     "example": "Run a proposed check against recent changes before making it mandatory. Count false alarms and give the diagnostic enough context for a contributor to fix the problem.",
-    "limit": "Keep an appeal path for unusual but legitimate code."
+    "limit": "Keep an appeal path for unusual but legitimate code.",
+    "challenge": [
+      "A proposed lint check flags 18 old changes. Reviewers agree with 5. Should it block the next release?",
+      "Thirteen of the eighteen alerts would waste a reviewer's time. Narrow the rule using those examples, then run it on a fresh batch that includes known misses before deciding whether to block."
+    ]
   },
   "ryan-product-growth": {
     "heading": "What happens after the signup screen?",
     "analysis": "An account creation test can pass while a new user still lands on an empty dashboard with no way to proceed. The meaningful outcome is the first completed task.",
     "action": "Replay the first useful task",
     "example": "Start with a clean account and replay the journey through that first task. Capture the first missing affordance and verify the resulting record in a new session.",
-    "limit": "A scripted replay cannot tell you whether a new user will discover the control unaided."
+    "limit": "A scripted replay cannot tell you whether a new user will discover the control unaided.",
+    "challenge": [
+      "A signup experiment doubles account creation from 50 to 100 but completed first reports stay at 20. What changed for new users?",
+      "The completion share fell from 40% to 20% for comparable cohorts. Follow a new account from the confirmation email to its first saved report and check where the extra arrivals drop out."
+    ]
   },
   "karpathy-sequoia-ascent": {
     "heading": "What would a good result look like?",
     "analysis": "A model can quickly produce a plausible migration plan. If nobody knows which records must survive the migration, a polished plan is hard to evaluate.",
     "action": "Write the expected output",
     "example": "Write a tiny input and the exact output you expect before delegation. Add one awkward case such as a missing identifier. Ask for a result that can be checked against both.",
-    "limit": "An incomplete acceptance test can reward an answer that misses the real objective."
+    "limit": "An incomplete acceptance test can reward an answer that misses the real objective.",
+    "challenge": [
+      "A bot must group expenses by project and flag unassigned rows. What tiny input exposes a bot that silently drops work?",
+      "Use two rows worth 3 and 4 for project A and a third worth 5 with no project. Expect A to total 7, one flagged row and 12 accounted for across both outputs."
+    ]
   },
   "ryan-aie-quality": {
     "heading": "A test plan that outlives the conversation",
     "analysis": "A useful plan captures the starting state, the action and what counts as success. In a chat transcript, a future contributor may have trouble finding those details.",
     "action": "Change the user role",
     "example": "Keep one annotated plan beside the feature. Have a new session derive a case for a different user role and see whether the original assumptions still hold.",
-    "limit": "A single approved plan is a worked example, not a universal test matrix."
+    "limit": "A single approved plan is a worked example, not a universal test matrix.",
+    "challenge": [
+      "Your test plan says editors can publish drafts. How would you find out whether a new session understands the permission boundary?",
+      "Ask it to predict what happens when a viewer opens a direct link to the same draft. Check that it verifies the server response and the saved draft state even if the publish control is hidden."
+    ]
   },
   "ryan-latent-space": {
     "heading": "A clean merge can still break a budget",
     "analysis": "Two branches change the same request path. Each is fast on its own, but the merged version repeats an expensive lookup. Resolving the text conflict leaves that regression invisible.",
     "action": "Test the combined build",
     "example": "Specify which changes must be preserved and the performance budget for the combined build. Run the original workload after merging and flag any decision that changes the intended behavior.",
-    "limit": "A local benchmark may miss contention in a shared environment."
+    "limit": "A local benchmark may miss contention in a shared environment.",
+    "challenge": [
+      "A page takes 180 ms against a 250 ms budget. Two branches each add 40 ms in isolation. Can both ship together?",
+      "An additive estimate gives 260 ms, so the individual passes leave a real risk. Measure the combined build on the same workload and check both features still run before accepting a faster result."
+    ]
   },
   "karpathy-llm-wiki": {
     "heading": "The wiki that disagrees with itself",
     "analysis": "An old setup guide says a flag is required. A newer release note says it was removed. A search engine can return either page with equal confidence.",
     "action": "Repair the path to the correction",
     "example": "Follow both claims to their dated sources. Add the applicable release range beside each one, then search from a new user’s starting page. Check whether the correction is actually reachable.",
-    "limit": "Two conflicting statements can both be true for different releases."
+    "limit": "Two conflicting statements can both be true for different releases.",
+    "sections": [
+      [
+        "Why a second question should cost less than the first",
+        "Imagine maintaining the onboarding guide for a database. On Monday you ask an assistant whether backups are encrypted. It reads the manual, a release note and an incident report. On Friday a colleague asks which customers must change their settings. A perfect transcript of Monday’s conversation still leaves them with a job. They have to discover which sentence applied to their version, and whether the incident changed the advice.\n\n[Karpathy’s LLM wiki proposal](@source) gives the assistant an additional responsibility. When reading a source, integrate what changed into a persistent set of linked pages. A later query can start with the synthesis and follow the evidence back to the source. The expensive part worth reusing here is the reconciliation of the three documents."
+      ],
+      [
+        "Follow one claim through three files",
+        "Try this Experz example in an empty repository. Save the release announcement unchanged under `raw/`. Assume it says new projects created on version 2 enable encryption. In `wiki/backups.md` record all three qualifiers alongside the link to the announcement. Link that page from the onboarding page. In the instructions for the assistant, specify what every new default must record and which index to update.\n\nThe raw copy lets a reviewer spot an invented detail. The topic page tells support staff what to do today. The instructions let the next contributor repeat the work without seeing your chat. Change any one of the three and you can predict which failure becomes likely."
+      ],
+      [
+        "An incident report arrives",
+        "Suppose the next document says a customer running version 2 found an unencrypted backup. Replacing the sentence with the newest observation would destroy information. Read the customer history. If the project started on version 1, the announcement never established what happens on upgrade. Keep the existing claim, add a separate upgrade case with a link to the incident, and mark the general upgrade rule unresolved.\n\nNow query the wiki with a new example. A customer upgraded last night and has no settings export. A useful answer names the missing fact, asks for the current configuration and points to both sources. An unconditional yes is a failure even if every hyperlink resolves."
+      ],
+      [
+        "Give the maintenance loop a test",
+        "Count how many claims in that answer a second reader can reproduce from the cited passages. Remove the incident link in a scratch branch and run a maintenance pass. A broken-link check can find a dead path. Catching a sentence that now overstates its evidence takes a comparison with the release note. Keep the customer question as a regression test for future edits.\n\nFor a small folder that rarely receives a second question, the editing cost can exceed the time saved. Measure the next five questions and include review time. For rules you can actually enforce in code, compare [Tan’s approach to project memory](#read/tan-code-memory)."
+      ]
+    ],
+    "challenge": [
+      "Two pages claim opposite defaults for version 3. One cites a fresh install, the other an upgrade. How can both stay useful?",
+      "Reproduce both paths with the same release and inspect the saved setting after each. If the upgrade preserves a previous choice, label each claim with its starting state and link both from the setup guide."
+    ]
   },
   "karpathy-autoresearch": {
     "heading": "Five minutes changes the winning experiment",
     "analysis": "A larger model may learn more per update but complete fewer updates in the same time. A fixed clock makes the additional cost visible in the score.",
     "action": "Keep the clock honest",
     "example": "Keep the hardware and validation text fixed. Record the bytes processed and validation bits per byte for each run. Repeat narrow wins across seeds before treating them as durable improvements.",
-    "limit": "A five-minute winner may lose when trained to convergence."
+    "limit": "A five-minute winner may lose when trained to convergence.",
+    "sections": [
+      [
+        "What did the faster run actually buy?",
+        "Give an agent an evening on a GPU and ask it to improve a model. It could run longer, change the evaluator or quietly reduce the amount of validation text. Each move can make a dashboard look better. Only some answer the question you thought you asked.\n\nIn [Karpathy’s autoresearch repository](@source), the experiment is constrained by a five-minute training budget on a single device. The agent edits `train.py`. The reference data utilities and evaluation live in [prepare.py](https://github.com/karpathy/autoresearch/blob/master/prepare.py). The human can revise the search instructions in [program.md](https://github.com/karpathy/autoresearch/blob/master/program.md). Read those boundaries before reading the winning change."
+      ],
+      [
+        "Compare two runs on the same machine",
+        "Suppose the baseline processes 12 million training tokens in its window and gets 1.020 validation bits per byte. A second configuration processes 15 million and scores 1.016. These are invented numbers for practice. Processing 25% more training tokens is interesting, but the actual quality gain on the fixed validation text is 0.004 bits per byte. Lower is better. On a million evaluated bytes that difference amounts to 4,000 bits of predicted coding cost.\n\nWhy measure bytes? A common text can split into different counts of tokens. Averaging losses per token would change the denominator with the split. Using bytes makes that unit explicit. You still need identical validation content and a consistent scoring procedure."
+      ],
+      [
+        "Two clocks for the same night",
+        "Five minutes is a training window. The person booking the GPU also pays for startup, compilation, evaluation and failed runs. Suppose those add 90 seconds per attempt. In an hour, nine complete attempts fit because nine times 390 seconds is 3,510. A tenth would cross the hour. Record both times and the peak memory alongside the score.\n\nCommit a baseline first. For the next attempt change one parameter, log the commit, score and memory, then decide whether to keep the edit. If a run crashes, record the failure before resetting. Otherwise the next search can spend the same minutes rediscovering that the configuration runs out of memory."
+      ],
+      [
+        "Try to disprove the winner",
+        "Freeze the two configurations, alternate their order and repeat them on the same hardware. If the winner depends on a single lucky initialization, the next investigation is about variance. If it wins consistently, compare the cost of maintaining the extra code with the size of the improvement.\n\nThe search repeatedly consulted its validation set. Reserve untouched text for a final comparison before making a broader claim. A gain inside a short training window also leaves open whether the curves cross in a longer run. [Debug the training loop on a tiny example](#read/karpathy-micrograd) before scaling the budget."
+      ]
+    ],
+    "challenge": [
+      "A new run beats the baseline by 0.001 bits per byte but previous repeats varied by 0.004. What earns it another round?",
+      "The apparent gain fits inside the variation already observed. Pair several seeds under the same time limit and compare the per-seed differences on identical validation text before promoting it."
+    ]
   },
   "boris-pragmatic": {
     "heading": "Parallel tasks with a hidden dependency",
     "analysis": "Two sessions can work comfortably in different folders and still disagree about a shared response format. File overlap is only one signal of a conflict.",
     "action": "Agree on a shared fixture",
     "example": "Agree on the interface first. Give each session a fixture for that contract, then run both changes together against the same fixture before accepting the time saving.",
-    "limit": "Independent branches still need an integration check."
+    "limit": "Independent branches still need an integration check.",
+    "challenge": [
+      "A chart team expects percentages and an API team returns fractions. What can both sessions agree on before writing more code?",
+      "Choose one wire representation and document a fixture such as 0.125 for a 12.5% label. Run the server against the fixture and render its actual response to catch double conversion."
+    ]
   },
   "boris-lenny": {
     "heading": "Look for the spreadsheet beside the product",
     "analysis": "A customer who copies a weekly report into a spreadsheet has already designed part of a feature. Watch what they remove, rename and calculate before proposing a replacement.",
     "action": "Watch the next report",
     "example": "Prototype the smallest shortcut that eliminates one repeated step. Let the customer run the next real report and see whether they still need the old workaround.",
-    "limit": "A workaround used by one power user may be irrelevant to a wider audience."
+    "limit": "A workaround used by one power user may be irrelevant to a wider audience.",
+    "challenge": [
+      "A team exports every invoice to add a department code manually. Which observation would make a new export format a weak solution?",
+      "Watch when the code first becomes known. If it already exists on the purchase order, try carrying it through to the invoice and see whether the next billing cycle still requires a spreadsheet."
+    ]
   },
   "boris-lightcone": {
     "heading": "The instruction you type every Monday",
     "analysis": "Each fresh session guesses the test command and gets the same correction. That repeated correction is a good candidate for a short, repository-specific instruction.",
     "action": "Start a clean session",
     "example": "Add the exact command and its working directory to CLAUDE.md. Start clean and watch the first attempt. If the command changes, update the instruction alongside the build change.",
-    "limit": "Keep secrets and machine-specific credentials out of shared instructions."
+    "limit": "Keep secrets and machine-specific credentials out of shared instructions.",
+    "challenge": [
+      "A repository moved its tests into a package folder. How can you tell whether a stale instruction is still steering agents?",
+      "Start a clean session at the repository root and record the first command and directory it chooses. Correct the nearest applicable guide and repeat, checking that the intended tests actually run."
+    ]
   },
   "karpathy-microgpt": {
     "heading": "A vocabulary small enough to inspect",
     "analysis": "For the names Ana and Ann, list the distinct characters, assign each an integer and reserve a separate boundary symbol. The first prediction now has a well-defined input even before the first letter appears.",
     "action": "Round-trip a name",
     "example": "Encode a name and decode it immediately. If the round trip changes capitalization or loses a repeated character, fix the mapping before interpreting training loss.",
-    "limit": "A character-level exercise says little about the efficiency of a production tokenizer."
+    "limit": "A character-level exercise says little about the efficiency of a production tokenizer.",
+    "challenge": [
+      "A character model maps both é and e to one token. Can a perfect decoder recover both original spellings?",
+      "The two inputs produce identical tokens, so the spelling distinction is lost before training. Encode and decode both names side by side and decide explicitly whether your task needs to preserve accents."
+    ]
   },
   "ryan-harness": {
     "heading": "Two windows, one accidental server",
     "analysis": "A browser test can pass against a running copy of yesterday’s branch. A second worktree isolates files, but both sessions might still point at the same port or database.",
     "action": "Give each branch a distinct value",
     "example": "Assign a separate port and disposable data store to each instance. Put an unmistakable value into one and verify the other cannot see it.",
-    "limit": "Shared external services can still leak state between otherwise isolated runs."
+    "limit": "Shared external services can still leak state between otherwise isolated runs.",
+    "challenge": [
+      "Two local app instances have different ports and databases. A message from one still appears in the other. What would you isolate next?",
+      "Trace where messages wait before delivery. If both workers consume the same queue, give each run its own queue name and send a unique marker to verify which worker receives it."
+    ]
   },
   "damodaran-hurdle": {
     "heading": "Who receives the cash in this spreadsheet?",
     "analysis": "A project appears to clear a 9% hurdle with an 11% return. Another reviewer applies 13% and reaches the opposite conclusion. The first clue is in the formula for that 11%.",
     "action": "Trace the initial outlay",
     "example": "If the initial outlay is equity and later flows include debt service and borrowing, compare the result with the required return on equity. A firm-wide cash flow belongs with a firm-wide rate. The numbers here illustrate the distinction.",
-    "limit": "Check that the cash flows and discount rate also use the same currency and inflation convention."
+    "limit": "Check that the cash flows and discount rate also use the same currency and inflation convention.",
+    "challenge": [
+      "A classroom spreadsheet starts with the entire cost of a project but subtracts loan payments from later cash flows. Why is that inconsistent?",
+      "The opening row measures the whole project while later rows give only the cash left after financing. Rebuild one column from a single perspective and trace the borrowing and repayments to check that the discount rate refers to the same claim."
+    ]
   },
   "musk-dwarkesh-shared-components": {
     "heading": "A shared chip still has two jobs",
     "analysis": "A car and a robot may both need fast inference. That creates a reason to investigate a shared chip, while their packaging, power and heat constraints may differ substantially.",
     "action": "Test both environments",
     "example": "Write down each product’s limits next to the shared requirement. Test the proposed component under both workloads and count the engineering work left in each integration.",
-    "limit": "A common chip does not guarantee common packaging or cooling costs."
+    "limit": "A common chip does not guarantee common packaging or cooling costs.",
+    "challenge": [
+      "A controller handles both a camera and a robot on a bench. The camera tolerates dropped frames and the robot has a strict deadline. What is missing from the reuse case?",
+      "Measure the longest response under each workload, including bursts of input. Count any extra buffering or dedicated hardware needed to meet each deadline when comparing the shared design with separate ones."
+    ]
   },
   "musk-orbital-data-centers": {
     "heading": "What would the launch pad have to deliver?",
     "analysis": "In the scenario, moving one million tons a year at 200 tons per flight takes 5,000 launches. Spread evenly over a year, that is roughly 13.7 flights a day.",
     "action": "Halve the payload",
     "example": "Halving the payload doubles the requirement to 10,000 launches. An hourly cadence gives only 8,760 slots in a 365-day year. This is a capacity calculation under assumptions, not a flight schedule.",
-    "limit": "The arithmetic leaves out downtime, launch losses and the rest of the proposed infrastructure."
+    "limit": "The arithmetic leaves out downtime, launch losses and the rest of the proposed infrastructure.",
+    "challenge": [
+      "A hypothetical deployment needs 600 tonnes a month. Each flight carries 15 tonnes and two pads offer 18 flights each. Can the schedule work?",
+      "Forty flights are required and the two pads offer 36, leaving a 60-tonne gap even before delays. Check by multiplying the available slots by payload and comparing that with demand."
+    ]
   },
   "boris-team-worktrees": {
     "heading": "Two ways to give a session its own files",
     "analysis": "A Git worktree creates another working directory backed by the same repository. A separate clone also gives the session an independent local repository. Either setup can isolate uncommitted edits.",
     "action": "Check what remains shared",
     "example": "Try switching branches in one session while the other runs its tests. Then check shared caches, environment variables and local services. They can connect sessions that look isolated in the file browser.",
-    "limit": "Two worktrees share repository metadata such as branch references."
+    "limit": "Two worktrees share repository metadata such as branch references.",
+    "challenge": [
+      "A test in one worktree rewrites snapshots in another. What would you check before replacing worktrees with two clones?",
+      "Print the resolved output path in both runs. An absolute path in shared configuration can survive cloning too. Point each run to its own output folder and verify only its snapshots change."
+    ]
   },
   "musk-moonshots-chips": {
     "heading": "The date on the purchase order",
     "analysis": "A plan calls for thousands of chips in one quarter. A supplier quotes enough annual capacity. Both statements may be true while the first installation still misses its window.",
     "action": "Delay one shipment",
     "example": "Build a delivery calendar by week. Count chips available for installation after qualification and allocate them to specific sites. Move one shipment back a month to find which milestone slips first.",
-    "limit": "Contracted capacity can differ from qualified components on site."
+    "limit": "Contracted capacity can differ from qualified components on site.",
+    "challenge": [
+      "A site needs 90 chips on Friday. A hundred arrive on Wednesday but qualification clears only 30 per day starting Thursday. How many can the site install by Friday evening?",
+      "Only 60 chips can clear the two available days, leaving 30 pending. Mark the earliest release time for each batch and confirm the installers can actually use it before the deadline."
+    ]
   },
   "boris-setup": {
     "heading": "Give the fix a replay button",
     "analysis": "A bug report says the shopping cart forgets a discount. Without the order of actions, the agent can easily test a path that never failed.",
     "action": "Try the failing sequence again",
     "example": "Provide a disposable cart, the coupon, the navigation sequence and the expected total. Reproduce the wrong amount before editing and run the identical sequence afterward.",
-    "limit": "Random timing failures often need more than one replay."
+    "limit": "Random timing failures often need more than one replay.",
+    "challenge": [
+      "A bug report says the cart total doubles only after pressing Back. What should go into a replay that proves the fix?",
+      "Start with a single item of known price and capture the total before checkout, after Back and after refresh. Run the sequence against the old build first, then compare both the displayed amount and the stored quantity on the fixed build."
+    ]
   },
   "hotz-dependencies": {
     "heading": "What does a wrapper really do?",
     "analysis": "A request passes through several libraries. One renames a parameter. Another changes its units. Removing both may leave the code shorter and the model receiving a very different input.",
     "action": "Track a single value",
     "example": "Trace one known value at every boundary. Replace a wrapper only after a test demonstrates that the downstream value, type and meaning survive the change.",
-    "limit": "One matching input cannot establish equivalence for every supported data type."
+    "limit": "One matching input cannot establish equivalence for every supported data type.",
+    "challenge": [
+      "A wrapper returns a timestamp of 1500 and its replacement returns 1.5. Are the values equivalent?",
+      "The first could mean milliseconds and the second seconds. Send both down the actual consumer path with an event exactly 1.5 seconds after the epoch and compare the resulting instant."
+    ]
   },
   "zhao-self-test": {
     "heading": "The save button that lied",
     "analysis": "An optimistic interface can display a new name before the server stores it. A screenshot taken immediately after saving will look correct even when the request failed.",
     "action": "Reopen the saved record",
     "example": "Have the agent reopen the record in a fresh session and read it from storage. Compare the submitted value, server response and restored view to locate the first discrepancy.",
-    "limit": "A cached response may still conceal a failed write."
+    "limit": "A cached response may still conceal a failed write.",
+    "challenge": [
+      "The server returns the new title. A fresh browser shows the old title even though the database holds the new one. Which boundary deserves a closer look?",
+      "Inspect the read response in that fresh browser. An old response points toward the read path or a cache, while a correct response shifts attention to how the client restores and renders state."
+    ]
   },
   "karpathy-dwarkesh-reliability": {
     "heading": "The second hundred attempts",
     "analysis": "A polished demo shows a path where the system worked. Real usage reveals which errors recur when people change the wording, attach an unfamiliar file or interrupt the flow.",
     "action": "Hold back fresh cases",
     "example": "Group failures by the first incorrect step and retain representative examples. After a fix, replay those cases alongside a fresh sample to check whether the improvement generalizes.",
-    "limit": "A collection of reports cannot estimate an overall error rate without a usage denominator."
+    "limit": "A collection of reports cannot estimate an overall error rate without a usage denominator.",
+    "challenge": [
+      "Ten failed runs all finish with a blank report. Seven never loaded data and three lost it during export. How would you score a fix to the loader?",
+      "Track successful loads and complete reports separately. Replay the seven failures, keep the three export cases visible and run a fresh sample so a better loader cannot hide a downstream failure."
+    ]
   },
   "karpathy-nanochat": {
     "heading": "Time to reach a useful model",
     "analysis": "One training configuration processes more tokens per second but needs more tokens to reach the same evaluation score. Raw speed alone cannot tell you when the model is ready.",
     "action": "Define the finish line",
     "example": "Choose the target CORE score and evaluation schedule in advance. Record elapsed time to the first qualifying check. Mark runs that never reach it explicitly.",
-    "limit": "Sparse evaluation intervals limit how precisely the crossing time can be measured."
+    "limit": "Sparse evaluation intervals limit how precisely the crossing time can be measured.",
+    "challenge": [
+      "The target is 0.30. Run A first clears it at 40 minutes and B at 45, but A is evaluated every 10 minutes and B every 15. Which crossed first?",
+      "The logs establish which qualifying result was observed first. Both could have crossed between minutes 30 and 40. Compare saved checkpoints at matched intervals or rerun with a shared schedule."
+    ]
   },
   "tan-compiler": {
     "heading": "Compiler feedback before a rollout",
     "analysis": "A team considering React Compiler can learn a great deal by running its lint diagnostics on existing components. A flagged component gives the team a small, inspectable starting point.",
     "action": "Fix one diagnostic first",
     "example": "Enable the relevant checks in eslint-plugin-react-hooks. Investigate one diagnostic, fix the underlying assumption and compare behavior before increasing the rollout.",
-    "limit": "A clean lint report cannot establish a performance improvement."
+    "limit": "A clean lint report cannot establish a performance improvement.",
+    "challenge": [
+      "A component sorts an array received through props in place. A compiler diagnostic disappears after switching to a copied array. What else would you verify?",
+      "Mount a sibling that displays the original order and sort the first component repeatedly. Verify the sibling stays unchanged, then profile the interaction separately to see whether the change helped rendering time."
+    ],
+    "sections": [
+      [
+        "Why does Sort only work after touching a filter?",
+        "Start with a list that shows Pear before Apple. Press Sort. Nothing changes. Touch a filter and the names suddenly appear in alphabetical order. In this Experz example, the filter is a useful clue. A later render can see a change that the first update failed to display.\n\nInspect `setItems(items.sort())`. Calling `sort()` rearranges the existing array and returns that same array. React can skip an update when the state value has the same identity. Another interaction can then trigger a render that reads the mutated contents. The [immutability rule](https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability) includes this failure mode."
+      ],
+      [
+        "Use the compiler diagnostics on a single file",
+        "In the [React Compiler 1.0 announcement](@source), Lauren Tan and her coauthors describe compiler diagnostics available through the React hooks ESLint plugin. This gives a team considering adoption a small experiment it can run before changing the application build.\n\nCheck the installed plugin version and the effective ESLint configuration for this component. Run lint on the file with the mutation still present. If the warning is missing, check whether the file was ignored and whether the effective configuration includes the rule. The known bad version is your control."
+      ],
+      [
+        "Keep two observations after the fix",
+        "Change the update to `setItems([...items].sort())`. Sorting now mutates a new array. Test the first click before touching the filter. Check both that Apple appears first and that the original array still starts with Pear. The first observation tests the experience. The second catches accidental mutation even if another render hides the bug.\n\nCopying the array still shares the objects it contains. A change to an individual fruit’s name needs its own test. For a larger rollout, consider [how to stop new violations while handling an old backlog](#read/tan-aie-constraints)."
+      ]
+    ]
   },
   "hotz-scheduling": {
     "heading": "A balanced schedule that finishes late",
     "analysis": "Suppose tasks A and B can start together. C needs A and D needs B. Even if the work totals 20 ms across two devices, a 16 ms chain from A to C already rules out a 10 ms finish.",
     "action": "Draw the critical path",
     "example": "Draw the dependency arrows and mark each transfer between devices. Compare a 19 ms schedule with that 16 ms lower bound. Moving work can help only if it shortens the time until the final required result arrives.",
-    "limit": "The lower bound assumes the stated operations and dependencies stay fixed."
+    "limit": "The lower bound assumes the stated operations and dependencies stay fixed.",
+    "challenge": [
+      "Two independent jobs take 9 and 4 ms. A 3 ms merge waits for both. What does halving the shorter job save if they start together?",
+      "The merge still waits until 9 ms and finishes at 12 ms. Draw both completion times and compare them with the start of the merge to see which edge controls the result."
+    ]
   },
   "boris-mastering": {
     "heading": "A checkout the agent can inspect",
     "analysis": "A checkout form may fit a desktop screenshot and hide the payment button behind a mobile keyboard. Static inspection misses the state that matters most.",
     "action": "Verify the stored order",
     "example": "Set a narrow viewport, focus the last input and complete a sandbox purchase. Pair the screenshot with the stored order and confirm that a repeated click cannot create another one.",
-    "limit": "Use an isolated checkout environment to avoid real transactions."
+    "limit": "Use an isolated checkout environment to avoid real transactions.",
+    "challenge": [
+      "A checkout screenshot shows a visible Pay button, yet customers say they cannot reach it. How can an agent test the complaint?",
+      "Replay the flow on a narrow screen with the final field focused and a real or simulated keyboard open. Verify a tap reaches the intended button and that exactly one sandbox order is stored."
+    ]
   },
   "fu-deps": {
     "heading": "What a dependency name leaves out",
     "analysis": "A package update can change the production bundle, a build step or only a test utility. A reviewer needs to know which surface is exposed before choosing what to rerun.",
     "action": "Review the affected surface",
     "example": "Group pnpm catalogs by purpose. When a package moves from tooling to runtime, check the shipped output and document the reason for the change in scope.",
-    "limit": "A catalog name documents intended use. Inspect actual imports before trusting it."
+    "limit": "A catalog name documents intended use. Inspect actual imports before trusting it.",
+    "challenge": [
+      "A date library used only to build documentation now formats dates inside the app. What changed even if its version stayed the same?",
+      "Production code now relies on the library. Check the dependency declaration and the shipped output, then run the installed package in a clean consumer without the documentation toolchain."
+    ]
   },
   "karpathy-everyday": {
     "heading": "A confident answer with yesterday’s date",
     "analysis": "Ask a question whose answer changed recently. Save the model’s unaided response, then enable retrieval and ask the same question with an explicit date.",
     "action": "Check the dates on the evidence",
     "example": "Open the sources behind the second response. Check that each was available by the requested date and actually states the fact it is being used to support.",
-    "limit": "A newly published page can repeat an older claim."
+    "limit": "A newly published page can repeat an older claim.",
+    "challenge": [
+      "An answer about a 2022 release cites a live manual updated in 2025. How would you establish when a feature was available?",
+      "Find a dated release note or the manual for that exact release. Test a minimal example against the pinned version and qualify the answer if the relevant historical evidence is missing."
+    ]
   },
   "karpathy-pretraining-corpus": {
     "heading": "Read what survived the filter",
     "analysis": "An extraction pipeline can keep a page’s navigation menu while discarding the article. Aggregate byte counts can look healthy even if this happens repeatedly.",
     "action": "Inspect a raw page beside its output",
     "example": "Compare a small sample of raw pages with the final training text. Include short pages, mixed languages and code blocks. Keep representative mistakes as test cases for the next filter revision.",
-    "limit": "A small sample can reveal a failure mode without measuring its prevalence."
+    "limit": "A small sample can reveal a failure mode without measuring its prevalence.",
+    "challenge": [
+      "The cleaner retains every word of a table but places all prices after all product names. What would a word-count check miss?",
+      "The relationship between each item and its price has disappeared. Pick two rows with distinct prices and see whether a reader can recover each pairing from the cleaned text alone."
+    ]
   },
   "matt-points": {
     "heading": "The right total for the wrong reason",
     "analysis": "A model counts five cups. It may have counted one cup twice and missed another. A single number would hide both errors.",
     "action": "Overlay the predictions",
     "example": "Request a point for every cup and overlay the coordinates on the image. Inspect overlapping points and uncovered objects separately. Specify how to treat partially visible cups before scoring.",
-    "limit": "Point locations alone cannot settle ambiguous rules about what counts as an object."
+    "limit": "Point locations alone cannot settle ambiguous rules about what counts as an object.",
+    "challenge": [
+      "A photo contains four mugs, one reflected in a mirror. The task asks for physical mugs. How would you grade four marks including the reflection?",
+      "Define the reflection as out of scope and match each mark to a distinct physical mug. Four marks can still leave one mug uncovered. Inspect both the unmatched mark and the missed object."
+    ]
   },
   "musk-lex-conflicting-goals": {
     "heading": "When both requirements pass",
     "analysis": "A support system is rewarded for fast closure and low escalation. Closing unresolved cases immediately could improve both numbers while leaving customers worse off.",
     "action": "Construct a bad success",
     "example": "Construct an example that scores well under every existing rule but violates the user’s goal. Add a check for resolution, such as a confirmed outcome or the rate of reopened cases.",
-    "limit": "A new metric can create incentives of its own. Recheck what behavior it rewards."
+    "limit": "A new metric can create incentives of its own. Recheck what behavior it rewards.",
+    "challenge": [
+      "A support team wins on response time and closure rate by sending an instant form reply and closing every case. What would expose the failure?",
+      "Follow a cohort of closed cases and count users who return about the same unresolved issue. Inspect a sample of conversations to check whether the user actually achieved the requested outcome."
+    ]
   },
   "tan-forget-memo": {
     "heading": "Why changing the theme filters the list again",
     "analysis": "A component recalculates a filtered list during rendering. Changing a color triggers another render even though the search string and the list stayed the same.",
     "action": "Trace the dependencies",
     "example": "Trace which values the calculation reads. Profile the same theme toggle with compiler optimization enabled. If one dependency is recreated every time, investigate why before adding more caching.",
-    "limit": "Development instrumentation can distort timings. Compare equivalent builds."
+    "limit": "Development instrumentation can distort timings. Compare equivalent builds.",
+    "challenge": [
+      "A table recalculates on every keystroke in a separate notes box. Its only inputs are rows and an options object. What would you inspect?",
+      "Compare the identity of both inputs across keystrokes. If the options object is rebuilt with identical fields, try deriving it from stable inputs and profile the same typing sequence again."
+    ]
   },
   "zuck-portability": {
     "heading": "The cost of changing providers",
     "analysis": "Two models may answer the same prompt well while requiring different tool definitions, output parsers and recovery logic. The migration cost appears in those seams.",
     "action": "Replay the integration",
     "example": "Run one representative workflow on both systems with identical acceptance checks. Record integration time, retries, latency and errors separately from output quality.",
-    "limit": "One workflow can expose migration costs without predicting every workload."
+    "limit": "One workflow can expose migration costs without predicting every workload.",
+    "challenge": [
+      "Provider B costs half as much per request but averages three attempts per accepted answer. Provider A succeeds on the first attempt. Which has the lower request bill?",
+      "If A costs one unit, B costs 1.5 units per accepted answer. Replay the same cases with the same acceptance criteria and include failed attempts when checking the invoice."
+    ],
+    "sections": [
+      [
+        "How many orders will need a human on Monday?",
+        "A model provider announces a retirement date. The engineering team tries a replacement and reports nearly identical accuracy at reading order numbers. Operations asks how many orders the new system can actually import without manual repair.\n\nIn [his argument for open models](@source), Mark Zuckerberg highlights developers’ interest in controlling their deployments. Meta also has a stake in adoption of its ecosystem. Put the portability claim to a test on a single workflow before making a broader commitment. The following figures are an Experz illustration."
+      ],
+      [
+        "Run the identical 50 messages through both systems",
+        "Use emails with known answers. The consuming program expects a string under the key `order_id`. Score the extracted value and the output format separately, keeping both results on each row."
+      ],
+      [
+        "Two scores for the same input",
+        "Check / Existing system / Replacement\nCorrect ID / 49 of 50 / 48 of 50\nAccepted structure / 50 of 50 / 40 of 50\nMigration effort / Baseline / Two days so far"
+      ],
+      [
+        "How much overlap is hidden by the totals?",
+        "The existing system produces 49 usable results. On the replacement, ten records have invalid structure and two have the wrong ID. If both wrong IDs fall inside the ten malformed records, 40 orders remain usable. If neither does, only 38 remain. Operations should plan for 10 to 12 manual repairs until the team joins the two checks by message ID.\n\nFix the adapter, include that work in the migration estimate and run the same messages again. [Reopen the imported orders](#read/zhao-self-test) to confirm that the saved IDs match the answer key. Repeat on unseen examples to catch a converter tuned to the first 50 messages. Review the terms of the exact model version separately before deciding to move."
+      ]
+    ]
   },
   "musk-starfactory-tour": {
     "heading": "Follow the part instead of the floor plan",
     "analysis": "A factory tour can make a line look efficient because every station is busy. A single part may spend most of its day waiting for the next operation.",
     "action": "Find the longest wait",
     "example": "Track its arrival, work time and departure at each station. Look for the handoff where waiting dominates. A faster machine upstream can make that queue longer.",
-    "limit": "One part’s route may miss a bottleneck affecting another product."
+    "limit": "One part’s route may miss a bottleneck affecting another product.",
+    "challenge": [
+      "A part waits 45 minutes for inspection after 5 minutes of machining. What is the largest direct saving from doubling machining speed if the wait stays fixed?",
+      "Machining falls to 2.5 minutes and total time falls from 50 to 47.5 minutes. Timestamp the handoff over several shifts to see whether faster arrivals make the inspection queue longer."
+    ]
   },
   "karpathy-reproduce": {
     "heading": "A reference run before the first update",
     "analysis": "A reproduction can train for hours with the wrong tensor layout. If published weights are available, a short forward pass can expose the mismatch much sooner.",
     "action": "Compare a single prefix",
     "example": "Load the reference weights and use identical token IDs in both implementations. Compare logits at the same positions, then move backward through the layers to find where the outputs first diverge.",
-    "limit": "Small numerical differences can result from precision or hardware choices."
+    "limit": "Small numerical differences can result from precision or hardware choices.",
+    "challenge": [
+      "Two models agree on the next word but assign different probabilities. Have you reproduced the reference forward pass?",
+      "Different scores can share the same winning word. Compare the full logits on identical token IDs with randomness disabled and locate the first layer that exceeds the agreed numerical tolerance."
+    ]
   },
   "fu-shiki": {
     "heading": "What should move when code changes?",
     "analysis": "When a new line is inserted, every token below it changes position. A naive animation can make unchanged code look as though it vanished and was rewritten.",
     "action": "Follow the shared spans",
     "example": "Find text spans shared by the two frames. Animate matched tokens between positions and fade only genuine additions and deletions. Inspect repeated identifiers because several plausible matches may exist.",
-    "limit": "Repeated tokens can make several animations equally plausible."
+    "limit": "Repeated tokens can make several animations equally plausible.",
+    "challenge": [
+      "A line contains two calls to log. A new call appears before both. How can an animation avoid making the old calls jump to the wrong places?",
+      "Use the arguments and nearby unchanged tokens to identify each old call. Step through the transition slowly and verify the two original argument lists travel with their own calls."
+    ]
   },
   "karpathy-tokenizer-view": {
     "heading": "The space that changed the bill",
     "analysis": "A word at the beginning of a sentence and the same word after a space can have different token representations. A count of visible words misses the difference.",
     "action": "Decode what changed",
     "example": "Compare token IDs for the word alone, with a leading space and next to punctuation. Decode the full sequence after each edit and record which tokenizer produced the result.",
-    "limit": "Token IDs are specific to the vocabulary that produced them."
+    "limit": "Token IDs are specific to the vocabulary that produced them.",
+    "challenge": [
+      "A document is split into 20 fragments and billed as one joined prompt. Is summing the token counts of the fragments exact?",
+      "Joining can change token boundaries and introduce separators. Encode the exact assembled prompt with the intended tokenizer and compare its token count and decoded text with the fragment estimate."
+    ]
   },
   "karpathy-intro": {
     "heading": "Who is supposed to speak next?",
     "analysis": "A plain document and a chat transcript may contain exactly the same words. Role markers tell the model which passages belong to the user and where the assistant’s response begins.",
     "action": "Mark the generation boundary",
     "example": "Render one exchange using the model’s chat template. Compare it with the flattened text and identify the boundary where generation should start.",
-    "limit": "The required template depends on how the model was trained."
+    "limit": "The required template depends on how the model was trained.",
+    "challenge": [
+      "A chat app keeps generating another user question after its answer. Where would you inspect the prompt and output?",
+      "Render the actual role delimiters and locate the start of the assistant turn. Check the expected end-of-turn token against the stopping configuration, then replay one exchange and inspect the raw output."
+    ]
   },
   "tibo-a3306c2d4be7": {
     "heading": "A product conversation grounded in use",
     "analysis": "Tibo had already tried Typeframes before contacting its creator. Using a product gives a prospective collaborator something specific to discuss, including the point where a workflow begins to feel awkward.",
     "action": "Bring a concrete example",
     "example": "Make a small deliverable with the tool. Bring the saved result, the slowest step and one question about the intended user to the conversation. One person’s experience still needs wider validation.",
-    "limit": "Using a product does not establish how large its market is."
+    "limit": "Using a product does not establish how large its market is.",
+    "challenge": [
+      "You have ten minutes with the founder of a scheduling tool. What can you bring that makes a question about onboarding concrete?",
+      "Schedule a real meeting with a consenting colleague and note the first place either person needs help. Show the invite and ask how a first-time guest is meant to handle that step. Try the proposed path with another guest."
+    ]
   },
   "evans-git-objects": {
     "heading": "Two filenames, one object",
     "analysis": "Save identical bytes as two files under different names in a Git repository. The object IDs for their contents match because the filename is recorded separately in the tree.",
     "action": "Change just one byte",
     "example": "Inspect the tree entries and compare their names and object IDs. Change a single byte in one file and repeat. The two experiments isolate the contribution of content and path.",
-    "limit": "Line-ending conversion can change the bytes Git stores."
+    "limit": "Line-ending conversion can change the bytes Git stores.",
+    "challenge": [
+      "A commit renames notes.txt to draft.txt without changing its bytes. Which Git object can stay identical and which must change?",
+      "The blob can be reused because the bytes are identical. The containing tree records the new name. Inspect the two tree listings and compare the blob IDs beside the old and new names."
+    ]
   },
   "karpathy-state-gpt": {
     "heading": "A support answer is more than a continuation",
     "analysis": "A model can complete a sentence about a refund deadline in convincing prose. A support agent needs the deadline for a particular order under the policy that applied when it was placed.",
     "action": "Remove the supporting document",
     "example": "Run the question with the relevant policy and then remove the policy. Check whether the system recognizes when it lacks the evidence to answer.",
-    "limit": "A fluent answer may still apply the wrong policy version."
+    "limit": "A fluent answer may still apply the wrong policy version.",
+    "challenge": [
+      "A support bot sees a policy covering domestic returns. A shopper asks about an overseas order. What should a grounded response do?",
+      "Explain that the supplied policy covers domestic orders and identify the missing international terms. Add a dated overseas policy in a second run and check whether the answer now cites the applicable rule."
+    ]
   },
   "karpathy-gpt-bigram": {
     "heading": "A baseline that remembers one token",
     "analysis": "A bigram model uses the immediately preceding token to predict the next one. It offers a small enough baseline that you can inspect specific transitions and see what information the model lacks.",
     "action": "Introduce a longer dependency",
     "example": "Save validation loss and samples before increasing the context. Keep the tokenizer and split fixed. Look for a dependency the larger model can capture that the baseline cannot see.",
-    "limit": "Validation loss and sample quality answer different questions."
+    "limit": "Validation loss and sample quality answer different questions.",
+    "challenge": [
+      "Your training set alternates “red light stops” with “green light goes”. Can a word-level bigram reliably choose the verb after light?",
+      "Both contexts end in the same word, so the model uses the same next-word distribution for them. Compare the probabilities under each prefix, then repeat with a model that can see both words."
+    ]
   },
   "karpathy-wavenet": {
     "heading": "How far can one output see?",
     "analysis": "Combine adjacent pairs of characters into features. A second layer can combine neighboring pairs of features, so each result now depends on four original characters.",
     "action": "Trace eight positions",
     "example": "Label eight positions on paper and trace a single output back through three pairwise merges. Check tensor reshapes against that sketch to catch accidental mixing across training examples.",
-    "limit": "A larger theoretical receptive field does not guarantee useful learning at every position."
+    "limit": "A larger theoretical receptive field does not guarantee useful learning at every position.",
+    "challenge": [
+      "Three layers each merge adjacent nonoverlapping pairs of positions. How many layers would a single output need to cover 16 inputs?",
+      "Each merge doubles the span, giving 2, 4, 8 and finally 16 positions after four layers. Label the inputs from 1 through 16 and verify the two inputs to the final merge cover disjoint halves."
+    ]
   },
   "karpathy-lex-data": {
     "heading": "Turn one failure into a data question",
     "analysis": "A missed object at dusk may point to a gap in the training set. Labeling random daytime frames will add volume without necessarily addressing that gap.",
     "action": "Keep an unseen evaluation set",
     "example": "Find similar scenes, inspect a sample and define a consistent labeling rule. Reserve separate examples for evaluation so the next improvement is measured on unseen cases.",
-    "limit": "Near-duplicate frames can inflate the apparent gain."
+    "limit": "Near-duplicate frames can inflate the apparent gain.",
+    "challenge": [
+      "A model misses green backpacks in dim rooms. How could you separate a lighting issue from a color issue?",
+      "Collect green and other backpacks in both dim and bright rooms under comparable framing. Inspect labels in each group and compare errors on held-out scenes to see which condition follows the misses."
+    ]
   },
   "karpathy-gradcheck": {
     "heading": "Where the derivative went missing",
     "analysis": "The final gradient is wrong, but the forward values match. Comparing the two final answers again gives little information about which derivative was lost.",
     "action": "Compare intermediate gradients",
     "example": "Break a composite operation into named intermediate values. Compare each manual derivative with autograd, starting at the loss. The first disagreement narrows the search to a single local operation.",
-    "limit": "Finite precision can create small differences even when both derivatives are correct."
+    "limit": "Finite precision can create small differences even when both derivatives are correct.",
+    "challenge": [
+      "A manual backward pass agrees with autograd at a mean but each input gradient is four times too large for a batch of four. What local rule might be missing?",
+      "A mean divides the incoming gradient equally across the four inputs. Repeat with a batch of two and check whether the discrepancy also halves before fixing the reduction."
+    ]
   },
   "karpathy-batchnorm": {
     "heading": "What the ends of the histogram tell you",
     "analysis": "A tanh output close to either extreme changes very little as its input moves. If a layer starts with many activations there, gradients through those units can be tiny.",
     "action": "Change one scale at a time",
     "example": "Plot the distribution before and after adjusting the scale of the initial weights. Keep the batch fixed and inspect gradient magnitudes too. A prettier histogram alone does not demonstrate better learning.",
-    "limit": "A single batch may give a misleading picture of later training."
+    "limit": "A single batch may give a misleading picture of later training.",
+    "challenge": [
+      "Most tanh outputs are near 0.99. How much of an incoming gradient passes through one such activation?",
+      "The local multiplier is 1 − 0.99², about 0.0199. Inspect gradients on both sides of that activation and compare with a unit whose output is close to zero."
+    ]
   },
   "karpathy-mlp": {
     "heading": "Find the usable range first",
     "analysis": "A tiny learning rate makes a sound model look stuck. A very large rate can erase progress after a few steps. Testing nearby values by hand may miss the useful range entirely.",
     "action": "Restart at the chosen rate",
     "example": "Sweep across orders of magnitude on a controlled batch. Pick a region where loss falls consistently and restart from the same initial state to verify the choice.",
-    "limit": "A rate suitable for a small batch may destabilize a longer run."
+    "limit": "A rate suitable for a small batch may destabilize a longer run.",
+    "challenge": [
+      "A learning-rate sweep improves until it explodes at 0.1. Can you keep the final weights and train at 0.01?",
+      "The unstable steps may already have damaged those weights. Restore the starting checkpoint and compare several rates around 0.01 over the same batches, checking that the loss keeps falling."
+    ]
   },
   "karpathy-makemore": {
     "heading": "What to do with a pair you never saw",
     "analysis": "A row of transition counts assigns zero probability to every absent successor. A single such transition in held-out text can make the negative log likelihood infinite.",
     "action": "Give an unseen pair a chance",
     "example": "Add a small count to every cell and normalize the row again. Compare validation loss across several smoothing strengths. Too much smoothing washes out useful differences between frequent and rare transitions.",
-    "limit": "The best smoothing strength depends on the held-out distribution."
+    "limit": "The best smoothing strength depends on the held-out distribution.",
+    "challenge": [
+      "One row of a character model has counts 8, 2 and 0. After adding one to every count, what chance does the unseen transition receive?",
+      "The new counts are 9, 3 and 1, so the unseen transition receives 1/13. Check that all three probabilities add to one and compare held-out loss with a smaller added count."
+    ]
   },
   "evans-debug": {
     "heading": "Follow one name through the stack",
     "analysis": "The interface says a profile name was saved. After reload, the old name returns. Either the write failed, the read was stale or the UI displayed the wrong field.",
     "action": "Identify the first changed value",
     "example": "Use a distinctive test value. Compare the request, stored record, next response and rendered text in order. Stop at the first boundary where the value changes unexpectedly.",
-    "limit": "Asynchronous writes can make a correct value look stale for a short interval."
+    "limit": "Asynchronous writes can make a correct value look stale for a short interval.",
+    "challenge": [
+      "The request and database both say “Lake 27”, but a reload returns “Lake” in the JSON. Where would you look before touching the view?",
+      "The first observed discrepancy is between storage and the read response. Inspect the read query, any cached record and the serializer using that exact ID, then check the response again."
+    ]
   },
   "karpathy-micrograd": {
     "heading": "A value used twice gets two votes",
     "analysis": "For y = x × x, the same input occupies both slots of a multiplication. At x = 3, each slot contributes 3 to the derivative. Replacing the first contribution with the second leaves half the correct gradient.",
     "action": "Check the answer by perturbation",
     "example": "Accumulate both contributions. Compare the result of 6 with a small finite difference and repeat with an expression that reuses the same intermediate on two different branches.",
-    "limit": "A graph reused across iterations needs a deliberate policy for clearing accumulated gradients."
+    "limit": "A graph reused across iterations needs a deliberate policy for clearing accumulated gradients.",
+    "sections": [
+      [
+        "How can a network get the answer right and learn from the wrong number?",
+        "Give a tiny program the number 3 and ask it to add that number to itself. It returns 6. Now ask how much the answer changes for every small increase in the input. In [Andrej Karpathy’s debugging demonstration at 1:22:28](https://www.youtube.com/watch?v=VMj-3S1tku0&t=4948s), the first version of his program reports a slope of 1. Raise the input to 3.01 and the output becomes 6.02. The slope should be 2.\n\nThat second number matters because training uses slopes to decide how to change a model’s weights. One weight can contribute to many predictions. If a training loop loses some of those contributions, every prediction you inspect before the update can look fine while the update itself goes wrong."
+      ],
+      [
+        "One value, two places to use it",
+        "Karpathy wraps each number in a `Value` object. Its `data` field holds the forward result. Its `grad` field collects how sensitive the final output is to a change in this number. Calling `backward()` starts at the output with a sensitivity of 1 because moving the output by one unit moves it by exactly one unit.\n\nFor `b = a + a`, either input to the addition would pass its entire change through to `b`. Both input slots refer to the same object. If the addition writes `a.grad = 1` for the left slot and then `a.grad = 1` for the right slot, the second write erases the first contribution. Start at zero and add each one with `+=` to get 2.\n\nLook at the [two addition updates in micrograd](https://github.com/karpathy/micrograd/blob/master/micrograd/engine.py). The engine can remember each distinct predecessor once for traversal while still accounting for both input slots when it computes a gradient. That distinction explains why removing duplicates from a list of nodes can be safe and removing duplicate contributions can break training."
+      ],
+      [
+        "Make the bug visible with three paths",
+        "Try this Experz exercise with a fresh `x = Value(3.0)`. Compute `u = x * x`, then `y = u + x`. Check `y.data` first. It should be 12. Call `y.backward()` once and inspect `u.grad` and `x.grad`.\n\nThe addition sends 1 directly to `x` and 1 to `u`. In the product, hold the right input at 3 and increase the left one slightly. The product changes three times as much. The same reasoning gives 3 for the right slot. All three paths lead to the same input, so `u.grad` should be 1 and `x.grad` should be 1 + 3 + 3 = 7.\n\nWith plain assignment in both backward rules, the addition writes 1 first. Multiplication writes 3 twice, leaving 3. This particular wrong answer tells you where to look. If the forward result is 12 and `u.grad` is already 1, inspect the writes to `x.grad` before changing the model or its learning rate."
+      ],
+      [
+        "Check the slope without trusting the backward code",
+        "Evaluate the ordinary expression `x * x + x` at 3.001 and 2.999. The answers are 12.007001 and 11.993001. Divide their difference by the input gap of 0.002. You get 7 using only forward evaluations. This two-sided check is a variation on [Karpathy’s small input change at 8:08](#read/karpathy-micrograd/488).\n\nRepeat at several inputs. At −1 the buggy version happens to return −1, exactly the correct slope of this expression there. A test at that point alone would pass. For a larger network, keep the inputs and any random choices fixed across evaluations, then [compare intermediate gradients](#read/karpathy-gradcheck) to narrow down the first disagreement."
+      ],
+      [
+        "When should the total go back to zero?",
+        "Keep all contributions from one calculation until every branch has reported. In [the graph traversal at 1:17:32](#read/karpathy-micrograd/4652), Karpathy arranges the operations so that a shared intermediate value receives its full gradient before passing it on.\n\nA different problem arises [during training at 2:11:02](#read/karpathy-micrograd/7862). Try building a fresh `x * x + x` expression twice with the same `x` at 3 and no weight update. Call `backward()` on each new result. If you leave the first total in `x.grad`, the second calculation brings it to 14. Set `x.grad` to zero before the second backward pass and it returns to 7. In a training loop, clear every parameter’s gradient before an independent update. Keep gradients across batches only when you intend those batches to contribute to the same update."
+      ]
+    ],
+    "challenge": [
+      "At x = 2, let u = x² and y = u + 3u. What derivative would reveal that both paths contribute?",
+      "The two paths sum to a derivative of 4 with respect to u. Multiplying by 2x gives 16 at x = 2. Compare with the slope between x = 1.999 and 2.001."
+    ]
   },
   "matt-procthor": {
     "heading": "Has the agent already seen this house?",
     "analysis": "A navigation model may appear to generalize when evaluation starts in a new room. If training included another room in the same house, familiar geometry can still guide the route.",
     "action": "Split before sampling",
     "example": "Split by house before sampling episodes. Compare performance in familiar and unseen layouts under the same task definition and check which floor plans leak across the split.",
-    "limit": "Success in unseen simulated houses still leaves the real-world transfer question open."
+    "limit": "Success in unseen simulated houses still leaves the real-world transfer question open.",
+    "challenge": [
+      "Training uses daytime scenes and evaluation uses nighttime scenes from the same houses. What can the score tell you about new floor plans?",
+      "The split tests a lighting change inside familiar layouts. Reserve entire houses for evaluation and compare daytime and nighttime scores there to separate lighting effects from layout familiarity."
+    ]
   },
   "godin-viable-audience": {
     "heading": "Fourteen seats and a smaller audience",
     "analysis": "A restaurant with fourteen seats needs enough people who want to come back on quiet evenings. A large launch crowd says little about whether the next Tuesday service will fill.",
     "action": "Work back from a quiet evening",
     "example": "Choose one group with a reason to return. Estimate visits per month against available seats and operating costs. Check the estimate with repeat bookings rather than expressions of interest.",
-    "limit": "Seat counts alone ignore cancellations, shifts and the cost of serving each additional guest."
+    "limit": "Seat counts alone ignore cancellations, shifts and the cost of serving each additional guest.",
+    "challenge": [
+      "A studio offers 12 seats on each of eight evenings. Its target group has 25 members who each expect to attend three times a month. Is there enough room?",
+      "That makes 75 expected visits across 96 seats, leaving 21 seats in aggregate. Check bookings by evening because a shared preference for Fridays could still turn people away."
+    ]
   },
   "zuck-letter": {
     "heading": "How would you notice a sense of presence?",
     "analysis": "A virtual room can display everyone’s avatar and still make turn-taking difficult. A useful test gives two people a task that depends on noticing one another’s actions.",
     "action": "Count moments of confusion",
     "example": "Ask a pair to arrange objects on a shared surface. Record how often they point at different objects or need verbal clarification. Compare the same task over an ordinary video call.",
-    "limit": "Task completion time captures only one aspect of how present participants feel."
+    "limit": "Task completion time captures only one aspect of how present participants feel.",
+    "challenge": [
+      "Two teammates finish a shared puzzle faster in VR after already solving it on a call. What could explain the gain besides presence?",
+      "The first attempt taught them the solution. Alternate the order across pairs, use puzzles of comparable difficulty and track how often teammates misunderstand which piece the other means."
+    ]
   },
   "musk-starbase-process": {
     "heading": "The fastest approval is sometimes unnecessary",
     "analysis": "A release waits three days for a second signature. The second reviewer only confirms receipt of the email. Automating the reminder would preserve a delay whose purpose nobody has checked.",
     "action": "Check the original purpose",
     "example": "Find the owner of the rule and the last defect it prevented. Confirm any audit obligations before changing it. Only then measure how much of the remaining process is worth automating.",
-    "limit": "Safety and compliance obligations need independent verification before anyone removes a step."
+    "limit": "Safety and compliance obligations need independent verification before anyone removes a step.",
+    "challenge": [
+      "Two approvals always occur together. One checks spend and the other records a required audit trail. Could a single action handle both?",
+      "Map the decisions, required roles and evidence first. If separation of duties applies, keep independent approval and test whether shared data entry can remove duplicate work while preserving the audit record."
+    ]
   },
   "evans-misadventures": {
     "heading": "A delay with a suspiciously regular rhythm",
     "analysis": "An extra 40 ms on nearly every message points toward a timer or a waiting condition. A job that never runs again raises a related question about which event should put it back on the queue.",
     "action": "Reconstruct the missing wake-up",
     "example": "Draw the expected wake-up path. Capture timestamps on each side of the wait and vary one setting at a time. A consistent interval is a clue, not a diagnosis.",
-    "limit": "The same delay can arise from different mechanisms in different systems."
+    "limit": "The same delay can arise from different mechanisms in different systems.",
+    "challenge": [
+      "A dashboard updates in bursts every 500 ms. How would you test whether the display timer is responsible?",
+      "Timestamp data arrival and the next paint separately. Change only the refresh interval. If arrivals stay smooth and the visible delay tracks the interval, the display timer accounts for the pattern."
+    ]
   },
   "dunford-alternatives": {
     "heading": "The competitor hiding in a spreadsheet",
     "analysis": "The buyer likes the demo and still renews nothing. They may be comparing your subscription with a spreadsheet and a weekly meeting, even if every slide in your deck compares you with other vendors.",
     "action": "Ask about tomorrow morning",
     "example": "Ask what they would do tomorrow if the product disappeared. Compare your strongest capability with that actual alternative and test whether the improvement justifies the disruption of switching.",
-    "limit": "What a buyer says they would do may differ from what they did in the previous purchase cycle."
+    "limit": "What a buyer says they would do may differ from what they did in the previous purchase cycle.",
+    "challenge": [
+      "Customers compare your reporting app with a weekly email written by an assistant. What should your demo measure?",
+      "Recreate one actual report from the same inputs and include editing, approval and distribution time. Ask the recipient to check for missing context before comparing the effort with the weekly email."
+    ]
   },
   "wang-snow": {
     "heading": "Good averages in bad weather",
     "analysis": "A dataset dominated by clear conditions can hide a sudden drop in performance in snow. The aggregate may even improve while the rare condition gets worse.",
     "action": "Break down the rare condition",
     "example": "Report the sample count, error rate and representative mistakes for each condition. Keep the split definition stable between releases so a change in weather mix cannot masquerade as model progress.",
-    "limit": "A very small subgroup deserves wider uncertainty around its score."
+    "limit": "A very small subgroup deserves wider uncertainty around its score.",
+    "challenge": [
+      "A model makes 9 errors in 900 clear scenes and 10 in 100 snowy scenes. Why can a 1.9% headline error rate mislead?",
+      "The two rates are 1% and 10%, and the clear scenes dominate the average. Reweight both releases to the same weather mix and inspect the snowy examples separately before judging progress."
+    ]
   },
   "tan-narrowing": {
     "heading": "An absent value can mean two different things",
     "analysis": "A missing optional image may call for a placeholder. A missing identifier before a write may make the operation invalid. The same nullable type can represent either situation.",
     "action": "Test both missing-value paths",
     "example": "Use a guard when both branches have meaningful behavior. Use a checked assertion when continuing would violate an invariant. Test the missing-value path explicitly.",
-    "limit": "A type assertion that is erased at runtime cannot validate external input."
+    "limit": "A type assertion that is erased at runtime cannot validate external input.",
+    "sections": [
+      [
+        "The two empty cells in a user record",
+        "A profile importer receives one row with a missing portrait and another with a missing account ID. Both fields arrive as an unknown value. A missing portrait is a normal state that the interface can display. A missing ID makes a database update ambiguous. Handling both with the same fallback would turn a harmless presentation choice into a data integrity problem.\n\n[Lauren Tan’s article on narrowing](@source) distinguishes ways of moving from a broad type to one the program can use. Walk through this Experz example by asking what the caller should be allowed to do after each check."
+      ],
+      [
+        "Let the caller branch when both paths make sense",
+        "For the portrait, first inspect whether the value is a string and whether it contains anything after trimming. In the successful branch, pass the cleaned string to the next stage. In the other branch, render initials. Run it on an absent field, a blank string and a normal value. All three rows should remain visible.\n\nA predicate such as `isNonBlankString(value)` makes a promise to TypeScript. A predicate that checks only whether the value is truthy also accepts an object. The compiler can trust your declared predicate while the next call to `trim()` crashes. Put an object in the test set."
+      ],
+      [
+        "Stop before a write or return a new value",
+        "Now consider the ID. If the rest of this function can only operate on a valid identifier, an assertion function can throw on the invalid path. A successful return lets the following code use the narrowed type. By contrast, writing `value as string` emits no runtime check. Put a spy on the write function and verify that it received zero calls for an invalid ID.\n\nIf the API sends padded identifiers and the contract says padding has no meaning, return the normalized identifier from a parser. Checking that `value.trim()` has length does not change the string held by the caller. For an input of two spaces followed by A7, assert that the database receives exactly A7. If whitespace is significant, reject the padded input instead."
+      ],
+      [
+        "Move the decision to the import boundary",
+        "Collect row numbers for rejected records and decide whether the import is atomic. A file with two valid rows and one missing ID should leave either two writes or none according to that decision. Test the count and the exact IDs. This distinguishes a function that caught an error from a system that handled it safely.\n\nA valid-looking ID can still identify the wrong account. Confirm ownership before updating it. [Try the tracking-number exercise](#read/tan-code-memory) to see the same problem when a field becomes mandatory only after a change of state."
+      ]
+    ],
+    "challenge": [
+      "A shopping cart accepts a discount of zero and uses null when no discount was entered. Why does a truthiness check break the distinction?",
+      "Both zero and null take the false branch. Check explicitly for null and test an absent entry, a valid zero and a positive amount, including how each appears on the receipt."
+    ]
   },
   "wang-a7ce0d36f537": {
     "heading": "What does a correct label need to preserve?",
     "analysis": "A bounding box can tell a detector roughly where an object sits. A task that depends on its boundary may need a mask, and a depth-sensitive task may need another representation entirely.",
     "action": "Draw both annotations",
     "example": "Draw two candidate annotations on an ambiguous scene. Ask whether the downstream system could make the required decision from each one before paying to label the full collection.",
-    "limit": "A more detailed annotation may add cost without changing the decision."
+    "limit": "A more detailed annotation may add cost without changing the decision.",
+    "challenge": [
+      "A sorting robot must find an exposed handle. Two annotators supply a box around the whole bag and a point on the visible handle. How would you compare their usefulness?",
+      "Include bags with similar outlines and handles in different positions. Check whether a controller using each annotation can select an exposed grip, and define a separate outcome for fully hidden handles."
+    ]
   },
   "tan-interviews": {
     "heading": "A design interview with one missing constraint",
     "analysis": "A candidate proposes a cache before learning whether stale results are acceptable. A single constraint about freshness could change the entire design.",
     "action": "Change one constraint",
     "example": "Restate the goal, ask for an example of an unacceptable result and compare two designs under that constraint. Explain what new evidence would make you choose the other one.",
-    "limit": "The answer depends on assumptions the interviewer and candidate have actually agreed on."
+    "limit": "The answer depends on assumptions the interviewer and candidate have actually agreed on.",
+    "challenge": [
+      "An interviewer asks you to design a shared document editor. What single question would change your synchronization design?",
+      "Ask whether people must edit for hours while offline and keep both writers’ changes on reconnect. Walk through two people editing the same paragraph and compare a server-only design with one that records and reconciles local edits."
+    ]
   },
   "tan-lead": {
     "heading": "Can a trial really end?",
     "analysis": "A temporary move into leadership may quietly become permanent if nobody owns the transition back. The practical cost depends on what happens to the person’s earlier responsibilities.",
     "action": "Name the return path",
     "example": "Agree on the work, the review date and a route back before the trial begins. Record who covers the previous role and which outcomes both sides will assess.",
-    "limit": "Organizational changes can make an informal promise of reversibility difficult to honor."
+    "limit": "Organizational changes can make an informal promise of reversibility difficult to honor.",
+    "challenge": [
+      "An engineer agrees to lead for six weeks but remains the only owner of a release pipeline. What could make the trial misleading?",
+      "Routine release work could consume the time intended for coaching and planning. Assign a backup before the trial and review actual time spent on both roles alongside team outcomes at week six."
+    ]
   },
   "preskill-depth": {
     "heading": "A machine needs time to finish the circuit",
     "analysis": "Two devices can advertise the same number of qubits while a particular circuit requires very different sequences of operations on each. Routing and the available connections matter to the comparison.",
     "action": "Compare the mapped circuits",
     "example": "Choose one workload and a criterion for a usable output. Record the compiled depth, number of repetitions and observed quality together. A result for that circuit cannot rank the machines for every task.",
-    "limit": "The comparison is specific to the chosen circuit and quality threshold."
+    "limit": "The comparison is specific to the chosen circuit and quality threshold.",
+    "challenge": [
+      "One processor finishes a batch twice as fast but yields usable results in only one quarter of runs. The other succeeds every time. Which delivers more usable results per hour?",
+      "With equal batch sizes and no other overhead, the faster processor produces twice as many batches but only half as many usable results. Repeat the same compiled workload and record accepted outputs per elapsed hour."
+    ]
   },
   "topol-detection": {
     "heading": "Which endpoint actually changed?",
     "analysis": "In the four-month randomized comparison, newly diagnosed atrial fibrillation occurred in 3.9% and 0.9% of participants in the two groups. The gap is three percentage points, or about 30 additional diagnoses per 1,000 participants.",
     "action": "Separate the two comparisons",
     "example": "Keep the separate one-year observational analysis on its own line. More diagnoses alone cannot establish whether an intervention prevented strokes. That question needs its own outcome data and comparison.",
-    "limit": "The randomized and observational results answer different questions and have different sources of uncertainty."
+    "limit": "The randomized and observational results answer different questions and have different sources of uncertainty.",
+    "challenge": [
+      "A trial reports 30 detected cases versus 15 in equally sized groups and gives no counts for later complications. Which result can a headline defend?",
+      "The trial detected twice as many cases in the first group over the reported window. Any claim about fewer complications needs a separate comparison of those outcomes over a stated follow-up period."
+    ]
   },
   "tan-communication": {
     "heading": "A review comment someone can act on",
     "analysis": "“This is careless” leaves the author guessing. “Submitting twice creates two orders” gives both people a behavior they can reproduce and a reason to care.",
     "action": "Rewrite the comment",
     "example": "Describe the starting state, action and outcome. Ask whether the behavior is intended and agree on a passing example. Leave guesses about the author’s motivation out of the report.",
-    "limit": "A reproducible symptom still leaves the underlying cause open."
+    "limit": "A reproducible symptom still leaves the underlying cause open.",
+    "challenge": [
+      "A reviewer writes “you broke sorting again.” What would help the author reproduce the problem on a list containing 2 and 10?",
+      "Report that clicking ascending order places 10 before 2 and ask whether the field represents numbers or text. Once that is settled, use the two values as a regression case with the agreed order."
+    ]
   },
   "tan-skeleton": {
     "heading": "Which part of the page is actually waiting?",
     "analysis": "A slow recommendations service can delay an entire product page when every section shares one loading state. The title, price and navigation may have been available all along.",
     "action": "Delay a single request",
     "example": "Render independent regions as their data arrives. Throttle one request and check which actions still work, whether the layout jumps and how that region recovers from an error.",
-    "limit": "Independent loading states need an explicit plan for partial failure."
+    "limit": "Independent loading states need an explicit plan for partial failure.",
+    "challenge": [
+      "Product details load instantly but reviews take ten seconds and sometimes fail. What should still work while that request is pending?",
+      "Let people inspect details and select options that depend only on the product data. Delay and then fail the reviews request, checking that the selected option survives and a local retry restores reviews."
+    ]
   },
   "bezos-speed": {
     "heading": "A rollback cannot recall a promise",
     "analysis": "A feature flag can disappear in minutes. A price promised in an email, data exported to a partner or a customer’s decision to switch plans can outlive the flag.",
     "action": "Trace what survives rollback",
     "example": "List the consequences that remain after rollback. Test the reversible portion with a limited audience and assign an owner to any commitment that survives. The slowest obligation sets the real recovery time.",
-    "limit": "A reversible technical change can create a lasting obligation to a customer."
+    "limit": "A reversible technical change can create a lasting obligation to a customer.",
+    "challenge": [
+      "A new checkout banner promises free delivery for a month. The feature flag can be disabled in seconds. How long does rollback really take?",
+      "Removing the banner stops new exposure, while earlier recipients may still expect the offer for a month. Trace one eligible customer through checkout after disabling the flag and confirm who handles outstanding promises."
+    ]
   },
   "musk-tesla-factory": {
     "heading": "Give the production line a version number",
     "analysis": "A product can keep the same design while the process that builds it changes substantially. Comparing output across those changes requires a record of which line configuration produced each batch.",
     "action": "Measure accepted units",
     "example": "Change one station, record the version and compare acceptable units per hour under a similar product mix. Check rework and the next queue before crediting the station with a factory-wide gain.",
-    "limit": "A higher output rate can conceal a change in the proportion of defective units."
+    "limit": "A higher output rate can conceal a change in the proportion of defective units.",
+    "challenge": [
+      "A revised station makes 120 parts per hour with 25 rejects. Its predecessor made 105 with 5 rejects. Did useful output rise?",
+      "Accepted output fell from 100 to 95 parts per hour. Compare equal production windows and count the final accepted units again after any rework, including the time that rework consumed."
+    ]
   },
   "linus-list": {
     "heading": "The head is just another incoming link",
     "analysis": "Removing a node usually means updating the previous node’s next field. The head appears special because it has no previous node. Both cases become similar when you track the location that points at the current node.",
     "action": "Draw the pointer before changing it",
     "example": "Walk a three-node list on paper. Redirect the incoming link to the following node. Repeat on the first node and on a single-node list, then check an empty list and an absent target.",
-    "limit": "Ownership and memory reclamation remain separate responsibilities."
+    "limit": "Ownership and memory reclamation remain separate responsibilities.",
+    "challenge": [
+      "A list contains A → B → B → C. You need to remove every B. Why might advancing after each deletion leave one behind?",
+      "After the first deletion, the same incoming link now points to the second B. Recheck that link before advancing. Try a list starting with two Bs to verify the head follows the same rule."
+    ]
   },
   "gawande-checklists": {
     "heading": "What changed alongside the checklist?",
     "analysis": "The eight-hospital study recorded 3,733 patients before implementation and 3,955 afterward. A drop from 1.5% to 0.8% in mortality amounts to seven fewer deaths per 1,000 patients using the rounded rates.",
     "action": "Compare the patient groups",
     "example": "The two groups were observed at different times. Patient mix, implementation and other changes can affect the comparison. Read the Ontario rollout separately and compare what each study design can establish before attributing the entire difference to a checklist.",
-    "limit": "A before-and-after comparison alone cannot isolate every change in clinical practice."
+    "limit": "A before-and-after comparison alone cannot isolate every change in clinical practice.",
+    "challenge": [
+      "A team adds a release checklist in the same week it halves deployment size. Incidents decline. How much credit belongs to the checklist?",
+      "The before-and-after counts combine both changes. Compare releases of similar size and track actual checklist use, then examine whether the incidents that fell are ones the checklist could plausibly catch."
+    ]
   },
   "schneier-perception": {
     "heading": "The warning everybody liked",
     "analysis": "An interface asks users to confirm the recipient before sharing a file. People report feeling safer, yet some may now click through every confirmation without checking the name.",
     "action": "Count wrong recipients",
     "example": "Use harmless sample files and deliberately similar recipients. Record mistakes, abandoned tasks and confidence separately. A warning can improve one measure while making another worse.",
-    "limit": "A short simulated task may miss how repeated warnings affect attention over time."
+    "limit": "A short simulated task may miss how repeated warnings affect attention over time.",
+    "challenge": [
+      "A confirmation dialog cuts wrong-recipient sends from 6 to 3 per 100 attempts while abandoned tasks rise from 1 to 20. Did the interface improve?",
+      "Fewer mistakes came alongside far more unfinished tasks. Count successful deliveries as a third outcome and observe a sample of abandoned attempts to see what the warning interrupted."
+    ]
   },
   "buffett-sees": {
     "heading": "The difference between buying and running a candy company",
     "analysis": "Berkshire’s 2007 letter gives two starting figures for See’s. The purchase price was $25 million. Operations required about $8 million in capital. Only the second figure belongs in a comparison of operating capital over time.",
     "action": "Keep the two starting values separate",
     "example": "By 2007 the business required $40 million, an increase of $32 million. Sales rose from $30 million to $383 million. The $1.35 billion of pretax earnings Buffett discusses is cumulative across the period. Treating it as one year’s profit would distort the entire comparison.",
-    "limit": "Historical figures from this business cannot establish the reinvestment needs of a different company."
+    "limit": "Historical figures from this business cannot establish the reinvestment needs of a different company.",
+    "challenge": [
+      "A case study reports a purchase price of 50 million, operating capital rising from 10 to 16 million and cumulative earnings of 40 million. How much extra operating capital was needed?",
+      "The increase was 6 million across the period. Put the acquisition price on the purchase date and the cumulative earnings across the full interval to avoid mixing the purchase cost with the operating change."
+    ]
   },
   "gates-impact": {
     "heading": "A target is easier to test in pieces",
     "analysis": "A long-term impact target may assume several improvements at once. Some depend on getting an existing tool to more people. Others depend on a capability nobody has demonstrated yet.",
     "action": "Estimate the remaining gap",
     "example": "Estimate what current tools could do at realistic coverage. Separate the remaining gap into access, cost and performance constraints. Pick a measurable intermediate outcome for each.",
-    "limit": "Coverage estimates are only as reliable as their assumptions about who can use the tool."
+    "limit": "Coverage estimates are only as reliable as their assumptions about who can use the tool.",
+    "challenge": [
+      "A literacy program reaches 60 of 100 learners and 45 of those finish. Can perfect completion among those reached deliver 80 graduates?",
+      "Even perfect completion gives only 60 graduates at current reach. Track enrollment and completion separately and check how many additional people would have to join under realistic completion rates."
+    ]
   },
   "musk-tesla-first-market": {
     "heading": "What financed the next car?",
     "analysis": "The early plan described using proceeds from a premium sports car to help bring a family car to market. A plan identifies an intended sequence. The later financing record reveals how the next stage was actually funded.",
     "action": "Follow the funding trail",
     "example": "Compare that original account with the later $365 million loan allocation for Model S production engineering and assembly. Keep the purpose of the loan separate from claims about the total contribution of sports car sales.",
-    "limit": "An announced allocation does not establish the final amount drawn or spent."
+    "limit": "An announced allocation does not establish the final amount drawn or spent.",
+    "challenge": [
+      "A company earns 12 million from a premium model and secures a 30 million production loan. Does that show how it paid a 20 million equipment invoice?",
+      "Both figures describe possible funding sources, and earnings may never have been available as cash for that invoice. Trace the disbursement dates, loan restrictions and payment records before assigning a share to either source."
+    ]
   },
   "gates-lakeside": {
     "heading": "When computer time was the expensive part",
     "analysis": "Preparing code on paper tape moved some work outside the scarce window of access to a shared computer. The distinction between preparation and execution still matters when a team queues for an expensive machine.",
     "action": "Move preparation off the clock",
     "example": "Before reserving a GPU, test the input format and checkpoint path on a tiny local example. Record how much of the reserved session is spent on useful computation.",
-    "limit": "A small local run cannot reproduce every constraint of a shared machine."
+    "limit": "A small local run cannot reproduce every constraint of a shared machine.",
+    "challenge": [
+      "A one-hour GPU reservation spends 15 minutes building dependencies and 10 fixing a data path. How much time remains for training?",
+      "At most 35 minutes remain, about 58% of the booking. Prepare the environment and run a tiny data-to-checkpoint cycle beforehand, then measure useful compute time on the next reservation."
+    ]
   },
   "linus-objects": {
     "heading": "A move can leave the contents untouched",
     "analysis": "A Git tree associates names with objects. Moving a file changes the path represented by the surrounding trees, while identical file bytes can still refer to the same blob.",
     "action": "Inspect a pure rename",
     "example": "Compare two commits containing a pure rename. Inspect the tree and blob IDs separately. Then edit the file and repeat to see which part of the representation changes.",
-    "limit": "A displayed rename is inferred from the relationship between snapshots."
+    "limit": "A displayed rename is inferred from the relationship between snapshots.",
+    "challenge": [
+      "A script marks a shell file executable without editing it. Can Git record a change even if the blob ID stays the same?",
+      "A tree entry carries file mode as well as the blob reference. Inspect both committed tree entries and check whether the mode changed from 100644 to 100755 while the blob stayed identical."
+    ]
   },
   "boris-ramp": {
     "heading": "Which part can safely repeat?",
     "analysis": "Waiting for a CI run has a clear stop condition. Improving a slow endpoint requires interpreting each measurement before deciding which change to try next.",
     "action": "Set a stopping condition",
     "example": "Automate status checks with a time limit and stop on failure. For performance work, log each hypothesis and result. Choose the next experiment only after reading the trace.",
-    "limit": "An automated loop needs an explicit budget and a way to report stalled progress."
+    "limit": "An automated loop needs an explicit budget and a way to report stalled progress.",
+    "challenge": [
+      "A build is pending for 20 minutes. The agent can query status or resubmit it. Which operation belongs in a polling loop?",
+      "Repeat the read-only status query with a deadline and stop immediately on a terminal result. Check the build history for a single job ID before deciding whether another submission is justified."
+    ]
   },
   "boris-spotify": {
     "heading": "The hidden cost of a cheap run",
     "analysis": "A low-cost agent can require several retries and a long review. A more expensive run may finish the work in one pass. The comparison changes once you count accepted results.",
     "action": "Count accepted work",
     "example": "For the same task set, record tokens, elapsed time, reviewer minutes and accepted changes. Include failed attempts in the cost total and report how often each workflow needed human repair.",
-    "limit": "Differences in task difficulty can swamp a comparison of average costs."
+    "limit": "Differences in task difficulty can swamp a comparison of average costs.",
+    "challenge": [
+      "A workflow costs $2 per run and gets 4 accepted changes from 10 runs. A second costs $4 and gets 9 from 10. Which spends less per accepted change?",
+      "The first spends $5 per acceptance and the second about $4.44. Match task difficulty and add reviewer time to see whether the ranking survives a full cost comparison."
+    ]
   },
   "graham-manual": {
     "heading": "The customer who said yes and never started",
     "analysis": "A founder can hear a clear yes and still wait weeks for the first login. Sitting through setup may reveal that the customer lacks an import file, a permission or the confidence to choose a setting.",
     "action": "Watch the second attempt",
     "example": "With permission, walk through one installation and let the customer perform the next real task. Record the point where assistance was needed. Automate repeated obstacles only after seeing them recur.",
-    "limit": "Hands-on support can uncover a problem while hiding its cost at larger scale."
+    "limit": "Hands-on support can uncover a problem while hiding its cost at larger scale.",
+    "challenge": [
+      "A founder imports the first customer's catalog by hand. What would show whether the customer can keep using the product alone?",
+      "Ask the customer to add the next real item and publish a price change without intervention. Watch where the workflow stalls and compare that step with another customer's experience before automating it."
+    ]
   },
   "rosling-income": {
     "heading": "What disappeared in the average?",
     "analysis": "Imagine five incomes of 10 in one town. In another they are 2, 3, 5, 15 and 25. Both towns average 10. The first has nobody below 5 and the second has two people below it.",
     "action": "Put the people back on the chart",
     "example": "Plot the distributions on the same scale. Specify whether the threshold includes exactly 5 and use comparable units and population weights. The example illustrates why a single country average can conceal very different lives.",
-    "limit": "A distribution at one point in time cannot show which individuals moved between income groups."
+    "limit": "A distribution at one point in time cannot show which individuals moved between income groups.",
+    "challenge": [
+      "Two villages have daily incomes of 2, 2, 11 and 5, 5, 5 respectively. Both average 5. How many people earn strictly below 5 in each?",
+      "Two people in the first village and none in the second fall below the threshold. Change the rule to “at most 5” and count again to see why the boundary must be explicit."
+    ]
   },
   "tan-engineering-bot": {
     "heading": "A notification that deserves an interruption",
     "analysis": "Ten routine updates can bury a single request for a decision. The cost of a notification depends on whether someone can usefully act on it right now.",
     "action": "Separate alerts from updates",
     "example": "Batch progress messages into a digest. Send a separate alert when a review is ready or a blocker has an owner. Include the decision needed and a direct link to the work.",
-    "limit": "A notification rule needs a route for escalation when the recipient is unavailable."
+    "limit": "A notification rule needs a route for escalation when the recipient is unavailable.",
+    "challenge": [
+      "A bot posts 18 progress updates before asking for approval of a failed retry. What should the on-call engineer receive first?",
+      "Send the decision request with the failed step, the consequence of waiting and a link to the run. Put the progress history in a digest and test whether a teammate can act from the first alert alone."
+    ]
   },
   "tibo-distribution": {
     "heading": "Praise, payment and a second visit",
     "analysis": "A launch post attracts compliments and signups. The next question is which visitors paid, returned and completed the task again after the initial excitement faded.",
     "action": "Follow a cohort past launch",
     "example": "Group customers by the channel that brought them in. Compare paid conversion and repeat use over equal windows. A tiny channel with enthusiastic early adopters may behave differently at scale.",
-    "limit": "Early renewals give limited evidence about retention over a full year."
+    "limit": "Early renewals give limited evidence about retention over a full year.",
+    "challenge": [
+      "Channel A brings 100 signups and 8 returning paying customers. Channel B brings 20 signups and 4 returning paying customers. Which deserves a closer look?",
+      "A brings twice as many returning customers, while B converts 20% of signups versus 8% for A. Compare equal observation windows and acquisition costs, then repeat with a larger B cohort before projecting growth."
+    ]
   },
   "tim-cool-uris": {
     "heading": "What happens when the department disappears?",
     "analysis": "A useful document can outlive the team that published it and the software that rendered it. Embedding both in its public identifier turns an organizational change into a broken citation.",
     "action": "Test an old bookmark",
     "example": "Keep a stable public path and route it to the current implementation. Test an old bookmark after a migration and verify that the response still identifies the intended document.",
-    "limit": "Preserving a URL does not automatically preserve the historical version of its contents."
+    "limit": "Preserving a URL does not automatically preserve the historical version of its contents.",
+    "challenge": [
+      "A university redirects every old research URL to the new homepage. All links return 200. Which test still fails?",
+      "A reader opening an old paper bookmark cannot reach that paper directly. Keep a sample of historical URLs and check the final title or persistent identifier after following each redirect."
+    ]
   },
   "tim-linked": {
     "heading": "Two records, one person",
     "analysis": "Two datasets may use the same name for different people or different spellings for the same person. A resolvable identifier gives a reader something more precise to follow.",
     "action": "Follow a typed link",
     "example": "Open the identifier, inspect the description and follow a typed link to a related resource. Distinguish the person from the page describing them and preserve the source of each relationship.",
-    "limit": "A shared identifier is useful only when the datasets agree on what it refers to."
+    "limit": "A shared identifier is useful only when the datasets agree on what it refers to.",
+    "challenge": [
+      "Two conference sites list the same speaker and talk title on different dates. Should a wiki merge the records?",
+      "A speaker can repeat a talk at two events. Keep distinct event identifiers and check dates, venues and recordings before linking either appearance to a shared work or person."
+    ]
   }
 }

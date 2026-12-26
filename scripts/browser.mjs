@@ -142,6 +142,14 @@ try {
     }
     assert.ok((await page.locator(".persona").count()) >= 5);
     await page.setViewportSize({ width: 320, height: 780 });
+    assert.ok(
+      await page.evaluate(
+        () =>
+          document.querySelector(".skyActor").getBoundingClientRect().bottom <=
+          document.querySelector(".hero .search").getBoundingClientRect().top,
+      ),
+      code + " sky actor overlaps search",
+    );
     await page.locator(".skyActor").click();
     const tip = page.locator(".skyFact a");
     await tip.waitFor();
@@ -870,6 +878,35 @@ try {
   assert.match(englishNote, /studies\/tan-judges\.en\.md/);
   assert.match(englishNote, /profile\.en\.json/);
   assert.doesNotMatch(englishNote, /[Ạ-ỹĐđươƯƠ]|Experz · VI/u);
+  for (const locale of ["vi", "en"]) {
+    await page.goto(base + locale + "/#read/tan-code-memory");
+    const lab = page.locator(".orderLab");
+    await lab.waitFor();
+    assert.equal(
+      await lab
+        .locator("select")
+        .evaluate((node) => getComputedStyle(node).opacity),
+      "1",
+    );
+    const result = lab.locator("output");
+    assert.match(await result.innerText(), /\/track\/undefined/);
+    await lab.locator("input").fill("   ");
+    assert.match(await result.innerText(), /Thiếu mã|Missing ID/);
+    await lab.locator("input").fill(" ZX42 ");
+    assert.equal(
+      await result.locator("strong").last().innerText(),
+      "/track/ZX42",
+    );
+    await lab.locator("select").selectOption("pending");
+    assert.doesNotMatch(await result.innerText(), /track\//);
+    await el(".studyContents button:last-child").click();
+    assert.equal(await el(".quiz p").isVisible(), false);
+    await el(".quiz summary").click();
+    assert.ok(await el(".quiz p").isVisible());
+    await el('a[href="#read/tan-code-memory/589"]').click();
+    await page.waitForURL(base + locale + "/#read/tan-code-memory/589");
+    await page.locator(".focusNote").waitFor();
+  }
   await page.goto(base + "en/#compare");
   assert.equal(await el(".language select").inputValue(), "en");
   for (const lang of ["ja", "ko", "fil", "th", "vi"]) {
@@ -879,9 +916,38 @@ try {
     await page.waitForURL(base + lang + "/#compare");
     assert.equal(await el(".language select").inputValue(), lang);
   }
+
+  await page.goto(base + "vi/");
+  await el(".agentUpdates button").click();
+  assert.match(await clipboard(), /agent-updates\.json/);
+  await page.locator(".agentUpdates button").nth(1).click();
+  assert.match(await clipboard(), /AGENTS\.md/);
+  assert.match(await clipboard(), /Vietnamese|tiếng Việt/);
+  const updates = await (
+    await page.request.get(base + "agent-updates.json")
+  ).json();
+  assert.equal(
+    new Set(updates.items.map((x) => x.source)).size,
+    updates.items.length,
+  );
+  for (const item of updates.items) {
+    assert.ok(
+      item.author &&
+        (item.title || item.preview) &&
+        item.version &&
+        item.source.startsWith("https://"),
+    );
+    const age = Date.parse(updates.as_of_utc) - Date.parse(item.date);
+    assert.ok(age >= 0 && age < 30 * 86400000);
+  }
+  assert.equal(
+    (await page.request.get(base + "agent/experz-handoff.zip")).status(),
+    404,
+  );
+  assert.ok((await page.request.get(base + "AGENTS.md")).ok());
   assert.deepEqual(errors, []);
   console.log(
-    "Passed 60 responsive combinations, language, search, saved, lessons, compare, agent links and modal.",
+    "Passed 60 responsive combinations, language, search, saved, lessons, compare, agent links, update prompts and modal.",
   );
 } finally {
   await browser.close();

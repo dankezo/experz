@@ -24,6 +24,26 @@
       516,
       "Comments shape future edits",
       "An explanation of a workaround may become context for the next agent. Compare the rule with the running code to catch contradictions."
+    ],
+    [
+      589,
+      "Why a link can be worth keeping",
+      "Tan describes a team rule that uses a URL as a proxy for an external explanation, such as the upstream issue behind a workaround."
+    ],
+    [
+      642,
+      "A proof depends on its specification",
+      "Tan discusses what proving a property of a specification leaves open. The specification can miss the intent and the implementation can diverge from the specification."
+    ],
+    [
+      784,
+      "Directories as instructions",
+      "A directory or a .client or .server suffix tells a contributor where code belongs. A lint check can catch an import across that boundary."
+    ],
+    [
+      1565,
+      "A smaller token budget",
+      "Tan considers running fewer tasks concurrently. Deterministic checks can save the remaining budget for decisions that require judgment."
     ]
   ],
   "tan-judges": [
@@ -1320,7 +1340,7 @@
       "Recreate a micrograd neuron in PyTorch with identical inputs, weights and bias. Compare outputs first, then each derivative to isolate errors in the backward pass."
     ],
     [
-      7272,
+      7862,
       "Clear old gradients before the next step",
       "In a manual optimization loop, parameter gradients may retain contributions from the previous step. Zero them before each independent gradient calculation and track how loss changes after every step."
     ]

@@ -2176,3 +2176,94 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
   .discover .filters .view label {max-width:28vw; overflow:hidden}
   .fieldPicker label svg:first-child {display:none}
 }
+
+.hero .wrap:has(.agentUpdates) {
+  gap: 16px;
+}
+.agentUpdates,
+.agentUpdates > span,
+.agentUpdates button,
+.agentManual form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.agentUpdates {
+  width: max-content;
+  max-width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+.agentUpdates > span {
+  color: #dadbf2;
+  margin-right: 3px;
+  gap: 6px;
+}
+.agentUpdates button {
+  padding: 0 13px;
+  min-height: 38px;
+  background: #191c35ed;
+  color: #f3f3ff;
+  border: 1px solid #545774;
+  border-radius: 10px;
+  gap: 7px;
+  font: inherit;
+}
+.agentUpdates button svg,
+.agentUpdates button[data-copied="true"] {
+  color: var(--lime);
+}
+.agentUpdates button:is(:hover, :focus-visible) {
+  border-color: var(--lime);
+}
+.agentManual form {
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.agentManual textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  background: #101324;
+  color: inherit;
+  border-radius: 8px;
+}
+@media (max-width: 980px) {
+  .hero:has(.agentUpdates) {
+    height: 255px;
+  }
+  .hero .wrap:has(.agentUpdates) {
+    gap: 12px;
+  }
+  .agentUpdates button {
+    min-height: 40px;
+  }
+}
+@media (max-width: 600px) {
+  .agentUpdates {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .agentUpdates button {
+    padding: 0 10px;
+    gap: 5px;
+  }
+}
+@media (max-width: 380px) {
+  .agentUpdates {
+    font-size: 12px;
+  }
+  .agentUpdates > span {
+    font-size: 0;
+    gap: 0;
+  }
+  .agentUpdates button {
+    padding: 0 8px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero .skyFriend {
+    bottom: 122px;
+  }
+}

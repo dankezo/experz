@@ -19,6 +19,7 @@ import {
   eventLabels,
   ProfileLinks,
 } from "./Library";
+import { AgentUpdates } from "./AgentUpdates";
 import { SkyBot } from "./SkyBot";
 import { SourceReader } from "./SourceReader";
 import { Sprite, Thumbnail } from "./Sprite";
@@ -981,6 +982,7 @@ export default function App({ experts, cards, lang, base, items }: Props) {
               </span>
             </h1>
             {searchBox}
+            <AgentUpdates lang={lang} />
           </div>
           <SkyBot base={base} lang={lang} />
         </section>

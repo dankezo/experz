@@ -82,8 +82,8 @@ export function Contents({ item, lang }: { item: Activity; lang: Lang }) {
   function jump(i: number) {
     const target = document.getElementById("passage-" + i);
     if (!target) return;
-    if (target instanceof HTMLDetailsElement) target.open = true;
-    target.focus({ preventScroll: true });
+    const focus = target.querySelector("summary") ?? target;
+    focus.focus({ preventScroll: true });
     target.scrollIntoView({
       block: "start",
       behavior: window.matchMedia("(prefers-reduced-motion:reduce)").matches
@@ -105,7 +105,11 @@ export function Contents({ item, lang }: { item: Activity; lang: Lang }) {
           lang={editorialLanguage(lang)}
         >
           <span>{String(i + 1).padStart(2, "0")}</span>
-          {heading.replace(/^\?/, "")}
+          {heading.startsWith("?")
+            ? editorialLanguage(lang) === "vi"
+              ? "Thử áp dụng"
+              : "Try it yourself"
+            : heading}
         </button>
       ))}
     </div>

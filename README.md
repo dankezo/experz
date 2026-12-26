@@ -4,6 +4,8 @@
 
 # Experz
 
+[Quick and daily reading prompts](https://dankezo.github.io/experz/AGENTS.md) · [Editorial workflow](DOT.md)
+
 **Search by problem. See how an expert approached it. Check the source.**
 
 Experz is an independent wiki of expert talks, articles and methods across technology, finance, business and health. People can jump to a moment in a talk. Agents can fetch the same evidence in a small, versioned file.
@@ -71,6 +73,10 @@ The interface supports English, Vietnamese, Chinese, French, Russian, Spanish, F
 The study CLI defaults to English. Use [the English index](https://dankezo.github.io/experz/studies/index.en.json) or [the Vietnamese index](https://dankezo.github.io/experz/studies/index.json) to find the matching Markdown and version. The two editions have independent hashes.
 
 Daily scans queue public sources for review. To suggest someone, open the wiki and submit one public link. A single article can be enough if it teaches something useful. Editors check attribution and evidence before publishing through a pull request.
+
+The [discovery run](https://github.com/dankezo/experz/actions/workflows/discover.yml) reports published post dates separately from unreviewed leads and missing transcripts. The scheduled [Pages build](https://github.com/dankezo/experz/actions/workflows/site.yml) refreshes available public counters. A successful build alone says nothing about the age of a profile. Bookmarks stay in your browser.
+
+To compare a downloaded `discovery-review` artifact with the current checkout over the last 30 days, run `node scripts/freshness.mjs --dir path/to/discovery-review`.
 
 Profiles are independently compiled. Inclusion does not imply endorsement. Original works remain with their respective owners.
 

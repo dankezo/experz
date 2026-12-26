@@ -211,6 +211,26 @@
         "08:36",
         "Bình luận còn ảnh hưởng cả lần sửa sau",
         "Một lời giải thích cho cách làm tạm có thể trở thành ngữ cảnh cho agent kế tiếp. Đọc lại quy tắc cùng đoạn mã đang thực thi để phát hiện khi hai bên mâu thuẫn."
+      ],
+      [
+        "09:49",
+        "Vì sao nhóm giữ bình luận có liên kết?",
+        "Một liên kết tới lỗi ở thư viện giúp người sửa sau tìm lại nguyên nhân của cách xử lý tạm. Tan kể cách nhóm dùng đường dẫn làm dấu hiệu dễ kiểm tra cho loại bình luận này."
+      ],
+      [
+        "10:42",
+        "Khoảng cách giữa đặc tả và chương trình",
+        "Tan bàn về giới hạn khi chứng minh một thuộc tính của đặc tả. Cần xem đặc tả có diễn tả đúng ý định và phần mềm có làm đúng như vậy không."
+      ],
+      [
+        "13:04",
+        "Một đường dẫn cũng chỉ dẫn cho người sửa",
+        "Tên thư mục và hậu tố như .client hay .server cho biết mã chạy ở đâu. Dùng lint để phát hiện lần nhập mô-đun vượt qua ranh giới đó."
+      ],
+      [
+        "26:05",
+        "Nếu có ít token hơn",
+        "Tan cân nhắc giảm số việc chạy đồng thời. Những kiểm tra cho cùng kết quả mỗi lần chạy giúp nhóm dành phần ngân sách còn lại cho quyết định khó."
       ]
     ]
   },
