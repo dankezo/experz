@@ -1,0 +1,111 @@
+{
+  "person": "esther-duflo",
+  "intro": [
+    "Tại miền tây Kenya, hai hộ có thể mua cùng loại phân bón, cùng giá và đều được miễn phí giao hàng. Chỉ khác ngày người bán gõ cửa. Kiểu so sánh này giúp Esther Duflo và đồng nghiệp tìm ra khâu mà một chương trình tưởng như có lợi vẫn bỏ sót người cần nó."
+  ],
+  "early": {
+    "born": "1972-10-25",
+    "place": "Paris, France",
+    "sources": [
+      {
+        "label": "National Women’s History Museum",
+        "url": "https://www.womenshistory.org/stories/biographies/esther-duflo"
+      },
+      {
+        "label": "J-PAL",
+        "url": "https://www.povertyactionlab.org/person/duflo"
+      }
+    ],
+    "text": "Lớn lên ở Paris, Duflo sớm quan tâm đến trẻ em sống trong nghèo khó. Khi học đại học, bà làm tình nguyện ở bếp ăn và trong một nhà tù. Ở Moskva, bà vừa dạy học vừa nghiên cứu cải cách kinh tế Nga. Từ lịch sử và kinh tế ở École normale supérieure, bà theo đuổi câu hỏi làm sao biết một chính sách thực sự cải thiện cuộc sống của ai."
+  },
+  "phases": [
+    {
+      "period": "1999–2004",
+      "title": "Theo một quyết định tại chỗ",
+      "story": "Ở MIT, Duflo chọn cách thử từng thay đổi đủ nhỏ để nhóm thực địa triển khai và đo được.",
+      "from": 0
+    },
+    {
+      "period": "2003–2011",
+      "title": "Đưa phép thử đến người làm chính sách",
+      "story": "J-PAL nối nhóm nghiên cứu với người thực hiện chương trình. Bài báo về Kenya cho thấy cách lịch thanh toán trở thành một biến có thể kiểm tra.",
+      "from": 2
+    },
+    {
+      "period": "2019–2026",
+      "title": "Mở rộng nơi đào tạo và nghiên cứu",
+      "story": "Bài giảng nhận giải và công việc tại Zurich đưa câu hỏi thiết kế chương trình đến thêm nhiều người học.",
+      "from": 4
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "track": "study",
+      "label": "J-PAL",
+      "url": "https://www.povertyactionlab.org/person/duflo",
+      "title": "Nhận bằng tiến sĩ tại MIT",
+      "detail": "Duflo hoàn tất chương trình kinh tế sau thời gian học ở Paris.",
+      "impact": "Bà ở lại MIT để giảng dạy và nghiên cứu.",
+      "support": [
+        {
+          "label": "National Women’s History Museum",
+          "url": "https://www.womenshistory.org/stories/biographies/esther-duflo"
+        }
+      ]
+    },
+    {
+      "date": "2000–2004",
+      "track": "tech",
+      "label": "J-PAL · Kenya",
+      "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya",
+      "title": "Thử thay đổi ngày mua phân bón",
+      "detail": "Duflo, Michael Kremer và Jonathan Robinson làm việc với tổ chức ICS tại Kenya.",
+      "impact": "Các nhóm được chào mua ở những thời điểm khác nhau, cho phép so sánh khi mức giá giữ nguyên.",
+      "related": "duflo-fertilizer"
+    },
+    {
+      "date": "2003",
+      "track": "career",
+      "label": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/stories/biographies/esther-duflo",
+      "title": "Cùng lập phòng nghiên cứu nghèo đói",
+      "detail": "Duflo, Abhijit Banerjee và Sendhil Mullainathan thành lập phòng nghiên cứu nay là J-PAL.",
+      "impact": "Nhóm đưa kết quả thí nghiệm thực địa đến các cơ quan thiết kế chương trình."
+    },
+    {
+      "date": "2011",
+      "track": "tech",
+      "label": "American Economic Review · J-PAL",
+      "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya",
+      "title": "Công bố kết quả tại Kenya",
+      "detail": "Ba tác giả đối chiếu đề nghị mua sớm với các phương án đưa ra cuối vụ.",
+      "impact": "Kết quả phân biệt tác động trong vụ được hỗ trợ và việc tự mua tiếp ở vụ sau.",
+      "related": "duflo-fertilizer"
+    },
+    {
+      "date": "2019",
+      "track": "career",
+      "label": "Nobel Prize",
+      "url": "https://www.youtube.com/watch?v=KFRnY-5K5OU",
+      "title": "Nhận giải kinh tế cùng Banerjee và Kremer",
+      "detail": "Duflo trình bày về thí nghiệm thực địa và chính sách tại Đại học Stockholm.",
+      "impact": "Cùng một thay đổi có thể cho kết quả khác khi cơ quan triển khai hoặc nhóm tham gia thay đổi.",
+      "support": [
+        {
+          "label": "J-PAL · Nobel Week",
+          "url": "https://www.povertyactionlab.org/blog/2-7-20/recapping-nobel-week-2019"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "track": "career",
+      "label": "University of Zurich",
+      "url": "https://oec.uzh.ch/de/current/news/2026/berufung-abhijit-banerjee-esther-duflo-bernardo-silveira.html",
+      "title": "Gia nhập Đại học Zurich",
+      "detail": "Trường bổ nhiệm Duflo vào vị trí giáo sư kinh tế do Lemann Foundation tài trợ.",
+      "impact": "Bà và Banerjee cùng gia nhập khoa kinh tế trong đợt này."
+    }
+  ]
+}

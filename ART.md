@@ -23,3 +23,5 @@ Các sprite động là linh vật hư cấu vẽ bằng mã. Mỗi sprite có k
 Robot dùng phone.svg và surprise.svg. Lời thoại tiếng Anh phát theo yêu cầu bằng giọng có sẵn của trình duyệt. Nội dung từ data/facts.json liên kết tới tiểu sử có nguồn. Bìa dùng hai lớp `city.png` và `sky.svg`. Chuyển động nằm trên bầu trời, robot, mèo và khung thẻ. Chân dung giữ tĩnh khi rê chuột.
 
 Mỗi bài và kỹ thuật có cảnh pixel riêng. Sửa cảnh theo ID trong `scripts/art/stories.mjs` hoặc `scripts/art/lessons.mjs`, rồi chạy `node scripts/art/stories.mjs` để xuất cả hai bộ SVG. Kiểm thử phát hiện tệp bị thiếu, trùng hình và thiếu điều kiện giảm chuyển động.
+
+Six static pixel portraits in the 26 December set depict Esther Duflo, Robert Shiller, Jim Simons, Jay Gambetta, Philip Kotler and Don Norman. They are original AI-generated illustrations for the wiki. The separate fictional companions and topic scenes are drawn by `scripts/art/fields.mjs`.

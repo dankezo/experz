@@ -15,5 +15,25 @@
   ["preskill-depth","hotz-scheduling"],
   ["buffett-sees","damodaran-hurdle"],
   ["godin-viable-audience","dunford-alternatives"],
-  ["graham-manual","dunford-alternatives"]
+  ["graham-manual","dunford-alternatives"],
+  [
+    "simons-data",
+    "tan-blind-controls"
+  ],
+  [
+    "gambetta-extrapolation",
+    "preskill-depth"
+  ],
+  [
+    "duflo-fertilizer",
+    "shiller-crash"
+  ],
+  [
+    "kotler-marketing-audit",
+    "dunford-alternatives"
+  ],
+  [
+    "norman-signifiers",
+    "evans-debug"
+  ]
 ]

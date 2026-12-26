@@ -200,5 +200,22 @@
       "reference": "https://www.youtube.com/watch?v=7t-cUDouVkw"
     },
     "type": "interview"
+  },
+  {
+    "person": "jay-gambetta",
+    "date": "2026-12-15",
+    "publisher": "632nm",
+    "url": "https://www.youtube.com/watch?v=_bAjdW2jGsw",
+    "en": "Jay Gambetta on the engineering behind IBM’s next quantum processors",
+    "vi": "Jay Gambetta nói về bài toán kết nối các bộ xử lý lượng tử của IBM",
+    "detail": "At 12:30 the conversation turns to Nighthawk R3. At 34:28 Gambetta discusses connecting processors for future systems. The interview separates the hardware being discussed today from IBM’s longer-term plans.",
+    "detailVI": "Từ phút 12:30, cuộc trò chuyện đi sâu vào Nighthawk R3. Đến 34:28, Gambetta bàn cách kết nối các bộ xử lý trong những hệ thống IBM còn đang lên kế hoạch.",
+    "metric": {
+      "site": "YouTube",
+      "views": 7885,
+      "measured": "2026-12-26",
+      "reference": "https://www.youtube.com/watch?v=_bAjdW2jGsw"
+    },
+    "type": "interview"
   }
 ]

@@ -69,6 +69,10 @@ import {
   Atom,
   KeyRound,
   ChartNoAxesCombined,
+  Landmark,
+  CandlestickChart,
+  Sigma,
+  PenTool,
   BriefcaseBusiness,
   Megaphone,
   HeartPulse,
@@ -94,7 +98,15 @@ import {
 import { fieldName, fieldTerms } from "./fields";
 import { submit } from "./send";
 
-import { Ticker, CopyAgent, News, Story, words, type Activity } from "./News";
+import {
+  Ticker,
+  CopyAgent,
+  News,
+  Story,
+  words,
+  coverageLabels,
+  type Activity,
+} from "./News";
 type Props = {
   items: Activity[];
   experts: Person[];
@@ -168,6 +180,10 @@ const topics = [
   "Business",
   "Medicine",
   "Marketing",
+  "Economics",
+  "Markets",
+  "Quant Finance",
+  "UX Design",
   "Quantum Computing",
   "Cryptography",
   "Public Health",
@@ -181,6 +197,10 @@ const topicIcons = [
   BriefcaseBusiness,
   Stethoscope,
   Megaphone,
+  Landmark,
+  CandlestickChart,
+  Sigma,
+  PenTool,
   Atom,
   KeyRound,
   HeartPulse,
@@ -834,7 +854,39 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             ) : tab === "9" ? (
               <Events p={p} feed={feed} base={base} lang={lang} />
             ) : tab === "8" ? (
-              <Journey full expert={p} items={items} lang={lang} />
+              <>
+                {p.stats && (
+                  <div
+                    className="profileIndex"
+                    role="navigation"
+                    aria-label={p.name}
+                  >
+                    <a href={"#person/" + p.id + "/1"}>
+                      <BookOpen size={16} />
+                      {names[0]} <b>{libraryCount(p.id, items, cards)}</b>
+                    </a>
+                    {!!p.stats.posts && (
+                      <a href={"#person/" + p.id + "/10"}>
+                        <MessagesSquare size={16} />
+                        {names[1]} <b>{p.stats.posts}</b>
+                      </a>
+                    )}
+                    {!!p.stats.press_365d && (
+                      <a href={"#news/press/" + p.id}>
+                        <Rss size={16} />
+                        {coverageLabels[lang][0]} <b>{p.stats.press_365d}</b>
+                      </a>
+                    )}
+                    {!!p.stats.appearances && (
+                      <a href={"#person/" + p.id + "/9"}>
+                        <CalendarDays size={16} />
+                        {names[3]} <b>{p.stats.appearances}</b>
+                      </a>
+                    )}
+                  </div>
+                )}
+                <Journey full expert={p} items={items} lang={lang} />
+              </>
             ) : (
               <Library
                 key={tab}
@@ -1191,7 +1243,13 @@ export default function App({ experts, cards, lang, base, items }: Props) {
             )}
           </>
         )}
-        {page === "news" && <News key={id} {...newsProps} focus={id} />}
+        {page === "news" && (
+          <News
+            key={route}
+            {...newsProps}
+            focus={id === "press" ? "press/" + tab : id}
+          />
+        )}
         {page === "compare" && (
           <>
             {back("techniques", t.techniques)}

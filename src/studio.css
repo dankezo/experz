@@ -2363,6 +2363,66 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
 .pressContext button:hover {
   color: var(--lime);
 }
+.profileIndex {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 134px), 1fr));
+  gap: 8px;
+  margin-block: 18px;
+}
+.profileIndex a {
+  background: #20263d;
+  border: 1px solid #393f58;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 46px;
+  overflow-wrap: anywhere;
+}
+.profileIndex a:is(:hover,:focus-visible) {
+  border-color: var(--accent);
+}
+.profileIndex b {
+  color: var(--accent);
+  margin-left: auto;
+}
+.postPaper.blogCard .postFoot {
+  margin-top: 10px;
+  padding-top: 6px;
+}
+.postPaper.blogCard .postFoot :is(a,button),
+.postPaper.blogCard .postPlatform {
+  min-height:44px;
+}
+.postPaper.blogCard .postFoot button,.postPaper.blogCard .postPlatform {
+  min-width:44px;
+}
+.blogLead h3 {text-wrap:pretty}
+.blogLead p {text-wrap:pretty}
+@media(max-width:760px) {
+  .news .rankFilters .pills button,.news .scope select,.pressContext button,
+  .discover .filters button,.discover .fieldPicker label,.profileBody .tabs a {
+    min-height:44px;
+    touch-action:manipulation;
+  }
+  .news .rankFilters .pills,.discover .filters .pills {
+    scroll-padding-inline:12px;
+    overscroll-behavior-inline:contain;
+  }
+  .news .rankFilters .pills button {font-size:13px; padding-inline:10px}
+  .news .scope select {text-overflow:ellipsis;min-width:0}
+  .postPaper.blogCard {padding:16px 16px 6px}
+  .postPaper.blogCard .blogLead h3 {font-size:19px;margin-top:12px}
+  .postPaper.blogCard .blogLead p {line-height:1.54;margin-bottom:4px}
+  .postPaper.blogCard .postFoot {margin-top:5px}
+  .postPaper.blogCard .blogLead span {min-height:40px}
+  .postPaper.blogCard .postByline .postAuthor {min-width:0}
+  .postPaper.blogCard .postByline .postAuthor span {overflow-wrap:anywhere}
+  .profileIndex {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profileIndex a:last-child:nth-child(odd) {grid-column:1 / -1}
+}
 .pressStory .video {
   width: 100%;
   border: none;

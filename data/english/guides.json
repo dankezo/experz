@@ -1378,5 +1378,175 @@
       "Two conference sites list the same speaker and talk title on different dates. Should a wiki merge the records?",
       "A speaker can repeat a talk at two events. Keep distinct event identifiers and check dates, venues and recordings before linking either appearance to a shared work or person."
     ]
+  },
+  "simons-data": {
+    "heading": "Why wait after getting 18 of 20 forecasts right?",
+    "analysis": "Simons discusses persistent signals. An Experz shipping example tests a rule on later observations.",
+    "action": "Rebuild the eight o’clock view",
+    "example": "The new rule gets 13 days right while a simple baseline gets 15 right.",
+    "limit": "Several days can reflect the same storm.",
+    "sections": [
+      [
+        "The chart everyone wants to keep",
+        "In [his TED interview](@source), Jim Simons describes the work of storing and preparing observations at [13:37](#read/simons-data/817). At [13:52](#read/simons-data/832), Chris Anderson asks whether an anomaly might be an accident. Simons talks about persistence, then adds at [14:17](#read/simons-data/857) that patterns can fade even after a long run.\n\nConsider a fictional warehouse. At eight each morning the manager predicts whether a truck will be late. An analyst tries 30 combinations of weather, weekday and shipment size. The best gets 18 of 20 days right. All 30 candidates saw those same days. If a lucky coincidence helped the winner, scoring it again on the same calendar preserves the coincidence."
+      ],
+      [
+        "Rebuild the eight o’clock view",
+        "A shipment can carry Monday’s date even though an accountant corrected its size on Tuesday. Today’s export might silently replace the old value. Replaying Monday with that export gives the forecast information the manager lacked. Recover the version available before eight or drop that input if no such history exists.\n\nWrite down the rule and keep it unchanged for the next 20 days. Score a second prediction alongside it every morning. This one always says the truck will arrive on time. That happens 15 times. The new rule catches four of five delays and correctly predicts nine of fifteen on-time arrivals. Its thirteen correct forecasts fall two short of the baseline."
+      ],
+      [
+        "A reason to keep testing",
+        "What if a missed delay costs four units and a false alarm costs one? The new rule costs one missed delay and six false alarms, or 10 units. The baseline misses all five delays and costs 20. The choice of outcome reverses the decision. Since the team tried those costs after looking at the results, check the real costs with operations and confirm them on another untouched month.\n\nFive delays in one storm tell us little about an ordinary week. For a different example of holding one input still to rule out a competing explanation, see [swapping the position of two answers](#read/tan-blind-controls). The warehouse and numbers are Experz examples. The interview does not disclose Renaissance’s internal procedures."
+      ]
+    ],
+    "challenge": [
+      "If missing a delay now costs one unit and a false alarm still costs one, which rule wins on these 20 days?",
+      "The new rule costs seven units from one miss and six false alarms. Always predicting an on-time truck costs five units. The baseline wins this round. Keep the confirmed cost schedule fixed on the next test."
+    ]
+  },
+  "gambetta-extrapolation": {
+    "heading": "Why add noise to learn what a circuit would do without it?",
+    "analysis": "When bias grows nearly in proportion to noise, two levels allow an estimate of the leading bias.",
+    "action": "Borrowing a point from the noisier side",
+    "example": "An Experz example gives twice 0.72 minus 0.64, or 0.80.",
+    "limit": "Subtraction can amplify sampling fluctuations. The assumed linear response needs checking.",
+    "sections": [
+      [
+        "A thousand runs make one number",
+        "Start with a small circuit whose answer you know. Each run returns either +1 or −1. Suppose an ideal device gives +1 with probability 90%. Its long-run mean is 0.90 × 1 + 0.10 × (−1) = 0.80. Physicists call this the expectation value. A single run can never print 0.80.\n\nIn this fictional Experz experiment, a device returns +1 on 860 of 1,000 runs and −1 on the remaining 140. The sample mean is (860 − 140) ÷ 1,000 = 0.72. More runs can stabilize the mean. But if physical operations consistently push it in one direction, even millions of runs can converge to the wrong value."
+      ],
+      [
+        "Borrowing a point from the noisier side",
+        "In [their 2017 paper](@source), Kristan Temme, Sergey Bravyi and Jay Gambetta describe two ways to mitigate error. Try their first idea, extrapolation to zero noise. Measure how the average changes when noise increases by a known amount. Then use that change to estimate what the device would have produced without noise.\n\nCall the original noise level 1. Suppose you can double it while preserving the ideal operation. Another 1,000 runs yield 820 positive and 180 negative outcomes, averaging 0.64. From level 1 to 2, the mean fell by 0.08. If the response is linear all the way from 0 to 2, stepping back from 1 to 0 adds 0.08. That gives 0.80, exactly the known answer.\n\nThe calculation in terms of measured values is `2 × 0.72 − 0.64`. This is the simplest form of Richardson extrapolation when the second noise level is twice the first. Doubling the number of runs only changes the sample size. To increase noise, the experiment must change physical conditions while preserving the intended computation."
+      ],
+      [
+        "Would you trust an exact match?",
+        "That line predicts 0.56 at level 3. Suppose several batches there cluster around 0.61. Check the spread across batches and how the device scales noise. The match at 0.80 may have been lucky. Any two points define a line even if the true response is curved.\n\nThere is another cost hiding in the coefficient 2. If the first average increases by 0.01 and the second stays fixed, the extrapolated result moves by 0.02. For independent estimates of equal variance, the variance of their weighted combination is `2² + 1² = 5` times that of either estimate. Compare raw and corrected results using the same total run budget."
+      ],
+      [
+        "From the calculation to the lab",
+        "A [2019 experiment by Kandala and colleagues](https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor) tested this approach on a superconducting processor. All counts here were invented for practice. The procedure targets an average, and individual runs can still be wrong. For longer circuits, consider [John Preskill’s discussion of circuit depth](#read/preskill-depth) before trusting a low-order approximation."
+      ]
+    ],
+    "challenge": [
+      "If the second noise level is 3 and the means are 0.72 and 0.60, where does the line cross the vertical axis?",
+      "The decrease of 0.12 spans two units, so each step is 0.06. Move one step back from level 1 to get 0.78 at zero noise. The previous coefficients only apply to noise levels in a one-to-two ratio."
+    ]
+  },
+  "duflo-fertilizer": {
+    "heading": "Can an earlier offer do as much as a half-price subsidy?",
+    "analysis": "The Kenya team separated payment from the need to use fertilizer, allowing a comparison of the same delivery terms at two points in the season.",
+    "action": "A pilot for an evening course",
+    "example": "In the first season, 45% of the offer group and 34% of the comparison group reported use. The raw difference was 11 percentage points.",
+    "limit": "The effect did not persist into the next season. Adoption alone cannot tell us how much each household earned.",
+    "sections": [
+      [
+        "The money arrives months before the fertilizer is needed",
+        "A household sells its maize today. The next crop will need fertilizer in a few months. By then, other expenses may have claimed the cash. Ask only whether the household would buy fertilizer on the day it needs it and two explanations look much the same. The price could be too high, or the offer could arrive too late.\n\nIn [western Kenya](@source), Esther Duflo, Michael Kremer and Jonathan Robinson worked with ICS to separate payment and delivery. Farmers could buy a voucher at the regular price just after harvest and get fertilizer delivered free later. Another group got the same terms two to four months after harvest. A third offer cut the price in half later in the season."
+      ],
+      [
+        "Why the same study reports both 11 and 14",
+        "In season one, 45% of farmers offered the early program reported using fertilizer. In the comparison group 34% did. Subtracting gives 11 percentage points. The denominator includes farmers who declined the voucher. Asking only buyers would remove the very people the program failed to reach.\n\n[Tables 3 and 4](@source) take two approaches. Table 3 gives the observed gap. Table 4 estimates the effect using a model that also accounts for household characteristics. One specification gives 14.3 percentage points. Keep the method beside the number when reading [the J-PAL summary](https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya). Adding 14.3 to 34 would mix the two comparisons."
+      ],
+      [
+        "Would changing the date be worth a trial?",
+        "In season two, estimates for the early offer ranged from 16.5 to 18.1 points depending on the model. Offering half price later added around 13 to 14 points. The paper could not reliably distinguish those two effects. The direct timing comparison with free delivery on both dates gave p = 0.08 on page 2377. A team using a prespecified 5% threshold would still have uncertainty about timing alone.\n\nThat is a reason to pilot a different schedule before paying for a large subsidy. The researchers found no persistent effect the following season. A decision to keep making visits would also need the cost of each trip and the number of additional users per season."
+      ],
+      [
+        "A pilot for an evening course",
+        "A vocational school is considering lower fees. Randomly split its eligible list. Send the same invitation just after payday or two weeks later. Reserve enough seats for both groups. Count opening day attendance over the whole assigned list for each group, then track attendance through the final class. If early invitations fill every seat, scarce places will confound the comparison.\n\nWhen reading explanations for missed classes, try [separating reported reasons from recorded behavior](#read/shiller-crash)."
+      ]
+    ],
+    "challenge": [
+      "Two lists have 100 people each. The early offer gets 60 signups and 30 attendees. The late one gets 40 signups and 28 attendees. Which reached more people in class?",
+      "The early group reached 30% versus 28% of the assigned lists. Among signups, the late group had higher attendance at 70% versus 50%. Signup happened after the invitation, so conditioning on it changes the question. A two-person gap leaves considerable uncertainty."
+    ]
+  },
+  "shiller-crash": {
+    "heading": "After the 1987 crash, who actually sold on the news?",
+    "analysis": "Shiller surveyed investors shortly after the 1987 crash. Respondents’ ratings of the importance of news had only a weak relationship with their reported trading decisions.",
+    "action": "What a reading of 40% means",
+    "example": "In a worked example, 12 of 60 readers who rated a story important sold, as did 8 of the other 40 readers. Both rates are 20%.",
+    "limit": "Recall, self-selection and the timing of exposure can distort the comparison. A survey of beliefs does not predict share prices.",
+    "sections": [
+      [
+        "A price record cannot tell you when the seller read the headline",
+        "On October 19, 1987, US stocks plunged. The next morning a reporter could have found many alarming stories in the paper. Even if a seller remembered one headline vividly, had they read it before placing the order?\n\nIn [his Yale memoir, pages 225–226](https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf), Robert Shiller recalls sending questionnaires to individual and institutional investors within days. [His November report](@source) describes nearly a thousand replies. Respondents reported intense conversation and anxiety. How much importance they assigned to news over the previous week had only a weak relationship with whether they bought or sold."
+      ],
+      [
+        "What a survey of sellers alone would miss",
+        "Suppose Experz receives 100 questionnaires. Twelve of the 20 sellers call a particular story important. A reporter can accurately say that 60% of sellers considered it important. To learn whether readers who valued that story were more likely to sell, the reporter needs the other 80 questionnaires.\n\nAmong the 80 people who did not sell, 48 also called it important. That gives 12 sellers among 60 people in the first group, or 20%. The remaining group has eight sellers among 40, also 20%. A headline remembered by most sellers can tell you very little about who sold. These are teaching figures, separate from the 1987 survey."
+      ],
+      [
+        "Keep the awkward answers",
+        "If you run a similar survey, ask what people recall before showing a list of stories. Record the time they first heard the news, their first order and its direction. Preserve missing answers separately from reports of no trading. If someone both bought and sold, record both and decide in advance how to count them, perhaps as having at least one sale executed that day.\n\nSome respondents heard the story after selling. Some had standing obligations to sell. Flag those cases, then compare rates separately for individuals and institutions. Even a gap would leave the causal question open. For a study that deliberately varied when people were contacted, see [Duflo and colleagues in Kenya](#read/duflo-fertilizer)."
+      ],
+      [
+        "What a reading of 40% means",
+        "In a [different measure maintained at Yale](https://som.yale.edu/blog/prof-robert-shillers-us-crash-confidence-index), respondents estimate the chance of a catastrophic US stock market crash in the next six months. The index counts the share assigning a probability below 10%. For five answers of 2%, 9%, 10%, 15% and 25%, only two qualify. Exactly 10% is excluded, giving an index reading of 40%.\n\nLabel the column “Share of people assigning less than 10% probability” and the meaning of 40% becomes clear. To assess predictive accuracy you would need many forecasts matched to actual outcomes over the same horizon."
+      ]
+    ],
+    "challenge": [
+      "Individuals sell at a constant rate of 10% and institutions at 30%. Month one has 80 individuals and 20 institutions responding. Next month the mix reverses. How much does the pooled rate rise and what changed within each group?",
+      "Month one has 8 + 6 = 14 sellers per 100 respondents. Month two has 2 + 24 = 26 per 100. The entire 12-point increase comes from the mix. Weighting both months with the initial composition gives 14% in each."
+    ]
+  },
+  "kotler-marketing-audit": {
+    "heading": "Twice the orders, less money left over",
+    "analysis": "Order volume can hide how much work a channel creates after checkout. Kotler’s assessment asks managers how well they understand profitability by segment and channel.",
+    "action": "Follow an order through installation",
+    "example": "A keeps 4 units on each of 100 orders. B keeps 10 on each of 50. Before fixed costs, B contributes 500 against A’s 400.",
+    "limit": "A fixed salary will not disappear when a channel closes. The comparison below assumes a variable fee for each installation.",
+    "sections": [
+      [
+        "Two reports, two recommendations",
+        "Advertising asks for more money for A. Last month it brought in 100 first orders for the same kit that sold just 50 times through B. The delivery team objects. Buyers from A keep calling to arrange installation. Buyers from B tend to do it themselves. Whose report should drive next month’s budget?\n\nIn [Philip Kotler’s assessment](@source), question B asks how the offer changes across segments. H asks what managers know about profitability by customer group and channel. I asks how they evaluate marketing expenditure. Together these questions point to a missing connection between acquiring an order and delivering what was promised."
+      ],
+      [
+        "Follow one order through installation",
+        "In this Experz example each new customer places one order during the month. Figures use the same monetary unit, sales are net of refunds, and installers charge per visit.\n\nPer order / Channel A / Channel B\nNet sales / 50 / 50\nKit and delivery / 30 / 30\nAverage installation / 8 / 2\nAcquisition / 8 / 8\nContribution / 4 / 10\n\nA contributes 100 × 4 = 400. B contributes 50 × 10 = 500. This is what remains to cover fixed costs and profit. If technicians are salaried, removing A might free hours without saving any cash. Find out whether that capacity could be used elsewhere."
+      ],
+      [
+        "What happens to the next order?",
+        "A tempting forecast multiplies 10 by all the extra orders B might deliver. But the easiest buyers may already have bought. With everything else held constant, B has 18 per order before acquisition. Spend 14 to win another buyer and B is down to 4, equal to A’s historical average. Some customers might have purchased even without an ad.\n\nTest a small spending increase in comparable areas with the same price and service. Compare incremental purchases with a control group. If installation is why A’s customers buy, use [April Dunford’s question about alternatives](#read/dunford-alternatives) to learn what they would do without it."
+      ],
+      [
+        "Compare the answers inside the business",
+        "On page two of the [original instrument](https://www.marketingjournal.org/Marketing%20Effectiveness%20Assessment.pdf), Kotler describes 15 managers at one building materials company. The median self-assessment score was 11 out of 30. Some weak divisions remained profitable in markets with weak rivals. If sales and operations disagree about their own division, trace a recent order to the installer’s invoice before scoring it again."
+      ]
+    ],
+    "challenge": [
+      "What if B must pay its partner an additional 3 per order on those 50 orders? Which channel wins per order and in total?",
+      "B retains 7 per order against A’s 4. In total B now contributes 350, below A’s 400. Keep both denominators visible and measure the cost of getting the next customer before changing the budget."
+    ]
+  },
+  "norman-signifiers": {
+    "heading": "Why a working carousel can look like a single article",
+    "analysis": "A signifier is a perceptible clue that helps a person infer what is happening or what they can do next. The absence of a clue can also suggest a conclusion.",
+    "action": "Give people a goal without teaching the gesture",
+    "example": "In an illustrative test, two of eight people find the third interview on a full-width card layout. Six of eight succeed when the edge of the next card is visible.",
+    "limit": "A short discovery test cannot establish accessibility. Check keyboard navigation, screen reader output and the final card separately.",
+    "sections": [
+      [
+        "Where did the third interview go?",
+        "A colleague opens the collection you sent and replies that there is only one interview. On your laptop all three are visible. The phone received the same three records, and your own thumb can move the row to the end. Why would someone looking at the same data conclude that they had seen everything?\n\nIn [his essay on signifiers](@source), Don Norman describes running to a train platform and finding it empty. In a small town with infrequent trains, you may have missed yours. At a busy interchange where several trains share a platform, the clue is less reliable. The absence of people carries information, and its meaning depends on the setting."
+      ],
+      [
+        "A working gesture can be invisible",
+        "Look at the phone again. A centered card has four visible corners, a complete border and the next section heading just below. Scrolling down is a reasonable decision. The composition accidentally signals that the first row is complete.\n\nBefore animating an arrow, try one static change. Narrow the card enough to reveal the leading edge of the next one. Keep the content, order and scrolling behavior unchanged. Both versions support the same gesture. The second gives a reason to attempt it."
+      ],
+      [
+        "Leave the word “swipe” out of the task",
+        "In this Experz scenario, ask first-time visitors to find an interview with a named guest in position three. Randomly assign 16 people to two groups using the same screen size. Record the first action, whether they open the right interview unaided within 20 seconds, and whether they move down to the next section. Only afterwards ask how many interviews they initially thought were available.\n\nSuppose two of eight people succeed with the full-width card and six of eight succeed with the next edge visible. The observed difference is 50 percentage points. One person moves a group’s rate by 12.5 points. Review the hesitations and repeat with fresh participants before forecasting a site-wide improvement."
+      ],
+      [
+        "When the clue works but the gesture fails",
+        "If people correctly predict another article and swipe over the row but the page moves vertically, check which element received the gesture. [Julia Evans’s debugging process](#read/evans-debug) helps isolate the first point where the system departs from the expected behavior.\n\nFor release, provide a labeled next control and keyboard access. Repeat the task with a screen reader. The edge of a card only helps people who can see it. A short animation may finish before a reader reaches this row."
+      ]
+    ],
+    "challenge": [
+      "There is just one article, yet the page still shows the edge of an empty second card. Three people swipe. Has the design worked?",
+      "The cue succeeded in suggesting an action, but promised content that does not exist. Show the cue only when more content exists. Test one item, multiple items and the final position. Measure finding an article or correctly recognizing the end of the collection."
+    ]
   }
 }

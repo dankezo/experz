@@ -548,5 +548,35 @@
     "analysis": "Nhóm nghiên cứu ghi nhận chẩn đoán rung nhĩ mới. Câu hỏi về giảm đột quỵ cần số liệu đột quỵ được theo dõi và đối chiếu riêng.",
     "example": "Từ hai tỷ lệ làm tròn 3,9% và 0,9%, chênh lệch là 3 điểm phần trăm, tương đương khoảng 30 chẩn đoán thêm trên 1.000 người trong bốn tháng.",
     "limit": "Nghiên cứu tuyển người có nguy cơ rung nhĩ cao. Kết quả này không xác định ai nên mua thiết bị, thực hiện sàng lọc hay thay đổi điều trị."
+  },
+  "simons-data": {
+    "analysis": "Simons nói về độ bền của tín hiệu. Experz dùng một lịch giao hàng giả định để minh họa cách kiểm tra trên dữ liệu đến sau.",
+    "example": "Quy tắc mới đúng 13 ngày trong 20 ngày, còn cách luôn đoán đúng giờ đúng 15 ngày.",
+    "limit": "Các ngày có thể cùng chịu ảnh hưởng của một đợt mưa."
+  },
+  "gambetta-extrapolation": {
+    "analysis": "Khi sai lệch gần tỉ lệ với mức nhiễu, so sánh hai mức cho phép ước lượng phần sai lệch đầu tiên.",
+    "example": "Hai lần 0,72 trừ 0,64 bằng 0,80. Đây là ví dụ do Experz dựng.",
+    "limit": "Phép trừ khuếch đại dao động do số lần đo hữu hạn. Cần kiểm tra giả thiết tuyến tính."
+  },
+  "duflo-fertilizer": {
+    "analysis": "Ở Kenya, nhóm Duflo tách lúc trả tiền khỏi lúc cần dùng phân bón. Thử nghiệm cho phép so sánh cùng điều kiện giao hàng ở hai thời điểm.",
+    "example": "Ở vụ đầu, 45% nhóm nhận đề nghị báo cáo có dùng phân bón, so với 34% ở nhóm so sánh. Chênh lệch thô là 11 điểm phần trăm.",
+    "limit": "Hiệu ứng không kéo dài sang mùa sau. Tỷ lệ sử dụng cũng chưa cho biết lợi nhuận của từng hộ."
+  },
+  "shiller-crash": {
+    "analysis": "Shiller hỏi gần thời điểm xảy ra cú sập năm 1987. Đánh giá tin tức là quan trọng và quyết định mua bán chỉ liên hệ yếu trong các câu trả lời.",
+    "example": "Ví dụ Experz có 12 người bán trong 60 người coi tin là quan trọng và 8 người bán trong 40 người còn lại. Tỷ lệ bán ở cả hai nhóm là 20%.",
+    "limit": "Ký ức, việc ai chọn trả lời và thứ tự nhận tin có thể làm lệch kết quả. Khảo sát niềm tin không dự báo giá cổ phiếu."
+  },
+  "kotler-marketing-audit": {
+    "analysis": "Khoản thu sau hoàn trả chưa cho biết mỗi nhóm khách cần bao nhiêu công hỗ trợ. Câu H trong phiếu đánh giá của Kotler hỏi người quản lý có biết khả năng sinh lợi theo nhóm khách và kênh bán hay không.",
+    "example": "Ví dụ Experz dùng doanh thu thuần 50 cho mỗi đơn. Sau chi phí biến đổi 46 ở A và 40 ở B, hai kênh lần lượt còn 400 từ 100 đơn và 500 từ 50 đơn.",
+    "limit": "Nếu chưa tách được chi phí tăng theo đơn khỏi lương cố định thì chưa thể kết luận tiết kiệm được bao nhiêu khi chuyển ngân sách."
+  },
+  "norman-signifiers": {
+    "analysis": "Norman gọi tín hiệu giúp con người suy đoán trạng thái hoặc cách hành động là signifier. Một danh sách cuộn tốt vẫn có thể bị hiểu nhầm là một thẻ duy nhất.",
+    "example": "Trong ví dụ giả định, hai nhóm, mỗi nhóm tám người, tìm bài thứ ba. Hai người thành công ở giao diện cũ và sáu người thành công khi mép thẻ kế xuất hiện.",
+    "limit": "Thử nghiệm nhỏ giúp phát hiện chỗ vướng. Người dùng bàn phím hoặc trình đọc màn hình cần có đường thao tác riêng để kiểm tra."
   }
 }

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "shiller-crash",
+    "person": "robert-shiller",
+    "kind": "post",
+    "notes": {
+      "en": "Separate what people recall hearing, how they rated it and what they did during the same period.",
+      "vi": "Tách tin người trả lời nhớ, mức họ đánh giá tin đó quan trọng và hành động trong cùng khoảng thời gian.",
+      "zh": "分开记录受访者记住的消息、重要性评分和同期行动。",
+      "ru": "Разделите воспоминание о новости, оценку её важности и действие за тот же период.",
+      "fr": "Distinguez les nouvelles retenues, leur importance perçue et les actes sur la même période.",
+      "es": "Separa las noticias recordadas, su importancia atribuida y los actos durante el mismo periodo."
+    },
+    "lesson": "compare-market-survey-groups",
+    "resources": [
+      {
+        "label": "Yale · Stock Market Confidence Indices",
+        "url": "https://som.yale.edu/centers/international-center-for-finance/data/stock-market-confidence-indices"
+      },
+      {
+        "label": "Yale · Index methodology",
+        "url": "https://som.yale.edu/blog/prof-robert-shillers-us-crash-confidence-index"
+      },
+      {
+        "label": "Shiller · Yale memoir, pp. 225–226",
+        "url": "https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf"
+      }
+    ],
+    "url": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/1096/",
+    "title": "Investor Behavior in the October 1987 Stock Market Crash: Survey Evidence",
+    "locator": "Cowles Foundation Discussion Paper 853 · abstract, findings 1–3 · November 1987",
+    "date": "1987-11-01"
+  }
+]

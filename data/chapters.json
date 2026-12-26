@@ -262,5 +262,25 @@
         "Xem phần công cụ và truy xuất. Trong ví dụ đơn hàng, trạng thái mới phải đến từ bản ghi cập nhật."
       ]
     ]
+  },
+  "simons-data": {
+    "transcript": "https://eng.lish.video/watch/TED/en/U5kIdtMJGc8",
+    "chapters": [
+      [
+        "13:37",
+        "Trước khi tìm mẫu",
+        "Simons mô tả bước lưu và chuẩn bị dữ liệu. Giữ cả thời điểm nhóm thực sự nhận được mỗi giá trị để có thể dựng lại một quyết định cũ."
+      ],
+      [
+        "13:52",
+        "Lời phản biện của Anderson",
+        "Người phỏng vấn hỏi liệu một dấu hiệu riêng lẻ có thể xuất hiện ngẫu nhiên. Ghi lại cả số phép thử đã thất bại khi tìm thấy dấu hiệu này."
+      ],
+      [
+        "14:17",
+        "Dấu hiệu phai dần",
+        "Simons lưu ý rằng mẫu cũ có thể biến mất. Hãy đặt lịch đối chiếu với dữ liệu mới trước khi dựa vào một quy luật đã biết."
+      ]
+    ]
   }
 }

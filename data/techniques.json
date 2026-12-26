@@ -4405,5 +4405,555 @@
         "exercise": "¿Qué revelan el 3,9 % y el 0,9 % sobre la detección a cuatro meses?"
       }
     }
+  },
+  {
+    "id": "check-independent-data",
+    "person": "jim-simons",
+    "level": 2,
+    "topic": "Quant Finance",
+    "source": {
+      "title": "The mathematician who cracked Wall Street | Jim Simons",
+      "url": "https://www.youtube.com/watch?v=U5kIdtMJGc8&t=817s",
+      "date": "2015-09-25",
+      "locator": "13:37–14:22 · Data preparation, chance and fading patterns",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "TED2015",
+        "url": "https://www.ted.com/talks/jim_simons_the_mathematician_who_cracked_wall_street"
+      },
+      {
+        "label": "English subtitles · TED",
+        "url": "https://eng.lish.video/watch/TED/en/U5kIdtMJGc8"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Test a pattern on later observations",
+        "summary": "What happens to a promising pattern when the next month arrives?",
+        "steps": [
+          "Record when each observation became available.",
+          "Freeze the rule and a simple baseline before scoring.",
+          "Compare both on a later period and monitor changes."
+        ],
+        "limit": "A single period cannot establish that a pattern will last.",
+        "exercise": "Why exclude a Tuesday correction from a Monday forecast?"
+      },
+      "vi": {
+        "title": "Thử quy luật trên dữ liệu đến sau",
+        "summary": "Nếu chuyển sang tháng kế tiếp, dấu hiệu đầy hứa hẹn còn đúng không?",
+        "steps": [
+          "Ghi lúc thực sự nhận được mỗi dữ liệu.",
+          "Chốt quy tắc và cách dự đoán đơn giản dùng để so sánh.",
+          "Chấm cả hai trên giai đoạn sau rồi theo dõi thay đổi."
+        ],
+        "limit": "Một giai đoạn chưa chứng minh quy luật sẽ tồn tại lâu dài.",
+        "exercise": "Vì sao phải loại số liệu sửa vào thứ Ba khỏi dự báo thứ Hai?"
+      },
+      "zh": {
+        "title": "用后来的观测检验规律",
+        "summary": "到下个月，这个规律还成立吗？",
+        "steps": [
+          "记录每项数据何时可用。",
+          "评估前固定规则和简单的比较基准。",
+          "用后续数据比较两者，并持续观察变化。"
+        ],
+        "limit": "一个时期无法证明规律会长期持续。",
+        "exercise": "周一的预测为何不能用周二的修订数据？"
+      },
+      "ru": {
+        "title": "Проверить закономерность на новых данных",
+        "summary": "Сохранится ли эффект в следующем месяце?",
+        "steps": [
+          "Запишите время получения каждого значения.",
+          "Зафиксируйте правило и простой ориентир до проверки.",
+          "Сравните их на следующем периоде и следите за изменениями."
+        ],
+        "limit": "Одного периода мало для вывода об устойчивости.",
+        "exercise": "Почему в прогнозе на понедельник нельзя учитывать поправку вторника?"
+      },
+      "fr": {
+        "title": "Tester une régularité sur les observations suivantes",
+        "summary": "Le signal persiste-t-il le mois suivant ?",
+        "steps": [
+          "Notez quand chaque donnée devient disponible.",
+          "Fixez la règle et un repère simple avant le test.",
+          "Comparez les deux sur la période suivante et suivez leur évolution."
+        ],
+        "limit": "Une seule période ne prouve pas la persistance du signal.",
+        "exercise": "Pourquoi exclure une correction du mardi de la prévision du lundi ?"
+      },
+      "es": {
+        "title": "Probar un patrón con datos posteriores",
+        "summary": "¿Se mantiene la señal al mes siguiente?",
+        "steps": [
+          "Anota cuándo estuvo disponible cada dato.",
+          "Fija la regla y una referencia sencilla antes de evaluar.",
+          "Compara ambas en el período siguiente y observa los cambios."
+        ],
+        "limit": "Un período no demuestra que el patrón vaya a durar.",
+        "exercise": "¿Por qué excluir del pronóstico del lunes una corrección del martes?"
+      }
+    }
+  },
+  {
+    "id": "extrapolate-noise",
+    "person": "jay-gambetta",
+    "level": 2,
+    "topic": "Quantum Computing",
+    "source": {
+      "title": "Error Mitigation for Short-Depth Quantum Circuits",
+      "url": "https://research.ibm.com/publications/error-mitigation-for-short-depth-quantum-circuits",
+      "date": "2017-11-03",
+      "locator": "Abstract · Richardson extrapolation to the zero-noise limit",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Temme, Bravyi & Gambetta · arXiv",
+        "url": "https://arxiv.org/abs/1612.02058"
+      },
+      {
+        "label": "Kandala et al. · Nature",
+        "url": "https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Check a zero-noise extrapolation",
+        "summary": "Can making a circuit noisier reveal its ideal average?",
+        "steps": [
+          "Choose a short circuit with a known reference mean.",
+          "Estimate its mean at the original and twice the noise level under a linear model.",
+          "Use twice the first mean minus the second and check another noise level."
+        ],
+        "limit": "Curvature and sampling error can overwhelm the correction.",
+        "exercise": "Which average follows from 0.72 at one unit and 0.64 at two?"
+      },
+      "vi": {
+        "title": "Kiểm tra ngoại suy về mức nhiễu bằng không",
+        "summary": "Đo một mạch có nhiều nhiễu hơn giúp gì cho việc ước tính giá trị lý tưởng?",
+        "steps": [
+          "Chọn mạch ngắn biết trước giá trị trung bình lý tưởng.",
+          "Ước tính trung bình ở mức nhiễu gốc và gấp đôi với giả thiết tuyến tính.",
+          "Lấy hai lần trung bình đầu trừ trung bình sau rồi kiểm tra thêm một mức nhiễu."
+        ],
+        "limit": "Độ cong và sai số lấy mẫu có thể lấn át hiệu chỉnh.",
+        "exercise": "Từ 0,72 ở mức một và 0,64 ở mức hai, bạn suy ra trung bình nào?"
+      },
+      "zh": {
+        "title": "检验零噪声外推",
+        "summary": "增加电路噪声能否帮助估计理想均值？",
+        "steps": [
+          "选择理想均值已知的短电路。",
+          "在线性假设下估计原噪声与两倍噪声下的均值。",
+          "用第一个均值的两倍减去第二个，再用另一个噪声水平检查。"
+        ],
+        "limit": "曲率和抽样误差可能抵消改进。",
+        "exercise": "若两次均值为0.72和0.64，外推值是多少？"
+      },
+      "ru": {
+        "title": "Проверить экстраполяцию к нулевому шуму",
+        "summary": "Поможет ли усиление шума оценить идеальное среднее?",
+        "steps": [
+          "Возьмите короткую схему с известным идеальным средним.",
+          "Оцените средние при исходном и удвоенном шуме в линейной модели.",
+          "Из удвоенного первого среднего вычтите второе и проверьте ещё один уровень шума."
+        ],
+        "limit": "Кривизна и ошибки выборки могут свести поправку на нет.",
+        "exercise": "Какую оценку дают 0,72 и 0,64?"
+      },
+      "fr": {
+        "title": "Vérifier une extrapolation à bruit nul",
+        "summary": "Augmenter le bruit aide-t-il à estimer la moyenne idéale ?",
+        "steps": [
+          "Choisissez un circuit court dont la moyenne idéale est connue.",
+          "Estimez les moyennes au bruit initial et au double sous une hypothèse linéaire.",
+          "Soustrayez la seconde moyenne du double de la première et testez un autre niveau de bruit."
+        ],
+        "limit": "La courbure et les fluctuations statistiques peuvent annuler le gain.",
+        "exercise": "Quelle moyenne déduire de 0,72 puis 0,64 ?"
+      },
+      "es": {
+        "title": "Comprobar una extrapolación a ruido cero",
+        "summary": "¿Ayuda aumentar el ruido a estimar la media ideal?",
+        "steps": [
+          "Elige un circuito corto cuya media ideal se conozca.",
+          "Estima las medias con el ruido inicial y el doble bajo un modelo lineal.",
+          "Resta la segunda media del doble de la primera y comprueba otro nivel de ruido."
+        ],
+        "limit": "La curvatura y el error de muestreo pueden superar la corrección.",
+        "exercise": "¿Qué media se obtiene a partir de 0,72 y 0,64?"
+      }
+    }
+  },
+  {
+    "id": "test-a-timing-barrier",
+    "person": "esther-duflo",
+    "topic": "Economics",
+    "level": 2,
+    "tools": [
+      {
+        "label": "J-PAL · Kenya",
+        "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya"
+      },
+      {
+        "label": "American Economic Review",
+        "url": "https://www.povertyactionlab.org/media/file-research-paper/nudging-farmers-use-fertilizer-theory-and-experimental-evidence-kenya"
+      }
+    ],
+    "source": {
+      "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/312_408%20Nudging%20Farmers%20to%20Use%20Fertilizer%20-%20Experimental%20Evidence%20from%20Kenya%20AER%20Oct%202011.pdf",
+      "title": "Nudging Farmers to Use Fertilizer: Theory and Experimental Evidence from Kenya",
+      "locator": "Duflo, Kremer & Robinson · AER 101 (2011) · Tables 3–4, pp. 2370–2377",
+      "date": "2011-10-01",
+      "lang": "en"
+    },
+    "text": {
+      "en": {
+        "title": "Test when to make an offer",
+        "summary": "Move the offer date while holding price and delivery fixed. Measure actual use in each group.",
+        "steps": [
+          "Randomly assign eligible participants to early or late contact.",
+          "Keep the product, price and delivery terms identical.",
+          "Compare use among everyone assigned to each arm, then check a later cycle."
+        ],
+        "limit": "One season cannot establish a lasting habit.",
+        "exercise": "Design a timing test for a course with low attendance."
+      },
+      "vi": {
+        "title": "Thử thay đổi thời điểm chào mua",
+        "summary": "Giữ giá và cách giao hàng, đổi ngày đề nghị mua rồi đo tỷ lệ sử dụng thật của từng nhóm.",
+        "steps": [
+          "Chia ngẫu nhiên người đủ điều kiện vào nhóm được mời sớm hoặc muộn.",
+          "Giữ nguyên sản phẩm, giá và điều kiện giao hàng.",
+          "So tỷ lệ sử dụng trên toàn bộ mỗi nhóm được phân và đo thêm ở kỳ sau."
+        ],
+        "limit": "Một mùa chưa đủ chứng minh đã hình thành thói quen.",
+        "exercise": "Thiết kế thử nghiệm cho lớp học ít người đến."
+      },
+      "zh": {
+        "title": "测试发出邀请的时间",
+        "summary": "保持价格和配送方式不变，比较不同邀请时间的实际使用率。",
+        "steps": [
+          "随机分配早期和晚期邀请。",
+          "保持产品、价格和配送条件相同。",
+          "按最初分组比较使用率，并在下期复查。"
+        ],
+        "limit": "一个季度不能证明习惯已形成。",
+        "exercise": "为出席率低的课程设计实验。"
+      },
+      "ru": {
+        "title": "Проверить время предложения",
+        "summary": "Сохраните цену и доставку, измените время предложения и измерьте долю пользователей.",
+        "steps": [
+          "Случайно распределите участников по срокам приглашения.",
+          "Сохраните товар, цену и условия доставки.",
+          "Сравните доли по исходным группам и повторите измерение в следующем цикле."
+        ],
+        "limit": "Один сезон не доказывает устойчивость привычки.",
+        "exercise": "Продумайте эксперимент для курса с низкой посещаемостью."
+      },
+      "fr": {
+        "title": "Tester le moment de l’offre",
+        "summary": "À prix et livraison constants, déplacez la date de l’offre et mesurez l’usage réel.",
+        "steps": [
+          "Tirez au sort les invitations précoces et tardives.",
+          "Gardez le même produit, le même prix et la même livraison.",
+          "Comparez les taux par groupe initial et vérifiez le cycle suivant."
+        ],
+        "limit": "Une saison ne démontre pas une habitude durable.",
+        "exercise": "Concevez un essai pour un cours peu fréquenté."
+      },
+      "es": {
+        "title": "Probar cuándo hacer una oferta",
+        "summary": "Mantén el precio y la entrega, cambia la fecha y mide el uso real.",
+        "steps": [
+          "Asigna al azar invitaciones tempranas y tardías.",
+          "Mantén iguales el producto, el precio y la entrega.",
+          "Compara el uso por grupo inicial y repite la medición en el siguiente ciclo."
+        ],
+        "limit": "Una temporada no demuestra un hábito duradero.",
+        "exercise": "Diseña una prueba para un curso con poca asistencia."
+      }
+    }
+  },
+  {
+    "id": "compare-market-survey-groups",
+    "person": "robert-shiller",
+    "topic": "Markets",
+    "level": 2,
+    "tools": [
+      {
+        "label": "Yale · Stock Market Confidence Indices",
+        "url": "https://som.yale.edu/centers/international-center-for-finance/data/stock-market-confidence-indices"
+      },
+      {
+        "label": "Yale · Index methodology",
+        "url": "https://som.yale.edu/blog/prof-robert-shillers-us-crash-confidence-index"
+      },
+      {
+        "label": "Shiller · Yale memoir, pp. 225–226",
+        "url": "https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf"
+      }
+    ],
+    "source": {
+      "url": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/1096/",
+      "title": "Investor Behavior in the October 1987 Stock Market Crash: Survey Evidence",
+      "locator": "Cowles Foundation Discussion Paper 853 · abstract, findings 1–3 · November 1987",
+      "date": "1987-11-01",
+      "lang": "en"
+    },
+    "text": {
+      "en": {
+        "title": "Compare beliefs with actions in a market survey",
+        "summary": "Separate what people recall hearing, how they rated it and what they did during the same period.",
+        "steps": [
+          "Define a time window and identify individuals and institutions separately.",
+          "Record what respondents heard before trading and whether they bought, sold or stayed put.",
+          "Compare action rates within each group and retain counts for unanswered questions."
+        ],
+        "limit": "Self-reports after a shock cannot establish what caused the market to move.",
+        "exercise": "Recompute a pooled survey result using the same mix of investors in both periods."
+      },
+      "vi": {
+        "title": "Đối chiếu niềm tin với hành động trong khảo sát thị trường",
+        "summary": "Tách tin người trả lời nhớ, mức họ đánh giá tin đó quan trọng và hành động trong cùng khoảng thời gian.",
+        "steps": [
+          "Chọn khung thời gian và tách nhà đầu tư cá nhân khỏi tổ chức.",
+          "Ghi tin họ nhận trước khi giao dịch và họ đã mua, bán hay đứng ngoài.",
+          "So tỷ lệ hành động trong từng nhóm và ghi riêng câu bị bỏ trống."
+        ],
+        "limit": "Hồi tưởng sau biến cố chưa xác định được nguyên nhân biến động của thị trường.",
+        "exercise": "Tính lại kết quả gộp khi giữ cơ cấu người trả lời giống nhau giữa hai kỳ."
+      },
+      "zh": {
+        "title": "对照投资者的看法和行动",
+        "summary": "分开记录受访者记住的消息、重要性评分和同期行动。",
+        "steps": [
+          "限定时间并区分个人与机构。",
+          "记录交易前收到的消息，以及买入、卖出或未交易。",
+          "在组内比较行动比例，另记未回答人数。"
+        ],
+        "limit": "事后回忆无法确定市场波动的原因。",
+        "exercise": "固定两期样本构成后重新计算合计比例。"
+      },
+      "ru": {
+        "title": "Сопоставить мнения и действия инвесторов",
+        "summary": "Разделите воспоминание о новости, оценку её важности и действие за тот же период.",
+        "steps": [
+          "Выберите период и отделите частных инвесторов от организаций.",
+          "Запишите, что участники слышали до сделки и купили ли они, продали или воздержались.",
+          "Сравните доли внутри групп и отдельно учтите пропуски."
+        ],
+        "limit": "Воспоминания после шока не устанавливают причину движения рынка.",
+        "exercise": "Пересчитайте общий результат при одинаковом составе групп в двух периодах."
+      },
+      "fr": {
+        "title": "Comparer opinions et actes des investisseurs",
+        "summary": "Distinguez les nouvelles retenues, leur importance perçue et les actes sur la même période.",
+        "steps": [
+          "Fixez la période et séparez particuliers et institutions.",
+          "Notez les nouvelles reçues avant la transaction et la décision d’acheter, de vendre ou de s’abstenir.",
+          "Comparez les taux par groupe et comptez les non-réponses à part."
+        ],
+        "limit": "Un témoignage rétrospectif ne suffit pas à établir la cause du mouvement des prix.",
+        "exercise": "Recalculez le résultat global à composition constante sur deux périodes."
+      },
+      "es": {
+        "title": "Contrastar opiniones y actos de los inversores",
+        "summary": "Separa las noticias recordadas, su importancia atribuida y los actos durante el mismo periodo.",
+        "steps": [
+          "Fija el periodo y distingue a particulares e instituciones.",
+          "Registra qué sabían antes de operar y si compraron, vendieron o se abstuvieron.",
+          "Compara las tasas dentro de cada grupo y registra las omisiones aparte."
+        ],
+        "limit": "Los recuerdos posteriores no establecen la causa del movimiento del mercado.",
+        "exercise": "Recalcula el resultado conjunto manteniendo la misma composición en ambos periodos."
+      }
+    }
+  },
+  {
+    "id": "audit-segment-margin",
+    "person": "philip-kotler",
+    "level": 1,
+    "topic": "Marketing",
+    "source": {
+      "url": "https://www.marketingjournal.org/the-executive-guide-to-marketing-effectiveness-philip-kotler/",
+      "date": "2016-05-14",
+      "title": "The Executive Guide to Marketing Effectiveness",
+      "locator": "Marketing Effectiveness Assessment · questions B, H and I · example on page 2",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Marketing Effectiveness Assessment · PDF",
+        "url": "https://www.marketingjournal.org/Marketing%20Effectiveness%20Assessment.pdf"
+      },
+      {
+        "label": "American Marketing Association",
+        "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Check margin by customer segment",
+        "summary": "A channel that attracts many orders can also absorb more service time. Compare equal periods before moving the budget.",
+        "steps": [
+          "Split paid orders by channel and customer type.",
+          "Subtract variable delivery, service and acquisition costs from net sales.",
+          "Check how a revised cost estimate changes the ranking."
+        ],
+        "limit": "Past averages cannot predict the return on the next dollar.",
+        "exercise": "Find the acquisition cost at which two groups contribute the same amount per order."
+      },
+      "vi": {
+        "title": "So phần tiền còn lại theo nhóm khách",
+        "summary": "Kênh nhiều đơn cũng có thể tốn công phục vụ hơn. So cùng kỳ trước khi đổi ngân sách.",
+        "steps": [
+          "Tách đơn đã thanh toán theo kênh và nhóm khách.",
+          "Trừ chi phí biến đổi để giao hàng, hỗ trợ và tìm khách khỏi doanh thu thuần.",
+          "Thử đổi một ước tính chi phí rồi xếp lại hai nhóm."
+        ],
+        "limit": "Số bình quân trong quá khứ không dự báo được hiệu quả đồng chi tiếp theo.",
+        "exercise": "Tìm chi phí thu hút khách khiến hai nhóm còn lại số tiền bằng nhau trên mỗi đơn."
+      },
+      "zh": {
+        "title": "按客群比较贡献利润",
+        "summary": "订单多的渠道也可能需要更多服务。调整预算前先比较同一时段。",
+        "steps": [
+          "按渠道和客群拆分已付款订单。",
+          "从净销售额中扣除交付、服务和获客的变动成本。",
+          "改变一项成本估计并重新排序。"
+        ],
+        "limit": "历史平均值不能预测下一笔投入的回报。",
+        "exercise": "找出两组每单贡献相等时的获客成本。"
+      },
+      "ru": {
+        "title": "Сравните вклад разных групп клиентов",
+        "summary": "Каналу с большим числом заказов может требоваться больше поддержки. Сравните один период.",
+        "steps": [
+          "Разделите оплаченные заказы по каналам и группам клиентов.",
+          "Вычтите переменные затраты на доставку, поддержку и привлечение из чистой выручки.",
+          "Измените оценку одной статьи затрат и повторите сравнение."
+        ],
+        "limit": "Средние показатели прошлого не предсказывают отдачу от следующего вложения.",
+        "exercise": "Найдите стоимость привлечения, при которой вклад с заказа в двух группах равен."
+      },
+      "fr": {
+        "title": "Comparer la marge par clientèle",
+        "summary": "Un canal qui attire plus de commandes peut exiger plus de suivi. Comparez les mêmes périodes.",
+        "steps": [
+          "Séparez les commandes payées par canal et type de client.",
+          "Déduisez les coûts variables de livraison, de suivi et d’acquisition du chiffre d’affaires net.",
+          "Modifiez une estimation de coût et refaites le classement."
+        ],
+        "limit": "Les moyennes passées ne prédisent pas le rendement de la prochaine dépense.",
+        "exercise": "Trouvez le coût d’acquisition qui égalise les marges par commande."
+      },
+      "es": {
+        "title": "Compara el margen por segmento",
+        "summary": "El canal con más pedidos puede exigir más atención. Compara el mismo período antes de mover el presupuesto.",
+        "steps": [
+          "Separa los pedidos pagados por canal y tipo de cliente.",
+          "Resta los costes variables de entrega, atención y captación de las ventas netas.",
+          "Modifica una estimación de coste y vuelve a ordenar los segmentos."
+        ],
+        "limit": "Los promedios pasados no predicen el rendimiento de la siguiente inversión.",
+        "exercise": "Busca el coste de captación que iguala el margen por pedido."
+      }
+    }
+  },
+  {
+    "id": "test-interface-signifiers",
+    "person": "don-norman",
+    "level": 1,
+    "topic": "UX Design",
+    "source": {
+      "url": "https://jnd.org/signifiers-not-affordances/",
+      "date": "2008-11-17",
+      "title": "Signifiers, not affordances",
+      "locator": "Train platform example · Signifiers, Not Affordances · bookmark and scrollbar examples",
+      "lang": "en"
+    },
+    "tools": [
+      {
+        "label": "Don Norman · Apple",
+        "url": "https://jnd.org/where-did-the-term-user-experience-ux-come-from/"
+      },
+      {
+        "label": "The Design of Everyday Things",
+        "url": "https://jnd.org/preface-design-of-everyday-things-revised-edition/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Check whether people can see the next action",
+        "summary": "Keep the interaction working the same way and change only the cue that suggests it.",
+        "steps": [
+          "Give a new user a goal without naming a gesture.",
+          "Observe the first action and what the user expects.",
+          "Test a clearer cue with another group on the same task."
+        ],
+        "limit": "A visible hint cannot fix a control that a person cannot operate.",
+        "exercise": "Test whether an edge of the next card makes a horizontal list easier to discover."
+      },
+      "vi": {
+        "title": "Kiểm tra xem người dùng có nhận ra thao tác tiếp theo",
+        "summary": "Giữ cách tương tác như cũ và chỉ thay dấu hiệu gợi ý thao tác.",
+        "steps": [
+          "Giao một mục tiêu cho người mới mà không nhắc đến thao tác tay.",
+          "Quan sát hành động đầu tiên và điều họ mong đợi.",
+          "Thử dấu hiệu rõ hơn với nhóm khác làm cùng nhiệm vụ."
+        ],
+        "limit": "Chỉ dẫn rõ không sửa được một nút mà người dùng không thể thao tác.",
+        "exercise": "Thử hé thẻ tiếp theo xem người đọc có dễ nhận ra danh sách ngang hơn không."
+      },
+      "zh": {
+        "title": "测试下一步操作能否被发现",
+        "summary": "保持交互方式不变，只改变提示线索。",
+        "steps": [
+          "给新用户一个目标，不要说出手势。",
+          "观察第一次操作和预期结果。",
+          "让另一组用更明显的提示完成同一任务。"
+        ],
+        "limit": "清晰的提示无法修复用户无法操作的控件。",
+        "exercise": "测试露出下一张卡片能否帮助用户发现横向列表。"
+      },
+      "ru": {
+        "title": "Проверьте, заметен ли следующий шаг",
+        "summary": "Оставьте действие прежним и измените только подсказку.",
+        "steps": [
+          "Дайте новичку цель, не называя жест.",
+          "Запишите первое действие и ожидание пользователя.",
+          "Покажите другой группе более заметную подсказку при той же задаче."
+        ],
+        "limit": "Подсказка не исправит недоступный элемент управления.",
+        "exercise": "Проверьте, помогает ли край следующей карточки заметить горизонтальный список."
+      },
+      "fr": {
+        "title": "Vérifier si le prochain geste est visible",
+        "summary": "Conservez le comportement et changez seulement l’indice qui le suggère.",
+        "steps": [
+          "Donnez un objectif sans nommer le geste.",
+          "Observez le premier geste et le résultat attendu.",
+          "Testez un indice plus clair avec un autre groupe et la même tâche."
+        ],
+        "limit": "Un indice ne répare pas une commande impossible à utiliser.",
+        "exercise": "Testez si le bord de la carte suivante révèle le défilement horizontal."
+      },
+      "es": {
+        "title": "Comprueba si se descubre el siguiente paso",
+        "summary": "Mantén la interacción y cambia solo la pista que la sugiere.",
+        "steps": [
+          "Da una meta sin nombrar el gesto.",
+          "Observa la primera acción y el resultado esperado.",
+          "Prueba una pista más clara con otro grupo y la misma tarea."
+        ],
+        "limit": "Una pista no arregla un control que el usuario no puede manejar.",
+        "exercise": "Prueba si mostrar el borde de la tarjeta siguiente revela el desplazamiento horizontal."
+      }
+    }
   }
 ]

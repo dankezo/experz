@@ -11836,7 +11836,7 @@
       "lang": "vi",
       "basis": "text",
       "tag": "Cam kết",
-      "short": "Nếu biết trước toàn bộ công việc đi kèm, bạn có nhận lời như ban đầu không?",
+      "short": "Nhận một vị trí mới cũng đồng nghĩa với những cuộc họp và chuyến đi lặp lại mỗi tháng. Liệu bạn còn muốn nhận việc khi nhìn thấy cả lịch ấy?",
       "detail": "Godin đặt quyết định hấp dẫn ở thời điểm đầu cạnh những nghĩa vụ ít ai tính đến khi phải thực hiện nó lâu dài."
     }
   },
@@ -12129,6 +12129,567 @@
       "short": "Topol điểm lại một loạt bài trên Science, gồm nghiên cứu ngẫu nhiên về hỗ trợ công việc viết bằng ChatGPT.",
       "detail": "Một thí nghiệm về chất lượng bài viết có thể gợi ý cách đánh giá công cụ. Để kết luận về chăm sóc người bệnh, cần xem người tham gia và nhiệm vụ có phù hợp hay không.",
       "basis": "text"
+    }
+  },
+  {
+    "id": "simons-numberphile",
+    "title": "Jim Simons (full length interview) - Numberphile",
+    "person": "jim-simons",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=QNznD9hMEh0",
+    "via": "https://www.youtube.com/channel/UCyp1gCHZJU_fGWFf2rtMkCg",
+    "date": "2015-05-13",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Toán ứng dụng",
+      "short": "Numberphile phát hành bản phỏng vấn dài với Jim Simons.",
+      "detail": "Khi nghe ông kể về việc lập công ty, thử phân biệt đóng góp của người đặt câu hỏi và người trực tiếp viết mô hình."
+    },
+    "recording": {
+      "channel": "Numberphile2",
+      "duration": 3643,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "simons-flatiron",
+    "title": "Letter From the Chair · 2018",
+    "person": "jim-simons",
+    "kind": "writing",
+    "url": "https://annualreports.simonsfoundation.org/2018/letters/from-the-chair/",
+    "via": "https://annualreports.simonsfoundation.org/2018/",
+    "date": null,
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Tổ chức nhóm",
+      "short": "Từ một cuộc họp năm 2012, hai ý tưởng trở thành chương trình dài hạn của quỹ.",
+      "detail": "Simons kể lại vì sao bên cạnh việc cấp kinh phí cho nhóm ở nhiều nơi, quỹ cũng xây viện tính toán của riêng mình."
+    }
+  },
+  {
+    "id": "gambetta-qiskit",
+    "title": "Performance Isn't Just for Hardware (IBM's Dr. Jay Gambetta at Quantum World Congress 2024)",
+    "person": "jay-gambetta",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=vU-gP1bwOJ0",
+    "via": "https://www.youtube.com/channel/UC5C-hbqp9M3paU-l6QaNYqw",
+    "date": "2024-09-14",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Biên dịch",
+      "short": "Vì sao phải xem phần mềm khi đánh giá hiệu năng của thiết bị lượng tử?",
+      "detail": "Bài nói lấy Qiskit làm ví dụ. Hãy thử theo dõi cách một yêu cầu ở mức chương trình được chuyển thành các thao tác trên máy."
+    },
+    "recording": {
+      "channel": "Connected DMV",
+      "duration": 997,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "gambetta-utility",
+    "title": "Keynote: Entering the Era of Quantum Utility",
+    "person": "jay-gambetta",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=De2IlWji8Ck",
+    "via": "https://www.youtube.com/channel/UCwx7Y3W30N8aS_tiCy2x-2g",
+    "date": "2023-12-05",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Mô phỏng",
+      "short": "Tại hội nghị IBM, nhiều diễn giả cùng thảo luận về ích lợi của việc chạy mạch trên thiết bị thật.",
+      "detail": "Ghi lại nhóm lấy phép tính cổ điển nào làm mốc so sánh và ai trình bày từng kết quả."
+    },
+    "recording": {
+      "channel": "IBM Research",
+      "duration": 2732,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "gambetta-smart",
+    "title": "Unlocking Our Quantum Future with IBM’s Director of Research Jay Gambetta | Smart Talks with IBM",
+    "person": "jay-gambetta",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=F1dLNmNS1cc",
+    "via": "https://www.youtube.com/channel/UC8cc4pVKVHG7A9fbNsRNrLQ",
+    "date": "2025-11-19",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Hệ thống lai",
+      "short": "Malcolm Gladwell hỏi Gambetta về vai trò chung của hai loại máy tính.",
+      "detail": "Từ phút 11:07, thử ghi lại công việc phù hợp với mỗi loại bộ xử lý. Đến 18:21, đối chiếu với các trở ngại kỹ thuật."
+    },
+    "recording": {
+      "channel": "IBM",
+      "duration": 3151,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "gambetta-632nm",
+    "title": "How IBM is Building Scalable Quantum Computers | Jay Gambetta on Nighthawk R3",
+    "person": "jay-gambetta",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=_bAjdW2jGsw",
+    "via": "https://www.youtube.com/channel/UCy_GEzh0W9Ul0YFl4Dup7Sg",
+    "date": "2026-12-15",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Kiến trúc",
+      "short": "Kết nối nhiều bộ xử lý đặt ra vấn đề gì ngoài số qubit?",
+      "detail": "Ở phút 34:28, người phỏng vấn chuyển sang cách kết nối bộ xử lý cho các hệ thống đang được lên kế hoạch. Phân biệt mục tiêu tương lai với kết quả đo được hôm nay."
+    },
+    "recording": {
+      "channel": "632nm",
+      "duration": 4362,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "gambetta-hardware",
+    "title": "Error mitigation extends the computational reach of a noisy quantum processor",
+    "person": "jay-gambetta",
+    "kind": "writing",
+    "url": "https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor",
+    "via": "https://research.ibm.com/people/jay-gambetta",
+    "date": "2019-03-27",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Thực nghiệm",
+      "short": "Ở mạch thật, ngoại suy giúp cải thiện ước lượng nào?",
+      "detail": "Nhóm Kandala thử từ các phép đo trên một hoặc hai qubit đến bài toán mô phỏng. So sánh phạm vi thí nghiệm với giả thiết trong nghiên cứu năm 2017."
+    }
+  },
+  {
+    "id": "godin-almanak",
+    "title": "Almanak",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/almanak/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-26",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Xuất bản",
+      "short": "Godin sắp 365 bài viết ngắn thành một cuốn niên giám, mỗi ngày một bài.",
+      "detail": "Khi có một kho bài viết lớn, hãy thử cho người đọc một điểm bắt đầu theo ngày. Người mở sách vào tháng 7 có thể đọc ngay mục hôm ấy mà không phải lần lại từ tháng 1."
+    }
+  },
+  {
+    "id": "godin-better-is-possible",
+    "title": "Better is possible",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/better-is-possible/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-25",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Dữ liệu",
+      "short": "Godin đặt số liệu nhiều thập kỷ về khả năng đọc viết và điều kiện sống cạnh nhau. Mỗi so sánh có nguồn để tra lại.",
+      "detail": "Chọn một chỉ số, mở bảng số liệu và đối chiếu năm bắt đầu, nhóm người được tính và định nghĩa chỉ số. Những mốc cuối trong bài không cùng năm."
+    }
+  },
+  {
+    "id": "godin-the-krillion-pitfall",
+    "title": "The krillion pitfall",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/the-krillion-pitfall/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-24",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Ý tưởng",
+      "short": "Một trò đố vui thưởng điểm cho câu trả lời ít người nghĩ đến. Godin nhận ra trong cuộc họp, ý đầu tiên cũng dễ che khuất các lựa chọn khác.",
+      "detail": "Trước khi chia sẻ, mỗi người tự ghi ba phương án. Sau cuộc họp, thử đếm bao nhiêu ý chỉ là biến thể của đề xuất đầu tiên."
+    }
+  },
+  {
+    "id": "godin-moving-up-the-hierarchy",
+    "title": "Moving up the hierarchy",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/moving-up-the-hierarchy/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-23",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Ưu tiên",
+      "short": "Bốn dòng của Godin gợi một cách nhìn vào lịch làm việc. Điều khiến bạn lo hôm nay thuộc dự án nào?",
+      "detail": "Từ một mối lo lặp lại, ghi ra công việc cụ thể, quyết định cần đưa ra và tên dự án sẽ hưởng lợi từ quyết định ấy."
+    }
+  },
+  {
+    "id": "godin-when-it-breaks",
+    "title": "When it breaks…",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/when-it-breaks/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-22",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Thiết kế dịch vụ",
+      "short": "Một lần thất lạc đơn hàng có thể khiến khách nhớ lâu hơn hàng chục lần giao đúng hẹn. Godin đề xuất dành ngân sách riêng để xử lý sự cố.",
+      "detail": "Thử tính một ca hỗ trợ bổ sung có thể giải quyết bao nhiêu đơn trễ. So sánh tỷ lệ khách gặp sự cố quay lại mua hàng trước và sau thay đổi. Khoản phụ thu Godin nêu là giả định."
+    }
+  },
+  {
+    "id": "godin-inarticulate-pushback",
+    "title": "Inarticulate pushback",
+    "person": "seth-godin",
+    "kind": "writing",
+    "url": "https://seths.blog/2026/12/inarticulate-pushback/",
+    "via": "https://seths.blog/",
+    "date": "2026-12-21",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Thay đổi",
+      "short": "Phản đối một quy trình mới đôi khi thay đổi qua từng cuộc họp. Godin gợi ý tìm hiểu người trong cuộc muốn giữ lại điều gì.",
+      "detail": "Nhờ một đồng nghiệp mô tả một ngày làm việc theo quy trình mới. Tìm một trách nhiệm hoặc quyền quyết định họ có thể mất, rồi hỏi lại xem đó có đúng là điều họ lo hay không."
+    }
+  },
+  {
+    "id": "duflo-stockholm",
+    "title": "Prize Lecture: Esther Duflo, Prize in Economic Sciences 2019",
+    "url": "https://www.youtube.com/watch?v=KFRnY-5K5OU",
+    "via": "https://www.youtube.com/channel/UC-V6odR7HzLCuqjYeowPjLA",
+    "date": "2019-12-08",
+    "person": "esther-duflo",
+    "kind": "video",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chính sách",
+      "short": "Từ 01:45, Duflo bắt đầu bài giảng về thí nghiệm thực địa và thiết kế chính sách.",
+      "detail": "Thử ghi riêng điều nhóm nghiên cứu thay đổi và điều một cơ quan khác phải làm được để thử lại."
+    },
+    "recording": {
+      "role": "speaker",
+      "channel": "Nobel Prize",
+      "duration": 2100,
+      "start": 105
+    }
+  },
+  {
+    "id": "duflo-banquet",
+    "title": "Esther Duflo: Nobel Prize banquet speech",
+    "url": "https://www.youtube.com/watch?v=JjE6ZK8vvcE",
+    "via": "https://www.youtube.com/channel/UC-V6odR7HzLCuqjYeowPjLA",
+    "date": "2019-12-16",
+    "person": "esther-duflo",
+    "kind": "video",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Nghề nghiên cứu",
+      "short": "Duflo nói về việc phụ nữ có thể nhìn thấy hình mẫu trong kinh tế học.",
+      "detail": "Bà nhắc đến Elinor Ostrom và công việc thực địa. Hãy phân biệt kỳ vọng của bà về tác động của giải thưởng và kết quả của một nghiên cứu về hình mẫu."
+    },
+    "recording": {
+      "role": "speaker",
+      "channel": "Nobel Prize",
+      "duration": 284
+    }
+  },
+  {
+    "id": "duflo-jpal-kenya",
+    "title": "Nudging Farmers to Use Fertilizer: Experimental Evidence from Kenya",
+    "url": "https://www.povertyactionlab.org/evaluation/nudging-farmers-use-fertilizer-experimental-evidence-kenya",
+    "via": "https://www.povertyactionlab.org/person/duflo",
+    "date": null,
+    "person": "esther-duflo",
+    "kind": "writing",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Thí nghiệm",
+      "short": "Bốn phương án thay đổi thời điểm mua, quyền chọn ngày hoặc mức trợ giá.",
+      "detail": "J-PAL mô tả nghiên cứu trên 1.230 nông dân trồng ngô. Đọc phần Results cùng bảng 3 và 4 trong bài báo để biết số nào là chênh lệch quan sát, số nào đã qua điều chỉnh."
+    }
+  },
+  {
+    "id": "shiller-stockholm",
+    "title": "Speculative asset prices",
+    "url": "https://www.youtube.com/watch?v=CkitOdltLOg",
+    "via": "https://www.youtube.com/channel/UC_rlZQ1QRdp6cgW9-Wt9gTQ",
+    "date": "2013-12-18",
+    "person": "robert-shiller",
+    "kind": "video",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Giá tài sản",
+      "short": "Bài giảng nhận giải của Shiller đặt ra câu hỏi vì sao giá nhà và cổ phiếu biến động.",
+      "detail": "Bản viết có chỉnh sửa sau buổi nói. Khi đối chiếu, hãy ghi riêng dữ liệu dùng để đo biến động và cách tác giả giải thích nó."
+    },
+    "recording": {
+      "role": "speaker",
+      "channel": "The Royal Swedish Academy of Sciences",
+      "duration": 1972
+    }
+  },
+  {
+    "id": "shiller-yale-reprise",
+    "title": "Robert Shiller: Speculative Asset Prices",
+    "url": "https://www.youtube.com/watch?v=oBXPOWytDMs",
+    "via": "https://www.youtube.com/channel/UC-NVYNjSpxgnZorM1t2TF1w",
+    "date": "2014-02-26",
+    "person": "robert-shiller",
+    "kind": "video",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Bài giảng tại Yale",
+      "short": "Shiller trình bày lại bài giảng Nobel tại Yale tháng 1 năm 2014.",
+      "detail": "Kênh Yale SOM đăng video vào tháng 2. Khi dẫn mốc hình, dùng chính bản này vì thời lượng khác với bài ở Stockholm."
+    },
+    "recording": {
+      "role": "speaker",
+      "channel": "Yale School of Management",
+      "duration": 3434
+    }
+  },
+  {
+    "id": "shiller-yale-survey",
+    "title": "Robert Shiller on His Investor Confidence Surveys",
+    "url": "https://www.youtube.com/watch?v=G1XQCbFVaPY",
+    "via": "https://www.youtube.com/channel/UC-NVYNjSpxgnZorM1t2TF1w",
+    "date": "2018-03-15",
+    "person": "robert-shiller",
+    "kind": "video",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Khảo sát",
+      "short": "Trong ba phút, Shiller giới thiệu nguồn gốc các khảo sát niềm tin nhà đầu tư.",
+      "detail": "Đối chiếu lời giới thiệu với câu hỏi trên trang Yale. Người trả lời đang ước tính xác suất của biến cố nào và trong bao lâu?"
+    },
+    "recording": {
+      "role": "speaker",
+      "channel": "Yale School of Management",
+      "duration": 188
+    }
+  },
+  {
+    "id": "shiller-confidence-definition",
+    "title": "Prof. Robert Shiller's U.S. Crash Confidence Index",
+    "url": "https://som.yale.edu/blog/prof-robert-shillers-us-crash-confidence-index",
+    "via": "https://som.yale.edu/centers/international-center-for-finance/data/stock-market-confidence-indices",
+    "date": "2020-11-03",
+    "person": "robert-shiller",
+    "kind": "writing",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Chỉ số",
+      "short": "Electra Ferriello của Yale giải thích ngưỡng dưới 10% trong chỉ số niềm tin.",
+      "detail": "Phân biệt tỷ lệ người chọn mức xác suất thấp với xác suất xảy ra biến cố. Câu trả lời đúng 10% không vào tử số."
+    }
+  },
+  {
+    "id": "shiller-press-beliefs",
+    "title": "Do We Know When We’re Headed for a Crash?",
+    "url": "https://insights.som.yale.edu/insights/do-we-know-when-we-re-headed-for-crash",
+    "via": "https://som.yale.edu/centers/international-center-for-finance/data/stock-market-confidence-indices",
+    "date": "2018-03-15",
+    "person": "robert-shiller",
+    "kind": "writing",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Truyền thông",
+      "short": "Yale Insights theo dõi cách tin tức đi cùng thay đổi trong ước lượng rủi ro.",
+      "detail": "Đọc cách Goetzmann, Shiller và Kim ghép dữ liệu báo chí với câu trả lời khảo sát. Một câu trả lời về tương lai khác gì tần suất đã quan sát trong quá khứ?"
+    }
+  },
+  {
+    "id": "kotler-lifetime",
+    "title": "The Past, Present, and Future of Marketing",
+    "person": "philip-kotler",
+    "kind": "writing",
+    "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+    "via": "https://www.kellogg.northwestern.edu/academics-research/faculty/kotler_philip/",
+    "date": "2024-03-12",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Lịch sử 4P",
+      "short": "Kotler kể lại lúc ông chọn khung 4P để dạy marketing.",
+      "detail": "Ông ghi công McCarthy và đối chiếu mô hình bốn thành phần với danh sách dài hơn của Neil Borden."
+    }
+  },
+  {
+    "id": "kotler-chicago",
+    "title": "Philip Kotler: Marketing",
+    "person": "philip-kotler",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=sR-qL7QdVZQ",
+    "via": "https://www.youtube.com/channel/UCM2nSBiVH_QQkaHfOmwkdtQ",
+    "date": "2012-11-26",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Lịch sử marketing",
+      "short": "Kotler nhìn lại cách hoạt động tiếp thị của Mỹ ảnh hưởng đến người tiêu dùng.",
+      "detail": "Chicago Humanities giới thiệu cả những lời phê bình ngành marketing. Hãy thử tìm một ví dụ trong đó doanh số tăng nhưng khách hàng chưa chắc được lợi."
+    },
+    "recording": {
+      "channel": "Chicago Humanities",
+      "duration": 3449,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "kotler-ama",
+    "title": "Disruption, Transformative Marketing and Demarketing",
+    "person": "philip-kotler",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=N-aX3Edm1ZM",
+    "via": "https://www.youtube.com/channel/UCt_4BZ_5Tp12_IBWrUUAbtQ",
+    "date": "2025-06-05",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Giảm cầu",
+      "short": "Khi nào người làm marketing nên tìm cách giảm nhu cầu?",
+      "detail": "Bennie F. Johnson trò chuyện với Kotler về thay đổi trong ngành. Đối chiếu phần nói về giảm cầu với mục tiêu tăng lượng bán."
+    },
+    "recording": {
+      "channel": "American Marketing Association",
+      "duration": 2093,
+      "role": "interview"
+    }
+  },
+  {
+    "id": "kotler-istanbul",
+    "title": "World Marketing Summit - Pazarlamanın Geleceği, Stratejik Bir Vizyon / Prof. Dr. Philip Kotler",
+    "person": "philip-kotler",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=ggs8JEUHmK0",
+    "via": "https://www.youtube.com/channel/UCI_OZPDW7SYn_OnD8tl-JQg",
+    "date": "2018-12-06",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Chiến lược",
+      "short": "Kotler trình bày góc nhìn chiến lược về tương lai của marketing tại Istanbul.",
+      "detail": "Xem lại dự đoán trong bản ghi do trường đại học đăng năm 2018 rồi chọn một dự đoán có thể kiểm tra bằng dữ liệu hiện nay."
+    },
+    "recording": {
+      "channel": "İstanbul Ticaret Üniversitesi (ticaretedutr)",
+      "duration": 2880,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "norman-apple-ux",
+    "title": "Where did the term User Experience (UX) come from?",
+    "person": "don-norman",
+    "kind": "writing",
+    "url": "https://jnd.org/where-did-the-term-user-experience-ux-come-from/",
+    "via": "https://jnd.org/",
+    "date": "2023-04-15",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Làm việc tại Apple",
+      "short": "Tên nhóm trải nghiệm người dùng ở Apple xuất hiện thế nào?",
+      "detail": "Norman ghi công ba người và mô tả quy trình phê duyệt yêu cầu giữa trải nghiệm, marketing và kỹ thuật. Ông cũng nêu điều mình không còn nhớ về chữ viết tắt UX."
+    }
+  },
+  {
+    "id": "norman-preface",
+    "title": "Preface. Design of Everyday Things, Revised Edition",
+    "person": "don-norman",
+    "kind": "writing",
+    "url": "https://jnd.org/preface-design-of-everyday-things-revised-edition/",
+    "via": "https://jnd.org/",
+    "date": "2013-04-22",
+    "brief": {
+      "lang": "vi",
+      "basis": "text",
+      "tag": "Quan sát",
+      "short": "Một đồ vật tốt đến mức người dùng quên mất nó có thể dạy nhà thiết kế điều gì?",
+      "detail": "Trong lời tựa, Norman khuyến khích người đọc quan sát những chi tiết khiến công việc trôi chảy cũng như những thiết kế gây khó khăn."
+    }
+  },
+  {
+    "id": "norman-emotion",
+    "title": "The three ways that good design makes you happy | Don Norman",
+    "person": "don-norman",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=RlQEoJaLQRA",
+    "via": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "date": "2009-03-09",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Cảm xúc",
+      "short": "Norman bàn về vẻ đẹp và niềm vui khi dùng một đồ vật.",
+      "detail": "TED giới thiệu ba cách thiết kế tác động lên cảm xúc. Khi xem, thử chọn một vật mình thích và tách ấn tượng đầu tiên khỏi trải nghiệm sử dụng lâu dài."
+    },
+    "recording": {
+      "channel": "TED",
+      "duration": 761,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "norman-think",
+    "title": "Design for How People Think (Don Norman)",
+    "person": "don-norman",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=vdDwe0bM4U4",
+    "via": "https://www.youtube.com/channel/UC2oCugzU6W8-h95W7eBTUEg",
+    "date": "2017-10-13",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Hành vi",
+      "short": "Người dùng thực tế làm gì khác với điều người thiết kế mong đợi?",
+      "detail": "NNgroup giới thiệu đoạn nói ngắn về cách con người suy nghĩ. Thử ghi lại một khác biệt giữa hướng dẫn của nhóm và thao tác bạn quan sát được."
+    },
+    "recording": {
+      "channel": "NNgroup",
+      "duration": 193,
+      "role": "speaker"
+    }
+  },
+  {
+    "id": "norman-century",
+    "title": "21st Century Design",
+    "person": "don-norman",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=7FJNsqoC4tI",
+    "via": "https://www.youtube.com/channel/UC2oCugzU6W8-h95W7eBTUEg",
+    "date": "2020-05-08",
+    "brief": {
+      "lang": "vi",
+      "basis": "description",
+      "tag": "Đào tạo thiết kế",
+      "short": "Norman đặt câu hỏi về phạm vi của giáo dục thiết kế truyền thống.",
+      "detail": "Theo mô tả của NNgroup, ông muốn mở rộng góc nhìn của người thiết kế. Hãy thử nêu một kiến thức ngoài chuyên môn cần cho dự án đang làm."
+    },
+    "recording": {
+      "channel": "NNgroup",
+      "duration": 361,
+      "role": "speaker"
     }
   }
 ]

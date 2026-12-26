@@ -1,0 +1,30 @@
+[
+  {
+    "id": "kotler-marketing-audit",
+    "person": "philip-kotler",
+    "kind": "post",
+    "notes": {
+      "en": "A channel that attracts many orders can also absorb more service time. Compare equal periods before moving the budget.",
+      "vi": "Kênh nhiều đơn cũng có thể tốn công phục vụ hơn. So cùng kỳ trước khi đổi ngân sách.",
+      "zh": "订单多的渠道也可能需要更多服务。调整预算前先比较同一时段。",
+      "ru": "Каналу с большим числом заказов может требоваться больше поддержки. Сравните один период.",
+      "fr": "Un canal qui attire plus de commandes peut exiger plus de suivi. Comparez les mêmes périodes.",
+      "es": "El canal con más pedidos puede exigir más atención. Compara el mismo período antes de mover el presupuesto."
+    },
+    "resources": [
+      {
+        "label": "Marketing Effectiveness Assessment · PDF",
+        "url": "https://www.marketingjournal.org/Marketing%20Effectiveness%20Assessment.pdf"
+      },
+      {
+        "label": "American Marketing Association",
+        "url": "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/"
+      }
+    ],
+    "lesson": "audit-segment-margin",
+    "url": "https://www.marketingjournal.org/the-executive-guide-to-marketing-effectiveness-philip-kotler/",
+    "date": "2016-05-14",
+    "title": "The Executive Guide to Marketing Effectiveness",
+    "locator": "Marketing Effectiveness Assessment · questions B, H and I · example on page 2"
+  }
+]

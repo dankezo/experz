@@ -828,5 +828,37 @@
       "time": 1078,
       "title": "YC đã bắt đầu như thế nào?"
     }
+  ],
+  "gambetta-smart": [
+    {
+      "time": 160,
+      "title": "Con đường đến khoa học lượng tử"
+    },
+    {
+      "time": 667,
+      "title": "Hai loại máy phối hợp"
+    },
+    {
+      "time": 1101,
+      "title": "Trở ngại khi chế tạo máy"
+    }
+  ],
+  "gambetta-632nm": [
+    {
+      "time": 60,
+      "title": "Đưa thiết bị lên đám mây"
+    },
+    {
+      "time": 750,
+      "title": "Bộ xử lý Nighthawk R3"
+    },
+    {
+      "time": 1890,
+      "title": "Giới hạn mở rộng"
+    },
+    {
+      "time": 2068,
+      "title": "Kết nối bộ xử lý"
+    }
   ]
 }

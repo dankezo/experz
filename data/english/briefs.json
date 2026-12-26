@@ -668,7 +668,7 @@
   "graham-school": ["Startup School", "This 2008 talk captures how Graham approached company building in YC’s early days.", "The recording appeared online in 2009. Compare it with his Stanford talk six years after the event."],
   "graham-before": ["Stanford", "What should students learn and try before starting a company?", "Graham adapted this 2014 Stanford lecture into an essay. Its wording and timing differ from the video."],
   "graham-vivian": ["21 years of YC", "Vivian Shen visits YC’s former Mountain View office to ask Graham about founder ambition.", "Start at 05:13 for motivation and 12:54 for what surprised Graham about AI."],
-  "godin-commitments": ["Commitments", "Would you still say yes if you knew all the work that came with it?", "Godin weighs an appealing initial decision against the obligations that accumulate over time."],
+  "godin-commitments": ["Commitments", "Accepting a new job also means accepting its recurring meetings and travel. Would you take the job if you saw the calendar first?", "Godin weighs an appealing initial decision against the obligations that accumulate over time."],
   "godin-teacher": ["Self-directed learning", "If you were your own teacher, how would you change this week’s assignment?", "Choose a recent experience and identify a resource or mentor who could help you learn from it."],
   "godin-density": ["AI and writing", "One link can evoke a whole story while a long email conveys nothing new.", "From Paul Revere to AI essays, Godin asks where students should show their reasoning."],
   "dunford-taste": ["Judgment", "How do product teams choose between the many options AI can generate?", "Dunford distinguishes personal preference from judgment developed through professional experience."],
@@ -684,5 +684,131 @@
   "gawande-pronovost": ["Intensive care", "Gawande recounts Peter Pronovost’s work in intensive care units.", "The 2007 article and the 2009 surgical study across eight hospitals cover different projects. Keep their investigators and results separate."],
   "topol-wireless": ["Wearables", "At TEDMED in 2009, Topol imagined a role for phones in tracking health.", "Recording a signal and improving outcomes for participants require different kinds of evidence."],
   "topol-inversion": ["Digital medicine", "Topol opens a TEDxSanFrancisco talk on wireless technology with one patient’s story.", "Use the case to frame a question, then look for evidence from a larger group."],
-  "topol-ai-roundup": ["AI research", "Topol reviews papers in Science, including a randomized study of ChatGPT assistance for writing.", "A writing experiment can suggest evaluation methods. Check participants and tasks before drawing conclusions about patient care."]
+  "topol-ai-roundup": ["AI research", "Topol reviews papers in Science, including a randomized study of ChatGPT assistance for writing.", "A writing experiment can suggest evaluation methods. Check participants and tasks before drawing conclusions about patient care."],
+  "simons-numberphile": [
+    "Applied mathematics",
+    "Numberphile published its extended interview with Jim Simons.",
+    "As he describes setting up the firm, listen for the roles of the person framing a question and the person building a model."
+  ],
+  "simons-flatiron": [
+    "Research groups",
+    "A 2012 meeting shaped two long-term programs at the foundation.",
+    "Simons recounts the choice to fund distributed collaborations and also build a computational institute in-house."
+  ],
+  "gambetta-qiskit": [
+    "Compilation",
+    "Why consider software when evaluating quantum hardware performance?",
+    "The keynote uses Qiskit as a case study. Follow the route from a programming request to operations on the device."
+  ],
+  "gambetta-utility": [
+    "Simulation",
+    "Several IBM speakers discuss the usefulness of running circuits on real machines.",
+    "Identify the classical baseline used in each comparison and the speaker presenting the result."
+  ],
+  "gambetta-smart": [
+    "Hybrid systems",
+    "Malcolm Gladwell asks Gambetta about the joint role of two kinds of computers.",
+    "From 11:07, list the work suited to each processor. Compare it with engineering constraints from 18:21."
+  ],
+  "gambetta-632nm": [
+    "Architecture",
+    "What challenges come with connecting processors besides increasing the qubit count?",
+    "At 34:28 the discussion moves to connecting processors for planned systems. Separate future goals from measurements available today."
+  ],
+  "gambetta-hardware": [
+    "Experiment",
+    "Which estimates improve when extrapolation meets real hardware?",
+    "Kandala and coauthors progress from one- and two-qubit experiments to simulations. Compare the scope of the experiments with the 2017 proposal."
+  ],
+  "godin-almanak": ["Publishing","A yearly collection gives 365 short essays a new purpose. Each day has its own entry.","Godin’s free almanac turns a back catalogue into a daily reading habit. A useful test for a publisher is whether someone arriving in July can start with one entry."],
+  "godin-better-is-possible": ["Evidence","Godin puts decades of change in literacy and living conditions on one page. Each comparison links to its underlying series.","Try tracing one indicator back to its first year. Check what was counted, which population was included and whether the time periods match before comparing two rates."],
+  "godin-the-krillion-pitfall": ["Ideation","In a trivia game that rewards rare answers, the first answer can get in your way. Godin finds the same trap in meetings.","In your next brainstorm, write three alternatives independently before sharing any. Check how many ideas are variations on the first suggestion."],
+  "godin-moving-up-the-hierarchy": ["Priorities","A four-line post asks where attention goes during a workday. Which project is the worry actually about?","Take a recurring worry and identify one task it points to. What decision would settle the task, and which project would benefit?"],
+  "godin-when-it-breaks": ["Service design","What will a customer remember after a parcel goes missing? Godin uses delivery failures to ask how much a company should budget for recovery.","Estimate how many failed orders an extra support shift can resolve. Compare repeat purchases among affected customers before and after the change. The proposed surcharge in the essay is hypothetical."],
+  "godin-inarticulate-pushback": ["Change","Objections to a new process can shift from one meeting to the next. Godin suggests asking what the old routine protects.","Ask a colleague to walk through a day under the proposed change. Identify one responsibility or choice they might lose. Test that explanation with them before drawing conclusions."],
+  "duflo-stockholm": [
+    "Public policy",
+    "Duflo begins the field experiments and policy lecture at 01:45.",
+    "Separate what the research team changed from what another agency would need to replicate it."
+  ],
+  "duflo-banquet": [
+    "Role models",
+    "Duflo discusses the visibility of women in economics.",
+    "She refers to Elinor Ostrom and fieldwork. Separate her hope for the impact of the prize from the evidence needed to evaluate role models."
+  ],
+  "duflo-jpal-kenya": [
+    "Field trial",
+    "Four offers vary timing, choice of date or the subsidy.",
+    "J-PAL describes the experiment with 1,230 maize farmers. Read the results beside Tables 3 and 4 in the paper to distinguish raw comparisons from adjusted estimates."
+  ],
+  "shiller-stockholm": [
+    "Asset prices",
+    "Shiller’s prize lecture asks why home and stock prices move.",
+    "The written version was revised later. Distinguish the evidence used to measure volatility from interpretations of its causes."
+  ],
+  "shiller-yale-reprise": [
+    "Yale lecture",
+    "Shiller revisits his prize lecture at Yale in January 2014.",
+    "Yale SOM published this recording in February. Use its own timestamps because the Stockholm recording runs to a different length."
+  ],
+  "shiller-yale-survey": [
+    "Survey design",
+    "Shiller introduces the origins of his investor confidence surveys in just over three minutes.",
+    "Check Yale’s wording beside the introduction. Which event are respondents estimating and over what horizon?"
+  ],
+  "shiller-confidence-definition": [
+    "Index design",
+    "Yale’s Electra Ferriello explains the strict threshold in the Crash Confidence Index.",
+    "The share assigning low probability differs from the probability of a crash. Answers of exactly 10% fall outside the numerator."
+  ],
+  "shiller-press-beliefs": [
+    "Media",
+    "Yale Insights examines how news coverage accompanies changing beliefs about risk.",
+    "Follow how Goetzmann, Shiller and Kim match press data with survey responses. How does a forward-looking belief differ from a historical frequency?"
+  ],
+  "kotler-lifetime": [
+    "Four Ps",
+    "Kotler recalls choosing the four Ps for his marketing textbook.",
+    "He credits McCarthy and compares the framework with Neil Borden’s longer list."
+  ],
+  "kotler-chicago": [
+    "Marketing history",
+    "Kotler explores how US marketing shaped consumer life.",
+    "Chicago Humanities also flags criticism of the field. Listen for an example where rising sales might not benefit customers."
+  ],
+  "kotler-ama": [
+    "Demarketing",
+    "When might marketers want to reduce demand?",
+    "Bennie F. Johnson interviews Kotler about changes in the field. Compare demarketing with the familiar objective of increasing sales."
+  ],
+  "kotler-istanbul": [
+    "Strategy",
+    "Kotler presents a strategic outlook for marketing in Istanbul.",
+    "Pick a prediction from this university recording published in 2018 and test it against evidence available today."
+  ],
+  "norman-apple-ux": [
+    "Apple",
+    "How did Apple’s user experience team get its name?",
+    "Norman shares credit among three colleagues and explains the approval process for product requirements. He distinguishes that memory from his uncertainty about the abbreviation UX."
+  ],
+  "norman-preface": [
+    "Observation",
+    "What can a designer learn from an object that works so well it goes unnoticed?",
+    "Norman’s preface invites readers to notice details that make work easier alongside the design failures that attract attention."
+  ],
+  "norman-emotion": [
+    "Emotion",
+    "Norman considers beauty and the pleasure of using an object.",
+    "TED introduces three ways design affects emotion. Pick a favorite object and compare your first impression with your experience over time."
+  ],
+  "norman-think": [
+    "Behavior",
+    "How does actual behavior diverge from the designer’s expectations?",
+    "NNgroup presents a short talk on how people think. Compare one instruction from your team with the action you actually observe."
+  ],
+  "norman-century": [
+    "Design education",
+    "Norman questions the scope of traditional design education.",
+    "NNgroup describes a case for a wider perspective. Identify one skill outside your specialty that the current project needs."
+  ]
 }

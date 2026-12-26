@@ -717,6 +717,14 @@ const rows = {
 };
 export const strings = (lang: Lang) => rows[lang];
 export type Person = {
+  stats?: {
+    first_source: string | null;
+    latest_source: string | null;
+    posts: number;
+    videos: number;
+    press_365d: number;
+    appearances: number;
+  };
   life?: {
     early?: { born?: string; place?: string; text: string; sources: Link[] };
     intro: string[];
@@ -765,6 +773,12 @@ export type Lesson = {
   updated: string;
 };
 export const accent: Record<string, string> = {
+  "esther-duflo": "#6de2cf",
+  "robert-shiller": "#ffbb8e",
+  "don-norman": "#9fd3ff",
+  "philip-kotler": "#ffd376",
+  "jim-simons": "#92edbf",
+  "jay-gambetta": "#cea6ff",
   "bruce-schneier": "#74ebdb",
   "john-preskill": "#aeacff",
   "dustin-moody": "#ffc57c",

@@ -1,0 +1,131 @@
+{
+  "person": "robert-shiller",
+  "intro": [
+    "Mỗi lệnh bán đều có một mức giá. Rất hiếm lệnh bán có ghi lý do. Robert Shiller đã dành nhiều thập kỷ tìm cách ghép hai loại dữ liệu ấy, từ khảo sát người tham gia thị trường chứng khoán đến phỏng vấn người mua nhà."
+  ],
+  "early": {
+    "born": "1946-03-29",
+    "place": "Detroit, Michigan, USA",
+    "sources": [
+      {
+        "label": "Yale CV",
+        "url": "https://som.yale.edu/sites/default/files/2022-01/Vita2022ShillerRobert.pdf"
+      },
+      {
+        "label": "Intellectual Trajectories · pp. 216–219",
+        "url": "https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf"
+      }
+    ],
+    "text": "Sinh ở Detroit, Shiller kể trong hồi ký của Yale rằng khi học ở trường Edison, ông từng lo mình sẽ phải học lại lớp hai. Thế nhưng chỉ cần gặp cuốn sách gây tò mò là ông có thể đọc một mạch đến hết. Khi nhìn lại con đường nghiên cứu, ông nhắc cả những môn ngoài kinh tế, đặc biệt là cách các nhà xã hội học và nhân học lắng nghe người trả lời."
+  },
+  "phases": [
+    {
+      "period": "1967–1982",
+      "title": "Biến kỳ vọng thành câu hỏi đo được",
+      "story": "Ở Michigan và MIT, Shiller học cách đặt một mô hình kinh tế trước phép kiểm tra bằng dữ liệu.",
+      "from": 0
+    },
+    {
+      "period": "1987–1991",
+      "title": "Đưa bảng hỏi đến gần quyết định",
+      "story": "Một vụ sập giá và những lần mua nhà đặt ra cùng một câu hỏi. Người trong cuộc đã nghĩ gì lúc giao dịch?",
+      "from": 3
+    },
+    {
+      "period": "2000–2019",
+      "title": "Theo dõi cách một câu chuyện lan rộng",
+      "story": "Từ các đợt tăng giá đến lời kể được lặp lại, ông tìm hiểu điều khiến nhiều người hình thành kỳ vọng giống nhau.",
+      "from": 6
+    }
+  ],
+  "events": [
+    {
+      "date": "1967",
+      "track": "study",
+      "label": "Yale CV",
+      "url": "https://som.yale.edu/sites/default/files/2022-01/Vita2022ShillerRobert.pdf",
+      "title": "Tốt nghiệp Đại học Michigan",
+      "detail": "Shiller nhận bằng cử nhân, sau đó đến MIT.",
+      "impact": "Hồ sơ Yale ghi bằng thạc sĩ tại MIT vào năm tiếp theo."
+    },
+    {
+      "date": "1972",
+      "track": "study",
+      "label": "Yale CV",
+      "url": "https://som.yale.edu/sites/default/files/2022-01/Vita2022ShillerRobert.pdf",
+      "title": "Nghiên cứu kỳ vọng và lãi suất",
+      "detail": "Luận án tiến sĩ tại MIT xem xét kỳ vọng hợp lý và cấu trúc lãi suất.",
+      "impact": "Câu hỏi về mối liên hệ giữa kỳ vọng và mức giá có thể kiểm tra trên dữ liệu thị trường."
+    },
+    {
+      "date": "1982",
+      "track": "career",
+      "label": "Yale CV",
+      "url": "https://som.yale.edu/sites/default/files/2022-01/Vita2022ShillerRobert.pdf",
+      "title": "Bắt đầu giảng dạy tại Yale",
+      "detail": "Sau thời gian ở Đại học Pennsylvania, ông trở thành giáo sư kinh tế tại Yale.",
+      "impact": "Về sau Yale hỗ trợ duy trì các khảo sát nhà đầu tư qua nhiều thập kỷ."
+    },
+    {
+      "date": "1987-10",
+      "track": "tech",
+      "label": "Cowles Foundation",
+      "url": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/1096/",
+      "title": "Gửi bảng hỏi sau ngày 19 tháng 10",
+      "detail": "Shiller hỏi cả nhà đầu tư cá nhân và tổ chức về hành động trong đợt sụt giá.",
+      "impact": "Gần một nghìn phản hồi cho phép đối chiếu tin họ xem là quan trọng với việc họ mua hay bán.",
+      "related": "shiller-crash"
+    },
+    {
+      "date": "1988–1989",
+      "track": "tech",
+      "label": "Intellectual Trajectories · p. 225",
+      "url": "https://emeritus.yale.edu/system/files/IT-talks/robert_j._shiller_it_volume_5.pdf",
+      "title": "Lặp lại câu hỏi qua các năm",
+      "detail": "Ông cùng Karl Case bắt đầu khảo sát người mua nhà năm 1988. Từ 1989, khảo sát nhà đầu tư chứng khoán được thực hiện định kỳ.",
+      "impact": "Chuỗi trả lời giúp so sánh tâm lý ở những thời điểm cách xa một cú sốc."
+    },
+    {
+      "date": "1991",
+      "track": "career",
+      "label": "Yale School of Management",
+      "url": "https://som.yale.edu/faculty-research/faculty-directory/robert-j-shiller",
+      "title": "Đồng sáng lập Case Shiller Weiss",
+      "detail": "Shiller cùng Karl Case và Allan Weiss lập công ty sản xuất chỉ số giá nhà.",
+      "impact": "Các chỉ số Case-Shiller tạo một thước đo biến động giá nhà để đối chiếu với khảo sát."
+    },
+    {
+      "date": "2000",
+      "track": "tech",
+      "label": "Yale School of Management",
+      "url": "https://som.yale.edu/faculty-research/faculty-directory/robert-j-shiller",
+      "title": "Xuất bản Irrational Exuberance",
+      "detail": "Shiller phân tích bong bóng đầu cơ trong sách dành cho độc giả rộng rãi.",
+      "impact": "Các ấn bản sau mở rộng câu chuyện sang thị trường bất động sản."
+    },
+    {
+      "date": "2013",
+      "track": "career",
+      "label": "Royal Swedish Academy of Sciences",
+      "url": "https://www.youtube.com/watch?v=CkitOdltLOg",
+      "title": "Trình bày bài giảng nhận giải kinh tế",
+      "detail": "Ông cùng Eugene Fama và Lars Peter Hansen được vinh danh vì nghiên cứu thực nghiệm về giá tài sản.",
+      "impact": "Bài giảng của Shiller đặt biến động giá cổ phiếu và nhà ở cạnh nhau.",
+      "support": [
+        {
+          "label": "Yale School of Management",
+          "url": "https://som.yale.edu/faculty-research/faculty-directory/robert-j-shiller"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "track": "tech",
+      "label": "Yale School of Management",
+      "url": "https://som.yale.edu/faculty-research/faculty-directory/robert-j-shiller",
+      "title": "Xuất bản Narrative Economics",
+      "detail": "Cuốn sách đặt câu hỏi các câu chuyện kinh tế lan truyền bằng cách nào.",
+      "impact": "Một người kể lại một dự báo, tin vào nó và hành động theo nó là ba điều có thể quan sát riêng."
+    }
+  ]
+}

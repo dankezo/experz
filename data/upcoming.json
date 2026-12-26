@@ -1,5 +1,18 @@
 [
   {
+    "title": "Just Economics: A Better Deal for People and Planet",
+    "date": "2027-01-19",
+    "startsAt": "2027-01-19T17:30:00-05:00",
+    "endsAt": "2027-01-19T20:00:00-05:00",
+    "timeZone": "America/New_York",
+    "location": "The New York Academy of Sciences · New York",
+    "url": "https://events.nyas.org/justeconomics27",
+    "people": [
+      "esther-duflo"
+    ],
+    "checked": "2026-12-26"
+  },
+  {
     "title": "The Pragmatic Summit",
     "date": "2027-02-10",
     "startsAt": "2027-02-10T08:00:00-08:00",
@@ -24,5 +37,31 @@
       "tim-berners-lee"
     ],
     "checked": "2026-12-19"
+  },
+  {
+    "title": "Poverty and Public Policies: The Strength of the Evidence (1)",
+    "date": "2027-07-01",
+    "startsAt": "2027-07-01T09:00:00+02:00",
+    "endsAt": "2027-07-01T18:00:00+02:00",
+    "timeZone": "Europe/Paris",
+    "location": "Collège de France · Paris",
+    "url": "https://www.college-de-france.fr/en/agenda/symposium/poverty-and-public-policies-the-strength-of-the-evidence/poverty-and-public-policies-the-strength-of-the-evidence-1",
+    "people": [
+      "esther-duflo"
+    ],
+    "checked": "2026-12-26"
+  },
+  {
+    "title": "Poverty and Public Policies: The Strength of the Evidence (2)",
+    "date": "2027-07-02",
+    "startsAt": "2027-07-02T09:00:00+02:00",
+    "endsAt": "2027-07-02T18:00:00+02:00",
+    "timeZone": "Europe/Paris",
+    "location": "Collège de France · Paris",
+    "url": "https://www.college-de-france.fr/en/agenda/symposium/pauvrete-et-politique-publique-la-force-de-la-preuve/poverty-and-public-policies-the-strength-of-the-evidence-2",
+    "people": [
+      "esther-duflo"
+    ],
+    "checked": "2026-12-26"
   }
 ]

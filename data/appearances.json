@@ -924,5 +924,101 @@
     "title": "TEDMED 2009",
     "date": "2009-10",
     "evidence": "https://www.ted.com/talks/eric_topol_the_wireless_future_of_medicine"
+  },
+  "simons-numberphile": {
+    "title": "Numberphile · Jim Simons",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=QNznD9hMEh0"
+  },
+  "simons-data": {
+    "title": "TED2015",
+    "date": "2015-03",
+    "place": null,
+    "evidence": "https://www.ted.com/talks/jim_simons_the_mathematician_who_cracked_wall_street"
+  },
+  "gambetta-qiskit": {
+    "title": "Quantum World Congress 2024",
+    "date": "2024",
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=vU-gP1bwOJ0"
+  },
+  "gambetta-utility": {
+    "title": "IBM Quantum Summit 2023",
+    "date": "2023",
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=De2IlWji8Ck"
+  },
+  "gambetta-smart": {
+    "title": "Smart Talks with IBM · San Francisco Tech Week",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=F1dLNmNS1cc"
+  },
+  "gambetta-632nm": {
+    "title": "632nm · Nighthawk R3",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=_bAjdW2jGsw"
+  },
+  "duflo-stockholm": {
+    "title": "Prize Lecture · Field experiments and the practice of policy",
+    "date": "2019-12-08",
+    "place": "Aula Magna, Stockholm University",
+    "evidence": "https://www.youtube.com/watch?v=KFRnY-5K5OU"
+  },
+  "duflo-banquet": {
+    "title": "Nobel Banquet · Economic Sciences",
+    "date": "2019-12-10",
+    "place": "Stockholm",
+    "evidence": "https://www.povertyactionlab.org/blog/2-7-20/recapping-nobel-week-2019"
+  },
+  "shiller-stockholm": {
+    "title": "Prize Lecture · Speculative Asset Prices",
+    "date": "2013-12-08",
+    "place": "Stockholm",
+    "evidence": "https://www.youtube.com/watch?v=CkitOdltLOg"
+  },
+  "shiller-yale-reprise": {
+    "title": "Speculative Asset Prices · Yale reprise",
+    "date": "2014-01",
+    "place": "Zhang Auditorium, Yale",
+    "evidence": "https://som.yale.edu/story/2024/nobel-laureate-who-pioneered-modern-behavioral-finance-yale"
+  },
+  "kotler-chicago": {
+    "title": "Chicago Humanities · Marketing",
+    "date": "2012-11-03",
+    "place": "Chicago",
+    "evidence": "https://www.chicagohumanities.org/media/2012-america/"
+  },
+  "kotler-ama": {
+    "title": "American Marketing Association · Interview",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=N-aX3Edm1ZM"
+  },
+  "kotler-istanbul": {
+    "title": "World Marketing Summit",
+    "date": "2018",
+    "place": "Istanbul",
+    "evidence": "https://ticaret.edu.tr/pazarlama-gurusu-yukselen-piyasa-ekonomilerinde-isletme-fakultelerinin-ustlenecegi-rolu-degerlendirdi/"
+  },
+  "norman-emotion": {
+    "title": "TED2003",
+    "date": "2003",
+    "place": null,
+    "evidence": "https://www.ted.com/talks/don_norman_3_ways_good_design_makes_you_happy"
+  },
+  "norman-think": {
+    "title": "NNgroup · Design for How People Think",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=vdDwe0bM4U4"
+  },
+  "norman-century": {
+    "title": "NNgroup · 21st Century Design",
+    "date": null,
+    "place": null,
+    "evidence": "https://www.youtube.com/watch?v=7FJNsqoC4tI"
   }
 }

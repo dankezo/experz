@@ -40,6 +40,29 @@ const authorSites = new Map([
   ["jvns.ca", ["julia-evans", /^\/blog\/\d{4}\/\d\d\/\d\d\/.+/]],
 ]);
 const signed = new Map([
+  ["https://jnd.org/signifiers-not-affordances/", "don-norman"],
+  [
+    "https://jnd.org/where-did-the-term-user-experience-ux-come-from/",
+    "don-norman",
+  ],
+  [
+    "https://jnd.org/preface-design-of-everyday-things-revised-edition/",
+    "don-norman",
+  ],
+  [
+    "https://www.marketingjournal.org/the-executive-guide-to-marketing-effectiveness-philip-kotler/",
+    "philip-kotler",
+  ],
+  [
+    "https://www.ama.org/2024/03/12/a-lifetime-in-marketing-lessons-learned-and-the-way-ahead-by-philip-kotler/",
+    "philip-kotler",
+  ],
+  ["https://seths.blog/2026/12/inarticulate-pushback/", "seth-godin"],
+  ["https://seths.blog/2026/12/when-it-breaks/", "seth-godin"],
+  ["https://seths.blog/2026/12/moving-up-the-hierarchy/", "seth-godin"],
+  ["https://seths.blog/2026/12/the-krillion-pitfall/", "seth-godin"],
+  ["https://seths.blog/2026/12/better-is-possible/", "seth-godin"],
+  ["https://seths.blog/2026/12/almanak/", "seth-godin"],
   // Individually checked bylines, including shared journals and publishers.
   [
     "https://www.schneier.com/essays/archives/2008/04/the_difference_betwe.html",

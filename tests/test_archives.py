@@ -10,6 +10,31 @@ from video_queue import reconcile, third_party
 
 
 class Archives(unittest.TestCase):
+    def test_arxiv_tracks_title_across_pdf_and_ignores_unrelated_links(self):
+        page = b"""<dt><a href="/abs/1234.56789">arXiv:1234.56789</a>
+        <a href="/pdf/1234.56789">PDF</a></dt>
+        <div class="list-title mathjax"><span>Title:</span> A <b>new</b> study</div>
+        <a href="https://github.com/Other">Related code</a>
+        <dt><a href="/abs/quant-ph/0500000">Legacy</a></dt>"""
+        rows = list(links(page, "https://arxiv.org/a/author.html",
+                          dict(kind="research", pattern="^/abs/")))
+        self.assertEqual([title for _, title, _ in rows], ["A new study", "Legacy"])
+
+    @patch("archives.time.sleep")
+    def test_directory_resumes_linked_pages_and_rechecks_front(self, sleep):
+        cfg = dict(url="https://example.org/essays/", kind="writing",
+                   pattern=r"^/essay/", next_template="/essays/{}/", first_next=2)
+        def entry(url, **kwargs):
+            n = int(url.rstrip("/").split("/")[-1]) if url != cfg["url"] else 1
+            host = "https://other.org" if n == 8 else ""
+            return (f'<a href="/essay/{n}">Essay</a><a href="{host}/essays/{n+1}/">Next</a>'.encode(),)
+        with patch("archives.fetch", side_effect=entry):
+            _, rows, warnings = scan(cfg)
+            self.assertEqual((len(rows), cfg["resume"], warnings), (6, 7, []))
+            _, rows, warnings = scan(cfg)
+            self.assertEqual([url[-1] for url, _, _ in rows], ["1", "7", "8"])
+            self.assertIsNone(cfg["resume"])
+
     def test_external_recordings_are_only_leads(self):
         rows = []
         people = [{"id": "demo", "name": "Jane Doe"}]

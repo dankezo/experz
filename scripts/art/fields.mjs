@@ -188,7 +188,115 @@ function pulse(x, y) {
       line(x + dots[i][0], y + dots[i][1], x + u, y + v, mint, 3),
     );
 }
+function candle(x, y) {
+  panel(x - 32, y - 27, 64, 55, night, steel);
+  for (let i = 0; i < 5; i++) {
+    const dx = x - 24 + i * 12,
+      dy = y + [10, -2, 5, -8, -12][i],
+      col = i % 2 ? pink : mint;
+    line(dx, dy - 11, dx, dy + 11, col, 2);
+    box(dx - 4, dy - 6, 9, 13, col);
+    box(dx - 4, dy - 6, 9, 2, white);
+  }
+}
+function pointer(x, y) {
+  for (const [t, col] of [
+    [1, ink],
+    [0.84, cream],
+  ]) {
+    const shape = [
+      [-20, -30],
+      [-20, 21],
+      [-5, 11],
+      [6, 33],
+      [19, 27],
+      [8, 6],
+      [27, 6],
+    ];
+    poly(
+      col,
+      ...shape.flatMap(([u, v]) => [
+        x + Math.round(t * u),
+        y + Math.round(t * v),
+      ]),
+    );
+  }
+  for (const [dx, dy] of [
+    [-12, 0],
+    [0, -10],
+    [10, -9],
+  ])
+    line(
+      x - 20 + dx,
+      y - 28 + dy,
+      x - 20 + dx * 1.6,
+      y - 28 + dy * 1.6,
+      lemon,
+      3,
+    );
+}
+function interference(x, y) {
+  panel(x - 33, y - 25, 66, 50, night, steel);
+  for (let i = -28; i < 28; i++) {
+    box(x + i, y + Math.round(16 * Math.sin(i * 0.17)), 2, 3, cyan);
+    box(x + i, y + Math.round(8 * Math.cos(i * 0.29)), 2, 3, pink);
+  }
+}
 const rows = [
+  [
+    "esther-duflo",
+    "test-a-timing-barrier",
+    "duflo-fertilizer",
+    "The timing of a choice",
+    6,
+    seed,
+    list,
+  ],
+  [
+    "robert-shiller",
+    "compare-market-survey-groups",
+    "shiller-crash",
+    "Survey responses",
+    2,
+    candle,
+    list,
+  ],
+  [
+    "jim-simons",
+    "check-independent-data",
+    "simons-data",
+    "Independent observations",
+    5,
+    bubbles,
+    candle,
+  ],
+  [
+    "jay-gambetta",
+    "extrapolate-noise",
+    "gambetta-extrapolation",
+    "Noise in measurements",
+    7,
+    interference,
+    atom,
+  ],
+  [
+    "philip-kotler",
+    "audit-segment-margin",
+    "kotler-marketing-audit",
+    "Segment margins",
+    1,
+    target,
+    chart,
+  ],
+  [
+    "don-norman",
+    "test-interface-signifiers",
+    "norman-signifiers",
+    "Finding a control",
+    4,
+    pointer,
+    door,
+  ],
   [
     "bruce-schneier",
     "measure-security-outcomes",

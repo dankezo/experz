@@ -1,0 +1,123 @@
+{
+  "person": "jay-gambetta",
+  "intro": [
+    "Một bộ xử lý đặt trong phòng thí nghiệm có ích gì cho người ở cách xa hàng nghìn kilômét? Jay Gambetta từng nghiên cứu những tương tác làm hỏng kết quả đo. Tại IBM, công việc của ông mở rộng sang cả cách một nhà nghiên cứu viết chương trình, gửi nó đến thiết bị và đánh giá các con số máy trả về."
+  ],
+  "early": {
+    "text": "Gambetta học vật lý ở Đại học Griffith tại Úc. Khi làm tiến sĩ với Howard Wiseman, ông nghiên cứu các hệ lượng tử tương tác với môi trường và trường hợp quá trình trước đó còn ảnh hưởng tới diễn biến sau này. Sau đó ông chuyển sang nghiên cứu điện toán lượng tử siêu dẫn tại Yale.",
+    "sources": [
+      {
+        "label": "IBM Research",
+        "url": "https://research.ibm.com/people/jay-gambetta"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jay_Gambetta"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "period": "1999–2010",
+      "title": "Nghiên cứu tương tác với môi trường",
+      "story": "Từ các hệ mở tại Griffith, ông chuyển sang các câu hỏi thực nghiệm đặt ra khi dùng mạch siêu dẫn.",
+      "from": 0
+    },
+    {
+      "period": "2011–2019",
+      "title": "Từ mô hình sai số đến thí nghiệm",
+      "story": "Tại IBM, Gambetta và các đồng nghiệp nghiên cứu cách lấy thông tin hữu ích từ phép đo còn nhiễu.",
+      "from": 2
+    },
+    {
+      "period": "2024–2026",
+      "title": "Cả phần mềm lẫn phần cứng",
+      "story": "Khi người dùng có thể gửi mạch qua mạng, công cụ chuyển chương trình thành thao tác phần cứng cũng ảnh hưởng đến kết quả.",
+      "from": 6
+    }
+  ],
+  "events": [
+    {
+      "date": "1999–2004",
+      "track": "study",
+      "title": "Học vật lý ở Griffith",
+      "detail": "Gambetta hoàn thành chương trình cử nhân rồi nhận bằng tiến sĩ năm 2004.",
+      "impact": "Đề tài về hệ mở đặt ra câu hỏi điều gì xảy ra khi một hệ lượng tử tương tác với thế giới bên ngoài.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jay_Gambetta"
+    },
+    {
+      "date": "2007",
+      "track": "study",
+      "title": "Từ Yale đến Waterloo",
+      "detail": "Sau thời gian làm nghiên cứu sau tiến sĩ tại Yale, ông tới Institute for Quantum Computing ở Canada.",
+      "impact": "Nhóm nghiên cứu tại Waterloo là nơi ông tiếp tục công việc trước khi sang doanh nghiệp.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jay_Gambetta"
+    },
+    {
+      "date": "2011",
+      "track": "career",
+      "title": "Gia nhập IBM",
+      "detail": "Ông tham gia nhóm phát triển máy tính lượng tử dùng qubit siêu dẫn.",
+      "impact": "Nhóm có thể kiểm tra các ý tưởng lý thuyết trên thiết bị do chính tổ chức phát triển.",
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jay_Gambetta"
+    },
+    {
+      "date": "11/2017",
+      "track": "study",
+      "title": "Cùng đề xuất hai cách giảm ảnh hưởng của nhiễu",
+      "detail": "Kristan Temme, Sergey Bravyi và Jay Gambetta công bố nghiên cứu về mạch lượng tử ngắn.",
+      "impact": "Một phương pháp ước tính giá trị khi không có nhiễu bằng cách kết hợp kết quả ở nhiều mức nhiễu.",
+      "label": "Physical Review Letters",
+      "url": "https://research.ibm.com/publications/error-mitigation-for-short-depth-quantum-circuits",
+      "related": "gambetta-extrapolation"
+    },
+    {
+      "date": "2018",
+      "track": "career",
+      "title": "Được phong IBM Fellow",
+      "detail": "IBM ghi nhận đóng góp của ông cho điện toán lượng tử siêu dẫn và định hướng của công ty.",
+      "impact": "Vai trò của ông bao gồm cả việc đưa máy ra ngoài phạm vi nhóm chế tạo.",
+      "label": "IBM",
+      "url": "https://newsroom.ibm.com/Jay-Gambetta"
+    },
+    {
+      "date": "03/2019",
+      "track": "tech",
+      "title": "Thử nghiệm trên bộ xử lý thật",
+      "detail": "Trong nghiên cứu do Abhinav Kandala đứng tên đầu, nhóm thử giảm sai số trên bộ xử lý siêu dẫn.",
+      "impact": "Bài báo cho phép đối chiếu dự đoán lý thuyết với phép đo từ phần cứng mà không phải sửa thiết bị.",
+      "label": "Nature",
+      "url": "https://research.ibm.com/publications/error-mitigation-extends-the-computational-reach-of-a-noisy-quantum-processor"
+    },
+    {
+      "date": "09/2024",
+      "track": "tech",
+      "title": "Hiệu năng qua lăng kính Qiskit",
+      "detail": "Tại Quantum World Congress, ông trình bày vai trò của phần mềm khi chạy chương trình lượng tử.",
+      "impact": "Để so sánh hai lần chạy, người nghiên cứu cần biết mạch sau khi biên dịch.",
+      "label": "Quantum World Congress",
+      "url": "https://www.youtube.com/watch?v=vU-gP1bwOJ0"
+    },
+    {
+      "date": "10/2025",
+      "track": "career",
+      "title": "Dẫn dắt IBM Research",
+      "detail": "Gambetta nhận chức Giám đốc IBM Research từ ngày 1 tháng 10.",
+      "impact": "Phạm vi công việc mở rộng từ lượng tử sang cả nghiên cứu AI và bán dẫn.",
+      "label": "IBM",
+      "url": "https://newsroom.ibm.com/blog-ibm-names-new-director-of-ibm-research"
+    },
+    {
+      "date": "05/2026",
+      "track": "career",
+      "title": "Bàn về mô phỏng vật lý ở Boston",
+      "detail": "Ông tham gia IBM Think 2026, nơi nhóm nghiên cứu trình bày ứng dụng mô phỏng lượng tử.",
+      "impact": "Khi đọc các ví dụ về vật liệu, cần phân biệt đại lượng đo trong thí nghiệm với triển vọng ứng dụng.",
+      "label": "IBM Think",
+      "url": "https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing"
+    }
+  ]
+}
