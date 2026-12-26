@@ -870,6 +870,35 @@ try {
   assert.match(englishNote, /studies\/tan-judges\.en\.md/);
   assert.match(englishNote, /profile\.en\.json/);
   assert.doesNotMatch(englishNote, /[Ạ-ỹĐđươƯƠ]|Experz · VI/u);
+  for (const locale of ["vi", "en"]) {
+    await page.goto(base + locale + "/#read/tan-code-memory");
+    const lab = page.locator(".orderLab");
+    await lab.waitFor();
+    assert.equal(
+      await lab
+        .locator("select")
+        .evaluate((node) => getComputedStyle(node).opacity),
+      "1",
+    );
+    const result = lab.locator("output");
+    assert.match(await result.innerText(), /\/track\/undefined/);
+    await lab.locator("input").fill("   ");
+    assert.match(await result.innerText(), /Thiếu mã|Missing ID/);
+    await lab.locator("input").fill(" ZX42 ");
+    assert.equal(
+      await result.locator("strong").last().innerText(),
+      "/track/ZX42",
+    );
+    await lab.locator("select").selectOption("pending");
+    assert.doesNotMatch(await result.innerText(), /track\//);
+    await el(".studyContents button:last-child").click();
+    assert.equal(await el(".quiz p").isVisible(), false);
+    await el(".quiz summary").click();
+    assert.ok(await el(".quiz p").isVisible());
+    await el('a[href="#read/tan-code-memory/589"]').click();
+    await page.waitForURL(base + locale + "/#read/tan-code-memory/589");
+    await page.locator(".focusNote").waitFor();
+  }
   await page.goto(base + "en/#compare");
   assert.equal(await el(".language select").inputValue(), "en");
   for (const lang of ["ja", "ko", "fil", "th", "vi"]) {

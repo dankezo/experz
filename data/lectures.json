@@ -73,7 +73,7 @@
         "Dựng lại cùng một nơ-ron trong PyTorch với đúng đầu vào, trọng số và độ lệch của bản micrograd. So giá trị đầu ra trước, sau đó so từng đạo hàm để khoanh vùng lỗi trong lượt tính ngược."
       ],
       [
-        "02:01:12",
+        "02:11:02",
         "Xóa gradient cũ trước bước học mới",
         "Trong vòng lặp tối ưu thủ công, gradient trên tham số có thể còn giữ đóng góp của lần trước. Đặt chúng về 0 trước mỗi lần tính gradient độc lập rồi theo dõi xem hàm mất mát thay đổi thế nào sau từng bước."
       ]

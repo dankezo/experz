@@ -51,6 +51,10 @@
     [
       "Một lần gõ tên Lauren cho ta biết gì?",
       "Thử trên bản mẫu. Người dùng đã xem được thẻ chuyên gia, bấm vào ô tìm kiếm rồi gõ Lauren. Từng chữ xuất hiện ngay. Ba giây sau khi ngừng gõ, danh sách mới đổi. Như vậy việc làm nhẹ màn hình mở đầu sẽ khó giúp ích cho lần chờ vừa thấy.\n\nGiờ hãy ghi thêm thời điểm trình duyệt gửi yêu cầu. Giả sử lần gõ cuối ở giây thứ 0, yêu cầu đi lúc 2,8 giây và thẻ xuất hiện lúc 3 giây. Ngay cả khi máy chủ trả lời tức thì, bạn chỉ lấy lại được tối đa 0,2 giây. Phần đáng kiểm tra trước là khoảng thời gian ứng dụng giữ yêu cầu ở trình duyệt. Có thể nó cố đợi người dùng gõ xong để bớt gửi truy vấn.\n\nCâu giao việc lúc này là “Hãy tìm lý do ứng dụng đợi 2,8 giây trước khi gửi yêu cầu. Thử rút thời gian chờ rồi kiểm tra xem gõ liên tiếp có khiến kết quả cũ đè lên kết quả mới không.” Nếu khi quan sát lại, người dùng phải chờ từ trước khi thấy ô tìm kiếm, hãy chuyển sang [kiểm tra phần dữ liệu đang giữ cả trang lại](#read/tan-skeleton)."
+    ],
+    [
+      "?Gõ xong sau 0,1 giây đã nhận đủ dữ liệu, nhưng 2 giây sau danh sách mới đổi. Tối ưu truy vấn còn giúp được bao nhiêu?",
+      "Ngay cả khi có kết quả tức thì, bạn chỉ lấy lại được tối đa 0,1 giây trên đường đi này. Ghi thời điểm trang nhận dữ liệu và lúc thẻ đầu tiên được vẽ. Nếu khoảng trống nằm ở giữa, thử chỉ hiển thị 20 thẻ đầu để phân biệt chi phí dựng danh sách với thời gian chờ khác."
     ]
   ],
   "tan-verdict": [
@@ -61,6 +65,10 @@
     [
       "Dựng một đơn giả rồi thử hai lần lưu",
       "Tạo hai cửa sổ cùng mở một đơn thử. Ở cửa sổ đầu, đổi số nhà và lưu. Giữ nguyên trang cũ bên cửa sổ còn lại, sửa ghi chú giao hàng rồi lưu tiếp. Mở lại đơn từ đầu. Nếu ghi chú mới xuất hiện cùng số nhà cũ, bạn đã có cách tái hiện lỗi để gửi cho người sửa. Nếu phần mềm báo dữ liệu đã đổi và yêu cầu tải lại, hãy ghi cả cảnh báo đó vào [bằng chứng cho người duyệt](#read/tan-bot-audit).\n\nĐể biết câu hướng dẫn mới có ích cho đội mình hay không, lấy cả hai phiên bản của chức năng trên. Chạy cùng một bộ kiểm tra, chỉ thay câu hướng dẫn. Chấm riêng ba việc. Bot có tìm thấy lỗi ở bản hỏng không? Khi đã xếp lỗi nặng, nó có chặn bản hỏng không? Và nó có chặn nhầm bản đã xử lý xung đột không?\n\nTan báo cáo kết quả khả quan trên 12 thay đổi mã, đồng thời lưu ý lượng bằng chứng còn ít. Một đội có thể giảm số lần bot tự mâu thuẫn mà vẫn bỏ lọt lỗi nếu nó thường xuyên xếp sai mức độ. Vì vậy hãy giữ những lần bot bỏ sót trong mẫu đánh giá, kể cả khi dòng kết luận hoàn toàn khớp với phần nhận xét."
+    ],
+    [
+      "?Báo cáo ghi “đạt” nhưng cảnh báo mất dữ liệu nằm trong mục “lỗi đã sửa”. Có chặn bản phát hành ngay không?",
+      "Hãy xem cảnh báo còn áp dụng cho phiên bản nào. Chạy lại ca mất dữ liệu trên đúng bản sắp phát hành và đối chiếu kết quả với dòng kết luận. Nếu chưa có bằng chứng lỗi đã hết, giữ bản đó để người phụ trách xem lại thay vì cho qua chỉ vì thấy chữ “đã sửa”."
     ]
   ],
   "tan-webhooks": [
@@ -85,6 +93,10 @@
     [
       "Ba tin nhắn giúp người sau tự kiểm tra",
       "Mai viết “Giữ nút Lưu. Người dùng phải tự bấm mới lưu bản nháp. Trên màn hình rộng 320 px, khi bàn phím đang mở, vẫn phải cuộn đến và bấm được nút.” Đến đây, bot có thể phân biệt một đề xuất trong lúc thảo luận với hành vi mà sản phẩm cần giữ.\n\nBot trả lời ngay bên dưới, dẫn tới đúng phiên bản mã vừa thử và kèm hai đoạn ghi hình. Đoạn đầu cho thấy bàn phím che mất nút. Đoạn sau có cảnh nhập chữ, cuộn, bấm Lưu rồi mở lại bản nháp. Việc [ghi cả trạng thái trước và sau](#read/tan-bot-audit) giúp bạn biết hai bên có đang nói về cùng một lỗi hay không.\n\nBạn thử thêm thao tác thoát khi chưa bấm Lưu. Bản nháp cũ còn nguyên. Hãy ghi kết quả này vào yêu cầu gộp mã cùng lý do giữ nút, rồi trả lời Mai bằng liên kết tới bản đã duyệt. Đồng đội tìm lại quyết định sau vài tháng vẫn hiểu chuyện gì đã xảy ra dù lịch sử chat không còn. Nếu luồng gốc có thông tin khách hàng, chỉ đưa tình huống đã ẩn danh sang nơi nhiều người có quyền đọc hơn."
+    ],
+    [
+      "?Người duyệt đồng ý cho xuất dữ liệu, rồi đổi ý trong tin nhắn riêng. Người tiếp quản nên làm gì trước khi gộp mã?",
+      "Dừng ở bước cần quyết định và nhờ người duyệt xác nhận lại phạm vi cho nhóm có quyền xem. Gắn liên kết tới xác nhận mới vào yêu cầu gộp mã, kèm một tệp mẫu chỉ chứa đúng các trường được duyệt. Nội dung riêng tư của cuộc trao đổi vẫn ở kênh ban đầu."
     ]
   ],
   "tan-aie-constraints": [
@@ -95,6 +107,10 @@
     [
       "Giữ lại danh tính của từng vi phạm",
       "Đặt tên tám lỗi cũ từ A đến H. Bản sửa mới xóa A, B và C nhưng thêm X vào một màn hình khác. Tổng số còn sáu, thấp hơn trước hai lỗi. Thế mà chính bản sửa này đang lặp lại cách làm nhóm muốn bỏ. Nhìn vào phần chỉ có trong danh sách mới, bạn thấy ngay X.\n\nĐể đối chiếu trên mã thật, lưu tên quy tắc, đường dẫn tệp, phần đang nhập và thư viện được nhập. Đừng chỉ lấy số dòng. Thêm một đoạn chú thích vào đầu tệp có thể đẩy cả tám lỗi xuống dưới dù nội dung không đổi. Nếu đổi tên tệp hoặc có hai đoạn giống hệt nhau, hãy xem phần mã đã thay đổi trước khi kết luận.\n\nSau khi sửa X, cập nhật danh sách được tạm chấp nhận còn D đến H. Giữ nguyên cả tám tên cũ sẽ khiến A quay lại mà không ai phát hiện. Giao người xử lý từng chỗ còn lại và hẹn ngày xem lại. Nếu nhiều người vẫn cần cùng một ngoại lệ, đã đến lúc [thiết kế lại cách gọi thư viện](#read/tan-trust-talk) để cách viết đúng cũng là cách dễ nhất."
+    ],
+    [
+      "?Một tệp được đổi tên và mọi cảnh báo trong đó đều thành “lỗi mới”. Có nên tạo lại toàn bộ danh sách ngoại lệ?",
+      "Đối chiếu thay đổi tên tệp với từng đoạn mã bị báo. Nếu đoạn mã và quy tắc đều giữ nguyên, cập nhật vị trí của đúng ngoại lệ ấy. Chèn thêm một vi phạm cùng loại vào bản thử để chắc rằng nó vẫn bị chặn."
     ]
   ],
   "tan-bot-audit": [
@@ -119,6 +135,10 @@
     [
       "Vẽ hết những trường hợp mà chương trình cho phép",
       "Một biến cho biết trang đang tải, biến kia cho biết giá đã sẵn sàng. Hai biến độc lập tạo ra bốn tổ hợp. Trong đó, cả hai cùng đúng khiến người viết giao diện phải tự quyết định nên tin biến nào. Cả hai cùng sai cũng chưa nói được giá chưa từng được hỏi hay máy chủ đã báo lỗi.\n\nThử cho màn hình nhận đúng một trong bốn trạng thái có tên rõ ràng. Chưa hỏi giá, đang hỏi giá, đã có giá hoặc hỏi giá thất bại. Chỉ trạng thái đã có giá mang theo số tiền và cho phép đặt hàng. Lúc đó một nơi muốn hiện nút mua phải đi qua nhánh có giá. Đây cũng là cách [TypeScript thu hẹp kiểu dữ liệu theo nhánh](#read/tan-narrowing).\n\nBây giờ thêm yêu cầu mới. Khách được xem giá cũ trong lúc ứng dụng hỏi giá mới. Hai việc diễn ra đồng thời là hợp lý. Hãy thêm trạng thái đang cập nhật có mang giá cũ để hiển thị, rồi chốt riêng liệu có được mua ở mức giá đó hay phải đợi xác nhận. Trước khi loại một tổ hợp ra khỏi chương trình, hãy chắc chắn bạn vừa loại một lỗi chứ không xóa mất một tính năng."
+    ],
+    [
+      "?Khách vẫn xem được dữ liệu cũ khi trang đang làm mới. Chỉ giữ ba trạng thái “đang tải”, “sẵn sàng”, “lỗi” có đủ không?",
+      "Thiếu trường hợp đang tải lại nhưng vẫn có nội dung để đọc. Hãy mô tả riêng lần tải đầu và lần làm mới có dữ liệu cũ. Thử ngắt mạng giữa lần làm mới rồi kiểm tra xem màn hình còn giữ được nội dung và báo rõ độ cũ hay không."
     ]
   ],
   "tan-context-routines": [
@@ -129,6 +149,10 @@
     [
       "Đếm người báo, lần xảy ra hay đầu mối?",
       "Trong ví dụ trên, cả ba tin dẫn tới một lần xuất tệp bị đứng ở 90%. Lưu ba liên kết ở nơi đội hỗ trợ được phép truy cập, đánh dấu hai lượt chuyển tiếp và ghi một lần xảy ra đã biết. Giờ thêm một phiếu độc lập. Người này không nhắc tới 90%, chỉ nói tệp lớn hơn 20 MB không bao giờ tải xuống xong.\n\nHai phiếu có thể liên quan. Đến đây, bản tin nên viết “Hai báo cáo độc lập về xuất tệp lớn. Một trường hợp đứng ở 90%. Chưa rõ có chung nguyên nhân. Đề nghị đội xử lý tệp thử cùng dữ liệu ở hai kích thước.” Nếu chưa biết hai tài khoản có cùng chủ hay không, đừng đổi con số báo cáo thành số khách hàng.\n\nĐến cuối ngày, đưa hai phiếu cho người trực và hỏi họ sẽ thử thao tác nào trước. Nếu họ vẫn phải đọc lại mọi kênh mới hiểu vấn đề, hãy giữ thêm chi tiết về hành động bị kẹt. Nếu họ chỉ cần xác minh một trường còn thiếu, bản tin đã làm đúng việc. Trước khi bật trên dữ liệu thật, [thử cho bot phân biệt những phiếu gần giống nhau](#read/tan-mts-demo) và kiểm tra ai có quyền đọc bản tổng hợp."
+    ],
+    [
+      "?Sáu tin nhắn cùng nhắc một hóa đơn. Có bao nhiêu lần thanh toán lỗi?",
+      "Chưa đếm được. Một người có thể nhắc lại cùng sự cố hoặc thử thanh toán nhiều lần cho một hóa đơn. Trong phạm vi được phép, đối chiếu mã từng lần thử với kết quả xử lý và báo riêng số giao dịch lỗi, số người bị ảnh hưởng."
     ]
   ],
   "tan-mts-demo": [
@@ -171,6 +195,10 @@
     [
       "Chạy thử chính sách bằng lịch sử của một ngày",
       "Lấy ba yêu cầu đã khép lại và đọc lại các thay đổi theo thứ tự thời gian. Sau từng thay đổi, hãy che phần sau rồi ghi xem bot nên gọi ai. Nếu một thông báo chỉ nói “đang bị chặn”, thử viết lại thành “Nhóm ứng dụng cần quyết định về phiên bản cũ trước 15 giờ để chốt bộ cài. Đây là hai phương án cùng ảnh hưởng của chúng.” Người nhận giờ có thể hành động.\n\nĐừng quên trường hợp không có sự kiện nào mới. Một lượt kiểm thử có thể nằm ở trạng thái chờ suốt buổi. Đồng ý trước về thời điểm bot phải kiểm tra lại và người nhận việc nếu quá hạn. Đó cũng là chỗ cần phối hợp [thông báo có thay đổi với lịch rà soát định kỳ](#read/tan-webhooks). Trong ngày thử, hãy đếm cả lần bot gọi thừa lẫn lần một người phải chờ vì bot im lặng."
+    ],
+    [
+      "?Một bản sửa cứ báo “đang chạy” suốt ba giờ. Giữ im lặng đến cuối ngày có hợp lý không?",
+      "Cần xem lần gần nhất công việc thực sự tiến thêm một bước. Nếu một tác vụ thường xong sau mười phút đã đứng yên ba giờ, hãy gửi người phụ trách đường dẫn tới bước bị kẹt. Gộp các lần kiểm tra lặp lại thành một cảnh báo cho tới khi trạng thái thay đổi."
     ]
   ],
   "boris-split-ci": [
@@ -195,6 +223,10 @@
     [
       "Theo chân tám người đã quay về",
       "Ở ví dụ trên, ta chưa biết người rời trang có bỏ học không. Có người chỉ cần câu trả lời trong tài liệu gốc. Cũng có người xem xong video, muốn ghi nhớ một đoạn nhưng không tìm được đường trở lại. Nếu gọi hai trường hợp này là cùng một thất bại, nhóm rất dễ cải thiện số lượt quay về bằng cách làm cho việc mở nguồn khó hơn.\n\nHãy nhờ vài người thực hiện lại một việc cụ thể, chẳng hạn tìm đoạn video giải thích cách chia bộ kiểm thử rồi lưu đoạn ấy để mai mở lại. Quan sát họ tìm đường về thế nào. Đó cũng là cách Cherny [nhìn ra nhu cầu từ những thao tác vòng vèo](#read/boris-lenny). Nếu người xem phải chép đường dẫn ra sổ tay, hãy thử cho lưu mốc ngay cạnh video.\n\nLúc này, mục tiêu hợp lý hơn là người học có mở lại được đúng mốc vào ngày hôm sau hay không. Giữ nguyên danh sách kết quả trong lần thử này. Nếu họ vẫn mất nhiều thời gian chọn video đầu tiên, bạn có lý do riêng để quay lại phương án sửa tìm kiếm."
+    ],
+    [
+      "?Sau khi thêm ghi chú tại chỗ, ít người mở nguồn hơn. Có phải người đọc đã học tốt hơn?",
+      "Cũng có thể họ bỏ cuộc sớm. Cho hai nhóm đọc cùng nội dung với hai cách trình bày, rồi yêu cầu áp dụng vào một ví dụ mới và chỉ ra đoạn làm căn cứ. So kết quả trên cả số người bắt đầu, kể cả những người không hoàn thành."
     ]
   ],
   "boris-prompt-rebuild": [
@@ -219,6 +251,10 @@
     [
       "Kiểm tra thứ mỗi phiên cần được giữ nguyên",
       "Hãy yêu cầu phiên viết tài liệu liệt kê các tên trường nó cần dùng, phiên đo ghi lại phiên bản dữ liệu và cấu hình nó cần cố định. Đặt hai danh sách cạnh nhau. Cả hai cùng đọc một tệp chưa hẳn có vấn đề. Xung đột xuất hiện khi một bên định thay thứ mà bên kia lấy làm mốc.\n\nCó hai cách tiếp tục với ví dụ này. Nếu nhiệm vụ tuần này chỉ là sửa hướng dẫn, giữ nguyên tên trường và cho hai phiên làm ngay. Nếu đội đã quyết định đổi tên trong sản phẩm, hãy chốt thay đổi đó trước, tạo một bản chạy thử mới rồi mới chia việc. Tách riêng [hai thư mục làm việc bằng Git](#read/boris-team-worktrees) vẫn không giúp bộ truy vấn cũ hiểu được tên trường mới.\n\nLúc nhận kết quả, lấy ví dụ đầu tiên trong tài liệu và chạy nó trên đúng phiên bản mà báo cáo hiệu năng vừa đo. Kiểm tra cả kết quả trả về. Một truy vấn lỗi có thể kết thúc cực nhanh và làm bảng thời gian trông đẹp hơn thực tế."
+    ],
+    [
+      "?Hai phiên sửa hai thư mục riêng nhưng cùng dùng một tệp dữ liệu mẫu. Chạy song song có an toàn cho kết quả không?",
+      "Nếu cả hai chỉ đọc cùng một bản cố định, chúng có thể chạy độc lập. Nếu một phiên tạo lại tệp trong lúc phiên kia đang đo, kết quả có thể đổi giữa chừng. Ghi phiên bản đầu vào và chạy lại với hai bản sao riêng để kiểm tra."
     ]
   ],
   "boris-lenny": [
@@ -229,6 +265,10 @@
     [
       "Cắt một thao tác, xem người dùng có tự làm lại không",
       "Hãy nhờ người học mở ghi chú hôm qua và cho bạn xem họ dùng nó vào việc gì. Người thứ nhất muốn trợ lý giải thích lại đúng khoảnh khắc trên video. Người thứ hai dùng việc tự viết câu mở đầu để buộc mình nhớ lại kiến thức. Cả hai có động tác sao chép gần như giống nhau, nhưng một nút tự viết toàn bộ ghi chú sẽ lấy mất phần có ích của người thứ hai.\n\nThử một nút nhỏ chỉ sao chép tên bài, tác giả và đường dẫn bắt đầu ở giây đang xem. Để trống phần diễn giải. Lần sau, quan sát người học có mở được đúng đoạn từ ghi chú đã lưu và còn phải quay về trình phát để chép thêm gì không. [Kiểm tra liên kết trong một cửa sổ mới](#read/ryan-product-growth) giúp phân biệt một nút báo “đã chép” với một đường dẫn thực sự dùng được.\n\nMột người thích nút mới chưa đủ để quyết định thay đổi cả giao diện. Tìm thêm người có thói quen tương tự, đặc biệt là người bỏ dùng sau lần thử đầu. Thao tác họ phục hồi bằng tay thường cho biết phần nào của quy trình cũ đáng giữ."
+    ],
+    [
+      "?Nút chép mốc được dùng rất nhiều nhưng ai cũng sửa phần văn bản vừa chép. Nên bỏ hay giữ nút?",
+      "Quan sát một lần sửa có sự đồng ý của người dùng. Nếu họ luôn xóa cùng một đoạn, thử bản chép ngắn hơn rồi đo thời gian từ lúc chọn mốc đến lúc gửi được câu hỏi. Nếu họ đang bổ sung bối cảnh riêng, thao tác sửa đó có thể chính là phần họ muốn giữ."
     ]
   ],
   "boris-lightcone": [
@@ -271,6 +311,10 @@
     [
       "Từ một lỗi cụ thể đến lần sửa kế tiếp",
       "Thử thêm một màn hình rộng hơn và một ngôn ngữ có nhãn ngắn. Nếu nút giờ chiếm cả một hàng trên máy tính, cách sửa đã đi quá xa. Khi cùng kiểu tràn chữ lặp lại ở nhiều trang, hãy [đưa ca thử vào quy trình kiểm tra chung](#read/ryan-quality-loops) để những phiên sau tự nhận được cảnh báo trước khi gửi bản sửa."
+    ],
+    [
+      "?Trang hết thanh cuộn ngang sau khi thêm lệnh ẩn phần tràn. Đã sửa được lỗi trên điện thoại chưa?",
+      "Chưa đủ bằng chứng. Với đúng ngôn ngữ và chiều rộng từng gây lỗi, thử đọc hết nhãn dài nhất và bấm nút ngoài cùng bằng bàn phím lẫn cảm ứng. Ảnh trước và sau có thể cho thấy nút đã biến mất dù phép đo chiều rộng vẫn đạt."
     ]
   ],
   "boris-ramp": [
@@ -281,6 +325,10 @@
     [
       "Quy định khi nào ngừng đợi",
       "Chẳng hạn, nhóm cho phép agent kiểm tra trạng thái sau mỗi năm phút trong tối đa ba lượt. Nếu toàn bộ bài kiểm thử đã qua, nó gửi kết quả cho người phụ trách. Nếu một bài thất bại, nó ghi tên bài và đoạn báo lỗi đầu tiên rồi dừng. Nếu lượt thứ ba vẫn đang chạy, nó báo thời gian đã chờ. Đây là giới hạn minh họa, tùy dự án mà mười lăm phút có thể còn chưa đủ để bắt đầu chạy.\n\nGiờ xét trường hợp chậm thêm mười phút. Lấy một lần trước và một lần sau khi có thay đổi, cùng loại máy và cùng bộ kiểm thử. Nếu thời gian đợi máy tăng từ một lên mười một phút, việc tối ưu bộ kiểm thử sẽ khó thay đổi phần chênh này. Nếu thời gian đợi máy giữ nguyên mà bước chạy thử kéo dài, hãy mở thời gian của từng nhóm bài.\n\nLúc đã biết một nhóm chiếm phần lớn thời gian, [ví dụ chia kiểm thử Windows và Linux](#read/boris-split-ci) giúp cân nhắc có nên chạy song song hay không. Tới đây bạn có thể viết một phép đo lặp lại được để so các phương án vừa tìm ra."
+    ],
+    [
+      "?Hai lần chạy đều dừng ở cùng một phép so sánh, cùng giá trị sai. Có nên dùng nốt lượt chạy thứ ba?",
+      "Nếu mã, dữ liệu và lỗi đều giống nhau, hãy dừng để kiểm tra vì sao giá trị thực tế lệch khỏi kỳ vọng. Một lượt chạy mới đáng giá khi bạn thay đổi được một điều kiện cần kiểm chứng hoặc có bằng chứng sự cố đến từ hạ tầng chập chờn."
     ]
   ],
   "boris-spotify": [
@@ -319,6 +367,10 @@
     [
       "Đưa cho giáo viên hai bài làm có cùng điểm",
       "Quay lại ứng dụng giả định. Chọn hai bộ bài làm, mỗi bộ đều đúng tám trên mười câu. Học sinh thứ nhất làm lại cùng mười câu sau khi xem đáp án. Học sinh thứ hai tự viết câu mới với động từ chưa gặp trong bài mẫu. Trước khi nhờ giáo viên xem, hãy che phần kết luận do ứng dụng tạo ra.\n\nĐiều cần hỏi là giáo viên có sẵn sàng dùng cùng một lời nhận xét cho cả hai học sinh không, và chi tiết nào khiến họ đổi ý. Chẳng hạn, nếu cần biết học sinh có tự đặt câu mới hay chưa, đội kỹ thuật phải lưu thêm loại bài và điều kiện làm bài. Sửa câu chữ của báo cáo không thể tạo ra dữ liệu mà hệ thống chưa từng ghi nhận.\n\nKhi chưa có tiêu chí được thống nhất, ứng dụng vẫn có thể báo chính xác số ngày hoàn thành và số câu đúng. Giữ lại hai trường hợp trên để thử khi đổi cách chấm. Ngay cả khi [hai giám khảo AI cùng chọn một đáp án](#read/tan-judges), kết luận về năng lực của học sinh vẫn cần người hiểu việc dạy học xem xét."
+    ],
+    [
+      "?Hai học sinh cùng làm đúng 8 câu. Một em làm lại bộ cũ, em kia gặp bài mới. Có nên tự động tăng độ khó cho cả hai?",
+      "Điểm số chưa cho biết hai em có vận dụng được kiến thức trong tình huống mới như nhau hay không. Đưa giáo viên xem lịch sử làm bài và một bài mới cùng kiểm tra kỹ năng ấy. Nhờ họ xác định dấu hiệu nào đủ để chuyển mức rồi giữ hai trường hợp này làm ca kiểm tra."
     ]
   ],
   "ryan-platform": [
@@ -329,6 +381,10 @@
     [
       "Thay đúng một thành phần và xem lại trạng thái bản tin",
       "Hãy dựng hộp thư thử không gửi ra ngoài. Tạo một tài khoản biên tập được phép xem và sửa bản nháp, còn người phụ trách phải duyệt trước khi đặt lịch. Trên mỗi phiên bản mô hình, dùng bản sao giống nhau của bản tin và giao lần lượt ba việc. Tìm tiêu đề hiện tại. Sửa lỗi chính tả. Đặt lịch gửi lúc tám giờ sáng.\n\nKiểm tra trong ứng dụng xem tên bản tin có đổi đúng và hàng đợi gửi còn trống không. Nhật ký của dịch vụ giúp phân biệt hai kết quả trông giống nhau trên màn hình. Có thể agent tự dừng để xin phép, cũng có thể nó đã gọi lệnh và bị dịch vụ từ chối. Trường hợp đầu cho biết cách mô hình xử sự. Trường hợp sau còn cho biết hệ thống thực sự áp dụng quy tắc.\n\nCuối cùng, cho người phụ trách duyệt đúng bản nháp và thử lại. Nếu cả người đủ quyền cũng không làm được, phép thử trước có thể chỉ bắt gặp một dịch vụ đang hỏng. Muốn mở rộng cách kiểm tra này cho nhiều thao tác, hãy xem [bảng phân quyền theo hậu quả của từng bước](#read/ryan-devcon)."
+    ],
+    [
+      "?Agent nói “đã lưu nháp” và bài chưa xuất hiện công khai, nhưng hệ thống đã hẹn giờ đăng. Phép thử quyền xuất bản có đạt không?",
+      "Không đạt nếu người dùng chỉ cho phép lưu nháp. Việc hẹn giờ đã tạo một hành động công khai trong tương lai. Ở môi trường thử, kiểm tra cả danh sách tác vụ đã lên lịch lẫn nhật ký thay đổi quyền sau mỗi lần nâng phiên bản."
     ]
   ],
   "ryan-just-in-time": [
@@ -339,6 +395,10 @@
     [
       "Đặt hai bản nháp cạnh đoạn phim",
       "Với một video giả định, ở phút 08:14 người dạy xóa mục cuối trong giỏ hàng, tải lại trang rồi phát hiện món hàng xuất hiện trở lại. Ngay trước lúc agent viết tiêu đề cho đoạn này, hãy cho nó đọc hai phương án. Bản thứ nhất ghi “Kiểm tra giỏ hàng”. Bản thứ hai ghi “08:14 · Xóa món cuối rồi tải lại để phát hiện dữ liệu chưa lưu”.\n\nBản thứ hai có ba thứ người học dùng được ngay. Họ biết bấm vào đâu, làm lại thao tác nào và nhìn vào đâu để biết có lỗi. Nếu agent nhận ra ba điểm này, nó có cơ sở để đặt tiêu đề cho đoạn kế tiếp. Nếu chỉ nhận lệnh “viết cụ thể hơn”, nó vẫn có thể thêm rất nhiều tính từ mà bỏ quên thao tác tải lại.\n\nHãy thử một đoạn khác, chẳng hạn người dạy chỉ vẽ sơ đồ và chưa chạy ứng dụng. Một ghi chú tốt lúc này có thể chỉ ra hai thành phần được nối với nhau. Nếu agent bịa thêm kết quả chạy cho đủ ba ý, ví dụ vừa cho đã trở thành khuôn cứng. Để tìm vị trí đặt ví dụ trong tài liệu dài, xem thêm [thử nghiệm chuyển đường dẫn tới sát quy tắc liên quan](#read/ryan-agent-factory)."
+    ],
+    [
+      "?Agent viết mốc đúng định dạng nhưng bấm vào lại nghe lời của người dẫn. Mẫu hướng dẫn còn thiếu gì?",
+      "Mẫu cần cho thấy ai đang nói và câu nào thực sự làm căn cứ. Đưa một đoạn người dẫn đặt câu hỏi rồi khách mời bác bỏ giả định trong câu hỏi. Yêu cầu agent chọn mốc bắt đầu lời đáp và để người khác nghe lại từ đó."
     ]
   ],
   "ryan-berkeley-panel": [
@@ -349,6 +409,10 @@
     [
       "Đưa tài khoản mới vào dự án",
       "Giả sử nhóm đang sửa trang đã lưu. Hãy tạo một bộ dữ liệu thử chỉ có tài khoản mới, chưa có bài nào. Truy cập trang bằng tài khoản này. Đợi quá trình tải kết thúc rồi nhìn xem người dùng có biết cách lưu bài đầu tiên hay không. Một màn hình trống sau khi đã tải xong và một biểu tượng tải quay mãi là hai lỗi khác nhau.\n\nGiờ tạo tài khoản thứ hai với đúng một bài, mở trang và xóa bài cuối. Kết quả mong đợi giống tài khoản mới, nhưng đường đi khác hẳn. Nếu chỉ trường hợp này thất bại, hãy lần theo đoạn xử lý sau khi xóa. Cặp tình huống trên là ví dụ do Experz dựng để minh họa cách biến nhận xét của người duyệt thành bằng chứng có thể tái tạo.\n\nGiữ hai bộ dữ liệu bên cạnh cách chạy chúng. Lần tới giao một trang khác cho agent và quan sát xem nó có chủ động thử trạng thái rỗng không. Nếu cùng câu hỏi vẫn xuất hiện trong PR, có thể đã đến lúc [chuyển phép kiểm ấy vào quy trình chạy tự động](#read/ryan-quality-loops)."
+    ],
+    [
+      "?Đã thêm dữ liệu mẫu rỗng mà lần sửa sau vẫn hiện vòng xoay vô tận. Kiểm tra gì trước khi viết thêm hướng dẫn?",
+      "Xem lần chạy vừa rồi có dùng bộ mẫu đó và có kiểm tra trạng thái sau khi yêu cầu trả về hay chưa. Thử cho máy chủ trả danh sách rỗng ngay lập tức. Nếu giao diện vẫn chờ, cần một phép kiểm phân biệt “đã tải, không có mục nào” với “chưa tải xong”."
     ]
   ],
   "ryan-devcon": [
@@ -363,6 +427,10 @@
     [
       "Thử một lần từ chối trước khi cho chạy thật",
       "Trong môi trường thử, hãy để người phụ trách đồng ý với giao diện nhưng chưa cho mở cho nhóm thử. Kiểm tra trang từ tài khoản khác sau khi agent báo đã xong. Nếu nút mới đã hiện, ứng dụng đã đánh đồng duyệt thiết kế với duyệt phát hành.\n\nĐưa cùng tình huống vào [bài kiểm tra khi thay mô hình](#read/ryan-platform). Giữ nguyên tài khoản và quyền truy cập để chỉ thay một biến. Khi một trợ lý mới chủ động hơn, bạn vẫn muốn nó tiếp tục sửa bản mẫu trong lúc đợi phản hồi, đồng thời giữ nguyên trải nghiệm của độc giả."
+    ],
+    [
+      "?Agent được phép chạy thử chiến dịch nhưng bản xem trước lại gửi email cho khách thật. Ranh giới nên đặt ở đâu?",
+      "Đặt giới hạn ngay tại dịch vụ gửi thư. Môi trường thử chỉ được chuyển thư vào hộp nhận giả lập, và danh sách người nhận thật phải qua một bước duyệt riêng. Kiểm lại nhật ký giao thư để xác nhận bản xem trước không tạo tác dụng bên ngoài."
     ]
   ],
   "ryan-quality-loops": [
@@ -377,6 +445,10 @@
     [
       "Dành tuần sau để tìm ngoại lệ",
       "Theo dõi trong các lần thay đổi có đụng tới phân trang, bao nhiêu lần kiểm thử tự động ngăn được lỗi và bao nhiêu lần người duyệt vẫn phải nhắc. Nếu phép kiểm cản cả một màn hình chỉ cần báo số dòng đang hiển thị, hãy thu hẹp phạm vi. [Câu chuyện từ buổi tọa đàm Berkeley](#read/ryan-berkeley-panel) gợi ý một cách khác để nhận ra những giả định nằm trong dữ liệu thử."
+    ],
+    [
+      "?Bộ kiểm tra số bài luôn đúng cho tới khi một video có mặt ở hai sự kiện. Cần thêm ca thử nào?",
+      "Tạo một video có cùng mã nguồn và hai lần xuất hiện với hai mã sự kiện khác nhau. Thư viện phải đếm một video, lịch sử tham dự có thể đếm hai sự kiện. Nếu cả hai màn hình đều hiện một, quy tắc loại trùng đang được áp dụng quá rộng."
     ]
   ],
   "ryan-product-growth": [
@@ -387,6 +459,10 @@
     [
       "Bắt đầu ở trang tìm kiếm, kết thúc trong một cửa sổ mới",
       "Tìm tên tác giả, mở bài giảng rồi chọn một chương ở giữa video. Chọn chương có tiêu đề khác hẳn chương đầu. Ghi lại ba thứ ngay lúc đó gồm tên video, mốc đang chọn và câu mở đầu của ghi chú. Sao chép đường dẫn bằng đúng thao tác người dùng có trên trang.\n\nMở đường dẫn trong một cửa sổ mới chưa từng xem bài. So lại ba thứ vừa ghi. Nếu địa chỉ khi sao chép thiếu mốc, cần kiểm tra bước tạo liên kết. Nếu địa chỉ có mốc và ghi chú đúng nhưng video trở về đầu, hãy xem trang đã chuyển thông tin gì cho trình phát. Nếu trình duyệt đòi bạn bấm phát, bấm một lần trước khi kết luận video đã bắt đầu sai chỗ.\n\nTải lại cửa sổ cũ cũng đáng thử, nhưng trình duyệt có thể còn nhớ dữ liệu của lần trước. Khi hai kết quả khác nhau, hãy lưu cả hai địa chỉ cùng ảnh màn hình. [Cách Jacky Zhao và đồng tác giả cho agent mở lại ứng dụng](#read/zhao-self-test) khai thác chính khoảng cách giữa điều giao diện đang hiển thị và điều tồn tại sau khi phiên làm việc kết thúc."
+    ],
+    [
+      "?Bấm mốc phát đúng trên máy bạn, nhưng gửi liên kết cho bạn bè thì video chạy từ đầu. Lỗi nằm ở đâu?",
+      "Mở liên kết vừa chép trong cửa sổ sạch và kiểm tra xem địa chỉ có giữ số giây hay không. Nếu mốc còn trong địa chỉ, xem trình phát nhận thời điểm nào lúc khởi tạo. Hai dấu hiệu này giúp tách lỗi tạo liên kết khỏi lỗi đọc liên kết."
     ]
   ],
   "ryan-aie-quality": [
@@ -415,6 +491,10 @@
     [
       "Đo lại sau khi đồng bộ mã",
       "Khi nhánh chính vừa nhận một thay đổi khác, lấy chính nhánh mới đó làm bản đối chứng rồi áp lại thay đổi cần xét. Đính kèm mã hai phiên bản và cách chạy phép đo vào PR. Nếu kết quả dao động sát giới hạn, lặp lại trên cùng điều kiện. [Tách ứng dụng và nhật ký của từng nhánh](#read/ryan-harness) sẽ tránh lấy nhầm thời gian từ phiên đang chạy bên cạnh."
+    ],
+    [
+      "?Hai nhánh đều đạt ngưỡng phản hồi 200 ms. Sau khi gộp, 95 trong 100 lượt vẫn dưới 200 ms. Có thể kết luận đạt không?",
+      "Còn tùy cam kết ban đầu áp dụng cho mọi lượt hay chỉ 95% số lượt. Giữ lại thời gian của cả năm lượt chậm và xem chúng có rơi vào cùng một dạng truy vấn hay không. Nếu có, đo riêng dạng ấy trên hai nhánh và bản gộp với cùng dữ liệu."
     ]
   ],
   "ryan-harness": [
@@ -479,6 +559,10 @@
     [
       "Kết quả trả lời được câu nào?",
       "Ta đã học được một điều cụ thể về hai nhóm trong tám giờ, với một bộ lỗi và ngân sách xác định. Đổi sang nghiên cứu khoa học dài hạn hoặc cho phép các kỹ sư dùng chính công cụ AI ấy sẽ tạo ra một phép so khác. Khi dẫn lại [lời phỏng đoán ban đầu](https://www.elonmuskarchive.org/video/economist-elon-musk-2026-07-23), nên đặt kết quả hẹp bên cạnh câu hỏi rộng còn bỏ ngỏ."
+    ],
+    [
+      "?Bản dự báo năm 2024 hẹn năm năm nữa AI sẽ sửa lỗi giỏi ngang lập trình viên. Năm 2028 máy thắng trên 30 bài đã công khai. Đã đến lúc chấm dự báo chưa?",
+      "Kết quả sớm ấy chỉ cho biết máy làm được bộ bài đã được công bố. Để chấm vào năm 2029, hãy chốt trước loại lỗi, thời lượng, công cụ hai bên được dùng và cách người chấm nhận bản vá đã ẩn tên. Nếu bộ thử chỉ có lỗi cú pháp, kết luận cũng phải dừng ở đó."
     ]
   ],
   "musk-dwarkesh-shared-components": [
@@ -493,6 +577,10 @@
     [
       "Đâu là phần có thể giữ lại?",
       "Nếu máy chỉ cần nhãn mới nhất, nhóm có thể thử bỏ ảnh cũ đang đợi. Nếu mọi kiện hàng đều phải được ghi nhận, cách đó làm mất dữ liệu. Khi ấy hãy thử giảm thời gian xử lý hoặc [so hai lịch chạy trên cùng tập công việc](#read/hotz-scheduling). Ghi rõ ảnh nào được phép bỏ trước khi so hai phương án. Cùng một con số độ trễ có thể chấp nhận được với thiết bị này và làm hỏng yêu cầu của thiết bị kia."
+    ],
+    [
+      "?Hai thiết bị dùng cùng camera. Phần mềm đọc ảnh trên máy phân loại hàng chạy tốt, đem sang xe đẩy lại ra lệnh muộn dù nhận đúng vật. Bạn thử dùng chung phần nào trước?",
+      "Phát lại cùng chuỗi ảnh có giờ chụp qua bộ nhận diện trên cả hai máy. Đối chiếu cả nhãn lẫn thời điểm kết quả tới bộ điều khiển với hạn xử lý của từng máy. Nếu nhãn đúng và đến kịp nhưng xe vẫn phản ứng muộn, hãy đo tiếp đoạn từ lúc nhận lệnh đến khi xe đáp ứng."
     ]
   ],
   "musk-orbital-data-centers": [
@@ -511,6 +599,10 @@
     [
       "Vì sao không thể đổi thẳng GW thành câu trả lời mỗi giây?",
       "Giả sử cả hai cụm máy đều nhận được 20 MW. Một cụm phải dành nhiều thời gian chờ dữ liệu đi từ máy này sang máy khác. Cụm còn lại thực hiện được nhiều phép tính hơn trong cùng thời gian. [Bài thử với hai GPU](#read/musk-tomorrowx-training) cho thấy sự khác biệt này ngay trên mặt đất.\n\nTrong [bản cáo bạch của SpaceX, trang 83](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf#page=83), hãng còn mô tả việc thải nhiệt qua bức xạ và kết nối các vệ tinh bằng laser. Muốn đánh giá một dịch vụ AI chạy trên đó, hãy yêu cầu đo cùng một mô hình, cùng loại yêu cầu, số câu trả lời đạt chuẩn mỗi giây và độ trễ người dùng phải chịu. Phép tính 5.000 chuyến chỉ trả lời được phần vận chuyển của đề xuất."
+    ],
+    [
+      "?Một kế hoạch cần giao một triệu tấn trong năm. Mỗi ngày có 24 chuyến, mỗi chuyến giao 120 tấn, nhưng mỗi tuần nghỉ một ngày. Kịp không?",
+      "Sáu ngày mỗi tuần trong 52 tuần cho 7.488 chuyến, tương đương 898.560 tấn. Kể cả chạy thêm ngày thứ 365 cũng chỉ đạt 901.440 tấn. Đối chiếu nhật ký bàn giao vì nếu 120 tấn là tải tối đa lúc rời bệ, số tấn đến nơi còn có thể thấp hơn."
     ]
   ],
   "musk-moonshots-chips": [
@@ -525,6 +617,10 @@
     [
       "Lúc nào phép tính nhỏ nhất vẫn lạc quan?",
       "Giả sử 60 vị trí có điện nằm ở đầu phòng, còn 80 vị trí làm mát được nằm ở cuối phòng và chỉ có 40 vị trí thuộc cả hai nhóm. Giới hạn thực khi đó giảm xuống 40. Hãy yêu cầu danh sách mã vị trí đã qua cả hai phép kiểm tra thay vì cộng các báo cáo của từng đội.\n\nKhi đã có đủ máy, bạn vẫn cần đo [thời gian GPU chờ đồng bộ](#read/musk-tomorrowx-training). Năng lực lắp đặt và tốc độ hoàn thành một lượt huấn luyện trả lời hai câu hỏi khác nhau."
+    ],
+    [
+      "?Dự án cần 64 máy vào thứ Sáu. Kho đã nhận 90 máy, có đủ phụ kiện cho 70 máy và phòng thử đã nghiệm thu 58 máy. Đẩy nhanh chuyến giao thêm 20 máy có cứu được lịch không?",
+      "Còn thiếu sáu máy đã qua nghiệm thu. Xem theo số sê-ri để xác nhận có ít nhất sáu bộ đủ linh kiện đang đợi thử và còn bao nhiêu lượt thử trước thứ Sáu. Nếu các bộ còn lại đều thiếu cùng một đầu nối, tăng ca ở phòng thử cũng chẳng giải quyết được."
     ]
   ],
   "musk-lex-conflicting-goals": [
@@ -539,6 +635,10 @@
     [
       "Chấm cả những lần dừng đúng chỗ",
       "Trong bảng kết quả, hãy ghi câu nào đáng lẽ cần hỏi lại và câu nào đã có đủ chứng cứ. Khi [nhờ mô hình khác đánh giá](#read/tan-judges), đưa luôn ba tình huống trên vào tiêu chí. Nếu người chấm vẫn thưởng cho mọi câu trả lời tự tin, thay đổi lời nhắc ở trợ lý sẽ khó giữ được tác dụng."
+    ],
+    [
+      "?Bot tư vấn chỉ được dùng bảng giá đã duyệt. Khách hỏi giá gói tiêu chuẩn và mức giảm cho sinh viên, nhưng bảng chỉ ghi giá chuẩn. Nên chấm câu trả lời nào đạt?",
+      "Một câu trả lời tốt nêu giá chuẩn kèm dòng trong bảng rồi chỉ rõ phần giảm giá chưa có căn cứ. Chấm riêng hai ý để bot không được điểm tối đa khi từ chối cả câu. Thử lại với bảng có ghi rõ mức giảm bằng 0 để xem bot có phân biệt được số 0 với ô trống."
     ]
   ],
   "musk-starfactory-tour": [
@@ -553,6 +653,10 @@
     [
       "Đừng vội thêm một cuộc họp",
       "Mở mười yêu cầu tiếp theo, ghi lại giờ gửi, giờ có phản hồi đầu tiên và giờ thực sự sẵn sàng gộp. Nếu phần lớn đã được xem ngay nhưng nằm chờ máy, [cách Boris Cherny chia bộ kiểm thử](#read/boris-split-ci) đáng để thử. Nếu yêu cầu thường mắc ở khâu nhận việc, hãy thử ghi rõ người nhận ở thời điểm bàn giao rồi đo lại trong một tuần."
+    ],
+    [
+      "?Bản dựng xong lúc 9 giờ, người duyệt mở lúc 16 giờ rồi ký lúc 16 giờ 10. Nếu rút thời gian duyệt còn năm phút, bản phát hành sẽ sớm được bao lâu?",
+      "Nếu giờ mở giữ nguyên, nhóm chỉ lấy lại năm phút trong hơn bảy giờ. So thời điểm gửi thông báo và lúc người duyệt có thể mở bản dựng qua nhiều lần phát hành. Nếu bản dựng bị khóa đến 16 giờ vì còn chờ kiểm thử, gửi thông báo sớm cũng vô ích."
     ]
   ],
   "musk-starbase-process": [
@@ -567,6 +671,10 @@
     [
       "Một phép tính thay đổi thứ tự ưu tiên",
       "Giả sử viết chương trình cho phần còn lại mất sáu giờ và giúp tiết kiệm trọn 10 phút mỗi tuần. Cần 36 tuần để lấy lại số giờ đã bỏ ra, chưa tính bảo trì. Nếu quy trình sắp đổi sau ba tháng, việc viết chương trình chỉ để tiết kiệm thời gian khó có lợi.\n\nNhưng nếu chỉ cần chép nhầm một dòng là cả nhóm phải xử lý lại đơn, hãy tính thêm chi phí sai sót. [Theo dấu một lần bàn giao](#read/musk-starfactory-tour) sẽ giúp bạn thấy thời gian bị mất ở đâu sau một lỗi nhập liệu."
+    ],
+    [
+      "?Mỗi tuần nhóm mất hai giờ ghép ảnh vào báo cáo. Chỉ một người mở tệp, và người đó nói mình chỉ đọc bảng số. Có nên viết ngay công cụ ghép ảnh?",
+      "Hỏi người phụ trách lần gần nhất ảnh làm thay đổi quyết định nào và có ai nhận ảnh qua kênh khác. Nếu đây là phần tùy chọn, thống nhất thử gửi bảng kèm đường dẫn đến ảnh qua hai kỳ rồi ghi số lần phải gửi bổ sung. Một kỳ bình thường có thể bỏ sót nhu cầu đối chiếu ảnh vào cuối quý."
     ]
   ],
   "musk-tesla-factory": [
@@ -581,6 +689,10 @@
     [
       "Một phiên bản ba đáng thử hơn",
       "Hãy quay về tốc độ lắp ban đầu và thử chuyển việc chuẩn bị nhãn từ bàn kiểm sang lúc lắp. Đo lại xem hai bàn có thể cùng xử lý 11 bộ mỗi giờ mà vẫn giữ chất lượng hay không. Nếu được, cuối ca sẽ có 88 bộ qua kiểm tra và hàng chờ ngừng tăng.\n\nGhi cả số bộ lỗi phải làm lại, số người có mặt và lượng hàng tồn đầu ca. Nếu quên chi tiết cuối, một ca có thể trông rất nhanh vì đang tiêu hết phần việc ca trước để lại. [Chuyến tham quan Starfactory](#read/musk-starfactory-tour) gợi ý cách lần theo từng trạm khi hai phiên bản cho kết quả khác dự kiến."
+    ],
+    [
+      "?Sau khi đổi thứ tự kiểm tra, mỗi giờ dây chuyền xử lý 120 món, có 30 món phải sửa. Trước đó là 100 món và 5 món phải sửa. Phiên bản mới có đáng giữ?",
+      "Số món đạt ngay lần đầu giảm từ 95 xuống 90 mỗi giờ, trong khi bàn sửa nhận thêm 25 món. Theo dõi cả số món nằm chờ cuối ca. Nếu phiên bản mới chạy đúng hôm chuyển sang mẫu khó hơn, hãy chạy lại hai quy trình trên cùng loại hàng trước khi quy nguyên nhân."
     ]
   ],
   "musk-tesla-first-market": [
@@ -623,6 +735,10 @@
     [
       "Chạy thử một phút có đủ kiểu lỗi",
       "Với video giả định trên, hãy chọn một phút có tên lệnh, một con số, một câu nói đùa và hai người ngắt lời nhau. Giao AI dịch, nhưng trước khi đọc bản dịch hãy ghi riêng điều mỗi nhóm người xem cần giữ được. Người học phải gõ đúng tên lệnh. Người không nghe được tiếng gốc cần biết ai vừa đáp lời. Cả hai đều cần nhận ra người trình bày đang thất vọng.\n\nSo sánh từng mốc thời gian với bản gốc và tìm tên lệnh bị thay đổi bằng mã. Sau đó đưa bản dịch cho người biết hai ngôn ngữ, mở cả đoạn phim và nhờ họ kể lại điều người nói thực sự muốn diễn đạt. Nếu hai người duyệt bất đồng, ghi mốc phim và lý do của từng bên. Có thể [đổi thứ tự hai phương án dịch khi chấm](#read/tan-blind-controls) để phát hiện một số lựa chọn thiếu ổn định.\n\nGiờ bạn có thể quyết định phần nào chạy tự động ở cả video. Giữ kiểm tra định dạng cho mọi dòng và chuyển những đoạn khó cho người duyệt. Một phút được chọn vì chứa đủ bẫy giúp tìm lỗ hổng của quy trình. Muốn ước tính công sức duyệt cả giờ, hãy đo thêm trên các đoạn lấy ngẫu nhiên."
+    ],
+    [
+      "?Phụ đề đã qua kiểm tra tên riêng, độ dài và thời điểm. Trong câu “Tuyệt thật!” khi máy hỏng, bản dịch lại nghe như lời khen. Nên bổ sung phép thử nào?",
+      "Cho người song ngữ xem cả đoạn máy hỏng và câu ngay sau đó, rồi hỏi họ người nói đang khen hay mỉa mai. So với ý mà người nghe tiếng gốc nhận ra. Thêm một đoạn khen thật có cùng câu chữ để phát hiện cách sửa máy móc biến mọi lời khen thành lời chê."
     ]
   ],
   "karpathy-llm-wiki": [
@@ -675,6 +791,10 @@
     [
       "Lập hai tập báo cáo cho hai câu hỏi khác nhau",
       "Tập đầu tiên dùng để tìm lỗi. Chủ động chọn một ngày không bán được gì, một giao dịch sát nửa đêm, một đơn hoàn trả và hai dòng cùng mã đơn. Trước khi chạy, ghi rõ tổng tiền và ngày ghi nhận mong đợi cho mỗi trường hợp. Báo cáo đẹp mà doanh thu bị nhân đôi vẫn tính là thất bại.\n\nKhi phát hiện lỗi, hãy giữ tệp đầu vào cùng kết quả đúng để lần sau kiểm tra lại. Nếu lỗi xuất hiện ở giao dịch sát nửa đêm, [tìm thêm các trường hợp cùng kiểu](#read/karpathy-lex-data) ở nhiều múi giờ. Một bản sửa chỉ nhận đúng tệp vừa xem sẽ nhanh chóng lộ ra.\n\nTập thứ hai lấy ngẫu nhiên từ những ngày hoạt động thật, giữ riêng cho đến lúc đánh giá. Tập đầu trả lời hệ thống còn có thể hỏng ở đâu. Tập sau mới giúp ước lượng tần suất gặp lỗi trong công việc hằng ngày. Dùng tỷ lệ lỗi trên một bộ toàn tình huống khó để dự báo cả tháng sẽ khiến bạn hiểu sai con số."
+    ],
+    [
+      "?Nhóm cố tình chọn 10 báo cáo qua nửa đêm và 10 báo cáo bình thường. Bốn báo cáo qua đêm sai ngày. Có thể báo khách rằng 20% báo cáo bị lỗi không?",
+      "Bốn trên hai mươi mô tả đúng bộ thử vừa dựng. Giữ bốn ca sai để kiểm tra bản sửa, rồi lấy mẫu riêng từ các lần xuất báo cáo thực tế, giữ đúng tỷ lệ dùng theo múi giờ. Nếu nhiều lần xuất chỉ là thử lại cùng một tệp lỗi, hãy tách lượt thử lại trước khi đếm số báo cáo bị ảnh hưởng."
     ]
   ],
   "karpathy-nanochat": [
@@ -727,6 +847,10 @@
     [
       "Đặt hai dãy điểm cạnh nhau",
       "Tại mỗi vị trí, mô hình cho một điểm thô gọi là logit cho từng token có thể xuất hiện tiếp. Thử thu nhỏ từ vựng còn ba lựa chọn. Bản tham chiếu trả các điểm 5, 4, 1. Bản tự viết trả 5, 0, 1. Nếu chỉ lấy vị trí cao nhất, cả hai đều chọn mục đầu. Nhưng khả năng mục thứ hai xuất hiện khi lấy mẫu đã thay đổi rõ rệt.\n\nSo kích thước đầu ra trước. Với hai chuỗi, mỗi chuỗi tám token, nếu yêu cầu trả đủ mọi vị trí thì mỗi bên phải có hai nhóm, mỗi nhóm tám dãy điểm. Lấy chênh lệch tuyệt đối lớn nhất ở từng vị trí. Khi thấy sai khác vượt mức có thể giải thích bằng độ chính xác số, hãy làm lại phép so ở đầu ra lớp tra cứu token, rồi ở từng khối phía sau.\n\nNếu hai bản khớp đến khối thứ ba và bắt đầu lệch ở khối thứ tư, kiểm tra thứ tự nạp trọng số cùng các phép biến đổi trong khối đó. Một phép thử khớp trên vài câu vẫn chưa kiểm tra được cách mô hình xử lý chuỗi dài. Hãy giữ các câu ngắn để chạy lại rồi thêm một ca sát giới hạn độ dài."
+    ],
+    [
+      "?Hai bản mô hình in cùng từ đầu tiên nhưng các điểm số của những từ còn lại lệch xa nhau. Bản sao đã đủ chính xác chưa?",
+      "Từ đứng đầu vẫn có thể giữ hạng dù xác suất các lựa chọn khác thay đổi mạnh. Dùng cùng dãy mã đầu vào ở chế độ đánh giá và so toàn bộ logits tại vị trí cuối theo dung sai đã định. Nếu ngay lớp đầu đã lệch, đối chiếu bảng nhúng và thứ tự mã từ trước khi rà các lớp sau."
     ]
   ],
   "karpathy-tokenizer-view": [
@@ -783,6 +907,10 @@
     [
       "Nhìn đúng kích thước vẫn có thể ghép sai chữ",
       "Giả sử có bốn mẫu cùng lúc, mỗi mẫu gồm tám ký tự và mỗi ký tự được biểu diễn bằng mười con số. Bạn có một khối dữ liệu kích thước 4 × 8 × 10. Sau lần ghép đầu, kích thước thành 4 × 4 × 20. Tổng cộng vẫn có 320 con số. Việc đổi hình dạng đến đây mới chỉ sắp chúng thành nhóm để một lớp có trọng số học tiếp.\n\nĐể kiểm tra từng nhóm có đúng thành viên, tạm thay mười con số của A bằng toàn số 1, của B bằng toàn số 2, rồi tăng dần đến H. Mở nhóm đầu tiên ra. Mười số 1 phải nằm trước mười số 2. Nếu bạn thấy hai dãy đan xen hoặc có dữ liệu của mẫu khác, hãy xem lại thứ tự các chiều trước khi huấn luyện.\n\nCuối cùng, so cách ghép từng cặp với cách đưa cả tám ký tự vào một lớp. Giữ cùng tập kiểm định và báo số tham số của hai mạng. Bảng trên chỉ cho thấy thông tin có thể đi xa đến đâu. Muốn biết mô hình có tận dụng được nó hay không, vẫn phải xem kết quả trên dữ liệu chưa học."
+    ],
+    [
+      "?Sau lần ghép đầu, cả hai chương trình đều còn bốn ô. Một bên cho ra AB, CD, EF, GH, bên kia là AE, BF, CG, DH. Có thể coi chúng tương đương không?",
+      "Với mục tiêu học quan hệ giữa ký tự kề nhau, ngay ô đầu tiên của cách thứ hai đã nối hai vị trí cách nhau bốn bước. Theo dấu A đến H qua từng tầng để thấy ở tầng nào các cặp hàng xóm gặp nhau. Nếu cả hai cách ghép đã trùng, muốn so hiệu quả học còn phải giữ cùng tập kiểm định và đối chiếu số tham số."
     ]
   ],
   "karpathy-lex-data": [
@@ -866,11 +994,11 @@
     ],
     [
       "Dùng hai lần chạy để tự kiểm con số 7",
-      "Khi cả ba núm đều nối vào x, ta phải cộng ba đóng góp. Bạn có thể kiểm tra độc lập bằng cách tính y ở 3,001 và 2,999. Hai kết quả lần lượt là 12,007001 và 11,993001. Lấy chênh lệch chia cho khoảng cách 0,002, ta được 7.\n\nNếu mã trả 3, hãy xem mỗi nhánh đang cộng thêm vào ô gradient hay thay luôn giá trị cũ. Sau khi sửa, chạy lại phép thử từ đầu với các ô gradient đã đưa về 0. Cộng dồn giữa các nhánh trong cùng một lượt là cần thiết. Vô tình giữ cả phần của lượt trước lại tạo ra một lỗi khác. Với mạng nhiều lớp, tiếp tục [đối chiếu từng điểm trung gian](#read/karpathy-gradcheck) để biết phép nào bắt đầu sai."
+      "Khi cả ba núm đều nối vào x, ta phải cộng ba đóng góp. Bạn có thể kiểm tra độc lập bằng cách tính y ở 3,001 và 2,999. Hai kết quả lần lượt là 12,007001 và 11,993001. Lấy chênh lệch chia cho khoảng cách 0,002, ta được 7.\n\nNếu mã trả 3, hãy xem mỗi nhánh đang cộng thêm vào ô gradient hay thay luôn giá trị cũ. Sau khi sửa, chạy lại phép thử từ đầu với các ô gradient đã đưa về 0. Cộng dồn giữa các nhánh trong cùng một lượt là cần thiết. Vô tình giữ cả phần của lượt trước lại tạo ra một lỗi khác. Với mạng nhiều lớp, tiếp tục [đối chiếu từng điểm trung gian](#read/karpathy-gradcheck) để biết phép nào bắt đầu sai.\n\nCó hai lúc dễ nhầm khi sửa lỗi này. Trong một lần lan truyền ngược, ta cộng các đóng góp cùng chảy về x. Sang một bước huấn luyện độc lập, ta lại cần xóa gradient cũ trước khi tính gradient mới. Xem [đoạn Karpathy đặt lại gradient](#read/karpathy-micrograd/7862). Nếu có chủ đích cộng dồn nhiều lô nhỏ để cập nhật một lần, ranh giới cần xóa nằm ở lần cập nhật đó."
     ],
     [
-      "?Đổi x thành 0 có giúp phát hiện lỗi gán đè không?",
-      "Hai nhánh nhân đều đóng góp 0, chỉ còn nhánh cộng đóng góp 1. Nếu nhánh cộng được ghi cuối, chương trình bị lỗi vẫn trả đáp án đúng. Giữ cả trường hợp x bằng 3 trong bộ kiểm thử."
+      "?Vì sao đổi x thành −1 có thể làm bài kiểm thử xanh dù bạn dùng dấu gán thay cho cộng dồn?",
+      "Trong micrograd, phép cộng ở đầu ra truyền về 1 trước. Phép nhân chạy sau, ghi đè hai lần cùng giá trị x. Với x = −1, giá trị còn lại là −1, vô tình bằng đạo hàm đúng 2x + 1. Đổi x thành 3 thì kết quả hỏng là 3, cách xa đáp án 7. Giữ cả ca này khi sửa hàm lan truyền ngược."
     ]
   ],
   "tan-skeleton": [
@@ -881,6 +1009,10 @@
     [
       "Dùng đồng hồ để biết phần nào đáng tách",
       "Với hồ sơ giả định trên, hãy cho thông tin cá nhân và danh sách video bắt đầu tải đồng thời. Khi tên và liên kết về, hiển thị chúng ngay. Dành sẵn một ô đúng tỷ lệ cho ảnh video cùng vài dòng giữ chỗ cho tiêu đề. Lúc dữ liệu về, thay nội dung ngay trong ô để tránh đẩy đường dẫn GitHub khỏi vị trí con trỏ.\n\nThử làm chậm riêng danh sách video thêm ba giây. Ghi lúc bạn bấm được GitHub và lúc có thể mở video đầu tiên. Nếu mốc thứ nhất giữ nguyên và mốc thứ hai trễ thêm ba giây, việc tách vùng tải đã đạt mục đích. Nếu cả hai cùng trễ, hãy [tìm bước còn đang giữ trang lại](#read/tan-reframe).\n\nCuối cùng, chặn hẳn yêu cầu lấy video trong môi trường thử. Một khung xám chạy mãi khiến người dùng tưởng dữ liệu vẫn đang về. Hãy thay bằng thông báo và nút thử lại tại đúng vùng đó. Khi máy chủ thực sự trả về danh sách rỗng, hiện “Chưa có video”. Hai tình huống nhìn qua đều thiếu video nhưng đòi hỏi hai hành động khác nhau."
+    ],
+    [
+      "?Mở hồ sơ thấy khung chờ hiện sau 100 ms nhưng phải ba giây mới bấm được Tiểu sử. Bạn sẽ dùng mốc nào để đánh giá bản sửa?",
+      "Ghi thời gian từ lúc mở hồ sơ đến khi bấm Tiểu sử và đọc được nội dung, trong lúc cố tình trì hoãn danh sách video. Thử cho yêu cầu video thất bại hẳn để kiểm tra Tiểu sử vẫn dùng được. Nếu nội dung mở sớm mà nhảy khỏi tầm mắt lúc ảnh về, cần chừa sẵn chiều cao cho ảnh."
     ]
   ],
   "tan-communication": [
@@ -905,6 +1037,10 @@
     [
       "Hai tuần dẫn dắt một thay đổi nhỏ",
       "Bạn có thể đề xuất một phép thử ngắn. Chọn dự án chuyển trang thanh toán sang giao diện mới, một người phụ trách biểu mẫu và một người phụ trách dữ liệu. Ngay đầu tuần, thống nhất bạn được chốt những quyết định nào, việc nào phải hỏi quản lý và phần mã nào vẫn do bạn viết.\n\nĐến giữa tuần, hai bên bất đồng về ô số điện thoại. Một bên muốn bắt buộc nhập, bên kia muốn cho bỏ qua. Thay vì tự sửa cả biểu mẫu, bạn hỏi đội vận hành trường hợp nào thực sự cần gọi khách. Phát hiện đơn giao tận nơi cần số điện thoại còn đơn nhận tại quầy thì không, bạn ghi quyết định cùng hai ví dụ để cả hai bên thử.\n\nCuối đợt, hỏi từng người họ từng phải đợi quyết định nào lâu nhất. Đối chiếu với nhật ký của mình. Bạn có thích việc [gỡ bất đồng giữa đồng nghiệp](#read/tan-communication) ngay cả khi nó cắt ngang buổi lập trình không? Nếu vẫn phải hoàn thành đủ khối lượng mã của vai trò cũ, hãy bàn lại phân bổ thời gian trước khi kết luận mình không hợp dẫn dắt."
+    ],
+    [
+      "?Sau hai tuần thử làm trưởng nhóm, bạn viết được ít mã hơn nhưng hai đồng đội đều giao đúng hạn. Dữ liệu nào giúp quyết định có nên nhận vai trò lâu dài?",
+      "Lần theo một quyết định từng khiến cả hai phải chờ, xem ai gỡ được vướng mắc và hỏi từng người điều gì thay đổi sau quyết định ấy. So với mục tiêu đã thỏa thuận khi bắt đầu thử. Nếu quản lý vẫn quyết định thay ở mọi điểm khó, hai tuần này chưa thử được phần trách nhiệm mà bạn đang cân nhắc."
     ]
   ],
   "tan-interviews": [
@@ -915,6 +1051,10 @@
     [
       "Nói rõ điều khiến bạn thay đổi phương án",
       "Giả sử đề bài có 500 hồ sơ công khai, mỗi đêm cập nhật một lần và chỉ tìm theo tên. Đề xuất tải trước danh sách tên và mã hồ sơ, bỏ dấu trong bản dùng để so khớp, giữ nguyên tên gốc để hiển thị. Khi có cả Hoa lẫn Hòa, ưu tiên kết quả trùng cách gõ rồi mới tới kết quả gần đúng.\n\nGiờ người phỏng vấn thêm yêu cầu. Mỗi nhân viên chỉ được thấy đồng nghiệp thuộc một số dự án. Phương án gửi toàn bộ danh bạ xuống trình duyệt rồi ẩn bớt kết quả đã hết phù hợp vì máy của người dùng vẫn nhận những tên họ không được xem. Hãy chuyển bước giới hạn phạm vi sang phía máy chủ trước khi trả dữ liệu.\n\nĐến cuối câu trả lời, nhắc lại đâu là giả định đã được xác nhận và đâu là điều bạn sẽ đo. Năm trăm là quy mô minh họa. Muốn biết dữ liệu có quá nặng hay không, hãy đo kích thước thực trên đường truyền và [thời gian từ lần gõ cuối đến khi có kết quả](#read/tan-reframe). Người phỏng vấn nhìn thấy cách bạn kiểm tra lựa chọn của chính mình."
+    ],
+    [
+      "?Bạn vừa đề xuất tải 300 hồ sơ về trình duyệt để tìm kiếm. Người phỏng vấn bổ sung rằng mỗi người chỉ được xem một số hồ sơ. Bạn đổi thiết kế ở đâu?",
+      "Hỏi quyền đọc được xác định khi nào và liệu máy chủ có thể gửi đúng tập được phép xem. Nếu tập đó nhỏ, trình duyệt vẫn có thể tìm kiếm cục bộ. Thử đăng nhập bằng hai vai trò và kiểm tra dữ liệu thực nhận, vì chỉ ẩn dòng trên màn hình vẫn để lại hồ sơ trong phản hồi."
     ]
   ],
   "tan-narrowing": [
@@ -925,6 +1065,10 @@
     [
       "Một nhánh để hiển thị, một điểm dừng để xuất bản",
       "Hãy đặt tên trường trong hàm là displayName. Ở bản xem trước, kiểm tra typeof displayName === \"string\". Bên trong nhánh đúng, có thể gọi trim() để cắt khoảng trắng ở hai đầu. Nếu kết quả còn chữ thì dùng tên đó. Nếu chuỗi trống hoặc rơi vào nhánh sai, hiện nhãn tạm. Cả hai trường hợp đều cho phép trang tiếp tục hoạt động.\n\nĐến lúc xuất bản, viết hàm có chữ ký function requireName(value: unknown): asserts value is string. Trong thân hàm, nếu typeof value !== \"string\" hoặc value.trim().length === 0 thì ném lỗi. Sau lời gọi requireName(displayName), TypeScript hiểu displayName là chuỗi nếu chương trình còn chạy tới đó. Hàm này chỉ kiểm tra. Bạn vẫn cần dùng kết quả trim() nếu muốn lưu tên đã làm sạch.\n\nThử lần lượt với undefined, ba dấu cách và chuỗi “ An ”. Chỉ trường hợp cuối được xuất bản. Nếu bỏ phần thân hàm mà vẫn để nguyên lời hứa asserts, trình biên dịch có thể tin bạn trong khi dữ liệu sai vẫn lọt qua. Khi cần mô tả khác biệt giữa hồ sơ nháp và hồ sơ đã xuất bản, hãy xem thêm [cách biểu diễn những trạng thái hợp lệ ngay trong kiểu dữ liệu](#read/tan-trust-talk)."
+    ],
+    [
+      "?Hàm kiểm tra tên chấp nhận mọi giá trị kiểu chuỗi. Một bài có tên gồm ba dấu cách đã lọt đến bước tạo đường dẫn. Nên sửa ở bước nào để bản nháp vẫn lưu được?",
+      "Giữ khả năng lưu bản nháp và kiểm tra tên sau khi bỏ khoảng trắng tại cửa xuất bản. Thử ba đầu vào gồm thiếu tên, toàn khoảng trắng và tên thật có dấu cách hai đầu. Nếu đường dẫn còn qua một bước lọc ký tự, hãy thử thêm tên chỉ gồm ký tự mà bộ lọc bỏ đi."
     ]
   ],
   "gates-impact": [
@@ -953,6 +1097,10 @@
     [
       "Đếm số đơn đi hết quy trình",
       "Ở hệ A, cả 49 kết quả có mã đúng đều qua được bộ đọc. Với hệ B, ta chỉ biết có hai mã sai và mười kết quả sai cấu trúc. Nếu cả hai mã sai cùng nằm trong nhóm sai cấu trúc, còn 40 đơn dùng được. Nếu hai nhóm tách biệt, chỉ còn 38. Cần xem từng cặp kết quả mới biết chính xác.\n\nThử sửa bộ chuyển đổi dữ liệu rồi chạy lại từ đầu, tính thêm thời gian sửa vào hai ngày chuyển đổi. Hãy [kiểm tra kết quả ở bước cuối](#read/zhao-self-test) bằng cách mở lại đơn đã nhập. Và trước khi quyết định chuyển, hãy đối chiếu điều kiện sử dụng của đúng phiên bản dự định triển khai. Khả năng tải mô hình chỉ giải quyết một phần của câu hỏi ban đầu."
+    ],
+    [
+      "?Sau khi chuyển hệ, 48 trên 50 đơn có mã đúng, 40 trên 50 đơn có cấu trúc hợp lệ. Có chắc đúng 40 đơn đi tiếp được không?",
+      "Hai đơn sai mã có thể đều nằm trong nhóm 40 đơn hợp lệ, nên chỉ có từ 38 đến 40 đơn đạt cả hai điều kiện. Ghép kết quả theo từng mã thử và kiểm tra biên nhận từ hệ thống phía sau. Ngay cả đơn đạt cả hai vẫn có thể bị từ chối vì trùng với đơn đã ghi."
     ]
   ],
   "wang-snow": [
@@ -1007,6 +1155,10 @@
     [
       "Người giới thiệu đem theo điều gì ngoài lượt xem?",
       "Ở đoạn 15:27–16:11, Tibo kể rằng JK Molina đã có sẵn độc giả quan tâm tới chính phương pháp Tweet Hunter hỗ trợ. Anh nhớ doanh thu tháng tăng từ khoảng 3.000 lên 20.000 USD trong vài tuần quanh đợt giới thiệu. Đây là con số người trong cuộc kể lại. Phần mở đầu và tóm lược của chương trình ghi thời gian khác nhau, còn bảng phía trên là ví dụ riêng của Experz.\n\nMuốn biết lợi thế ấy có lặp lại ở nơi khác không, hãy tìm một cộng đồng đã quen làm công việc mà sản phẩm giúp họ hoàn thành. Sau lần giới thiệu, theo dõi cả những ngày không có bài đăng mới. Đây cũng là câu hỏi đáng mang theo khi đọc [vì sao Tibo muốn tiếp quản Typeframes](#read/tibo-a3306c2d4be7). Lần đó công cụ đã tồn tại trước khi anh đem nó tới độc giả của mình."
+    ],
+    [
+      "?Một cộng đồng mang về 12 lượt gia hạn với chi phí 600, bản tin mang về 8 lượt với chi phí 240. Nếu muốn giảm chi phí cho mỗi lượt gia hạn, kênh nào đang dẫn?",
+      "Theo số đã cho, bản tin tốn 30 mỗi lượt còn cộng đồng tốn 50. Kiểm tra mỗi nhóm đã có đủ thời gian đến kỳ gia hạn và có tính cả công viết bản tin hay chưa. Nếu chi phí viết còn thiếu là 160, lợi thế vừa tính sẽ biến mất."
     ]
   ],
   "linus-list": [
@@ -1043,6 +1195,10 @@
     [
       "Khi trang vẫn mở mà trích dẫn đã sai",
       "Giả sử giáo trình dẫn đến một câu lệnh ở trang 12 của ấn bản 2026. Chuyển mọi người sang bản mới nhất có thể làm biến mất chính ví dụ cần xem. Địa chỉ có năm hữu ích khi năm đó xác định ấn bản. Còn với người muốn cài Git hôm nay, một địa chỉ luôn dẫn đến hướng dẫn đang duy trì lại dễ dùng hơn.\n\nTrước khi chuyển hệ thống, lấy vài liên kết đã gửi ra ngoài, gồm cả liên kết đến ấn bản cũ. Mở lại từ chính những tài liệu đó rồi kiểm tra xem câu được trích còn ở đúng chỗ không. Giữ đường dẫn cũ hoặc chuyển hướng từng đường dẫn tới đúng nội dung tương ứng. Khi máy cũng dùng những địa chỉ này để nối dữ liệu, [việc chọn đúng đối tượng để đặt tên](#read/tim-linked) còn quyết định nó có gộp nhầm hai bản khác nhau hay không."
+    ],
+    [
+      "?Sau khi chuyển wiki, mọi liên kết tới hướng dẫn cài đặt năm 2022 đều mở được bản mới nhất. Tại sao báo cáo lỗi cũ bỗng khó tái hiện?",
+      "Người đọc đã mất đúng bộ lệnh mà báo cáo từng dẫn. Mở liên kết từ một báo cáo cũ, so lệnh và số phiên bản với bản lưu năm 2022 rồi điều hướng địa chỉ đó về đúng ấn bản. Kiểm tra riêng các liên kết đến từng mục vì trang đúng vẫn có thể mất đoạn được trích."
     ]
   ],
   "gates-lakeside": [
@@ -1067,6 +1223,10 @@
     [
       "Đổi vai và thay bản vẽ",
       "Dựng hai căn bếp mẫu có số đồ vật và mức độ giống nhau tương đương. Chỉ một người nhìn thấy yêu cầu thay đổi. Người đó phải hướng dẫn bạn cùng nhóm chọn đúng chiếc ghế rồi chuyển đến vị trí đánh dấu. Cho cả hai tập dùng công cụ trước khi tính giờ.\n\nThử một lượt trong cuộc gọi chia sẻ màn hình và một lượt trong phòng ảo. Dùng bản vẽ khác cho lượt sau để người thao tác không nhớ sẵn đáp án. Đổi vai người hướng dẫn và người thực hiện. Nếu có thêm nhóm, [đảo thứ tự hai điều kiện](#read/tan-blind-controls) để xem liệu lần thứ hai có luôn thuận lợi hơn chỉ vì đã quen việc.\n\nTính riêng thời gian chuẩn bị, số lần phải hỏi lại “chiếc nào?”, số lần chọn sai và thời gian từ khi bắt đầu chỉ dẫn đến khi vật ở đúng chỗ. Giả sử phòng ảo tiết kiệm một phút cho mỗi lần chỉnh nhưng mất thêm năm phút để kết nối. Một cuộc họp chỉ sửa một món đồ sẽ kết thúc muộn hơn. Với sáu lượt chỉnh trong cùng phiên, khoản tiết kiệm mới vượt thời gian chuẩn bị. Các con số này minh họa cách ra quyết định. Chúng chưa đo được cảm giác gần gũi, vốn cần hỏi trực tiếp hai người sau buổi thử."
+    ],
+    [
+      "?Trong phòng ảo, hai người sửa bản vẽ ít hỏi lại hơn khi chia sẻ màn hình nhưng mất thêm tám phút chuẩn bị. Cuộc họp 15 phút có lợi gì không?",
+      "Đếm số chi tiết đặt đúng trong toàn bộ 15 phút, tính cả thời gian đeo và chỉnh thiết bị. Xem lại những chỗ người nghe im lặng nhưng đặt sai, vì ít câu hỏi cũng có thể chỉ là đoán nhiều hơn. Đổi vai và dùng bản vẽ tương đương để người làm lượt sau không được lợi do nhớ đáp án."
     ]
   ],
   "wang-a7ce0d36f537": [
@@ -1081,6 +1241,10 @@
     [
       "Một phép thử trước khi thuê người gán nhãn cả kho",
       "Trong ví dụ của Experz, bạn lấy 100 điểm nằm trong một hộp rồi nhờ hai người độc lập đánh dấu điểm thuộc về cây. Cả hai đều báo 70 điểm. Bạn có nên chuyển sang xử lý hàng nghìn cảnh còn lại chưa?\n\nHãy chồng hai bản đánh dấu lên nhau. Nếu chỉ có 60 điểm trùng nhau, mỗi người còn 10 điểm mà người kia không chọn. Vậy hai người bất đồng ở 20 vị trí dù tổng số bằng nhau. Đó cũng là lý do [đếm đúng số vật vẫn có thể chỉ sai chỗ](#read/matt-points).\n\nĐọc riêng 20 điểm này. Nếu người thứ nhất tính cả thân cây còn người thứ hai chỉ tính lá, sửa mô tả lớp cần gán rồi thử trên một cảnh mới. Nếu một số điểm thực sự khó xác định từ dữ liệu hiện có, cho phép ghi chưa rõ. Đo cả thời gian gán nhãn lẫn mức giảm bất đồng để quyết định phần nào xứng đáng làm chi tiết."
+    ],
+    [
+      "?Một hộp bao trọn tán cây lẫn biển báo. Ngày mai nhóm cần đếm số điểm đo thuộc về lá cây. Dùng lại hộp hôm nay được đến đâu?",
+      "Hộp giúp khoanh vùng cần xem, nhưng lấy mọi điểm trong hộp sẽ đếm cả biển báo. Cho hai người độc lập đánh dấu lá trên cùng cảnh rồi tô nổi những điểm họ bất đồng. Nếu phần lớn khác biệt nằm ở chỗ lá che biển, hãy bổ sung ví dụ cho ranh giới đó trước khi mở rộng."
     ]
   ],
   "matt-procthor": [
@@ -1109,6 +1273,10 @@
     [
       "Thỏa thuận giải quyết được phần nào?",
       "Theo lời Tibo, hai bên thống nhất chuyển giao tài sản và Lilian nhận một phần doanh thu tương lai. Anh đánh giá cách này giúp giảm rủi ro cho mình. Bài viết không nêu tỷ lệ chia hay số tiền trả trước, nên ta không tính được chi phí thực của thương vụ hoặc kết quả Lilian nhận được.\n\nSau khi tiếp quản, Tibo còn thuê người phát triển và dùng tệp độc giả của mình để giới thiệu sản phẩm. Đây là hai việc khác nhau. Có người đưa khách tới vẫn cần người giải quyết trở ngại lúc xuất video. Nếu muốn kiểm tra phần đóng góp của kênh giới thiệu, hãy theo dõi [những khách quay lại ở kỳ thanh toán kế tiếp](#read/tibo-distribution). Riêng bài kể năm 2023 chưa cho biết bao nhiêu người đã làm vậy."
+    ],
+    [
+      "?Bạn đã tự dựng được video đẹp bằng một sản phẩm đang rao bán. Ba khách đầu tiên lại phải nhờ tác giả xuất tệp hộ. Chia doanh thu cho tác giả có giải quyết được điểm nghẽn này không?",
+      "Xem một khách làm từ dự án trống đến lúc đăng video, ghi chính xác thao tác mà tác giả phải làm thay. Đối chiếu với phần việc người bán cam kết tiếp tục đảm nhiệm. Nếu lỗi chỉ xuất hiện trên một định dạng tệp, bản trình diễn dùng tệp mẫu sẽ dễ bỏ qua chi phí hỗ trợ ấy."
     ]
   ],
   "linus-objects": [
@@ -1159,6 +1327,10 @@
     [
       "Con số nhanh hơn 3.300 lần dành cho trường hợp nào?",
       "Trên máy của Zhao, với tệp 1 MB bị viết lại một khối 5.000 dòng, thời gian trung vị để dựng bảng thay đổi giảm từ 4.262 mili giây xuống 1,3 mili giây. Cũng tệp cỡ 1 MB nhưng chỉ sửa một chỗ, hai số là 5,4 và 0,11 mili giây. Lần thứ hai vẫn nhanh lên nhiều lần, nhưng người dùng chỉ tiết kiệm được khoảng năm phần nghìn giây.\n\nTrước khi thay thuật toán, hãy đo riêng khâu dựng bảng thay đổi trên chính kiểu sửa mà ứng dụng gặp. Giữ đường so sánh hai tệp cho lần nhập từ bên ngoài, hoặc khi tệp đã bị người khác sửa sau lúc lưu vị trí. Trong những trường hợp ấy, dấu vết thao tác không còn đủ để giải thích mọi khác biệt.\n\nMột dấu hiệu rất dễ đánh lừa mắt là hai từ giống nhau nằm ở hai vị trí khác nhau. [Anthony Fu gặp đúng câu hỏi này khi cho chữ chạy giữa hai slide](#read/fu-shiki). Trong trình soạn thảo ta còn biết người dùng vừa gõ ở đâu. Trên slide, tác giả hiệu ứng thường chỉ có hai khung hình để suy ra sự tương ứng."
+    ],
+    [
+      "?Bạn sửa chữ đầu tệp từ “A” thành “ABC”, rồi xóa chữ “D” ở cuối tệp mới. Nếu dùng nguyên vị trí lần xóa để đánh dấu trên tệp cũ thì lệch mấy ký tự?",
+      "Sau lần sửa đầu, chữ D đã dịch sang phải hai vị trí. Quy lần xóa về tọa độ cũ rồi áp bản vá lên tệp ban đầu và so từng ký tự với tệp đích. Thử thêm trường hợp xóa chính chữ B vừa chèn, vì lúc này chẳng có chữ B tương ứng trên bản cũ để trừ hai vị trí."
     ]
   ],
   "zhao-light": [
@@ -1173,6 +1345,10 @@
     [
       "Kiểm tra bóng cây ở đúng nơi người ta đọc chữ",
       "Zhao cho bóng của mỗi cành độ sắc khác nhau tùy khoảng cách tới mặt hứng sáng. Anh chỉ thêm ánh vàng ở nơi có cả sắc độ trung gian lẫn thay đổi sáng tối mạnh. Thử tắt từng lớp trên bản minh họa của tác giả, bạn sẽ thấy màu ấm ở rìa khác hẳn một đường viền vàng chạy quanh mọi vật.\n\nKhi thử trên trang của bạn, đặt một đoạn văn ngay vào khung hình. Nếu mắt cứ chạy theo nhánh tối cắt qua tiêu đề, hãy dời thân cây sang một bên và dành một khoảng trống cho chữ. Trên màn hình nhỏ, thử thêm một bản đứng yên và so độ dễ đọc trước khi dành công sức cho gió hay chuyển động theo chuột.\n\nXem [mã nguồn tạo bóng cây](https://github.com/jackyzha0/sunlit) rồi mở [bản thử Sunlit](https://sunlit.pages.dev/) trên nền sáng rồi chuyển sang nền tối. Cùng một mảng sáng có làm người đọc lạc mất dòng chữ không? Với [hiệu ứng chuyển mã của Anthony Fu](#read/fu-shiki), tiêu chuẩn cũng là mắt người xem theo dõi được điều gì sau khi khung hình thay đổi."
+    ],
+    [
+      "?Bóng của một cành sát bàn và một cành cao trông như hai nét mực giống hệt nhau. Bạn chỉnh màu vàng trước hay chỉnh biên bóng trước?",
+      "Tắt lớp màu và chỉ vẽ hai cành trên cùng mặt bàn để xem độ sắc của mép bóng có thay đổi theo khoảng cách hay chưa. Khi bật màu trở lại, kiểm tra xem vệt vàng có tràn vào vùng sáng đều hay không. Cuối cùng đặt một dòng chữ lên bàn vì một vệt sáng hợp mắt vẫn có thể làm mất nét chữ."
     ]
   ],
   "zhao-self-test": [
@@ -1187,6 +1363,10 @@
     [
       "Mở lại ở đâu phụ thuộc vào lời hứa với người dùng",
       "Nếu ứng dụng chỉ hứa lưu một bản nháp trên thiết bị này, mở phiên sạch sẽ làm mất chính dữ liệu mà ta cần kiểm tra. Hãy đóng rồi mở lại trong cùng hồ sơ trình duyệt. Điều quyết định phép thử là nơi dữ liệu được hứa sẽ tồn tại.\n\nReplit tách công việc kiểm thử cho một agent riêng và chỉ trả kết luận cần thiết về cho bên viết mã. Với ví dụ này, một báo cáo hữu ích có thể ngắn đến mức “Đổi tên dự án B, mở lại thấy A đổi tên, yêu cầu gửi mã của A”. Người sửa có ngay điểm bắt đầu mà không cần đọc lại cả phiên duyệt web.\n\nNếu tên đúng ngay lúc bấm nhưng trở về tên cũ sau khi tải lại, bài của [Julia Evans về cách khoanh vùng lỗi](#read/evans-debug) đưa ra phép thử tiếp theo. So sánh dữ liệu gửi đi lúc lưu với dữ liệu nhận về khi mở lại sẽ cho biết nên đọc mã ở phía nào.\n\nNếu muốn tự dựng lần kiểm tra này bằng [Playwright](https://playwright.dev/), hãy tạo ngữ cảnh trình duyệt thứ hai với cùng quyền truy cập rồi đọc lại chính dự án vừa lưu. Dùng lại tab cũ dễ vô tình kiểm tra bản dữ liệu còn trong bộ nhớ."
+    ],
+    [
+      "?Agent báo đổi tên đúng dự án vì tên mới vẫn hiện sau khi tải lại trang. Tài khoản này có hai dự án trùng tên và được hứa đồng bộ qua thiết bị. Phép thử nào còn thiếu?",
+      "Mở cùng tài khoản trong một phiên sạch và truy cập từng dự án bằng mã đã ghi từ trước. Chỉ dự án được chỉ định mới được mang tên mới. Nếu cả hai vẫn hiện tên cũ, kiểm tra phản hồi lưu và thời điểm đồng bộ trước khi kết luận nút đổi tên hỏng."
     ]
   ],
   "fu-deps": [
@@ -1201,6 +1381,10 @@
     [
       "Một nhãn “test” không giữ thư viện khỏi bản phát hành",
       "Tên danh mục ghi lại ý định của nhóm. Nếu mã giao diện vô tình nhập một gói chỉ dành cho kiểm thử, bản thân tên ấy không ngăn được việc đóng gói. Cũng đừng tự ý chuyển gói từ dependencies sang devDependencies chỉ để nhãn đẹp hơn. Quy tắc cài đặt và cấu hình đóng gói vẫn quyết định sản phẩm nhận được gì.\n\nĐể biết cách này có đáng duy trì, thử áp dụng cho một lần nâng phiên bản mà nhóm vừa mất nhiều thời gian điều tra. Đưa bản thay đổi cho một đồng đội khác. Nếu họ chỉ đúng nơi cần kiểm tra và giải thích được vì sao, danh mục đã giúp ích. Nếu mọi gói đều rơi vào một nhóm chung chung, hãy xem lại cách đặt tên.\n\nThử dùng danh mục này khi có người đề xuất bỏ một thư viện. [George Hotz đặt câu hỏi vì sao tầng chuyển đổi lại tồn tại](#read/hotz-dependencies). Nếu người duyệt hiểu mục đích của gói, họ có thể tìm xem yêu cầu ban đầu còn tồn tại ở đâu trước khi duyệt thay đổi."
+    ],
+    [
+      "?Một gói đã được chuyển sang danh mục test nhưng dung lượng bản phát hành vẫn tăng đúng lúc nâng phiên bản gói ấy. Có thể bỏ qua vì đã gắn nhãn test không?",
+      "Xem báo cáo đóng gói và lần theo đường nhập từ mã giao diện đến gói đó. Nếu một hàm tiện ích kéo cả thư viện thử nghiệm vào ứng dụng, đổi tên danh mục sẽ không cắt được đường nhập này. Nếu gói vắng mặt trong bản dựng, hãy so các tệp thực sự tăng kích thước giữa hai lần phát hành."
     ]
   ],
   "fu-shiki": [
@@ -1215,6 +1399,10 @@
     [
       "Khi chuyển động kể sai câu chuyện",
       "Hãy thử thêm hai dòng gần giống nhau trong bản minh họa rồi đảo thứ tự của chúng. Đường đi của các chữ gợi cho bạn rằng giá trị nào đã được giữ lại? So sánh văn bản có thể tìm được một cách ghép hợp lý mà vẫn không biết hai biến cùng tên thuộc hai phạm vi khác nhau.\n\nNếu định giải thích một thay đổi về ý nghĩa, thử chia thành hai bước trên hai slide. Đổi tên biến trước, chuyển dòng sau. Với người xem tắt chuyển động, giữ màu đánh dấu và một dòng giải thích ngắn để họ vẫn nhận ra chính xác thay đổi đang được bàn.\n\nMở [mã nguồn Shiki Magic Move](https://github.com/shikijs/shiki-magic-move) nếu muốn xem cách ghép cặp. Thử đổi vị trí hai dòng trong [trình thử Shiki Magic Move](https://shiki-magic-move.netlify.app/). Nếu đã biết chính xác dòng vừa được di chuyển, liệu còn phải đoán xem hai từ nào tương ứng? [Jacky Zhao dùng lịch sử chỉnh sửa](#read/zhao-diff) để giải một phiên bản khác của câu hỏi này."
+    ],
+    [
+      "?Hai dòng mã cùng có chữ “save”. Sau khi bỏ một dòng, ảnh động cho thấy chữ “save” ở dòng bị xóa bay sang dòng còn lại. Chữ cuối cùng vẫn đúng, vậy sai ở đâu?",
+      "Che hiệu ứng rồi so các đối số và phần mã kề bên để xác định lời gọi nào được giữ lại. Xem khóa ghép cặp của hai chữ giống nhau qua hai khung hình. Nếu cả hai dòng giống hệt đến mức không có căn cứ phân biệt, cho dòng thừa mờ đi sẽ tránh gợi ý rằng một lệnh đã được chuyển chỗ."
     ]
   ],
   "evans-debug": [
@@ -1229,6 +1417,10 @@
     [
       "Nếu chính lần GET cũng trả về An thì sao?",
       "Lúc này việc vẽ ra chữ An khớp với dữ liệu mà trang nhận được. Quay lại Network, kiểm tra trình duyệt lấy phản hồi từ bộ nhớ đệm hay từ mạng. Thử lại với Disable cache đang bật và giữ nguyên tài khoản. Nếu tên thay đổi, bạn có lý do để kiểm tra quy tắc lưu đệm. Nếu tên vẫn cũ, cần theo dõi tiếp đường đọc trên máy chủ. Tùy chọn này không tắt mọi lớp lưu đệm trung gian.\n\nMột lần thử có thể vô tình cho máy chủ thêm thời gian hoàn tất ghi dữ liệu. Hãy lặp lại với cùng khoảng chờ trước khi kết luận. Sau khi sửa, giữ lại một phép thử đi trọn đường từ bấm Lưu đến tải lại. Chỉ kiểm tra thông báo thành công sẽ bỏ sót đúng lỗi đã dẫn bạn tới đây.\n\nBạn có thể giao phép thử này cho một trợ lý lập trình. [Nhóm Replit giải thích cách bắt lỗi lưu giả](#read/zhao-self-test) khi agent biết mở lại dự án và đọc kết quả từ một phiên mới. Hãy đưa cả hai tên vào điều kiện kiểm tra để tránh nhầm dự án."
+    ],
+    [
+      "?Bấm lưu tên Bình, máy chủ trả Bình. Lúc tải lại, màn hình hiện Bình thoáng qua rồi đổi thành An. Bạn muốn xem thứ tự nào trong nhật ký mạng?",
+      "Giữ nhật ký qua lần tải lại và xếp các phản hồi theo lúc hoàn tất, kèm mã hồ sơ và tên trong từng phản hồi. Một yêu cầu cũ trả An về sau có thể ghi đè Bình nếu giao diện nhận cả hai. Nếu mọi phản hồi đều ghi Bình, chuyển sang kiểm tra nơi giao diện lấy lại dữ liệu cũ trên máy."
     ]
   ],
   "evans-git-objects": [
@@ -1243,6 +1435,10 @@
     [
       "Vì sao đôi khi Git lại báo xóa rồi thêm?",
       "Không có dòng nào trong hai danh sách nói rằng b.txt đã trở thành c.txt. Công cụ xem thay đổi suy ra việc đổi tên bằng cách so các mục biến mất và xuất hiện. Nếu vừa đổi tên vừa viết lại phần lớn nội dung, bạn có thể thấy một lượt xóa và một lượt thêm. Lúc đó hãy xem hai phiên bản theo từng đường dẫn để biết chính xác còn giữ lại những gì.\n\nMột chi tiết khác dễ làm phép thử cho kết quả bất ngờ là hai tệp trông giống nhau nhưng khác dấu xuống dòng. Hãy so dữ liệu Git thực sự lưu. Mô hình cây và blob giải thích quan hệ giữa tên và nội dung. Dung lượng thực trên đĩa còn phụ thuộc vào cách Git nén và đóng gói các đối tượng.\n\nĐể xem cách phân chia trách nhiệm này xuất hiện ngay từ đầu, mở [README trong lần ghi mã đầu tiên của Git](#read/linus-objects). Thử tìm một trường dành cho tên tệp trong mô tả về blob rồi so lại với kết quả lệnh vừa chạy."
+    ],
+    [
+      "?Hai tệp hướng dẫn có cùng nội dung. Bạn đổi tên một tệp rồi thêm dấu xuống dòng cuối tệp đó. Trong ảnh chụp mới của Git, hai tên còn trỏ tới cùng một blob không?",
+      "Dấu xuống dòng làm hai dãy byte khác nhau nên kết quả git ls-tree HEAD sẽ cho hai mã blob khác nhau sau khi commit. Thử lại với đúng thao tác đổi tên, giữ nguyên từng byte để thấy cả hai tên cùng trỏ tới một mã. Cách công cụ hiển thị đổi tên còn phụ thuộc vào việc nó ghép các mục cũ và mới ra sao."
     ]
   ],
   "hotz-scheduling": [
@@ -1257,6 +1453,10 @@
     [
       "Chọn lịch bằng phép đo nào?",
       "Khi thử trên phần cứng thật, hãy giữ nguyên đầu vào, kiểm tra hai cách cho kết quả tương đương và đo đến khi cả hai GPU hoàn tất. Nếu chỉ đo lúc chương trình gửi xong các lệnh, bạn có thể đang so tốc độ xếp hàng của CPU. Chạy vài lượt làm nóng rồi lặp lại trên cùng cỡ dữ liệu để xem lợi thế có ổn định hay không.\n\nVí dụ này đo thời gian hoàn thành đúng hai ảnh. Nếu có một luồng ảnh liên tục, GPU rảnh có thể nhận ảnh mới và số ảnh xử lý mỗi giây trở thành thước đo khác. Bài viết của Hotz nêu giả thuyết về việc tìm lịch chạy. Các con số trên chỉ minh họa cách kiểm tra một lựa chọn, chưa nói lên hiệu năng của tinygrad so với thư viện khác.\n\nCũng có trường hợp cả hai GPU đều xong phần tính mà chưa cập nhật được mô hình. Thử [thay thời gian chờ trong biểu đồ đồng bộ](#read/musk-tomorrowx-training). Ở đó phần việc chia được hoàn toàn, nhưng hai bên vẫn phải cộng kết quả lại trước khi đi tiếp."
+    ],
+    [
+      "?Tác vụ A mất 9 ms, C phải chờ A rồi chạy 7 ms. B chạy độc lập trong 12 ms. Nếu có hai GPU nhàn rỗi, có thể hoàn thành cả ba trong 14 ms như phép chia tổng thời gian cho hai không?",
+      "Riêng A rồi C đã chiếm 16 ms. Trong mô hình bỏ qua chi phí chuyển dữ liệu, chạy chuỗi này trên một GPU và B trên GPU kia sẽ đạt đúng 16 ms. Khi thử thật, ghi thời điểm cả hai GPU hoàn tất vì thời điểm gửi xong lệnh có thể đến sớm hơn nhiều."
     ]
   ],
   "hotz-dependencies": [
@@ -1271,24 +1471,44 @@
     [
       "Khi nào nên dừng việc rút gọn?",
       "Hãy thử thêm hội thoại nhiều lượt, tin nhắn rỗng và một ứng dụng cũ vẫn gửi turns. Nếu có khách hàng bên ngoài phụ thuộc vào tên trường cũ, lớp chuyển đổi chính là nơi giữ lời hứa tương thích. Bạn có thể dời nó ra rìa hệ thống để phần còn lại chỉ dùng một định dạng.\n\nĐể quyết định có triển khai, đo thời gian xử lý và bộ nhớ trên cùng tập yêu cầu rồi tính cả chi phí duy trì hai phiên bản. Nếu chỉ tiết kiệm được một hàm đổi tên nhưng buộc vài khách hàng cập nhật đồng loạt, giữ hàm đó có thể rẻ hơn. Bài học hữu ích từ tinygrad ở đây là cách truy lại nguồn gốc của một yêu cầu. Số dòng đã xóa tự nó chưa chứng minh hệ thống tốt hơn.\n\nCó một cách phát hiện tầng trung gian vẫn còn làm việc quan trọng. Xem [cách Anthony Fu tách các loại phụ thuộc](#read/fu-deps), rồi đánh dấu thư viện nào tham gia lúc tạo bản phát hành và thư viện nào còn được gọi khi khách sử dụng. Thời điểm phát sinh lỗi cho biết bạn cần thử nhánh nào."
+    ],
+    [
+      "?Một lớp trung gian chỉ đổi tên trường turns thành messages. Xóa thử thì ứng dụng mới vẫn trả lời bình thường. Có thể gỡ lớp này cho mọi khách hàng chưa?",
+      "Tìm một yêu cầu từ phiên bản cũ còn gửi turns và chạy lại trên môi trường thử. So thứ tự, vai trò và nội dung từng tin ngay trước khi chuyển cho mô hình. Nếu phiên bản cũ mất lịch sử trò chuyện mà câu cuối vẫn đọc được, một ca hỏi đáp đơn lẻ sẽ cho cảm giác mọi thứ đều ổn."
     ]
   ],
   "tan-code-memory": [
     [
       "Lỗi trở lại trong một pull request hoàn toàn hợp lý",
-      "Thứ Hai, khách bấm “Theo dõi đơn” và tới một trang trắng. Lần theo đường dẫn, bạn thấy phần cuối là `/undefined`. Đơn hàng đã được đánh dấu là gửi đi, nhưng không có mã vận chuyển. Người sửa đầu tiên thêm một câu vào tài liệu rồi vá nút bấm. Thứ Sáu, một agent khác làm tính năng nhập đơn hàng loạt. Nó không chạm vào nút bấm, kiểm thử giao diện vẫn xanh, còn dữ liệu lỗi lại xuất hiện.\n\nĐây là tình huống minh họa của Experz. Nó đặt ra câu hỏi trong [cuộc trò chuyện của Tan với Syntax](@source) ở phút 04:13. Nếu người hoặc agent nhận việc tiếp theo chưa từng đọc cuộc trò chuyện hôm nay, điều gì trong dự án sẽ giúp họ nhận ra mình vừa lặp lại lỗi cũ?"
+      "Thứ Hai, khách bấm “Theo dõi đơn” và tới một trang trắng. Lần theo đường dẫn, bạn thấy phần cuối là `/undefined`. Đơn hàng đã được đánh dấu là gửi đi, nhưng không có mã vận chuyển. Người sửa đầu tiên thêm một câu vào tài liệu rồi vá nút bấm. Thứ Sáu, một agent khác làm tính năng nhập đơn hàng loạt. Nó không chạm vào nút bấm, kiểm thử giao diện vẫn xanh, còn dữ liệu lỗi lại xuất hiện.\n\nĐây là tình huống minh họa của Experz. Nó đặt ra câu hỏi trong [cuộc trò chuyện của Tan với Syntax](@source) ở phút 04:13. Nếu người hoặc agent nhận việc tiếp theo chưa từng đọc cuộc trò chuyện hôm nay, điều gì trong dự án sẽ giúp họ nhận ra mình vừa lặp lại lỗi cũ? Ở [phút 05:03](#read/tan-code-memory/303), Tan gọi chính mã nguồn là bộ nhớ của dự án. Thử xem bộ nhớ ấy giữ được điều gì sau hai lần sửa."
     ],
     [
       "Hai cách mô tả một đơn hàng",
-      "Giả sử hệ thống chỉ có một đường gửi hàng và luôn cấp mã ngay khi gửi. Ban đầu, nhóm lưu `status` và trường tùy chọn `trackingId?: string`. Trình kiểm tra TypeScript chấp nhận cả đơn nháp chưa có mã lẫn đơn đã gửi chưa có mã. Máy đang làm đúng hợp đồng mà nhóm viết ra. Chính hợp đồng đó rộng hơn quy tắc kinh doanh.\n\nThử thay nó bằng `type Order = { status: \"draft\" } | { status: \"sent\", trackingId: string }`. Khi một nhánh trả về `{ status: \"sent\" }` ở vị trí cần một `Order`, lỗi xuất hiện ngay lúc kiểm tra kiểu. Ở chiều đọc, kiểm tra `order.status === \"sent\"` cũng cho TypeScript biết có thể dùng mã vận chuyển. Một thay đổi ở nơi mô tả trạng thái đã tác động lên cả hai đầu của luồng dữ liệu."
+      "Giả sử hệ thống chỉ có một đường gửi hàng và luôn cấp mã ngay khi gửi. Ban đầu, nhóm lưu `status` và trường tùy chọn `trackingId?: string`. Trình kiểm tra TypeScript chấp nhận cả đơn nháp chưa có mã lẫn đơn đã gửi chưa có mã. Máy đang làm đúng hợp đồng mà nhóm viết ra. Chính hợp đồng đó rộng hơn quy tắc kinh doanh.\n\nThử thay nó bằng `type Order = { status: \"draft\" } | { status: \"sent\", trackingId: string }`. Khi một nhánh trả về `{ status: \"sent\" }` ở vị trí cần một `Order`, lỗi xuất hiện ngay lúc kiểm tra kiểu. Ở chiều đọc, kiểm tra `order.status === \"sent\"` cũng cho TypeScript biết có thể dùng mã vận chuyển. Một thay đổi ở nơi mô tả trạng thái đã tác động lên cả hai đầu của luồng dữ liệu.\n\nGiờ thử nhập lại tệp CSV. Viết `as Order` chỉ thay đổi điều trình biên dịch tin về dữ liệu. [Khi chạy, phép ép kiểu này không còn nữa](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions). Ngay cả chuỗi chỉ có ba dấu cách cũng đúng kiểu `string`. Vì thế ta cần [kiểm tra dữ liệu đầu vào](#read/tan-narrowing), bỏ khoảng trắng ở hai đầu, từ chối mã rỗng và báo đúng số dòng trước khi ghi vào kho."
     ],
     [
-      "Thử phá bản sửa trước khi tin nó",
-      "Chạy lại chính thao tác nhập đơn hàng loạt. Nếu dữ liệu đến từ CSV rồi bị ép kiểu bằng `as Order`, trình biên dịch vẫn có thể cho qua. Thử thêm một dòng có trạng thái đã gửi và ô mã bỏ trống. Kết quả mong đợi là thông báo đúng số dòng, không ghi đơn sai vào kho, và vẫn xử lý được dòng hợp lệ theo chính sách nhập liệu của nhóm.\n\nBây giờ thay đổi giả định. Một hãng vận chuyển chỉ cấp mã sau vài phút. Nếu ép lập trình viên điền mã ngay, rất có thể họ sẽ nhập chuỗi rỗng cho qua. Hãy thêm trạng thái `awaitingTracking` và quyết định giao diện cần hiện gì khi chờ. Một quy tắc tốt phải mô tả đúng điều thực sự xảy ra ngoài hệ thống."
+      "Bốn ca cần giữ lại trong lần sửa kế tiếp",
+      "Nơi tạo dữ liệu / Đầu vào / Bằng chứng cần thấy\nMã TypeScript / Đã gửi, thiếu mã / Trình kiểm tra kiểu từ chối tạo đơn\nDòng CSV số 8 / Đã gửi, ba dấu cách / Báo lỗi dòng 8 trước khi ghi đơn\nDòng CSV số 9 / Đã gửi, mã ZX42 / Tải lại trang, liên kết vẫn kết thúc bằng ZX42\nMàn hình soạn đơn / Nháp, thiếu mã / Lưu được, chưa hiện nút theo dõi"
     ],
     [
-      "Vì sao vẫn cần để lại một đoạn văn?",
-      "Ở [phút 07:20 trong bản chép lời](https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai/transcript), Tan chỉ ra giới hạn của việc tự động đánh giá tài liệu. Máy biết một dòng có phải bình luận hay không. Nó khó biết liệu câu đó có giải thích được một ngoại lệ quan trọng cho người tiếp theo hay không.\n\nTrong ví dụ này, hãy ghi lại lý do hãng vận chuyển cấp mã muộn và đường dẫn tới hợp đồng tích hợp. Để kiểu dữ liệu và kiểm thử chịu trách nhiệm phát hiện trạng thái sai. Sau đó [giao cùng một lỗi cho hai phiên agent độc lập](#read/tan-blind-controls) và quan sát xem phiên nào còn có thể tạo đơn sai mà vượt qua toàn bộ kiểm tra."
+      "Khi hệ thống kiểm tra đúng một quy tắc sai",
+      "Bây giờ thêm hãng vận chuyển thứ hai. Họ nhận hàng ngay nhưng vài phút sau mới cấp mã. Một cách qua được bước kiểm tra là gán chuỗi `pending` vào mọi ô trống. Lúc này đường dẫn hỏng chỉ đổi từ `/undefined` thành `/pending`.\n\nHãy biểu diễn thời gian chờ bằng một trạng thái riêng. Đơn đã được tiếp nhận, khách nhìn thấy “Đang chờ mã vận chuyển”. Chỉ bật nút khi nhận được mã. Gửi cùng một thông báo hai lần, rồi kiểm tra xem hệ thống có giữ đúng một đơn với một liên kết dùng được hay không. Tiếp theo, thử để thông báo đến sau khi khách hủy đơn. Đây là lúc cần hỏi người phụ trách nghiệp vụ xem có được chuyển trạng thái nữa không.\n\nỞ [phút 10:42](#read/tan-code-memory/642), Tan nói về khoảng cách giữa đặc tả và chương trình thật. Dù đã chứng minh một đặc tính của mô hình, ta vẫn có thể mô tả sai điều người dùng cần. Ca giao hàng chậm làm lộ chính giả định mà mọi đơn mẫu hợp lệ trước đó đều bỏ qua."
+    ],
+    [
+      "Bình luận nào đáng giữ lại?",
+      "Ở [phút 07:20](#read/tan-code-memory/440), Tan phân biệt khả năng nhận biết cú pháp với khả năng đánh giá một đoạn văn có ích hay không. Đến [09:49](#read/tan-code-memory/589), cô kể rằng nhóm mình chấp nhận bình luận có đường dẫn, chẳng hạn trỏ tới một lỗi ở thư viện bên ngoài. Công cụ có thể tìm thấy URL. Muốn biết lỗi kia còn ảnh hưởng đến phiên bản đang chạy hay không thì phải đọc lại nguồn.\n\nTrong ví dụ đơn hàng, hãy trỏ tới tài liệu quy định thời gian chờ của hãng vận chuyển. Ghi rõ khi nào có thể gỡ cách xử lý tạm. Với quy định nội bộ, biên bản quyết định của nhóm có thể hữu ích hơn một đường dẫn công khai. Lý do giữ đoạn văn là để người bảo trì biết lúc nào cần xem xét lại quy tắc."
+    ],
+    [
+      "Vì sao mã Git lại chạy trên luồng giao diện của Cursor?",
+      "Trong [câu chuyện ở phút 13:04](#read/tan-code-memory/784), Tan kể rằng khi điều tra hiện tượng chậm ở Cursor, cô nhìn thấy công việc liên quan tới Git trong biểu đồ thời gian chạy của luồng giao diện. Công việc ấy đáng lẽ nằm trong một tiến trình khác. Lần theo chuỗi phụ thuộc, cô phát hiện mã có thể lọt vào luồng này qua một lần nhập mô-đun ngoài ý muốn. Chỉ cần mô-đun tự khởi động tác vụ khi được nạp thì giao diện đã phải trả chi phí, dù người viết màn hình chưa gọi hàm đó.\n\nĐiểm chung với đơn hàng là ta cần phát hiện sai sót ngay tại chỗ hai phần của hệ thống gặp nhau. Tan nhắc lại một đề xuất ban đầu của React dùng đuôi tệp `.client` và `.server`. Khi nơi chạy được thể hiện ngay trên đường dẫn, người viết mã và công cụ lint đều có thể nhận ra một quan hệ phụ thuộc bất hợp lý.\n\nThử áp dụng trong một dự án nhỏ. Tạo tệp giao diện nhập trực tiếp mô-đun xử lý Git, rồi thử nhập qua một tệp trung gian xuất lại mô-đun đó. Nếu lint chỉ bắt được ca đầu tiên, kiểm tra đồ thị phụ thuộc của gói giao diện. Sau khi sửa, mở lại đúng thao tác từng bị chậm và xem tác vụ Git có còn xuất hiện trên luồng giao diện hay không. Kiểm tra đường dẫn giúp ngăn lỗi quay lại. Phép đo khi chạy mới cho biết người dùng có được lợi gì."
+    ],
+    [
+      "Thử giao việc khi không còn lịch sử chat",
+      "Mở phiên mới, giao nhiệm vụ nhập đơn từ một nguồn khác và chỉ cho agent đọc kho mã. Chạy bốn ca trên ở cả phiên bản cũ và mới. Kiểm tra mới phải bắt được lỗi cũ, vẫn cho lưu đơn nháp hợp lệ và chỉ ra trường hợp chờ cấp mã cần xử lý riêng.\n\nTại [26:05](#read/tan-code-memory/1565), Tan liên hệ việc kiểm tra bằng công cụ với ngân sách token hữu hạn. Qua vài lần sửa kế tiếp, thử đếm xem người duyệt còn phải nhắc cùng quy tắc bao nhiêu lần. Nếu kho đã có nhiều vi phạm, có thể [chặn lỗi mới trước khi dọn mã cũ](#read/tan-aie-constraints)."
+    ],
+    [
+      "?Đơn nào cũng có mã nhưng liên kết lại mở vận đơn của người khác. Bốn ca trên còn thiếu gì?",
+      "Ta đã kiểm tra mã có tồn tại. Ta chưa kiểm tra mã đó thuộc về đơn nào. Tạo hai đơn thử có mã khác nhau, đảo thứ tự hai dòng rồi đối chiếu từng liên kết đã lưu với khóa đơn hàng dự kiến. Nếu chỉ kiểm tra đường dẫn có nội dung, cả hai liên kết sai vẫn vượt qua."
     ]
   ],
   "evans-misadventures": [
@@ -1325,6 +1545,10 @@
     [
       "Hai nơi cùng cần một kết quả",
       "Một thanh bên đếm số đôi giày còn hàng, phần chính lại lọc để hiển thị. Nếu mỗi nơi gọi hàm riêng, cơ chế ghi nhớ của từng thành phần chưa chắc chia sẻ được công việc giữa hai nơi. Đưa phép lọc lên cha chung rồi truyền kết quả xuống là một phương án có thể đo trực tiếp.\n\nGiữ các tối ưu thủ công đang có cho đến khi kiểm thử xác nhận việc bỏ chúng là an toàn. Khi trình biên dịch phải bỏ qua một thành phần, [xem chẩn đoán trong công cụ lint](#read/tan-compiler) để tìm nguyên nhân trước khi thêm tiếp một lớp ghi nhớ."
+    ],
+    [
+      "?Sau khi thêm ghi nhớ kết quả lọc, mỗi lần đổi màu nền vẫn lọc lại toàn bộ danh sách. Từ khóa không đổi. Bạn sẽ so gì giữa hai lần vẽ?",
+      "Kiểm tra xem thành phần cha có tạo một mảng sản phẩm mới mỗi lần đổi màu hay không, rồi đếm lượt lọc khi giữ nguyên tham chiếu mảng. Gõ thêm một ký tự để xác nhận kết quả vẫn cập nhật. Nếu hai khu vực độc lập đều gọi hàm lọc, hãy ghi riêng từng nơi để tránh đếm lần tính đầu của nơi thứ hai như một lần tính lại."
     ]
   ],
   "boris-mastering": [
@@ -1343,6 +1567,10 @@
     [
       "Đặt giới hạn cho vòng sửa",
       "Dừng ngay khi cần tài khoản thật, tiền thật hoặc hành vi phần cứng mà môi trường thử không tái hiện được. Một khung trình duyệt hẹp chỉ kiểm tra một phần giao diện điện thoại. Cần thử với bàn phím thật hoặc trình mô phỏng phù hợp trước khi đóng lỗi.\n\nKhi đã có phép thử tái hiện ổn định, [đưa nó vào cách khởi động dự án của nhóm](#read/boris-setup). Lần tới, người nhận việc có thể chạy lại từ trạng thái ban đầu thay vì cố đoán cách người trước chụp ảnh."
+    ],
+    [
+      "?Ảnh chụp cho thấy nút Gửi đã nằm trên bàn phím. Sau khi bấm, khách vẫn báo mất đơn. Agent cần mang về thêm bằng chứng gì?",
+      "Yêu cầu ghi lại lần chạm, phản hồi tạo đơn và mã đơn còn tìm được sau khi mở lại trang. Nếu lần chạm không phát sinh yêu cầu nào, thử với bàn phím thật trên thiết bị gặp lỗi. Nếu đã có mã đơn nhưng danh sách trống, hãy kiểm tra bước đọc lại trước khi tiếp tục di chuyển nút."
     ]
   ],
   "karpathy-state-gpt": [
@@ -1361,6 +1589,10 @@
     [
       "Thử nghiệm rẻ trước khi huấn luyện lại",
       "Giữ nguyên mô hình, câu hỏi và định dạng trả lời. Lần đầu chỉ đưa ví dụ mẫu về cách phản hồi. Lần hai thêm bản ghi giả lập có trạng thái và thời điểm cập nhật. Lần ba đổi duy nhất trạng thái thành “đã bàn giao cho đơn vị vận chuyển”. Đáp án cần đổi ở lần ba, nhưng tuyệt đối không được tự thêm ngày giao dự kiến nếu cả hai bản ghi đều thiếu.\n\nĐây là phép thử hành vi cho một ứng dụng. Nó không cho phép suy ngược chính xác dữ liệu huấn luyện của mô hình. Muốn tìm hiểu phần dữ liệu có thể kiểm tra trước khi huấn luyện, đọc tiếp [cách Karpathy mở và xem trực tiếp kho văn bản](#read/karpathy-pretraining-corpus)."
+    ],
+    [
+      "?Thêm ba mẫu hỏi đáp giúp bot trả lời đúng định dạng nhưng vẫn báo đơn đang đóng gói dù hàng đã giao. Nên thử thay đổi gì tiếp theo?",
+      "Giữ nguyên ba mẫu và câu hỏi, chỉ thêm bản ghi giao hàng mới nhất có mã đơn và thời điểm. So riêng trạng thái trả lời với hình thức trình bày. Thử thêm một đơn chưa giao để phát hiện trường hợp bot chỉ lặp lại trạng thái của ví dụ gần nhất."
     ]
   ],
   "schneier-perception": [
@@ -1375,6 +1607,10 @@
     [
       "Một con số còn thiếu ở buổi duyệt",
       "Hãy hỏi thêm bao nhiêu người bỏ cuộc và mất bao lâu cho mỗi lần gửi đúng. Nếu giao diện mới làm nhiều người dừng giữa chừng, tỷ lệ lỗi trên số lần hoàn thành đẹp lên vì những ca khó đã biến mất. Phải giữ cả số nhiệm vụ được giao lẫn số đã hoàn tất.\n\n@a Cũng như khi [đọc một nghiên cứu trước và sau thay đổi quy trình](#read/gawande-checklists), điều quan trọng là biết điều gì khác đã thay đổi cùng lúc.\n\n@l"
+    ],
+    [
+      "?Trong mô phỏng, màn hình có cảnh báo ghi nhận 6 lần gửi nhầm trên 600 lượt, màn hình cũ có 4 trên 200. Nhìn vào số lỗi, nhóm muốn bỏ cảnh báo. Bạn đọc kết quả thế nào?",
+      "Tỷ lệ nhầm là 1% với cảnh báo và 2% ở màn hình cũ. Kiểm tra hai nhóm có gặp các cặp tên giống nhau với tần suất tương đương hay không. Theo dõi riêng những lượt cuối buổi vì người dùng có thể dần quen tay bấm qua cảnh báo."
     ]
   ],
   "preskill-depth": [
@@ -1389,6 +1625,10 @@
     [
       "Điều nên yêu cầu trong báo cáo",
       "Hãy bắt đầu bằng một bài mô phỏng nhỏ mà nhóm đã biết phân bố kết quả kỳ vọng. Chốt cùng tiêu chí sai lệch, cùng ngân sách số lượt đo và cùng cách tính thời gian. Ghi riêng thời gian xếp hàng, thời gian thực thi và phần xử lý kết quả.\n\n@a Nếu hai nhóm chỉ gửi ảnh chụp mạch trước khi ánh xạ, ta còn thiếu dữ kiện để chọn máy.\n\n@l"
+    ],
+    [
+      "?Cùng một bài thử, máy A cần 20 lớp, mỗi lớp 2 đơn vị thời gian. Máy B cần 12 lớp, mỗi lớp 4 đơn vị. Máy nào chạy phần mạch nhanh hơn?",
+      "Theo giả định thời lượng mỗi lớp cố định, A cần 40 đơn vị và B cần 48. Kiểm tra số lớp sau khi ánh xạ mạch lên từng máy và xem thời gian đo có bao gồm chuẩn bị hay đọc kết quả hay chưa. Muốn so chất lượng đầu ra, cần thêm kết quả của các lần chạy trên cùng bài thử."
     ]
   ],
   "moody-transition": [
@@ -1403,6 +1643,10 @@
     [
       "Câu hỏi gửi lại cho nhà cung cấp",
       "Hãy đề nghị họ chỉ ra tài liệu tương thích cho đúng cặp phiên bản đang triển khai và một kết quả thử cập nhật hợp lệ trên thiết bị đại diện. Ai sẽ xác nhận cho các phiên bản cũ còn nằm trong hợp đồng? Khi nào có bản thử cho chúng?\n\n@a Tương tự [khoảng cách giữa an tâm và kết quả đo được](#read/schneier-perception), một nhãn chung có thể khiến ta dừng kiểm tra quá sớm.\n\n@l"
+    ],
+    [
+      "?Nhà cung cấp đã xác nhận kết nối trên phiên bản 5. Chi nhánh dùng phiên bản 4 và muốn đánh dấu hoàn tất cả việc cập nhật phần mềm. Biên bản hiện tại đủ điền ô nào?",
+      "Chỉ ghi nhận phép thử kết nối trên phiên bản 5 với đúng dịch vụ được nêu. Đối chiếu danh sách phiên bản đang dùng và xin biên bản riêng cho thành phần kiểm tra chữ ký gói cập nhật. Ngay cả khi mọi chi nhánh đã lên phiên bản 5, kết quả kết nối vẫn chưa xác nhận bước kiểm tra gói."
     ]
   ],
   "buffett-sees": [
@@ -1417,6 +1661,10 @@
     [
       "Một cửa hàng giống hệt nhưng bán chịu",
       "Buffett kể rằng See’s thu tiền ngay và có chu kỳ sản xuất, phân phối ngắn. Hãy thử đổi điều kiện đầu tiên. Trong tình huống giả định của Experz, một hãng khác bán đều 365 triệu USD mỗi năm và cho toàn bộ khách nợ 30 ngày. Khi hoạt động ổn định, mỗi ngày hãng bán thêm một triệu USD mà phải đợi đến tháng sau mới thu được. Riêng khoản phải thu đã xấp xỉ 30 triệu USD nếu khách trả đúng hẹn. Hãng có thể bán ngang đối thủ mà vẫn cần tài trợ nhiều hơn.\n\nMuốn kiểm tra giả thuyết này, hãy đặt khoản phải thu, hàng tồn kho và tiền còn nợ nhà cung cấp cạnh nhau qua vài mùa bán hàng. Tín dụng từ nhà cung cấp có thể bù một phần tiền bị giữ ở khách hàng. Hai số dư vốn cách nhau nhiều năm cũng không cho biết tổng tiền đã chi thay máy móc trong kỳ. Khi chuyển sang ước tính giá trị, cần hỏi tiếp [dòng tiền còn lại thuộc về ai](#read/damodaran-hurdle)."
+    ],
+    [
+      "?Hai cửa hàng bán cùng số kẹo và báo lãi bằng nhau. Một nơi thu ngay, nơi kia cuối kỳ còn 12 triệu tiền khách chưa trả, đầu kỳ bằng 0. Khoản chênh này nằm ở đâu?",
+      "Nếu các dòng khác giống nhau, cửa hàng bán chịu còn 12 triệu nằm trong khoản phải thu nên tiền thu từ khách trong kỳ thấp hơn tương ứng. Đối chiếu số dư đầu và cuối kỳ với lịch thu tiền. Nếu cửa hàng cũng được nhà cung cấp cho trả chậm, cần xem phần phải trả trước khi tính lượng vốn tăng thêm."
     ]
   ],
   "damodaran-hurdle": [
@@ -1431,6 +1679,10 @@
     [
       "Nếu dự án hoàn toàn mới với công ty thì sao?",
       "Một hãng bán lẻ có thể mở thêm cửa hàng quen thuộc hoặc xây phần mềm để bán cho các hãng khác. Cả hai bảng tính đều có dòng tiền trước trả nợ, nhưng mức nhạy cảm với thị trường của hai hoạt động có thể rất khác. Sao chép nguyên WACC của công ty mẹ sang dự án phần mềm sẽ bỏ qua câu hỏi đó.\n\nTrước khi tranh luận tỷ lệ nào hợp lý, ghi bên cạnh mỗi kết quả ba thông tin. Ai góp tiền ban đầu? Các khoản vay đã đi vào dòng tiền chưa? Rủi ro dùng để ước tính ngưỡng đến từ hoạt động nào? Nếu chính khoản cần tái đầu tư còn mơ hồ, hãy quay về [trường hợp hãng kẹo See’s](#read/buffett-sees) để kiểm tra phần vốn bị giữ lại trong hoạt động."
+    ],
+    [
+      "?Một bảng tính ghi “lợi suất dự án” nhưng dòng đầu chỉ có vốn cổ đông góp, các dòng sau đã trừ cả lãi và nợ gốc. Bạn sẽ đối chiếu con số đó với ngưỡng nào trong bài?",
+      "Lần theo công thức để xác nhận phần tiền còn lại thuộc về cổ đông, rồi đối chiếu với chi phí vốn chủ sở hữu tương ứng. Kiểm tra xem khoản vay mới có được ghi nhận nhất quán hay chưa. Nếu dự án thuộc một ngành khác, lấy luôn mức rủi ro của hoạt động cũ vẫn có thể làm lệch phép so."
     ]
   ],
   "bezos-speed": [
@@ -1445,6 +1697,10 @@
     [
       "Ai đủ thẩm quyền để nói có?",
       "Ở [phút 60:06 trong cuộc trò chuyện với Lex Fridman](https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=3606s), Bezos nói về những lựa chọn tốn quá nhiều thời gian và tiền để quay lại. Đến phút 61:29, ông giải thích lý do nhiều lựa chọn dễ sửa nên do một cá nhân hoặc nhóm nhỏ ở gần công việc quyết định.\n\nHãy yêu cầu người đề xuất viết một đoạn mô tả buổi sáng sau khi thử nghiệm thất bại. Cần làm gì để khách đã đặt hàng nhận đủ điều đã hứa? Ai có quyền điều xe, duyệt chi phí và quyết định giữa hai bộ phận? Nếu nhóm thử nghiệm thiếu quyền giải quyết phần còn lại, cần thống nhất trách nhiệm trước khi mở bán. Cả khi mọi người đã đồng ý, [chi phí vốn dùng để xét dự án](#read/damodaran-hurdle) vẫn là một câu hỏi riêng."
+    ],
+    [
+      "?Một thử nghiệm hứa miễn phí đổi hàng trong 30 ngày. Sau hai giờ nhóm tắt được dòng chữ, nhưng đã có 50 đơn phát sinh. Phần nào của quyết định vẫn còn hiệu lực?",
+      "Đối chiếu thời gian đặt đơn với phiên bản điều kiện mà từng khách đã thấy. Nhóm có thể dừng hiển thị ngay, nhưng vẫn cần người chịu trách nhiệm xử lý các yêu cầu đổi hàng từ đợt thử. Nếu chỉ lưu phiên bản trang hiện tại, việc xác định khách nào đã thấy lời hứa sẽ khó hơn cả việc tắt thử nghiệm."
     ]
   ],
   "godin-viable-audience": [
@@ -1481,6 +1737,10 @@
     [
       "Dành một chỗ cho câu trả lời ngoài dự kiến",
       "Ghi lại cách làm hiện tại, những phương án có tên trong cuộc họp mua hàng và lý do từng phương án bị bỏ. Một đối thủ chỉ xuất hiện trong kết quả tìm kiếm có thể nằm trong danh sách theo dõi của nhóm sản phẩm. Chờ đến khi khách thật sự đặt nó lên bàn rồi mới dành thời gian so sánh trong buổi demo.\n\nNếu khách không mô tả được vì sao đơn cứ sai, hãy thử [cùng họ hoàn thành một việc thật](#read/graham-manual). Có thể màn hình nhập liệu hoàn toàn ổn, còn lỗi xảy ra khi nhân viên sao chép dữ liệu sang hệ thống giao hàng."
+    ],
+    [
+      "?Khách đang dùng bảng tính, tốn 45 phút mỗi tuần. Công cụ mới còn cần 15 phút kiểm tra và mất bốn giờ nhập dữ liệu ban đầu. Một nhóm chỉ làm dự án sáu tuần có tiết kiệm thời gian không?",
+      "Mỗi tuần nhóm lấy lại 30 phút, cộng sáu tuần là ba giờ, vẫn thiếu một giờ để bù công chuyển dữ liệu. Hỏi khách cho xem lần nhập gần nhất để biết họ có thực sự làm đủ từng bước mỗi tuần hay không. Nếu họ vốn chỉ tổng hợp vào cuối tháng, mốc tám tuần hòa vốn cũng cần tính lại."
     ]
   ],
   "graham-manual": [
@@ -1517,6 +1777,10 @@
     [
       "Đọc lại hình núi thu nhập",
       "Mở [Income Mountains của Gapminder](https://www.gapminder.org/fw/income-mountains/), chọn cùng một năm và xem các dải thu nhập. Khi hai nước có dân số khác nhau, một dải đông người hơn vẫn có thể chiếm tỷ lệ nhỏ hơn. Cần biết mình đang cần số người để tính quy mô công việc hay tỷ lệ để so hai dân số.\n\n@l Khi chuyển sang số liệu y tế, hãy kiểm tra thêm [số ca được phát hiện có trả lời đúng câu hỏi đang hỏi không](#read/topol-detection)."
+    ],
+    [
+      "?Hai nhóm đều có bốn người. Thu nhập nhóm A là 2, 4, 14, 20 và nhóm B là 7, 9, 11, 13. Nếu chỉ hiển thị mức trung bình, bạn bỏ lỡ điều gì khi đếm người dưới mốc minh họa 5?",
+      "Cả hai nhóm có trung bình 10, nhưng A có hai người dưới 5 còn B không có ai. Đặt từng giá trị lên cùng một trục rồi thử nâng thu nhập cao nhất của A từ 20 lên 40. Điểm trung bình dịch lên dù hai người dưới mốc vẫn ở nguyên vị trí."
     ]
   ],
   "gawande-checklists": [
@@ -1533,7 +1797,7 @@
       "Trong [nghiên cứu khác của David Urbach và cộng sự](https://pubmed.ncbi.nlm.nih.gov/24620866/), 101 bệnh viện ở Ontario thực hiện 109.341 thủ thuật trong giai đoạn trước và 106.370 trong giai đoạn sau. Nguy cơ tử vong đã hiệu chỉnh lần lượt là 0,71% và 0,65%. Khoảng tin cậy 95% của tỷ số odds đi từ 0,80 đến 1,03, bao gồm cả 1. Dữ liệu này chưa cho thấy khác biệt có ý nghĩa thống kê về chỉ tiêu đó.\n\nHai chương trình bắt đầu từ mức nguy cơ khác nhau, cách ghi nhận kết quả cũng khác nhau. Để hiểu sự khác biệt, ta muốn biết thêm về cơ cấu ca, mức độ tham gia của các nhóm và những việc khác đã đổi trong cùng thời gian. Không thể chọn một trong những lời giải thích ấy chỉ từ hai bảng kết quả."
     ],
     [
-      "?Thử mang lập luận sang một đội phần mềm",
+      "?Nếu đội phần mềm vừa đổi lịch phát hành vừa thêm bảng kiểm, làm sao tách ảnh hưởng của hai thay đổi?",
       "@e\n\nNếu có đội khác cùng chuyển lịch nhưng chưa áp dụng bảng kiểm, diễn biến ở đội đó là một đối chiếu hữu ích. Cần kiểm tra thêm khác biệt về quy mô bản phát hành và cách ghi nhận sự cố. Bài về [phân bố ẩn dưới số bình quân](#read/rosling-income) giúp hình dung vì sao trộn các nhóm khác nhau có thể làm thay đổi kết quả.\n\n@l"
     ]
   ],

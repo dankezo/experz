@@ -293,6 +293,17 @@ emit("activity.json", { version, items: activity });
 // A fragment is relative to the app, not to the standalone Markdown or JSON file.
 const absoluteReferences = (text) =>
   text.replaceAll("](#read/", "](" + root + "#read/");
+function studySection([title, body]) {
+  const lines = body.split("\n");
+  if (lines.length > 1 && lines.every((l) => l.includes(" / "))) {
+    const table = lines.map(
+      (line) => "| " + line.split(" / ").join(" | ") + " |",
+    );
+    table.splice(1, 0, "| " + "--- | ".repeat(lines[0].split(" / ").length));
+    body = table.join("\n");
+  }
+  return "## " + title.replace(/^\?/, "") + "\n\n" + absoluteReferences(body);
+}
 const studyIndex = activity.map((a) => {
   const s = a.study;
   const edition = editions[a.url];
@@ -318,25 +329,7 @@ const studyIndex = activity.map((a) => {
     "\n\n" +
     a.notes.vi +
     "\n\n" +
-    s.guide
-      .map(([title, body]) => {
-        const lines = body.split("\n");
-        if (lines.length > 1 && lines.every((l) => l.includes(" / "))) {
-          const table = lines.map(
-            (line) => "| " + line.split(" / ").join(" | ") + " |",
-          );
-          table.splice(
-            1,
-            0,
-            "| " + "--- | ".repeat(lines[0].split(" / ").length),
-          );
-          body = table.join("\n");
-        }
-        return (
-          "## " + title.replace(/^\?/, "") + "\n\n" + absoluteReferences(body)
-        );
-      })
-      .join("\n\n") +
+    s.guide.map(studySection).join("\n\n") +
     "\n\n[" +
     a.title +
     "](" +
@@ -413,7 +406,7 @@ const englishIndex = englishItems.map((a) => {
   const url = "studies/" + a.id + ".en.md";
   const video = s.video ? "https://www.youtube.com/watch?v=" + s.video : null;
   const sections = s.guide.map(([heading, body]) => ({
-    heading,
+    heading: heading.replace(/^\?/, ""),
     body: absoluteReferences(body),
   }));
   const markdown =
@@ -421,7 +414,7 @@ const englishIndex = englishItems.map((a) => {
       "# " + a.title,
       "Experz · EN · v" + a.version,
       a.notes.en,
-      ...sections.map(({ heading, body }) => "## " + heading + "\n\n" + body),
+      ...s.guide.map(studySection),
       "[Original source](" + a.url + ") · " + a.locator,
       ...(s.transcript
         ? ["[Transcript](" + s.transcript + ") · Selected passages checked"]

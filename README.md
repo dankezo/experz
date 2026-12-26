@@ -72,6 +72,10 @@ The study CLI defaults to English. Use [the English index](https://dankezo.githu
 
 Daily scans queue public sources for review. To suggest someone, open the wiki and submit one public link. A single article can be enough if it teaches something useful. Editors check attribution and evidence before publishing through a pull request.
 
+The [discovery run](https://github.com/dankezo/experz/actions/workflows/discover.yml) reports published post dates separately from unreviewed leads and missing transcripts. The scheduled [Pages build](https://github.com/dankezo/experz/actions/workflows/site.yml) refreshes available public counters. A successful build alone says nothing about the age of a profile. Bookmarks stay in your browser.
+
+To compare a downloaded `discovery-review` artifact with the current checkout over the last 30 days, run `node scripts/freshness.mjs --dir path/to/discovery-review`.
+
 Profiles are independently compiled. Inclusion does not imply endorsement. Original works remain with their respective owners.
 
 [Pipeline](tools/README.md) · [Transcript review](tools/TRANSCRIPTS.md) · [Dot workflow](DOT.md) · [Request API](worker/README.md) · [Research](RESEARCH.md) · [New fields and sources](research/fields.md) · [Artwork](ART.md)

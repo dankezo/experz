@@ -36,6 +36,10 @@ Giữ các đoạn liên quan trong cùng một mục, cách đoạn bằng mộ
 
 ## Ghi và kiểm
 
+Mỗi bài cần một tình huống mới buộc người đọc vận dụng điều vừa học. Đổi một giả định có thể làm thay đổi quyết định, hỏi người đọc dự đoán kết quả rồi giải thích cách tự kiểm. Giữ đủ dữ kiện trong câu hỏi trước khi mở đáp án. Dùng một cặp `["?Câu hỏi?", "Lời giải"]` trong `data/guides.json` và `challenge: ["Question?", "Answer"]` trong `data/english/guides.json`. Đối chiếu cả hai với nguồn. Phần giải thích dài tiếng Anh đặt trong `sections`, theo dạng các cặp tiêu đề và nội dung. Các trường ngắn vẫn dùng cho tra cứu.
+
+Với video, đưa mốc vào ngay câu giải thích quyết định của diễn giả. Dùng `[09:49](#read/tan-code-memory/589)` làm mẫu. Đối chiếu mốc bằng bản chép hoặc video, ghi cùng số giây ở cả hai bản. Tách ca thực hành do Experz đặt ra khỏi lời diễn giả. Thử đọc Markdown khi tắt trình phát, rồi mở mốc trong trình duyệt để kiểm tra đúng đoạn.
+
 Mỗi mục trong `data/library.json` có `brief` với `lang` là `vi`, một chủ đề ngắn trong `tag`, câu giới thiệu riêng trong `short` và phần giải thích bổ sung trong `detail`. Người đọc thấy câu đầu ở danh sách và cả hai khi mở thẻ. Ghi `basis` theo phần đã đọc. Dùng `text` khi đã đối chiếu nội dung, `description` khi chỉ có mô tả của nguồn và `title` khi chỉ có tiêu đề. Với tiêu đề, nêu chủ đề và một câu hỏi để người đọc tự kiểm. Không gán câu trả lời hay kết luận cho diễn giả.
 
 Trong bài phân tích, đặt liên kết ngay ở chi tiết có thể kiểm chứng bằng `[mốc hoặc tên tài liệu](@source)`. Dẫn tới tài liệu bổ trợ bằng URL HTTPS và kết nối một bài giải thích bước tiếp theo bằng `[câu hỏi cụ thể](#read/id-bai)`. Dùng dấu backtick cho lệnh hoặc tên biến. Kiểm tra cả đích lẫn ý nghĩa liên kết. Không đưa HTML vào đoạn văn.
