@@ -1,0 +1,204 @@
+[
+  {
+    "person": "elon-musk",
+    "date": "2026-12-23",
+    "publisher": "TechRadar",
+    "url": "https://www.techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now",
+    "en": "Musk disputes a report about a custom SpaceX AI chip",
+    "vi": "Musk bác tin SpaceX bắt tay Broadcom làm chip AI",
+    "detail": "Reuters described early chip plans citing unnamed sources. TechRadar also reports Musk’s denial. There is no confirmed production date.",
+    "detailVI": "TechRadar đối chiếu thông tin Reuters đăng từ nguồn ẩn danh với phản hồi phủ nhận của Musk. Thời điểm sản xuất vẫn chưa được xác nhận."
+  },
+  {
+    "person": "elon-musk",
+    "date": "2026-12-22",
+    "publisher": "Associated Press",
+    "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d",
+    "en": "SpaceX catches both parts of Starship on the same flight",
+    "vi": "SpaceX lần đầu đón được cả hai tầng Starship trong một chuyến bay",
+    "detail": "The booster returned first. The upper stage came back from orbit the following day. AP explains how the two returns fit Musk’s reuse plans.",
+    "detailVI": "Tầng đẩy về trước, tầng trên trở lại từ quỹ đạo vào hôm sau. AP thuật lại hai lần thu hồi trong kế hoạch tái sử dụng tên lửa của Musk."
+  },
+  {
+    "person": "boris-cherny",
+    "date": "2026-12-22",
+    "publisher": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50999769",
+    "en": "When a prompt replaces the first draft of a program",
+    "vi": "Nếu viết phần mềm bắt đầu bằng một lời nhắc thì sao?",
+    "detail": "In his essay, Cherny compares prompting with the shift to higher-level languages. The discussion is a useful place to test the analogy against the work of reviewing generated code.",
+    "detailVI": "Cherny ví việc viết prompt với bước chuyển sang ngôn ngữ bậc cao. Khi đọc phần thảo luận, thử tách thời gian tạo mã khỏi công sức kiểm tra đầu ra.",
+    "metric": {
+      "site": "HN",
+      "points": 927,
+      "comments": 1361,
+      "reference": "https://news.ycombinator.com/item?id=50999769",
+      "measured": "2026-12-26"
+    },
+    "original": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "type": "discussion"
+  },
+  {
+    "person": "boris-cherny",
+    "date": "2026-12-20",
+    "publisher": "Lex Fridman Podcast",
+    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "en": "Boris Cherny and Katelyn Lesse on working with coding agents",
+    "vi": "Boris Cherny và Katelyn Lesse kể cách làm việc với agent viết mã",
+    "detail": "At 06:57, Cherny describes the point when he began letting Claude write the code. Listen for what still required his judgment after generation got faster.",
+    "detailVI": "Từ phút 06:57, Cherny kể lúc ông bắt đầu giao phần viết mã cho Claude. Khi tốc độ tạo mã tăng lên, công đoạn nào vẫn cần người quyết định?",
+    "metric": {
+      "site": "YouTube",
+      "views": 1292732,
+      "measured": "2026-12-26",
+      "reference": "https://www.youtube.com/watch?v=Ghu6Od2nCuA"
+    },
+    "type": "interview"
+  },
+  {
+    "person": "linus-torvalds",
+    "date": "2026-12-20",
+    "publisher": "Phoronix",
+    "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+    "en": "Torvalds releases Linux 7.4",
+    "vi": "Torvalds phát hành Linux 7.4",
+    "detail": "Phoronix surveys the release, including AMD HDMI 2.1 support by default and changes affecting performance. Look for the hardware you use before comparing benchmarks.",
+    "detailVI": "Phoronix tổng hợp thay đổi về hiệu năng và việc bật sẵn HDMI 2.1 trên phần cứng AMD. Khi so kết quả đo, hãy kiểm tra đúng dòng thiết bị."
+  },
+  {
+    "person": "linus-torvalds",
+    "date": "2026-12-11",
+    "publisher": "Phoronix",
+    "url": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
+    "en": "A FUSE fix prompts a debate over filename length",
+    "vi": "Một bản sửa FUSE làm dấy lên tranh luận về độ dài tên tệp",
+    "detail": "After fixes for directory listings, Torvalds called for reasonable limits on unusually long names. The report distinguishes that proposal from the fixes already merged.",
+    "detailVI": "Sau bản sửa lỗi liệt kê thư mục, Torvalds đề xuất giới hạn độ dài tên bất thường. Phoronix phân biệt phần đã được hợp nhất với đề xuất còn đang bàn.",
+    "metric": {
+      "site": "HN",
+      "points": 7,
+      "comments": 1,
+      "reference": "https://news.ycombinator.com/item?id=50866319",
+      "measured": "2026-12-26"
+    }
+  },
+  {
+    "person": "bill-gates",
+    "date": "2026-12-10",
+    "publisher": "The Economist",
+    "url": "https://www.youtube.com/watch?v=AMhMZsPBm-g",
+    "en": "Bill Gates on how governments could prepare for changes to jobs",
+    "vi": "Bill Gates bàn về cách chính phủ chuẩn bị cho những thay đổi việc làm do AI",
+    "detail": "Zanny Minton Beddoes asks Gates about the gap between AI’s long-term promise and the disruption workers could face during the transition.",
+    "detailVI": "Zanny Minton Beddoes hỏi Gates về quãng thời gian từ khi AI làm xáo trộn việc làm đến khi người lao động có thể hưởng lợi từ năng suất tăng lên.",
+    "metric": {
+      "site": "YouTube",
+      "views": 1529703,
+      "measured": "2026-12-26",
+      "reference": "https://www.youtube.com/watch?v=AMhMZsPBm-g"
+    },
+    "type": "interview"
+  },
+  {
+    "person": "linus-torvalds",
+    "date": "2026-12-07",
+    "publisher": "Phoronix",
+    "url": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
+    "en": "One driver flag changed years of unreliable Wi-Fi",
+    "vi": "Một dòng sửa lỗi Wi-Fi kéo dài nhiều năm trên máy Torvalds",
+    "detail": "Phoronix traces the change to a restart flag in the Ath10k driver. Torvalds tested it on his Dell XPS 13. Wider hardware coverage is still a separate question.",
+    "detailVI": "Phoronix lần theo thay đổi cờ xử lý khi khởi động lại trong trình điều khiển Ath10k. Torvalds thử trên chiếc Dell XPS 13 của mình. Các mẫu máy khác vẫn cần kiểm tra.",
+    "metric": {
+      "site": "HN",
+      "points": 13,
+      "comments": 1,
+      "reference": "https://news.ycombinator.com/item?id=50797279",
+      "measured": "2026-12-26"
+    }
+  },
+  {
+    "person": "jeff-bezos",
+    "date": "2026-12-07",
+    "publisher": "Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315",
+    "en": "Blue Origin opens its first external funding round",
+    "vi": "Blue Origin lần đầu huy động vốn từ bên ngoài",
+    "detail": "Reuters reports that Bezos co-led the round. The company put the amount raised above $10 billion and its valuation at $140 billion.",
+    "detailVI": "Theo Reuters, Bezos cùng dẫn dắt vòng gọi vốn. Blue Origin công bố huy động hơn 10 tỷ USD và được định giá 140 tỷ USD. Hai con số đo hai việc khác nhau."
+  },
+  {
+    "person": "bill-gates",
+    "date": "2026-12-04",
+    "publisher": "Axios",
+    "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+    "en": "Gates sets out an AI agenda for Congress",
+    "vi": "Bill Gates đề xuất Quốc hội Mỹ ưu tiên những gì về AI?",
+    "detail": "Axios outlines Gates’s open letter covering workers, protection for children and oversight of advanced models. These are proposals for lawmakers.",
+    "detailVI": "Axios tóm lược thư ngỏ của Gates về việc làm, bảo vệ trẻ em và giám sát mô hình mạnh. Các đề xuất này còn cần Quốc hội xem xét."
+  },
+  {
+    "person": "jeff-bezos",
+    "date": "2026-12-03",
+    "publisher": "Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/amazon-to-buy-120-blue-origin-rocket-launches-for-upgraded-internet-satellites-5063819",
+    "en": "Amazon books 120 more launches with Blue Origin",
+    "vi": "Amazon đặt thêm 120 chuyến phóng từ Blue Origin của Bezos",
+    "detail": "Reuters connects the New Glenn order to Amazon’s next generation of internet satellites. The figure counts contracted launches, not completed flights.",
+    "detailVI": "Reuters phân tích hợp đồng phóng vệ tinh internet thế hệ mới của Amazon bằng tên lửa New Glenn. Con số 120 là số chuyến đặt trước."
+  },
+  {
+    "person": "warren-buffett",
+    "date": "2026-12-02",
+    "publisher": "CNBC · Squawk Pod",
+    "url": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-in-his-own-words-12-2-26/id1480890290?i=1000805308608",
+    "en": "CNBC revisits Warren Buffett’s July interview",
+    "vi": "CNBC phát lại cuộc phỏng vấn Warren Buffett tháng 7",
+    "detail": "Becky Quick and her cohosts revisit a conversation recorded in Omaha. Buffett discussed technology and investing in July. The December date belongs to this retrospective.",
+    "detailVI": "Becky Quick cùng các đồng nghiệp nghe lại cuộc trò chuyện tại Omaha về công nghệ và đầu tư. Phần phỏng vấn thu tháng 7, tập tổng hợp phát tháng 12.",
+    "type": "interview"
+  },
+  {
+    "person": "warren-buffett",
+    "date": "2026-12-02",
+    "publisher": "Bloomberg",
+    "url": "https://www.youtube.com/watch?v=s8IJ8a1cwVg",
+    "en": "Warren Buffett’s test for choosing work, from a 2016 interview",
+    "vi": "Warren Buffett sẽ chọn công việc nào nếu không cần tiền?",
+    "detail": "Bloomberg revisits David Rubenstein’s 2016 interview. Buffett reflects on how to choose work you would still want to do if you could afford to walk away.",
+    "detailVI": "Bloomberg đăng lại cuộc trò chuyện với David Rubenstein năm 2016. Buffett kể về cách chọn công việc mà mình vẫn muốn làm khi đã có đủ tiền để nghỉ.",
+    "metric": {
+      "site": "YouTube",
+      "views": 145951,
+      "measured": "2026-12-26",
+      "reference": "https://www.youtube.com/watch?v=s8IJ8a1cwVg"
+    },
+    "type": "interview"
+  },
+  {
+    "person": "tim-berners-lee",
+    "date": "2026-12-01",
+    "publisher": "Law and Technology",
+    "url": "https://lawandtechnology.org/2026/12/01/tim-berners-lee-gave-away-the-web/",
+    "en": "How the early web became a shared platform",
+    "vi": "Từ chiếc NeXT đến một nền tảng web dùng chung",
+    "detail": "A look back at Berners-Lee’s first browser, server and website and what keeping the protocols public made possible for other developers.",
+    "detailVI": "Bài viết nhìn lại trình duyệt, máy chủ và website đầu tiên của Berners-Lee. Việc công khai giao thức đã mở đường cho những người khác xây công cụ tương thích ra sao?"
+  },
+  {
+    "person": "paul-graham",
+    "date": "2026-12-01",
+    "publisher": "Y Combinator",
+    "url": "https://www.youtube.com/watch?v=7t-cUDouVkw",
+    "en": "Paul Graham’s starting point for a startup in the AI era",
+    "vi": "Paul Graham bắt đầu tìm ý tưởng startup từ đâu khi AI thay đổi từng ngày?",
+    "detail": "Graham suggests starting with a tool you wish existed. Your own routine gives you a first test of whether the prototype solves the problem.",
+    "detailVI": "Graham khuyên người sáng lập thử làm công cụ mà chính mình vẫn mong có. Công việc hằng ngày cho bạn một phép thử đầu tiên xem bản mẫu có giải quyết được vấn đề ấy không.",
+    "metric": {
+      "site": "YouTube",
+      "views": 45303,
+      "measured": "2026-12-26",
+      "reference": "https://www.youtube.com/watch?v=7t-cUDouVkw"
+    },
+    "type": "interview"
+  }
+]

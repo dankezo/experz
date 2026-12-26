@@ -789,7 +789,47 @@ try {
     .locator(".dailyFeed .postCard time")
     .evaluateAll((els) => els.map((e) => e.dateTime));
   assert.deepEqual(dates, [...dates].sort().reverse());
-  await page.locator(".rankFilters .pills button").nth(3).click();
+  await page.locator(".rankFilters .pills button").nth(1).click();
+  await page.locator(".scope select").nth(1).selectOption("365");
+  const press = await (
+    await page.request.get(base + "posts/bulletin.json")
+  ).json();
+  if (press.press.length) {
+    await el(".dailyFeed .pressStory").waitFor();
+    assert.equal(await page.locator(".dailyFeed .postCard").count(), 0);
+    const source = await el(".dailyFeed .pressLead").getAttribute("href");
+    assert.ok(press.press.some((row) => row.url === source));
+    await page.locator(".scope select").nth(2).selectOption("metrics");
+    if (press.press.some((row) => row.metric))
+      await el(".dailyFeed .pressMetric").waitFor();
+    for (const [name, key] of [
+      ["rankYT", "views"],
+      ["rankHN", "points"],
+    ]) {
+      const expected = press.press
+        .filter((p) => p.metric?.[key] != null)
+        .sort((a, b) => b.metric[key] - a.metric[key]);
+      if (!expected.length) continue;
+      await page.locator(".scope select").nth(2).selectOption(name);
+      assert.equal(
+        await el(".dailyFeed .pressLead").getAttribute("href"),
+        expected[0].url,
+      );
+      if (key === "views") {
+        const button = el(".dailyFeed .pressContext button");
+        assert.equal(await page.locator(".pressStory iframe").count(), 0);
+        await button.click();
+        assert.ok(
+          (await el(".pressStory iframe").getAttribute("src")).includes(
+            new URL(expected[0].url).searchParams.get("v"),
+          ),
+        );
+        await button.click();
+        assert.equal(await page.locator(".pressStory iframe").count(), 0);
+      }
+    }
+  }
+  await page.locator(".rankFilters .pills button").nth(4).click();
   await page.locator(".scope select").nth(1).selectOption("0");
   await el(".news .story .agentCopy").click();
   await el(".news .story .agentCopy.success").waitFor();
@@ -808,7 +848,7 @@ try {
   ]) {
     await page
       .locator(".rankFilters .pills button")
-      .nth(index + 1)
+      .nth(index + 2)
       .click();
     await page.locator(".scope select").nth(1).selectOption("0");
     const meta = await (await page.request.get(base + "activity.json")).json();
@@ -932,7 +972,7 @@ try {
   );
   for (const item of updates.items) {
     assert.ok(
-      item.author &&
+      (item.author || (item.subject && item.publisher)) &&
         (item.title || item.preview) &&
         item.version &&
         item.source.startsWith("https://"),

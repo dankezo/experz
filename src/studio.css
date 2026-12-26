@@ -2267,3 +2267,130 @@ body:has(.wrap.read, .wrap.lesson, .wrap.original) .skyPixels {
     bottom: 122px;
   }
 }
+
+.pressStory {
+  --press-color: #8cd6ff;
+  background: linear-gradient(115deg, #202640, #181c32 72%);
+  border: 1px solid #3a4563;
+  border-radius: 18px;
+  padding: clamp(16px, 2.2vw, 24px);
+  overflow-wrap: anywhere;
+  margin: 12px 0;
+  color: var(--text, #f5f6ff);
+}
+.pressByline,
+.pressContext,
+.pressByline a,
+.pressMetric,
+.pressContext a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pressByline {
+  justify-content: space-between;
+  color: var(--press-color);
+  font-weight: 700;
+  font-size: 15px;
+}
+.pressStory time {
+  font-weight: 500;
+  color: #b7bfd9;
+  font-size: 13px;
+}
+.pressStory .pressLead {
+  display: block;
+  margin: 15px 0;
+}
+.pressLead h3 {
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.33;
+  letter-spacing: -0.02em;
+  margin: 0 0 9px;
+}
+.pressLead p {
+  font-size: 16px;
+  color: #d6d9ec;
+  line-height: 1.55;
+  margin: 0;
+}
+.pressContext {
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--press-color);
+}
+.pressMetric {
+  border-top: 1px solid #3e445d;
+  margin-top: 14px;
+  padding-top: 14px;
+  font-size: 14px;
+  color: #dddff1;
+}
+.pressMetric time {
+  margin-left: auto;
+}
+.pressMetric svg:first-child {
+  color: #ffae78;
+}
+.pressStory a:hover,
+.pressLead:hover h3 {
+  color: var(--lime);
+}
+.pressStory .pressLead svg {
+  vertical-align: middle;
+  color: var(--press-color);
+}
+.news .rankFilters .pills {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.news .rankFilters .pills button {
+  flex: none;
+}
+
+.pressContext button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: inherit;
+  padding: 6px 10px;
+  background: #242f4b;
+  border-radius: 10px;
+  border: 1px solid #435173;
+}
+.pressContext button:hover {
+  color: var(--lime);
+}
+.pressStory .video {
+  width: 100%;
+  border: none;
+  aspect-ratio: 16/9;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+.dailyFeed .feedSummary + div .pressStory:first-child {
+  margin-top: 0;
+}
+@media (min-width: 941px) {
+  .news .feedScreen .rankFilters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .news .feedScreen .rankFilters .pills button {
+    flex: 1 0 auto;
+  }
+  .news .feedScreen .scope select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .news .latestByAuthor {
+    top: 190px;
+    max-height: calc(100dvh - 206px);
+  }
+  .news :is(.postCard, .pressStory) {
+    scroll-margin-top: 190px;
+  }
+}

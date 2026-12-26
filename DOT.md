@@ -2,6 +2,17 @@
 
 Khi được giao cập nhật hằng ngày, chạy `npm run build` và `npm run daily` tại gốc repo với GitHub CLI đã đăng nhập. Nếu đã có artifact, dùng `npm run daily -- --dir PATH`. Xem `.experz/study-audit/QA.md` và `review.json` cho các bài Learn. Khi có study-health.json, xem thêm `.experz/handoff/review.json` để kiểm tra các đường dẫn còn nghi vấn. Báo riêng đầu mối, bài đã xác minh, phần còn thiếu và PR chờ chủ kho duyệt.
 
+## Rà Bản tin mỗi ngày
+
+Mở `press-review.json` trong gói `discovery-review`. Nếu gói cũ chưa có tệp này, chạy `python tools/press.py` và đọc `.experz/press-review.json`. Ghi lại nguồn lỗi trong `errors`. Danh sách chỉ chứa đầu mối từ tiêu đề và thảo luận công khai. Lượt quét trống chưa đủ để kết luận một người không có tin mới.
+
+1. Ưu tiên tin mới có ảnh hưởng đến công việc của người đọc. Dùng điểm và bình luận để tìm cuộc thảo luận đáng đọc. Đọc bài gốc, kiểm tra đúng người, đơn vị xuất bản, ngày đầu tiên và đối chiếu các phát biểu dễ hiểu sai. Bỏ bài chỉ nhắc tên, bản đăng lại trùng nội dung và tin đồn thiếu chứng cứ.
+2. Ghi tin đã xác minh vào `data/press.json` theo mẫu của cùng loại. Viết tiêu đề cùng đoạn dẫn EN và VI, nêu rõ lý do đáng đọc. Với video cũ mới đăng, ghi thời điểm ghi hình trong đoạn dẫn. Chỉ đưa bài do chính chuyên gia viết vào `data/posts-*.json`.
+3. Nếu ngày lên Hacker News khác ngày xuất bản, giữ ngày bài gốc. Chỉ tạo mục `discussion` riêng khi cuộc thảo luận có giá trị độc lập. Dùng permalink HN cho `url` và bài gốc cho `original`. Đối chiếu đường dẫn, số điểm, bình luận hoặc lượt xem và ngày đo bằng `python tools/metrics.py`. Không dùng số đo thay cho bằng chứng.
+4. Khi thêm nhà xuất bản, kiểm tra tên miền trong `scripts/byline.test.mjs`. Chạy `npm run build`, `npm test` và `python -m unittest discover -s tests`. Kiểm tra tab Báo chí, thẻ người, liên kết và mục `subject` trong `dist/agent-updates.json`. Gửi chung PR của đợt và chờ chủ kho duyệt.
+
+## Nhận đề xuất
+
 Khi chủ kho nhắn “thêm người này từ bài này”, lấy đường dẫn công khai và tên nếu có. Không cần tự đoán danh tính khi bài chưa rõ tác giả.
 
 - Khi dùng trình duyệt, mở [Experz](https://dankezo.github.io/experz/), chọn **Đề xuất** hoặc **Request a person**, điền link HTTPS, tên và kỹ thuật đáng giữ. Kiểm tra thông báo đã vào hàng chờ.

@@ -1,5 +1,110 @@
 [
   {
+    "person": "anthony-fu",
+    "url": "https://github.com/shikijs/shiki/pull/1396",
+    "date": "2026-12-22",
+    "title": "docs(transformers): add live demos for all transformers",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Shiki bổ sung ví dụ chạy trực tiếp cho các bộ biến đổi"
+    },
+    "intro": {
+      "en": "The documentation change shows rendered output next to transformer examples.",
+      "vi": "Bản sửa tài liệu giúp đối chiếu mã mẫu với kết quả hiển thị của từng bộ biến đổi."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/made-in-common/pnpm-workspace-utils/pull/51",
+    "date": "2026-12-22",
+    "title": "feat: support pnpm 12.15 include across split workspace files",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Đọc cấu hình pnpm từ nhiều tệp trong cùng workspace"
+    },
+    "intro": {
+      "en": "The proposal follows include references when packages, catalogs and overrides are stored in separate YAML files.",
+      "vi": "Bản sửa đọc các chỉ dẫn include để tìm cấu hình nằm ở những tệp YAML khác nhau."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/slidevjs/slidev/pull/3016",
+    "date": "2026-12-21",
+    "title": "feat(mcp): extract MCP server into @slidev/mcp package",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Tách máy chủ MCP của Slidev thành gói riêng"
+    },
+    "intro": {
+      "en": "The change moves Slidev’s MCP server and its runtime dependencies into a dedicated package.",
+      "vi": "Thay đổi đưa máy chủ MCP và các thư viện cần khi chạy sang gói riêng của Slidev."
+    }
+  },
+  {
+    "person": "julia-evans",
+    "url": "https://github.com/git/git-scm.com/pull/2277",
+    "date": "2026-12-22",
+    "title": "learn page: link to the new tutorial",
+    "lang": "en",
+    "authorLogin": "jvns",
+    "translations": {
+      "vi": "Git đưa hướng dẫn mới lên vị trí dễ tìm hơn"
+    },
+    "intro": {
+      "en": "Julia Evans proposes making the rewritten official tutorial easier to find on Git’s learning page.",
+      "vi": "Julia Evans đề xuất đưa bản hướng dẫn chính thức vừa viết lại lên vị trí nổi bật trong trang học Git."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/made-in-common/node-modules-inspector/pull/225",
+    "date": "2026-12-22",
+    "title": "perf(tools): add direct lockfile fast-path scanners for pnpm and npm",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Đọc thẳng lockfile khi quét dự án pnpm và npm"
+    },
+    "intro": {
+      "en": "The proposed shortcut reads dependency information directly instead of starting several package-manager processes.",
+      "vi": "Bản sửa thử đọc dữ liệu phụ thuộc từ tệp khóa, giảm số lần phải gọi trình quản lý gói."
+    }
+  },
+  {
+    "person": "anthony-fu",
+    "url": "https://github.com/shikijs/shiki/pull/1401",
+    "date": "2026-12-23",
+    "title": "feat: add async highlight APIs and transformerTwoslashAsync",
+    "lang": "en",
+    "authorLogin": "antfu",
+    "translations": {
+      "vi": "Shiki bổ sung API tô màu mã bất đồng bộ"
+    },
+    "intro": {
+      "en": "Anthony Fu prepares the highlighter for a language service that returns results asynchronously.",
+      "vi": "Anthony Fu điều chỉnh cách tô màu mã để Shiki có thể đợi kết quả từ dịch vụ ngôn ngữ bất đồng bộ."
+    }
+  },
+  {
+    "person": "george-hotz",
+    "url": "https://github.com/tinygrad/tinygrad/pull/19980",
+    "date": "2026-12-24",
+    "title": "rename UNSHARD to MAP",
+    "lang": "en",
+    "authorLogin": "geohot",
+    "translations": {
+      "vi": "tinygrad đổi tên UNSHARD thành MAP"
+    },
+    "intro": {
+      "en": "George Hotz proposes a rename while iterating on studentgrad.",
+      "vi": "George Hotz đề xuất đổi tên thao tác trong lúc thử nghiệm studentgrad."
+    }
+  },
+  {
     "person": "lauren-tan",
     "url": "https://github.com/oxc-project/oxc/pull/31662",
     "date": "2026-12-19",

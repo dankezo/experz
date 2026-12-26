@@ -8,6 +8,8 @@ Open [the 30-day index]({{root}}agent-updates.json). Check as_of_utc against the
 
 Use the preview field to select a post. It may be truncated. Open the original before quoting it.
 
+For coverage, interviews and discussion threads, attribute the report to the publisher. The subject is the person covered. Check the original publication separately from later discussion dates. Keep HN votes, comments and video views in their own units, with the measurement date. Never treat engagement as proof.
+
 ## Daily brief
 
 Use the current local date and timezone. The feed uses UTC calendar dates, not exact publication times. On the first run, use today and the previous calendar day and say which dates you used. On later runs compare the previous successful snapshot by source and version. Report new entries and revisions separately. Older material that first appears in a scan is newly indexed, not necessarily newly published. Do not treat disappearing records as retractions. A short or empty feed is valid. Say when no verified update is available.

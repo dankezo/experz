@@ -116,10 +116,32 @@ export const newsWords = {
     "Анализ",
   ],
 };
+export type Coverage = {
+  key: string;
+  person: string;
+  publisher: string;
+  date: string;
+  url: string;
+  original?: string;
+  type?: "interview" | "discussion";
+  en: string;
+  vi: string;
+  detail: string;
+  detailVI: string;
+  metric?: {
+    site: "HN" | "YouTube";
+    measured: string;
+    reference: string;
+    points?: number;
+    comments?: number;
+    views?: number;
+  };
+};
 export function useBulletin(file: string, base: string) {
   const [data, save] = useState<{
     file: string;
     items: Post[];
+    press?: Coverage[];
     error?: boolean;
   }>();
   const [attempt, retry] = useState(0);
@@ -136,7 +158,8 @@ export function useBulletin(file: string, base: string) {
           if (!r.ok) throw Error();
           const json = await r.json();
           if (!Array.isArray(json.items)) throw Error();
-          if (!c.signal.aborted) save({ file, items: json.items });
+          if (!c.signal.aborted)
+            save({ file, items: json.items, press: json.press });
         })
         .catch(() => {
           if (!c.signal.aborted) save({ file, items: [], error: true });
@@ -151,6 +174,7 @@ export function useBulletin(file: string, base: string) {
   return {
     today,
     items: data?.file === file ? data.items : [],
+    press: data?.file === file ? data.press : [],
     pending: data?.file !== file,
     error: data?.file === file && data.error,
     reload: () => {
@@ -166,9 +190,16 @@ export type Entry = {
   date: string;
   href: string;
   post?: Post;
+  press?: Coverage;
   story?: Activity;
 };
 export function description(row: Entry, lang: Lang) {
+  if (row.press)
+    return (
+      row.press.publisher +
+      " · " +
+      (lang === "vi" ? row.press.vi : row.press.en)
+    );
   const p = row.post;
   if (row.story && lang === "vi") return row.story.headline;
   return (
